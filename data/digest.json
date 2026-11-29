@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T16:15:40.324401+08:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T15:48:58.771133+08:00",
   "news": [
     {
       "source_id": "web-be9919cef9",
@@ -9,9 +9,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "ab8eb27a44b5d492",
-      "title": "《黎明杀机》展望下个十年，《暗黑地牢 II》揭晓新DLC内容",
-      "url": "https://www.gcores.com/articles/222871",
+      "key": "49e6c5533d9edf12",
+      "title": "看BLG夺冠治愈坏情绪，玩《团战经理2》治愈低血压",
+      "url": "https://www.gcores.com/radios/222884",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -19,12 +19,12 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-11-28T02:00:00+00:00",
+      "published": "2026-11-29T03:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "WePlay 展会期间，《黎明杀机》与《暗黑地牢 II》分别带来主舞台特别活动，公开游戏后续计划与全新内容。《七日杀》及 Behaviour Interactive 旗下多款游戏也在现场与玩家见面，开发者交流、签名等活动反响热烈 11 月 21 日至 22 日，Behaviour Interactive 携《黎明杀机》、《暗黑地牢》和《七日杀》团队亮相 WePlay 上海 C20 展位，与中国玩家交流。 《暗黑地牢 II》公开《The Butcher’s Asylum》完整预告 11 月 21 日，Red Hook Studios 在 WePlay 主舞台首次公开了《暗黑地牢 II》全新付费 DLC《The Butcher’s Asylum》的完整预告片，并展示了加长实机演示。DLC 计划于 2027 年初推出，将率先登陆 PC，之后登陆主机平台。 《The Butcher’s Asylum》将带来全新的独立角斗场模式。玩家需要组建英雄小队，在观众的注视下迎战一波又一波敌人。来自《暗黑地牢 II》罪状模式和 王国模式的敌人将以全新组合登场，玩家需要根据每一波敌人的情况调整战术，坚持到队伍落败为止。 新模式还加入了观众情绪度与奖品转盘机制。玩家可以及时满足观众的要求，赢得战斗增益与强力能力；每轮结束后，也能凭表现获得门票，在转盘上兑换奖励。奖励包括怪癖、饰品、道途解锁内容、主题英雄配",
+      "summary_raw": "本期主播：蛋挞、小朱、野人 先给超游的好朋友知乎游戏吆喝一声～ 12月4号北京和12月6号上海有知名游戏制作人的分享活动～ 想报名的话去知乎搜“游戏制作人大师课”～ BLG夺冠这事儿超游还是挺关注的，之前超播报版块还在稳定更新的时候也没少聊，尤其是小朱和野人，算是电竞赛事很忠实的观众了，现在每周一更又恰逢主播有大作在玩儿，这个选题只能给大作让位了。 除了BLG夺冠，这次蛋老师也带来了《团战经理2》～因为游戏本身体量较小，游戏本来也很难展开撑满一期周六常规节目，所以就跟BLG夺冠拼个盘～并非凑数和仓促结束，望评论区勿喷～ 评论点赞转发订阅就是对超游的最大支持",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -36,14 +36,14 @@
       },
       "members": [
         {
-          "title": "《黎明杀机》展望下个十年，《暗黑地牢 II》揭晓新DLC内容",
-          "url": "https://www.gcores.com/articles/222871",
+          "title": "看BLG夺冠治愈坏情绪，玩《团战经理2》治愈低血压",
+          "url": "https://www.gcores.com/radios/222884",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-11-28T02:00:00+00:00"
+          "published": "2026-11-29T03:30:00+00:00"
         }
       ],
-      "score": 30,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -51,7 +51,7 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 8
+          "value": 0
         },
         {
           "label": "近期",
@@ -66,17 +66,95 @@
           "value": 0
         }
       ],
-      "topic": "战斗设计",
+      "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 6.2612012225,
+      "age_hours": 4.3163253147222225,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "WePlay 展会期间，《黎明杀机》与《暗黑地牢 II》分别带来主舞台特别活动，公开游戏后续计划与全新内容。《七日杀》及 Behaviour Interactive 旗下多款游戏也在现场与玩家见面，开发者交流、签名等活动反响热烈\n11 月 21 日至 22 日，Behaviour Interactive 携《黎明杀机》、《暗黑地牢》和《七日杀》团队亮相 WePlay 上海 C20 展位，与中国玩家交流。\n《暗黑地牢 II》公开《The Butcher’s Asylum》完整预告\n11 月 21 日，Red Hook Studios 在 WePlay 主舞台首次公开了《暗黑地牢 II》全新付费 DLC《The Butcher’s Asylum》的完整预告片，并展示了加长实机演示。DLC 计划于 2027 年初推出，将率先登陆 PC，之后登陆主机平台。\n《The Butcher’s Asylum》将带来全新的独立角斗场模式。玩家需要组建英雄小队，在观众的注视下迎战一波又一波敌人。来自《暗黑地牢 II》罪状模式和 王国模式的敌人将以全新组合登场，玩家需要根据每一波敌人的情况调整战术，坚持到队伍落败为止。\n新模式还加入了观众情绪度与奖品转盘机制。玩家可以及时满足观众的要求，赢得战斗增益与强力能力；每轮结束后，也能凭表现获得门票，在转盘上兑换奖励。奖励包括怪癖、饰品、道途解锁内容、主题英雄配色与战斗修正项。\n初代《暗黑地牢》DLC《屠夫马戏团》中登场的竞技场大师（The Ringmaster）也将成为可玩英雄。玩家可在《The Butcher’s Asylum》中解锁她，并在《暗黑地牢 II》的三种模式中使用。她是游戏中的第 16 位可玩英雄，擅长造成流血效果，采用高风险、高回报的进攻风格。\n《The Butcher’s Asylum》还将由全新配音演员担任旁白。新旁白仅出现在该模式中，不会影响此前推出的Confessions 和 Kingdoms模式。\n观看《The Butcher’s Asylum》完整预告片：\n《黎明杀机》分享未来计划，公布凤敏新形象与配音演员\n11 月 22 日，《黎明杀机》合作伙伴关系负责人 Mathieu Côté 与产品副总裁兼执行制作人 José Ramos 登上 WePlay 主舞台，与玩家一同回顾游戏十年历程，并介绍未来的发展方向。团队表示，《黎明杀机》将继续在现有游戏基础上持续进化，重点提升游戏的易上手程度、沉浸感，并为社区提供更多参与塑造游戏未来的工具。\n团队公布了一组画面自定义选项与全新直播模式。玩家可以将游戏中的血液颜色调整为中性色，也可以为处决动画添加迷雾遮挡。开启直播模式后，游戏将自动应用这些设置，并以角色名称替代玩家名称、关闭大厅聊天，同时显示直播模式标识，帮助创作者更方便地分享游戏内容。\n团队还介绍了计划于 2027 年下半年推出的大型更新。这将是《黎明杀机》迄今规模最大的更新之一，涉及地图与角色的全面视觉升级，包括环境细节、纹理、动态植被、光照和天气系统，也将改善角色模型、服装、面部表情与动画。演示中，团队展示了凤敏的全新角色模型，并宣布配音演员张昱将为凤敏配音。她也惊喜登上主舞台，与 Mathieu Côté 和 José Ramos 一同与玩家见面。\n此外，Behaviour Interactive 还介绍了正在开发中的《黎明杀机》工坊（Dead by Daylight Workshop）。团队计划为资深模组作者提供创作与分享工具，让玩家能够制作地图、尝试物品与场景元素，或创作全新的游戏模式。工坊内容将与经典模式分开，并配套相应的规则与审核机制。\n本届 WePlay 也是《七日杀》首次亮相国内线下展会。展会期间，玩家得以与《七日杀》团队交流，并选购游戏周边。\n来自《黎明杀机》、《七日杀》与《暗黑地牢》的开发者见面会和签名活动也吸引了许多玩家到场，现场气氛热烈。《黎明杀机》展位还迎来了两位惊喜来客——《生化危机》系列里昂的配音演员 Nick Apostolides 和配音演员张昱来到了现场，与团队及玩家合影。\nWePlay 2026 已圆满落幕。Behaviour Interactive 全体人员感谢所有到场玩家的支持，期待未来继续与中国社区见面！",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "超游播客聊BLG夺冠与《团战经理2》",
+      "what": "机核播客节目预告：主播蛋挞、小朱、野人讨论BLG夺冠的电竞赛事话题，并介绍《团战经理2》；因该游戏体量较小，单独难以撑满一期常规节目，故与BLG夺冠内容合并为一期。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "36dd4d0a229f8e30",
+      "title": "Painterly Blender Animation of a Sad Blobfish's Subway Ride Home",
+      "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-11-28T18:30:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "The first episode of an upcoming miniseries was made entirely in Blender.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Painterly Blender Animation of a Sad Blobfish's Subway Ride Home",
+          "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-11-28T18:30:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 13.316325314722222,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Painterly Blender Animation of a Sad Blobfish's Subway Ride Home\nThe first episode of an upcoming miniseries was made entirely in Blender.\n3D Artist known on Reddit as Heatwers has shared a high-quality stylized animation featuring humanized blobfish, brought to life entirely using Blender, except for the sound design.\nThe piece captures attention with its distinct painterly style, reminiscent of children's book illustrations, with soft shapes and colors. It also stands out with its plot that tells a sad story about a lonely fish on his way home.\nHeatwers shared that the animation is the first episode of a miniseries they're currently working on, which will center on this poor blobfish's tough journey home. The artist invites viewers to follow them on social media to stay tuned for the second episode and behind-the-scenes content. More cute fish characters are coming soon!\nEarlier, Heatwers shared more 3D animations crafted in a similar style:\nAlso, check out this cool stylized Blender animation of a cyberpunk mermaid by Max Hudetz that we shared recently:\nIf you like miniseries in 3D, you might remember Vossadova's cute animations with quirky animals – a chameleon who steals food, a recreation of a cute meme with a kitten drinking milk, and a hilarious scene with a cat's nighttime antics:\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《黎明杀机》公布2027年大型更新与工坊计划，《暗黑地牢II》公开新DLC",
-      "what": "WePlay 2026展会上，Red Hook公布《暗黑地牢II》付费DLC《The Butcher's Asylum》，含独立角斗场模式、观众情绪与转盘奖励机制及新可玩英雄，2027年初登陆PC；Behaviour介绍《黎明杀机》画面自定义、直播模式、2027年下半年视觉升级更新与工坊计划。",
+      "title_cn": "Blender制作的绘本风水滴鱼地铁回家动画短片",
+      "what": "3D艺术家Heatwers在Reddit分享了一部全流程用Blender制作（音效除外）的风格化动画，讲述拟人化水滴鱼独自乘地铁回家的伤感故事，画面呈儿童绘本式的柔和形状与色彩，该片为其正在制作的水滴鱼迷你剧集第一集。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -87,9 +165,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "3fda4cc8c557f406",
-      "title": "《空洞骑士：丝之歌》免费DLC“悲恸之海”12月上线，Team Cherry三款发行游戏同步公开",
-      "url": "https://www.gcores.com/articles/222869",
+      "key": "94a6735b9f1cbf29",
+      "title": "美国的BUG，核周报 11.28",
+      "url": "https://www.gcores.com/radios/222590",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -97,10 +175,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-11-27T15:26:09+00:00",
+      "published": "2026-11-28T15:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "在今日举行的特别直播活动中，Team Cherry宣布《空洞骑士：丝之歌》的免费DLC“悲恸之海”将于12月11日上线。与此同时，官方还公布了三款由 Team Cherry 发行的独立游戏新作，目前均已上线Steam页面。 《空洞骑士：丝之歌》更新 Team Cherry表示，开发团队过去一年都在打磨“悲恸之海” DLC 。玩家将在纺络被遗忘的海洋上下航行，穿过岛屿和堡垒，并潜入海浪之下的深邃洞穴。本次扩展包延续了本篇的核心体验，包含奇特的角色、全新的冒险以及多场Boss战，配乐继续由作曲家克里斯托弗·拉金负责。 《The Botanist and the Translator》 《The Botanist and the Translator 》 由Makoto Koji开发，是一款2D休闲探索解谜冒险游戏。玩家将扮演星际植物学家Hatti和翻译官Oliver，前往一颗被厚重黏稠花粉覆盖的遥远星球，通过调查和诊断植物谜题来保护星球上的所有生命。 在探索花园、花田和水道的过程中，玩家不仅能借助植物学知识解决难题以获得植物帮助，还能通过匹配四种动物语言的节奏与当地野生动物交流。游戏支持玩家按自己的节奏收集隐藏宝藏并记录植物日志，配乐由作曲家Yunomi创作。 《Radio Rain》 《Radio Rain》由Studio Stobie开发，是一款2D像素风横版动作冒险平台游戏。故事",
+      "summary_raw": "本期时间轴制作：佟和 本期要闻：《GTA6》首个发售后补丁 01.002.002 上线；《昭和米国物语》延期至27年10月28日发售；《Exoprimal》将于27年9月停服；《仁王3》DLC第二弹“天草大乱”将于12月17日发；各平台开启黑五特卖；Steam Machine发售后评价不佳且供货紧张；Steam大奖现已开放提名，十款名作角逐“名作堂”大奖等。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -114,14 +192,14 @@
       },
       "members": [
         {
-          "title": "《空洞骑士：丝之歌》免费DLC“悲恸之海”12月上线，Team Cherry三款发行游戏同步公开",
-          "url": "https://www.gcores.com/articles/222869",
+          "title": "美国的BUG，核周报 11.28",
+          "url": "https://www.gcores.com/radios/222590",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-11-27T15:26:09+00:00"
+          "published": "2026-11-28T15:00:00+00:00"
         }
       ],
-      "score": 30,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -129,7 +207,7 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 8
+          "value": 0
         },
         {
           "label": "近期",
@@ -144,17 +222,17 @@
           "value": 0
         }
       ],
-      "topic": "战斗设计",
+      "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 16.825367889166667,
+      "age_hours": 16.816325314722224,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "在今日举行的特别直播活动中，Team Cherry宣布《空洞骑士：丝之歌》的免费DLC“悲恸之海”将于12月11日上线。与此同时，官方还公布了三款由 Team Cherry 发行的独立游戏新作，目前均已上线Steam页面。\n《空洞骑士：丝之歌》更新\nTeam Cherry表示，开发团队过去一年都在打磨“悲恸之海” DLC 。玩家将在纺络被遗忘的海洋上下航行，穿过岛屿和堡垒，并潜入海浪之下的深邃洞穴。本次扩展包延续了本篇的核心体验，包含奇特的角色、全新的冒险以及多场Boss战，配乐继续由作曲家克里斯托弗·拉金负责。\n《The Botanist and the Translator》\n《The Botanist and the Translator》由Makoto Koji开发，是一款2D休闲探索解谜冒险游戏。玩家将扮演星际植物学家Hatti和翻译官Oliver，前往一颗被厚重黏稠花粉覆盖的遥远星球，通过调查和诊断植物谜题来保护星球上的所有生命。\n在探索花园、花田和水道的过程中，玩家不仅能借助植物学知识解决难题以获得植物帮助，还能通过匹配四种动物语言的节奏与当地野生动物交流。游戏支持玩家按自己的节奏收集隐藏宝藏并记录植物日志，配乐由作曲家Yunomi创作。\n《Radio Rain》\n《Radio Rain》由Studio Stobie开发，是一款2D像素风横版动作冒险平台游戏。故事围绕少女Cass展开，她被传送到了风暴山脉阴影下的陌生世界，这里的城市街道、废弃主题公园和湖泊都被雨水与迷雾笼罩。解救火焰精灵Ember后，两人将一同寻找回家之路，并揭开永恒风暴背后的真相。\n玩家将在雨中的城市废墟、遗忘神庙和废弃主题公园中探索并与风暴精灵战斗，还能利用Ember的能力唤醒废弃机械，从而开启新区域并遭遇强敌。游历过程中，玩家还可以通过神秘电台收听手工制作的Lo-fi配乐。\n《Blokkan: Secret of the Walking City》\n《Blokkan: Secret of the Walking City》由Rohan Fraser开发，是一款2D手绘漫画风指向点击休闲推理冒险游戏。背景设定在机器人世界的巨大行走城市Doro City，著名侦探Abe Lightfoot与助手Momo受邀前来，调查一桩关乎城市与居民命运的重大案件。\n玩家将在案发现场搜集线索、询问目击者并审问嫌疑人，通过解开各类机关谜题推进调查，最终在对质环节出示证据以揭露真凶。本作采用传统手绘动画表现，配乐同样由克里斯托弗·拉金操刀。",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n101:00\n35.3k\n参与者\nRyoma\n雪豆\n萝萝又卜卜\nNadya\n美国的BUG，核周报 11.28\n牛豆\n16 小时前\n发布于\nGadio News\n本期时间轴制作：佟和\n本期要闻：《GTA6》首个发售后补丁 01.002.002 上线；《昭和米国物语》延期至27年10月28日发售；《Exoprimal》将于27年9月停服；《仁王3》DLC第二弹“天草大乱”将于12月17日发；各平台开启黑五特卖；Steam Machine发售后评价不佳且供货紧张；Steam大奖现已开放提名，十款名作角逐“名作堂”大奖等。\nI\n仁王３\nExoprimal\nGTA6\n昭和米国物语\n游戏\n资讯\n196\n24\nGadio News\n15239 人关注\n订阅\n87:21\n175.6k\nGadio News\n预告收费，重制免费，核周报 8.29\nRyoma 等 4 人\n2026-08-29\n553\n343\n108:14\n185.3k\nGadio News\n遥遥领先，核周报8.22\nRyoma 等 4 人\n2026-08-22\n537\n436\n60:36\n120.9k\nGadio News\n最后的我们，核周报 6.27\nRyoma 等 3 人\n2026-06-29\n676\n178\n评论区\n发送\n共 154 条评论\n热门\n最新\n时刻\n回到顶部\n外观样式\n建议反馈",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《丝之歌》免费DLC“悲恸之海”12月11日上线，Team Cherry公布三款发行新作",
-      "what": "Team Cherry在直播中宣布《空洞骑士：丝之歌》免费DLC“悲恸之海”将于12月11日上线，玩家将在纺络的海洋、岛屿与洞穴中探索并挑战多场Boss战。同时公布三款由其发行的独立游戏，均已上线Steam页面。",
+      "title_cn": "机核周报：GTA6补丁、昭和米国物语延期与多款游戏停服消息",
+      "what": "机核Gadio News周报汇总近期游戏资讯，包括《GTA6》发售后补丁01.002.002上线、《昭和米国物语》延期至2027年10月28日、《Exoprimal》将于2027年9月停服、《仁王3》DLC第二弹12月17日推出，以及黑五特卖、Steam Machine评价与供货、Steam大奖提名等。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -165,9 +243,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "106e9d98c3c5d0f3",
-      "title": "《战锤40K：战争黎明4》涂装工具试玩版现已在Steam免费上线",
-      "url": "https://www.gcores.com/articles/222820",
+      "key": "b286447e385ba7e6",
+      "title": "从科隆到TGA，《燕云十六声》距离国际奖项“大满贯”还有多远？",
+      "url": "https://www.gcores.com/articles/222877",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -175,10 +253,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-11-27T01:10:00+00:00",
+      "published": "2026-11-28T14:02:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Deep Silver与KING Art Games今日在Steam免费推出了《战争黎明》系列迄今功能最强大的自定义工具。通过《战锤40K：战争黎明4》涂装工具试玩版，玩家可以尽情发挥创意，自由定制四大标志性阵营的各类单位，打造独一无二的专属军队。所有涂装作品均可保存、分享，并直接导入将于12月3日发售的完整版游戏中。 高级涂装工具将桌面战棋的模型涂装乐趣带入数字战场，以前所未有的自由度，让你亲手打造每一个独具特色的单位，甚至连底漆都不用喷！本作首次在系列中实现了逐件自定义功能，玩家可以对每一件护甲和装备进行个性化调整，自由设置色彩、材质、贴花及战损效果。绝大多数单位均由100至200个独立部件构成，每一个部件都可自由定制，让每一处细节都由你掌控。 如果你希望更快地完成涂装，可以从数十种官方预设方案中选择心仪的涂装，也可以创建自己的专属配色方案，轻点几下，即可将其应用至整支军队。是让崭新的金属动力装甲闪耀着帝皇的荣光，还是让每一道划痕与磨损见证浴血奋战后的荣耀？一切由你决定。立即前往Steam免费下载《战锤40K：战争黎明4》涂装工具试玩版，与社区玩家分享你的杰作，为12月3日即将打响的战争做好准备！ 《战锤40K：战争黎明4》将于2026年12月3日发售，购买指挥官版的玩家可通过3天抢先体验资格，于11月30日提前部署。两个版本现已开放预购，并享9折优惠。",
+      "summary_raw": "11月18日，TGA 2026公布了今年各大奖项的提名名单。以中国武侠为题材的开放世界游戏《燕云十六声》也迎来了一个好消息——获得了“最佳移动游戏”的提名。 (游戏英文名《WHERE WINDS MEET》) 消息一出，国内外的燕云玩家社区顿时热闹了起来。官方第一时间向玩家们发出了投票邀请，并宣布为国服玩家送上5个「袅袅之音·绑」作为答谢。不少玩家也自发地在社交平台上为游戏拉票，在Reddit上甚至有玩家认为，凭借游戏的内容量与品质，燕子完全是此次“最佳移动游戏”奖项的有力竞争者。 还有玩家已经拿今年科隆游戏展获奖时送出的福利做起了参考，开始琢磨等燕子把TGA的奖杯捧回来，官方究竟得送上多少抽才合适。 (Reddit的玩家评论) 就在同一天，Apple公布的2026年App Store Awards入围名单中也出现了《燕云十六声》的名字，这一次，游戏获得的是“年度iPad游戏”的提名。算上今年8月科隆游戏展的“最佳移动游戏”以及10月GamingonPhone的“年度最佳移动游戏”，《燕云十六声》今年在国际游戏奖项上的表现令人刮目相看。 (于泰国曼谷举办的“GamingonPhone大奖”) 而就在TGA公布提名名单的几天前，《燕云十六声》刚刚迎来了海外上线一周年的纪念活动。这么看来，TGA的提名倒也算得上是一份不错的生日礼物。 这一年来，《燕云十六声》在海外市场取得了相当不错的成",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -192,713 +270,11 @@
       },
       "members": [
         {
-          "title": "《战锤40K：战争黎明4》涂装工具试玩版现已在Steam免费上线",
-          "url": "https://www.gcores.com/articles/222820",
+          "title": "从科隆到TGA，《燕云十六声》距离国际奖项“大满贯”还有多远？",
+          "url": "https://www.gcores.com/articles/222877",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-11-27T01:10:00+00:00"
-        }
-      ],
-      "score": 25,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 8
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 31.094534555833334,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Deep Silver与KING Art Games今日在Steam免费推出了《战争黎明》系列迄今功能最强大的自定义工具。通过《战锤40K：战争黎明4》涂装工具试玩版，玩家可以尽情发挥创意，自由定制四大标志性阵营的各类单位，打造独一无二的专属军队。所有涂装作品均可保存、分享，并直接导入将于12月3日发售的完整版游戏中。\n高级涂装工具将桌面战棋的模型涂装乐趣带入数字战场，以前所未有的自由度，让你亲手打造每一个独具特色的单位，甚至连底漆都不用喷！本作首次在系列中实现了逐件自定义功能，玩家可以对每一件护甲和装备进行个性化调整，自由设置色彩、材质、贴花及战损效果。绝大多数单位均由100至200个独立部件构成，每一个部件都可自由定制，让每一处细节都由你掌控。\n如果你希望更快地完成涂装，可以从数十种官方预设方案中选择心仪的涂装，也可以创建自己的专属配色方案，轻点几下，即可将其应用至整支军队。是让崭新的金属动力装甲闪耀着帝皇的荣光，还是让每一道划痕与磨损见证浴血奋战后的荣耀？一切由你决定。立即前往Steam免费下载《战锤40K：战争黎明4》涂装工具试玩版，与社区玩家分享你的杰作，为12月3日即将打响的战争做好准备！\n《战锤40K：战争黎明4》将于2026年12月3日发售，购买指挥官版的玩家可通过3天抢先体验资格，于11月30日提前部署。两个版本现已开放预购，并享9折优惠。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《战锤40K：战争黎明4》涂装工具试玩版在Steam免费上线",
-      "what": "Deep Silver与KING Art Games在Steam免费推出《战锤40K：战争黎明4》涂装工具试玩版，玩家可逐件定制四大阵营单位的色彩、材质、贴花与战损，作品可保存、分享并导入12月3日发售的完整版。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-531f01f744",
-      "source_url": "https://unity.com/blog/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "92ad1d6bc25129e2",
-      "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
-      "url": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "Unity"
-      ],
-      "published": "2026-11-27T00:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Step-by-step guide to user acquisition (UA) with Unity Ads: set up a campaign, build playable ads, and analyze ROAS in a free video series and ebook.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
-          "url": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
-          "source": "Unity",
-          "lang": "en",
-          "published": "2026-11-27T00:00:00+00:00"
-        }
-      ],
-      "score": 23,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 32.2612012225,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads\nEduardo Oriz - Unity Technologies\nBuilding a great and engaging mobile game is only half the battle. To truly succeed, developers and publishers must master the art of user acquisition (UA) to connect their creations with the right audience at scale. This can be overwhelming if you don’t have previous experience, but in this series, we’ll walk you through the different dashboards and teach you how to to get your first campaign up and running.\nWe’re launching a 3-part expert video series alongside our latest free e-book: How to grow UA with Unity Ads powered by Vector: step-by-step guide and best practices.\nDeep dive: The 3-part video series\nThis series is designed for developers looking to test proof-of-concepts and established publishers aiming to maximize global revenue. Created with the support of internal Unity Grow experts, we made sure to not miss any key information that you will need in your journey.\nVideo 1: How to run Unity Ads UA campaigns\nAn introduction to the Unity Ads dashboard, setting up your campaign from scratch, connecting your app, we also cover in detail how to connect your MMP (Mobile Measurement Partner with AppsFlyer) and start creating creatives for your campaign and last details to get ready to go.\nVideo 2: How to create playable ads for Unity\nA deep dive into using Unity Playworks to create high-performing playable ads that drive engagement and high-quality installs. We explore 2-routes, one with interactive ads that any non-technical person can create with templates in Unity Playworks and how to use the plugin in your project to create playable ad versions of your game.\nVideo 3: How to understand Unity Ads campaign results\nLearn how to interpret performance data by looking at real campaigns and what you will learn in the Unity Ads reporting dashboard\nYour growth blueprint: The UA e-book\nOur new UA e-book provides a granular, step-by-step guide to launching and scaling campaigns on Unity Ads. Whether you’re optimizing for pure installs or long-term return on ad spend (ROAS), this guide covers the essential data readiness and bidding strategies required to succeed. Created by Unity Grow experts for new to advanced UA managers, it includes tips gathered from years of experience and work with publishers all over the world.\nKey highlights from the guide\n- Campaign diversity: Choosing between Install, Creative Testing, Event Optimization, and ROAS campaigns based on your specific game goals.\n- The power of Vector: Understanding how Unity’s unique data—from runtime to IAP—powers global optimization.\n- Data readiness: Why you need at least 2 weeks of unattributed data before adding a new game to calibrate Unity's systems and exit the learning phase faster.\n- Creative strategy: Best practices for creative rotation and maintaining diversity across video and playable formats.\n- Case studies: Learn and get inspired from other publishers and their experiences with Unity Ads throughout the e-book",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Unity Ads用户获取指南：从首个广告活动到ROAS",
-      "what": "Unity发布三集视频系列与免费电子书，介绍Unity Ads用户获取流程：搭建广告活动、接入AppsFlyer等MMP、用Playworks制作可玩广告，以及解读投放数据与ROAS优化策略。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "bf4cb032abe97f16",
-      "title": "\"Imagine Balatro and Inscryption Had a Baby\": This Lovecraftian Pool Horror Roguelite Is Out",
-      "url": "https://80.lv/articles/imagine-balatro-and-inscryption-had-a-baby-this-lovecraftian-pool-horror-roguelite-is-out/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-11-27T15:28:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Dagon: by H. P. Lovecraft developers, Bit Golem, released Pool of Madness – a game where you perform rituals and hunt down horrors while playing pool.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "\"Imagine Balatro and Inscryption Had a Baby\": This Lovecraftian Pool Horror Roguelite Is Out",
-          "url": "https://80.lv/articles/imagine-balatro-and-inscryption-had-a-baby-this-lovecraftian-pool-horror-roguelite-is-out/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-11-27T15:28:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 16.794534555833334,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "\"Imagine Balatro and Inscryption Had a Baby\": This Lovecraftian Pool Horror Roguelite Is Out\nDagon: by H. P. Lovecraft developers, Bit Golem, released Pool of Madness – a game where you perform rituals and hunt down horrors while playing pool.\nCreators behind Dagon: by H. P. Lovecraft, Bit Golem, released their Lovecraftian pool horror roguelite – Pool of Madness. This is how the developers themselves described it: \"Imagine Balatro and Inscryption had a baby. That taught itself to play pool. With bullets. In a nightmare.\"\nIntrigued? So are we. In the game, you become a Voidhunter. And while your main task is to chill and play pool, there are ancient Void horrors all around you, and you have to hunt them down before they get you first. Aside from a pool cue, you have a massive gun to shoot all the nasty little entities trying to mess up your perfect strikes.\nBit Golem\nBit Golem\nBit Golem\nYou can collect new parts to upgrade both tools and shoot with more power and precision. You need your cue and gun big and strong to perform rituals. Yes, your pool table is not just a green desk with balls rolling around – it's an altar, and your handy tools are your instruments of the liturgy capable of luring out unimaginable horrors. Once they show up, blast them like it's a shooting gallery at your local fair to get more loot.\nThere are plenty of new powerups and haunted totems to unlock in the game. Plus, you get to break rules and improvise to survive this horror show: \"discover blood-pumping synergies, multipliers, chain reactions and master the chaos,\" developers hint. If you die while fighting off the never-ending evil spirits, you'll rise back again, and the Lovecraftian insanity will continue.\nThe game just came out, and you can get it on Steam. Bit Golem donates 15% of revenue to charity organisations.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore games to check out\nThis Cosmic Horror Action Roguelite Combines Melee & Ranged Combat\nCheck Out This Roguelike Deckbuilder Where You Cheat at Poker\nSlay Blood-Hungry Creatures in This Noita & Hollow Knight-Style Pixel-Art Roguelike\nInspect Weird Creatures in This Lovecraftian Puzzle Roguelite Reminiscent of Papers, Please",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "洛夫克拉夫特风格台球恐怖Roguelite《Pool of Madness》发售",
-      "what": "曾开发《Dagon: by H. P. Lovecraft》的Bit Golem推出洛夫克拉夫特风格台球恐怖Roguelite《Pool of Madness》，玩家扮演Voidhunter，在台球桌上进行仪式、用球杆和枪械猎杀虚空怪物，可收集部件升级工具，游戏已在Steam发售。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "d828cbd19f266f02",
-      "title": "首日流水破亿，PC占比6成：用少年气做好玩的游戏",
-      "url": "https://www.gameres.com/901203733.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-11-27T14:47:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "《蓝色星原：旅谣》公测首日流水破亿、表现亮眼，其采用分阶段测试规划，从核心玩法验证到细节优化，精准响应玩家反馈，提升开发效率并维持新鲜感。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "首日流水破亿，PC占比6成：用少年气做好玩的游戏",
-          "url": "https://www.gameres.com/901203733.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-11-27T14:47:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 17.477867889166667,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "3000万全球预约，是市场在公测前给出的最直接判断。\n作为蛮啾在二次元大世界游戏的进取之作，于11月26日公测的《蓝色星原：旅谣》一路走来，从几百万的预约量不断突破、再到最后公测前夕冲过3000万里程碑，游戏的品质自然是绕不开的核心原因，游戏集美少女探险、奇波生态收集、家园养成以及多人玩法为一身，凭借抓宠玩法的独特性与内容的丰富度，预下载开启后，游戏在中日韩等核心东亚市场都稳定进入免费榜单前3且至今维持着前十的好成绩。公测当天国内几大平台如BiliBili、TapTap、好游快爆等也迅速登顶，成为当前最火热的产品。\n首日过后，蛮啾创始人之陈鹤（鱼丸）也在公司群内发表了内部信，全文如下：\n鱼丸这份内部信的内容有很多，不过，整个行文里对于测试期至公测阶段的修改与规划的心路历程还是占据了相当大的篇幅，在笔者看来，《蓝色星原：旅谣》的这套规划流程也是它的独到之处，是它走向这份成功的必经之路。\n事实上，随着游戏开发周期与测试周期被拉得越拉越长，当下很多产品的公测似乎正开始缺少新鲜感，最终成品的水平大多能够从几次测试里见到端倪，甚至可能一测与公测之间没有内容上的本质区别。毕竟当下游戏测试与其说是检验游戏的成色、收集玩家反馈的一次宝贵机会，不如说许多产品开始将其视为一种登台亮相的表演，大家都希望在第一刻起就给玩家留下美好的印象。\n相较之下，《蓝色星原：旅谣》就显得十分特别，它的公测内容与之前的测试截然不同，玩家根本想不到黄鸡到底还藏了什么东西，比如一测有很多精美的灵子但是根本没出现在一测的内容里，比如公测和三测的地图质感完全不同等等这种提升都让玩家十分意外。\n这种惊喜感的维系从表面上看是一种运营策略上的改变，但在笔者看来，这是游戏开发流程的一种改进思路。它的测试有条不紊地按照一套确定框架-＞填充细节-＞体系的纠错与改善的3步骤思路去推行测试，每一次测试验证的方向各有不同，规划的结果也显而易见，它的规划让《蓝色星原：旅谣》输出内容的效率变得更强。\n从宏观架构再到细节铺垫，《蓝色星原：旅谣》如何进行测试规划\n一测（星至测试）虽然只有极短的测试时间（3天），却目标明确，有着清晰的信号指引——用测试验证“大世界+捉宠”核心玩法概念的实战表现，其中，将奇波这个差异性概念进行玩法兑现是这次测试的细节焦点。游戏一上来把大世界探索、战斗玩法、奇波捕捉、家园生产、奇波卡牌对决这几套基础框架同时摆到桌面上，随之制作组将奇波作为变量加入其中，看奇波玩法是否具备将各种机制嵌合、和谐驱动多种玩法的能力。\n也因为这个一测的这个目标需求影响，游戏一测在细节上则不求甚解，甚至游戏的核心付费模型（灵子、装扮）也尚未出现。二测（恒序测试）则在核心玩法得到验证以后，开始进一步将游戏的机制朝着体系化进化，一方面游戏开始大幅度内容增量，比如增加了6名全新的角色、增加了60多只奇波来丰富体验，又比如增加新的可探索地图地图弗利斯城邦等等。\n内容上也开始对现有体系进行细节强化，比如多人玩法里，增加联机玩法（危机讨伐、集结）和肉鸽玩法（寻宝奇旅），奇波对决也优化对战的视角来改善体验。\n三测则根据二测回馈的结果开始对体系进行查缺补漏，主要进行4个维度的改善：\n减法：主要改善操作，比如家园操作和捕捉流程的减负；\n重做：对于奇波对决过去毕竟冗长的对战进行推倒重来，将其变成同时上场3只，击败对方奇波直接削减玩家血量，率先清空对方血量者获胜，更直接的对决。\n加法：主城联机模式，奇波的星彩机制，奇波合击等\n优化：调高星结卡掉率，增加保底，比如50级武备关卡必爆金色装备，闪耀奇波增加保底等等。\n得益于清晰的测试思路，蛮啾每一次测试都能根据玩家的不同痛点与反馈进行精确的意见收集，哪些需要的是改善，哪些玩法是需要推倒重来的，通过清晰的测试脉络都能被蛮啾官方总结出来。\n所以游戏才能在公测前，依靠项目组来信的公告，洋洋洒洒针对玩家的反馈意见进行超70项优化内容的具体清单，这些针对性的修正在公测里玩家都能实际地体验到，而且看似意见多且复杂，但其实游戏的归纳非常清晰， 主要集中在“怎么更好玩”上：\n基础性能的表现力，涵盖画面、操作与音频效果，比如改善显存占用，提升帧率设定的合理分配，改善角色建模与光照表现力等等。\n战斗玩法细节上的调整，比如BOSS战移除大世界头目狂暴阶段的无敌效果，减少BOSS战频繁出现的强制打断;优化奇波对决部署点数的回复节奏等等。\n家园与养成体系的减负：奇波获取的多种保底，比如新增曦光之蛋和曦光回响礼盒：增加闪耀奇波蛋的保底，家园的减负，每日订单未完成可积攒不清零，增加牧场和田地状态提示，整合耕作小屋与一键获取。\n优化探索体验，支持坐骑状态下进行星结，增加解密机制介入，增加新手引导等等。\n因此，看似不刷第一波好印象的《蓝色星原：旅谣》在玩法细节上遇到了一些非议，但是玩家对于奇波的认可与了解反而因此更加清晰，有了明显的脉络；从实际游戏的表现上，也因为游戏的测试规划非常出色，游戏才能在公测里交出这样完善的答卷，在国内乃至东亚多个平台榜单上位列前列。\n而且更大的优势在于，游戏在有了明确的规划以后，玩家回馈的声音也终于变得清晰起来。\n用合理的测试规划平衡玩家声音、提高开发效率\n玩家反馈的声音有时候存在非常大的信息差。\n一个游戏里，玩家体验不佳的反馈，玩家与开发者之间其实很难说得清楚这个问题到底是由什么原因造成。比如战斗的手感不好，这个反馈也许是宏观上战斗机制设计上出现的问题造成的，也可能是因为战斗数值崩坏的影响，细节上也可能会是手柄键位等优化的毛病，如果开发团队无法对这个反馈有着清晰的判断，那接下来的修正工作也许将陷入大量的无用功之中，甚至出现越修正玩家指出的问题， 游戏反而与玩家期许的方向渐行渐远。\n而《蓝色星原：旅谣》的做法就是将这些问题从整体再到细节按照不同的测试不断推进，把宏观与细节进行拆分；一测先把奇波玩法框架能不能自转的问题优先提出，而不是等到内容堆满完成度很高的情况下再回头去拆解；二测则是开始填充内容，把游戏作为完整产品的体验第一次向玩家展览，玩家反馈内容的指向开始向具体的细节上对标，这也是游戏三测能快速对二测一些玩法细节的遗留问题进行快速修正很重要的原因。\n在这之中，笔者印象最深刻的就是游戏的家园系统。\n在游戏的一测里，家园系统已经把框架搭起，主要的生产与建造物如农田、牧场、武器/防具台、砖窑等设施都已经可以操作，而奇波成为串联整个家园运转的驱动力，游戏这次考核的是整个框架的运营效果而不是具体玩法的体验观感，所以对于一些操作细节，如重复劳作和资源获取的工作负担没有太着重的雕琢。\n二测则开始发力细节，在原有框架下做一定的深度化设计与便捷化设计，比如增强家园面板的便捷性，让玩家可以在面板里快速完成生成任务的布置；其次增加更系统性的管理入口，比如把建筑管理归纳进一个窗口，让生成更加便捷。\n如果说一测体验的结果是整个框架好不好玩的问题，那么二测在细节与便捷性优化之后，就是各种细节操作上体验舒服不舒服的反馈，事实上，很多玩家反馈也非常集中于二测家园系统操作层级太复杂，还不够便利的问题上，因此三测也就可以进一步集中在操作上集中去做减法，比如把家庭中枢界面的整合性与便捷性做的更加方便，又或者进行UI层级的压缩，把家园标签增加到一级界面等等，可以看出，整个家园改进思路就是从玩法框架的验证再到细节不断推演打磨的过程。\n当然最后第三测的重要性还不仅仅是对二测细节的查缺补漏，第三测实际上还是一次典型的压力测试，比如游戏开始对多人模式优化难点——多人同屏游戏的优化进行压力测试，又或者游戏也把角色90抽必出、外观消费模式等消费点进行全面的投入来评估游戏商业模型实际的表现与市场的反响，这些并非核心玩法却非常影响游戏体验的方向都是第三次测试额外要承担的任务，也是公测前最后要解决的难题。\n《蓝色星原：旅谣》三次测试的规划可以说是“对症下药”，这样做除了优化开发者自己的开发流程之外，对玩家的好处也是显而易见的。\n对团队而言，它避免了玩法实现之后市场不买账的漫长试错过程，可以在必要节点之中及时止损，比如奇波对决早期卡牌推塔模式在二测时被反馈为“太过复杂”，三测直接推翻重做，而不是将这个问题预留到公测后再去修改。\n从玩家的视角去看，这样的测试获得的反馈能够将问题真的定位到对应的实际层面。玩家与开发者之间颗粒度的对齐能让开发团队聚焦在非常细节的问题之上，例如在之前的游戏公告里，对于“增加鼠标指针在游戏中的辨识度”“扩展按键设置，支持手柄按键、鼠标右键及侧键自定义，提升不同操作习惯下的适配体验”这种极细的细节问题，游戏都能一一找到问题的根源并对症处理，让玩家的反馈与意见可以被拆到了执行度很高的水平。\n其次，玩家不需要在一个看起来完整但处处漏风的游戏版本里等一年半载甚至更久去优化，游戏的测试规划让游戏制作组理清楚了问题的归属，哪些玩法需要做加法，哪些玩法又必须做减法，哪些玩法甚至需要设置一键收取和次数共享的机制给玩家减负，都能为玩家提前做好安排。\n更重要的是，游戏开发可以由此以清晰的目标带动更高效的开发。《蓝色星原：旅谣》事实上在既有奇波多达200多种以上额外的美术资产压力下，依然具备十分夸张的开发效率，在这次的公测版本里，游戏团队在修问题的同时并没有停下内容储备。整个公测里还在增加大量的新内容，并且是在玩法内容与美术资源的利用上都能拿出新的东西。\n比如游戏新增了星律系统，使玩家可以通过收集大世界散落的星律获得奖励；游戏还增加了新的多人连携合击机制、增加星彩卡；甚至整个游戏的场景也被重新设计，整个世界焕然一新。\n所以这次公测开服以后，玩家惊喜的发现，游戏将此前测试的问题悉数改进的同时，居然还能在公测里拿出新的内容，玩家不仅认可蛮啾呈现的诚意，也对游戏的新鲜感始终维持着较高的水准，并且某种意义上来说，蛮啾也用这种方式塑造了一种潜在的预期管理，让玩家相信游戏未来还能继续制造惊喜，在新的版本更迭里拿出更多新的内容，这对于游戏未来的发展也有着较为积极的影响。\n总结\n《蓝色星原：旅谣》是一款不那么“典型”的3D大世界二次元游戏\n它没有被整体舆情所影响，清晰的认知自己的产品需要发挥哪些重点，又要在测试的不同阶段里找到对应的测试策略，所以每一次测试都精准投放内容，并在公测前顺利收集玩家反馈的信息，最终让公测可以以最全能的状态对玩家呈现。\n更重要的是，这种思路大大提升了游戏开发的效率，开发团队没有长时间陷入左右为难的状态，也没有为想法的实现与市场反响如何而摸不着头脑，这些东西都透过真实的测试数据得到确切的反馈。\n而真测试的效率优势说到底，开发团队节省下的时间收益最终会返还给玩家自己。玩家不需要委屈自己在一个明显不顺手的地基上先玩一年半载再去等游戏慢慢重建，公测之下，玩家遇到的问题游戏都能被蛮啾官方很贴心的进行处理，而且蛮啾还有非常多的余力在公测里为玩家提供新奇的新内容，这也让游戏不至于一瞬间被看透，被当今玩家快速的游戏效率所透支。\n所以，游戏当前公测的好口碑也就变得顺理成章。\n这不是一次口碑上的翻盘而是游戏品质实际风评的一次集中兑现，蛮啾很好利用了测试这一种工具将整个开发进行系统性规划。\n蛮啾的这种意识或许是蛮啾从《碧蓝航线》学习并延续下来的长期运营思路而得到的经验，也可能是鱼丸领导下，自然而然的一种发展选择。无论是前文提及的内部公开信，亦或者是此前关于项目与鱼丸的许多专访内容上。”框架先行，好玩优先“的想法一直是鱼丸与蛮啾的企业文化。不是为了开放世界而开放世界，而是出于对奇波玩法的认可而不断去延展出整套体系，最后再以大世界的体量去承载奇波生态的世界性与人文属性。\n而这种从整体再到细节的流程也在开发运营上获得很好的加成。游戏在有理有序的条件下解决玩家体验上可能出现的问题，绕开了许多游戏项目最容易陷进去的开发陷阱，找出解决问题的途径，让游戏从一开始就能走在正确的道路之上。这样具体问题具体分析的策略或许在一开始不容易被市场与玩家理解，但当游戏真正将70多个问题解决之时，那种疑虑与不解的情绪会被更大的诚意与惊喜掩埋，甚至让游戏的成绩实现更强的商业反响，这就是《蓝色星原：旅谣》目前正在发生的事情。\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《蓝色星原：旅谣》公测：三次测试的规划与70余项优化",
-      "what": "GameRes文章称，蛮啾《蓝色星原：旅谣》11月26日公测，预约量达3000万，预下载后在中日韩等市场进入免费榜前列；文章梳理其一测验证核心玩法、二测扩充内容、三测查缺补漏的测试安排，以及公测前公布的70余项优化。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "1c603d6b5fd20382",
-      "title": "Create Expressive 2D Face Animations In Blender With Ease",
-      "url": "https://80.lv/articles/create-expressive-2d-face-animations-in-blender-with-ease/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-11-27T14:45:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "SouthernShotty's free tool doesn't require rigging.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Create Expressive 2D Face Animations In Blender With Ease",
-          "url": "https://80.lv/articles/create-expressive-2d-face-animations-in-blender-with-ease/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-11-27T14:45:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 17.5112012225,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Create Expressive 2D Face Animations In Blender With Ease\nSouthernShotty's free tool doesn't require rigging.\nSouthernShotty, a popular Blender tutorial creator, has released a tool that could be really useful for anyone working with stylized characters. Face Picker makes facial animation incredibly simple, allowing you to animate expressions by clicking thumbnails, without the need for rigging.\nFace Picker turns numbered PNGs into a library of facial expressions that you can browse and keyframe right in the 3D Viewport. It comes with two modes: Simple, which lets you switch between full facial expressions, and Advanced, which gives you separate control over the eyes and mouth.\nIn the video above, you can see how to install Face Picker, set up facial animations, and explore all its features. The tool includes a demo character and 25 starter face textures, so you can jump right in. If you want more options, SouthernShotty offers an optional asset bundle with over 300 ready-to-use facial textures in anime, round, and square styles, plus editable vector source files so you can customize them however you like.\nYou can import image sequences with more frames to create quick transitions, subtle expression changes, and bigger reactions. And Face Picker isn't just limited to facial animation: you can use numbered PNG sequences to animate pretty much anything, from display screens to changing signs.\nDownload Face Picker here. We also highly recommend checking out SouthernShotty's tutorials. For example, in this video, he shows how to give any texture a painterly look, and in this one, he breaks down a stylized fur and feather system.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting\nUltimate Animation Picker For Blender & Maya\nBlender Tutorial: Create Vibrant Comic-Style Shader With Outlines\nCreate Perfect Anime Faces At Extreme Angles With This Blender Tool\nFree Blender Tool For Creating Stylized & Anime Hair\nBlender 5.3 Has Finally Arrived\nLearn How To Create This Colorful Cel Shader in Blender 5.3",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "SouthernShotty发布Blender面部动画工具Face Picker",
-      "what": "Blender教程作者SouthernShotty发布免费工具Face Picker，可将编号PNG图片转为表情库，在3D视口中点击缩略图并打关键帧，无需绑定骨骼；提供简单与高级两种模式，附演示角色和25张起始面部贴图。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "a6800cd74b329bc4",
-      "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-      "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-11-27T14:39:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Story of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-          "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-11-27T14:39:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 17.6112012225,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles\nJapanese developer and publisher plans to implement an \"early retirement program\" as it restructures its Consumer Business Division\nStory of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions.\nAs Automaton reports, the developer plans to implement an \"early retirement\" program as it restructures its Consumer Business Division, which focuses on console and PC games instead of mobile and live-service titles.\n\"In the consumer game market, the business environment is changing, with development projects becoming larger in scale and development cycles growing longer,\" the developer said (via VGC).\nThe company will accept voluntary resignations from December 14, 2026, to January 8, 2027. This applies to both full-time and contract employees. Departing staff are expected to leave by the end of the fiscal year in March 2027.\nA \"special lump-sum retirement payout\" will be given to those who voluntarily resign. They will also receive support in finding new employment elsewhere.\nMarvelous stated it aims to \"transition to a more flexible business and development structure by appropriately combining in-house development with collaboration with external partners, while also optimising our workforce to align with future business operations.\"\nIt concluded: \"The consumer business remains one of our core businesses. Going forward, we will focus on titles that leverage our strengths and optimise development structures according to the characteristics of each title, while working on the planning and development of new titles.\"\nOver the summer, reports indicated that Tencent was considering exiting some of its minority investments in Japanese studios, including Marvelous.\nTencent acquired a 20% stake in Marvelous in 2020 for an estimated ¥7 billion ($65 million). Marvelous intended to use the investment to expand existing properties and launch new IP.\nIn response, Tencent told GamesIndustry.biz: \"Video games are core to Tencent's business. We remain fully committed to working with our investees and maintaining our strong presence in the Japanese game market over the long term.\"",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Marvelous 推出自愿离职计划，拟削减65个岗位",
-      "what": "《牧场物语》开发商 Marvelous 宣布在消费游戏业务部门重组中实施自愿离职计划，目标减少65个岗位，接受申请时间为2026年12月14日至2027年1月8日，离职者预计2027年3月前离开，公司提供一次性退休金和再就业支持。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "81ba799f9fb6c52f",
-      "title": "Check Out This Awesome VFX Breakdown of a Helicopter Taking Off",
-      "url": "https://80.lv/articles/check-out-this-awesome-vfx-breakdown-of-a-helicopter-taking-off/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-11-27T14:07:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Oleg Mendelson shared a behind-the-scenes look at his cinematic shot with a smoke simulation.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Check Out This Awesome VFX Breakdown of a Helicopter Taking Off",
-          "url": "https://80.lv/articles/check-out-this-awesome-vfx-breakdown-of-a-helicopter-taking-off/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-11-27T14:07:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 18.14453455583333,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Check Out This Awesome VFX Breakdown of a Helicopter Taking Off\nOleg Mendelson shared a behind-the-scenes look at his cinematic shot with a smoke simulation.\nOleg Mendelson shared a VFX breakdown of his stunningly realistic, cinematic shot of a helicopter taking off in the middle of the night. The scene features masterfully executed camera shake effects and intricate, thoughtful lighting work.\nThe VFX piece, Nine Lives, starts with a sequence of a cat walking toward a helipad. The bright lighting from the heliport beacon bouncing off its dark fur, highlighting individual hairs, makes it look like real-life footage instead of a VFX shot. The glossy reflections on the helicopter's metal surfaces are impressively lifelike as well. What's even more mind-blowing is that everything in the scene was built, lit, and rendered by hand, except for the cat, which is a ready-made asset Mendelson purchased.\nMendelson VFX\nMendelson VFX\nThe artist used Blender and Houdini to model the assets, set up the composition, and create smoke FX. He made a Pyro smoke simulation to create the cloud underneath the helicopter. Once ready, the scene was rendered with Cycles.\nOleg Mendelson is a true Blender wizard who creates cinematic shorts. If you want to see more of his creations, check out his YouTube.\nIf photorealistic animations are your vibe, here are some more: take a look at this cinematic action scene by Alireza Fattahi and this trippy, Inception-style scene by beckett77.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore animation for you to see",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Oleg Mendelson分享直升机起飞VFX幕后解析",
-      "what": "80.lv报道，Oleg Mendelson发布短片《Nine Lives》的VFX解析，展示夜间直升机起飞镜头。除猫为购买素材外，场景资产、灯光与渲染均手工完成，使用Blender和Houdini建模并制作Pyro烟雾，最终用Cycles渲染。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "76b360ef22789260",
-      "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-      "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-11-27T12:55:20+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "At the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight, and Wardogs to take home the prize for Best Game Made in The North.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-          "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-11-27T12:55:20+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 19.338979000277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards\nThe ceremony also saw awards for industry veterans Ste and John Pickford and Tim Coupe\nAt the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight, and Wardogs to take home the prize for Best Game Made in The North.\n\"This year was our toughest yet with such fantastic nominations and shortlisted nominees, individuals, and studios, and the nominee list of 15 games made in the North is a testament to the growing strength of the network and The North producing incredible games,\" said Jamie Sefton, MD of Game Republic.\nThe Best Game Made in The North Award was the only one of the night to be voted for by the public; the winners of the other awards were selected by game writer Rhianna Pratchett, who has previously worked on titles such as Tomb Raider, BioShock Infinite, and Mirror's Edge.\nSte and John Pickford took home the Games Legend Award. The brothers have made more than 70 games, starting on the ZX Spectrum, and worked with Rare developing titles such as Solar Jetman for the NES. Rare bought their studio in 1990, which became Rare Manchester.\nThey later worked at Software Creations, but would go on to found two more studios: Zed Two, where they created Wetrix, and Zee 3, where they made the strategy game Naked War. The pair currently work at Double Eleven.\nThe Lifetime Achievement Award was won by Tim Coupe, who has worked on titles including Tiny Toon Adventures, Batman Begins, GoldenEye 007: Reloaded, Dead Space: Extraction, 007: Legends, Crysis, Dirt 4, Harry Potter: Kinect, Project Cars 3, and WRC. Coupe is currently VP of studio at Undisputed developer Steel City Interactive.\nGamesIndustry.biz features editor Lewis Packwood presented the Industry Impact Award to publisher Silver Lining Interactive, while the Most Innovative Use of Technology in Games Award went to Sumo Digital and Arm for their work on Neural Dawn, which takes advantage of Arm's neural graphics technology to allow the use of Unreal Engine MegaLights on mobile devices.\nThe full list of award winners is below:\n- Best Game Made in the North Award: Rhell: Warped Worlds and Troubled Times (SlugGlove Games/Yogscast Games)\n- Games Legend Award: Ste and John Pickford\n- Lifetime Achievement Award: Tim Coupe\n- Industry Impact Award: Silver Lining Interactive\n- Most Innovative Use of Technology in Games: Sumo Digital/Arm\n- Best Small Studio: Miami Avalon\n- Best Mid-Sized Studio: Atomhawk\n- Best Large Studio: TT Games\n- Star Student Award: Zoe Dunn (University of Salford)\n- Course Leader Award: Maya Jermy (Leeds Arts University)\n- Best Game-Related Research Award: Alex Flint (IGGI, University of York)\n- Inclusivity Award: Shiverbug Studios\n- Studio Hero Award: Shirley Hoang (Lucid Games)\n- Community Manager Award: Wendy Fritscher (Revolution Software)\n- Martyn Brown Rising Star Award: Chukwuyenum Opone (Scyte Studios)",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "独立解谜游戏Rhell获Game Republic最佳北方游戏奖",
-      "what": "在Wakefield举行的Game Republic Awards上，独立解谜冒险游戏《Rhell: Warped Worlds and Troubled Times》击败《GTA 6》等作品，获得由公众投票的Best Game Made in The North奖；典礼还颁发了传奇、终身成就等奖项。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "b753017f02b38035",
-      "title": "游戏大厂都在投入的AI漫剧，中小团队却用不起",
-      "url": "http://www.chuapp.com/article/291797.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-11-27T11:05:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "“啊？真出剧了，我还以为广告呢？”这是一条来自3D AI短剧《全球淹没，我靠净水器称霸末日》的评论。 这部短剧是益世界《疯狂水世界》官方自制的衍生作品，今年8月在红果漫剧、火龙漫剧、抖音等多平台上线。它沿用了游戏的世界观，同时增加了网文爽剧常见的“底层逆袭”情节元素。目前，该部短剧在抖音总播放量已超346.9万。 《疯狂水世界》官方短剧《全球淹没，我靠净水器称霸末日》 2026年以来，AI漫剧或者说AI短剧正成为游戏推广的方式之一。 2026年初，《三角洲行动》相关AI漫剧在抖音播出，随后《大店小二》《时尚百货城》在买量端也陆续将AI漫剧作为投放素材。目前，腾讯、网易、字节已各自推出漫剧平台，并上线相关AIGC创作平台，其他游戏厂商如三七互娱、巨人网络也在投资AI视频大模型及相关技术公司。据DataEye发布的《2026上半年AI剧漫剧数据报告》，2026年前五个月，国内AI剧漫剧市场规模已经达到220亿元。 游戏公司希望形成自己的IP生产链 这些AI漫剧素材一部分由公司主导生产，更多由游戏厂商外包给漫剧制作团队制作，例如《气运三角洲，我凭操作吊打全球》制作方就为杭州灵漫。一名漫剧制作从业者许紫恒对触乐说，已有游戏厂商找到他们希望为旗下IP制作AI漫剧。到了11月，也有相关游戏IP订单仍在接触洽谈。 在他看来，“一部80集的AI漫剧，算力成本约8万元，加上人力成本，10万可以做30",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "游戏大厂都在投入的AI漫剧，中小团队却用不起",
-          "url": "http://www.chuapp.com/article/291797.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-11-27T11:05:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 21.177867889166667,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "当游戏广告成为一部可以追看的漫剧。\n“啊？真出剧了，我还以为广告呢？”这是一条来自3D AI短剧《全球淹没，我靠净水器称霸末日》的评论。\n这部短剧是益世界《疯狂水世界》官方自制的衍生作品，今年8月在红果漫剧、火龙漫剧、抖音等多平台上线。它沿用了游戏的世界观，同时增加了网文爽剧常见的“底层逆袭”情节元素。目前，该部短剧在抖音总播放量已超346.9万。\n2026年以来，AI漫剧或者说AI短剧正成为游戏推广的方式之一。\n2026年初，《三角洲行动》相关AI漫剧在抖音播出，随后《大店小二》《时尚百货城》在买量端也陆续将AI漫剧作为投放素材。目前，腾讯、网易、字节已各自推出漫剧平台，并上线相关AIGC创作平台，其他游戏厂商如三七互娱、巨人网络也在投资AI视频大模型及相关技术公司。据DataEye发布的《2026上半年AI剧漫剧数据报告》，2026年前五个月，国内AI剧漫剧市场规模已经达到220亿元。\n这些AI漫剧素材一部分由公司主导生产，更多由游戏厂商外包给漫剧制作团队制作，例如《气运三角洲，我凭操作吊打全球》制作方就为杭州灵漫。一名漫剧制作从业者许紫恒对触乐说，已有游戏厂商找到他们希望为旗下IP制作AI漫剧。到了11月，也有相关游戏IP订单仍在接触洽谈。\n在他看来，“一部80集的AI漫剧，算力成本约8万元，加上人力成本，10万可以做30集，游戏大厂可以拿10万试水。”不过，对于中小团队来说，这可能不是一笔反馈足够直接的投入。\n2025年被不少从业者视作“AI漫剧元年”。\n2025年初，“动态漫”在抖音平台受到欢迎，市场看见了其潜力。因为制作流程相似，加上AI的发展，不少陷入亏损的短剧公司开始转向AI漫剧制作。在游戏衍生AI漫剧出现前，早期AI漫剧最早热衷改编的对象是网文。这也让不少拥有网文版权的团队具有先天优势。\n拥有泛娱乐IP版权的游戏厂商注意到了漫剧的发展趋势。2025年10月底，头部厂商腾讯、网易、字节跳动同时向漫剧跨了一大步：10月16日，腾讯控股的阅文集团宣布开启AI漫剧新赛道，开放十万部精品IP，投入1亿元成立专项股权投资扶持计划；10月28日，网易羚羊开放了《永劫无间》“雷火映画”编辑器的商业化授权，鼓励漫剧创作；10月30日，在红果短剧之后，字节跳动上线更垂直的红果漫剧。\n其中，最早在市场中跑出来的是红果漫剧。据36氪消息，不到3个月，它的DAU便突破了1000万。2026年2月，率先让市场看见AI漫剧潜在爆发力的是《气运三角洲，我凭操作吊打全球》。\n它的故事主角原型取材自《三角洲行动》的职业选手，仅在上线1日后，这部漫剧便在抖音平台获得了2亿播放量，成为红果漫剧第一部爆款AI漫剧。而据制作团队灵漫快创的相关采访内容，这部75集的短剧，仅由3人在5天内制作完成。不过值得注意的是，他们的创作灵感来自日常游玩经历，而非游戏IP事先的授权。\n同样在2月，腾讯也正式推出火龙漫剧平台。同时中文在线、网易羚羊漫剧宣布与其合作。起跑在后，腾讯整体的动作比较激进，主打价格战。在网易羚羊与火龙漫剧的合作公告中，火龙漫剧为独家内容提供的分账系数高达200%，高于行业平均分账水平。\n腾讯还联合中文在线推出“火龙乙女宇宙”。其中，带有乙游要素的《大小姐，你给恶魔执事调成啥了》在红果平台上线，随后由腾讯火龙漫剧签下独家，目前已更新四季。它曾进入平台热播榜Top3，但有玩家提出质疑，认为其存在借鉴乙游作品的问题。\n可以说，早期游戏衍生AI漫剧的创意大多来自漫剧制作团队，而非游戏厂商主动发起。在漫剧平台，《植物大战僵尸》《第五人格》《蛋仔派对》都是同人AI漫剧的热门游戏IP。这些漫剧大多处于版权归属的灰色地带。\n2026年6月，火龙漫剧首次明确提出为游戏衍生漫剧提供激励扶持。在公布的平台新政中，“游戏IP衍生类”成为3D动漫的鼓励方向之一，独家项目还能在分成收益的基础上再加20%。\n随着态度更加明朗，游戏衍生漫剧的发起方和制作方才开始向游戏厂商转移。今年6月，益世界《疯狂水世界》自制《疯狂水世界：无限系统我赢麻了》，8月，九州文化与《逆水寒》手游联合制作了《长枪赴平生》。\n除了IP衍生作品之外，AI漫剧素材的形式也更加丰富。在《永夜起源》抖音官方账号，“暗黑唐僧”高歌热门歌曲。在玩家二创领域，《率土之滨》也主动发起了“AI短剧”创作激励计划。\n不止是腾讯、网易和字节，不少游戏厂商都在积极布局AI漫剧。以IP游戏开发为主营业务的凯撒文化，在2025年底组建了AI短剧团队。今年3月，漫剧团队负责人刘芊接受CCTV2采访时透露，他们“在游戏立项时可能就会同步立项漫剧制作”。今年4月，就有游戏大厂的从业者向触乐透露，公司目前正在考虑投资AI漫剧开发公司。今年5月，恺英网络成立时光川行，专注AI微短剧与AI漫剧的一体化制作。\nAI以及AI漫剧的发展，正在改变商业手游投放端的流程与效率，同时带来新的投资机会和组织变革。\n三七互娱2026年H1财报提及，目前公司内“AI深度参与生成的广告素材视频占比超70%，AI自动化投放占比超50%”。巨人网络自主研发了AI原生音视频生成产品VibeMe，并投资了AI 3D大模型Vast。今年11月，这家公司还宣布调整AI实验室组织架构，将相关团队与技术能力整合至公司技术中台，实现具体业务场景的落地，包括在研发端重构工作流，在发行端批量生成买量素材，以及积极探索AI漫剧等新形态。\n目前，多家游戏厂商已开设AI漫剧岗位，包括腾讯、网易、叠纸、友谊时光、游卡等游戏厂商。相关岗位主要分为制作师、编剧及抽卡师以及投放专员。漫剧制作团队一般以导演和编剧为核心团队，分镜师转行的抽卡师作为辅助。在深圳，导演与编剧薪资区间在15到30k之间。\n经历2025年的爆发与发展，在游戏厂商的推广实践中，AI漫剧成为新的素材创意表现来源。吉比特董事长卢竑岩在2026年Q3财报电话会议提到：“大家可以看到现在很多买量的广告，其实已经是越做越花哨，广告本身做得像游戏或者漫剧一样。”\n整体来看，AI素材生产速度快、生产成本降低，还能解决买量成本高昂的问题。漫剧从业者许紫恒认为，传统广告就几十秒，漫剧是“更长时间的宣传”。\nAI漫剧主要的作用到底是IP经营，还是为买量缩减成本？\nAppGrowing国际版广告策略研究员Zoe认为，这两者并不冲突。她觉得，对于中小团队，不能将AI漫剧理解为单纯的买量成本缩减，最重要的是它在整个开发过程中帮助缩减了人工成本。而对于中重度游戏或剧情向游戏，AI漫剧能更多承担IP经营和内容延伸的作用。\n这也要看团队的目的。“对于以营销为目标的厂商，尝试AI漫剧的动力在于买量降本。”AppGrowing国际版广告策略研究员Mora说，“其实以前游戏厂商并非没有尝试过剧情类素材，但受限于真人拍摄、动画制作等成本比较高，很难规模化生产，现在有了 AI，门槛就低很多了。”\n不过，目前从买量降本的角度来看，当前AI素材及AI漫剧的投入还未能直接帮助厂商降低营销成本。2026年上半年，三七互娱在财报中透露AI已深度参与广告素材生产以及自动化投放，但上半年销售费用37.64亿元，虽然同比下降14.64%，但51.74%的销售费用率与2025上半年持平，整体波动与收入降幅同步。\n具体在游戏投放端，今年3月，厂商的态度也比较保守。三七互娱发行代理新游《大店小二》。根据DataEye统计，该款游戏将投放主力放在AI漫剧，剧情主要聚焦“穿越逆袭”的核心主线，但游戏整体的投放量级较小。\n相较而言，益世界《疯狂水世界》在投放端向AI漫剧倾斜，吸引了更多泛游戏用户。根据AppGrowing监测数据，《疯狂水世界》近30天广告创意累计每日15万条，整体保持较大的广告投放规模。具体来看，2026年8月是其AI漫剧素材投放量的高峰期，这与官方推出真人短剧《全球淹没，我靠净水器称霸末日》的时间一致。直到11月下旬，整体投放量才出现回落。\n据AppGrowing观察，在内容主题上，《疯狂水世界》AI漫剧的核心创意设定是塑造“道具等级鄙视链”：玩家打捞到的道具决定其住宿等级，通过不同道具对应的身份差异制造阶层反差和剧情冲突，形成一种“身份置换”的叙事模式。\n相较传统广告素材，这种AI漫剧更倾向于一种内容型广告素材。\n传统广告一般更注重游戏玩法、核心卖点、产品机制，而注重剧情的AI漫剧可以吸引不关注玩法、关心故事的潜在用户。“这也符合当下推荐算法中‘内容即定向’的逻辑，通过不同剧情、人物设定和内容主题，触达不同兴趣偏好的用户。”Zoe补充。\nMora拿一款二合游戏举例：“游戏用AI漫剧引流，有点像之前《Gossip Harbor》这类休闲二合游戏的剧情素材打法的衍生，都是靠有噱头的故事片段或网络热梗二创吸引玩家。”\n据AppGrowing监测，大量SLG小游戏正在使用这类素材。“不过目前多数AI漫剧都是单集素材复用混剪，不是连续剧”。在她们看来，SLG本身是一个回本比较慢但是营收能力强、生命周期长的品类，买量竞争很激烈，同时它的玩法比较复杂，近些年本身就有轻量化的趋势，吸引了一些新用户，而AI漫剧也可以被理解为一种新的用户入口。\n“SLG本身就比较适合剧情化内容表达，SLG 游戏通常拥有丰富的角色设定、阵营关系、世界观、冲突和成长体系，无论是角色之间的矛盾、势力冲突，还是生存、争霸、资源争夺等情节，都可以转化为剧情素材的创作切入点。”Zoe说。\n她进一步补充：“不仅限于SLG，中重度游戏都适合AI漫剧。AI漫剧可以进一步将游戏内容转化为更具故事性、更容易消费的广告素材。尤其是带有强情境、强冲突和角色成长设定的游戏，可以通过剧情化表达，将游戏设定和用户痛点融入故事，降低用户理解产品卖点的门槛，同时为广告创意提供更多迭代方向。”\n但她们不认为AI漫剧一定比传统买量素材效果更好。最明显的潜在隐患就是“货不对板”，一种类似副玩法买量的情况。用户可能对故事感兴趣，却对游戏本身没有兴趣，进去之后发现完全不一样。“再加上如果做AI漫剧素材的厂商越来越多，可能也会出现同质化、用户审美疲劳的情况。”Mora说。\nZoe强调，根据投放目标来看，即使是以AI漫剧为主要创意方向的游戏，投放过程中也仍然需要传统的“转化型素材”，需要结合具体投放目标和转化数据进行评估，达到吸引用户、扩大触达、展示玩法、促进转化的目的。\n还有另一个更为显著的难点，AI漫剧和买量素材的统计数据并未能直接转换。AI漫剧在漫剧平台播放后主要看播放量、完播率和互动数据，游戏买量看CTR（点击率）、CPC（点击成本）、付费率、激活率、7日留存和ROI。\n在Mora看来，漫剧平台对应的是内容对用户的吸引力，买量数据对应的是“内容能不能为游戏带来真正有价值的用户”。\n“两者之间可能存在一定关联，例如剧情吸引力、内容互动表现可能为素材创意判断提供参考。内容平台的数据，能一定程度反映老玩家召回能力。但最终还是需要结合广告投放链路中的实际转化数据进行验证。”Zoe说。\n至于什么才是真正有效的AI漫剧，Mora认为：“不仅要考虑剧情怎么做，更重要的是要怎么用剧情去包装游戏核心卖点，让用户看完能够下载游戏并且留下来，不然很难带来直接的转化效果。”\n《永夜起源》发行团队也在媒体采访中曾提到了这个问题：视频数据不错，但游戏内付费却一般。对于开发及发行团队来说，也需要结合游戏数据进一步调整投入量级及内容重点。\n许紫恒曾估计，比起“不便宜的传统广告价格”，大厂投三四十万试水一部80集的AI漫剧是一个不错的选择。但当触乐找到中小团队时，大部分负责人表示暂时不考虑，认为这不是自己擅长的领域，“跨行了”。\n对于中小厂商，AI漫剧是一笔既支付不起、也不能直接看见回报的投入。\n对于他们来说，现在游戏广告投流就不是好生意。树鹏在东北做电脑软件和微信小游戏。在2023年，他们还会在行业群内咨询“微信广告如何竞价”。现在，他们已经在后台自己投放素材。聊到素材时，他们认为自己用AI生成即可。\n“广告素材就几十秒，用即梦、可灵生成几个视频混剪就够用。”树鹏说。\n成都一家中小手游开发团队负责人常宇表达了对AI漫剧的兴趣，他认为，“应该有效，听说《疯狂水世界》做得好，优点是可以找个形象一直洗脑”，但在具体操作上，AI漫剧还未进入他们的发行规划。\n但在过去半年，他们的确发现了AI制作推广素材的便捷性。“原来需要一帧帧k帧搞素材，做好一点的素材可能都得两周时间。现在使用AI，质量又高，做起来很快，一天都能做几条。”但他也认为，“现在大家都开始批量用AI做素材，后面应该效果也不会很好了，因为它有时效性。”\n同时，算力成本也在逐渐增加。随着AI技术发展，许紫恒说：“大厂超精品IP的AI漫剧成本在增高，但短篇真人AI短剧成本是降低的。”一篇博客提到，根据官方价格计算，生成720P分辨率的视频素材，使用Seedance2.0每分钟成本大约59元，而用Seedance2.5，成本会到达90元以上。\n在AI成本压力下，Zoe也告诉我们，小团队也支撑不起连贯的剧集输出，而游戏大厂即便有成型的世界观，“生成模型因为付费能力的限制，也不能稳定输出统一画风”。\n投流效果也不稳定。漫剧导演许紫恒说：“AI漫剧在平台同样需要投流，最少5万起，能不能爆，看命。”根据DataEye统计，上半年全网新上线AI短剧超22.19万部，其中播放量破亿作品仅1055部，破千万率仅5.8%，超90%的AI短剧难以“出圈”。同时，他也观察到：“因为政策原因，AI漫剧获得的支持流量比真人剧少，有很多公司转向海外。”\n比起投流效果，中小团队游戏开发者树鹏更加在意的是“真实用户变少了”。2023年之前，他每月投3到5万广告费“都是赚的”。但从2023年开始到现在，他发现很难买到真实有效、高意愿的用户了。“百度上全是爬虫和刷子，快手也是，老年人都不知道点的是什么。”树鹏说。\n前些年，他们做了一款武侠游戏，成本在50万，但目前回本率不到1/10。今年9月，他们投了多个平台，整体投入的宣发成本在1.5万，投放后台显示注册转化率71%。但他发现：“95%都是一级号，新手引导都没玩，大多点一下广告、注册，就没有然后了。”\n当触乐准备去查游戏时，树鹏说国内iOS端还没上，还劝我说别看了，“我们都不怎么管这个了，上了也没什么期望的”。从今年4月开始，他们看到了AI的发展，认为普通人就能使用AI做游戏。\n“就前几名能赚钱，我们已经不投游戏了。”树鹏说，“我们现在开发AI游戏创作平台，不过可能也追不上大厂，没办法啊，拼一拼争一下，要不就干脆躺平，在这个时代也是个理智的选择。”\nAI漫剧带来的引流效果会逐渐递减。《永夜起源》依靠暗黑唐僧获得推广热度，目前在抖音积累有1.1万粉丝，微信小游戏端最高做到畅销榜第4，且在Top10停留了一段时间。有玩家在漫剧评论区说：“广告火了，游戏没火。”\n在红果漫剧，比起《疯狂水世界》的官方漫剧，同题材、非游戏版权方的AI漫剧的播放量反而要更高。\n最近，我在和朋友交流时，她对我说，现在已经不怎么看长剧，只看AI短剧了。目前，有更多游戏AI漫剧做成3D真人短剧的形式，这也让游戏玩家与AI短剧的受众拥有更多重合的机会。\n但这种推广形式更加适合游戏大厂，小型团队会选择更具有性价比且直接的AI广告素材。对于漫剧制作方，AI可以让生产加速，但同时也会带来更多加班情况。今年5月，许导演同时带5部剧，80集的体量需要一个半月交付，名义上每天从早上九点半工作到晚上六点半，但“加班是常态”，通常到晚上九十点。周末名义上双休，“但有时候也看进度，进度慢的话周六也会加班”。\n薪资方面，“相较游戏行业肯定偏低”。但许紫恒觉得还是有盼头，漫剧是影视传媒，“流量收益完全不一样”。加上公司内部的版权分成机制，“比拿别人的剧本创作更有奔头”。\n今年5月，他曾判断，今年是从业者转行至AI漫剧的窗口期。“各大公司都在布局，HR招人不管结果，先招进来再说。”许紫恒说，但窗口不会一直开着，“后面等彻底筛选一轮下来，门槛会更高”。到了11月，他不再建议没有经验的新人入行。\n（文中受访者常宇为化名）",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "游戏厂商试水AI漫剧推广，中小团队称成本高难跟进",
-      "what": "触乐报道2026年游戏厂商将AI漫剧用于推广：益世界《疯狂水世界》衍生短剧在抖音播放超346.9万，腾讯、网易、字节推出漫剧平台，三七互娱称AI参与生成广告素材超70%。但受访中小团队多表示暂不投入，认为跨行且回报不直接。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "8dd8a2e4fc2a547e",
-      "title": "触乐夜话：推箱子能有多难？",
-      "url": "http://www.chuapp.com/article/291786.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-11-27T11:05:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 在水里漂流也要做题！（图/小罗） 几天前打开《沉星之序》，系统提示我要先下载一个大型更新。进入游戏之后，我很奇怪为什么画面和关卡看上去都没发生任何变化。直到角色开始说话，我感到一种强烈的熟悉感。几秒钟后，我意识到她在说中文。 当时我正在南方的“飞石成径”绝望地打水漂，水手的声音在感受上突然苍老了好多，我感觉这一切更加悲伤了。一般来说，我不会太在意游戏是否有中文配音。一方面，打开字幕功能就可以快速获取对话信息。另一方面，配音演员在录制时的顺序未必等同于游戏中对话的触发顺序，对母语的敏感让我更容易察觉角色情绪地突兀变化。其他语言则一般没有这种困扰。 《沉星之序》的情况不太一样，其中的对话大多与当前的谜题无关，而是负责交代角色前史、关系和动机。每次进入关卡，我会立刻被谜题吸引，根本分不出注意力看字幕写了什么。拙劣的英文水平也很难支持我从背景音般的对话中获取有效信息。中文配音推出之前，我几乎完全不知道操作的七八个角色都是谁。有了中文配音的那一天，我立刻从简单的只言片语获得了对整个世界观的模糊认知。 《沉星之序》的起点，我至今不知道这四个字什么意思 解谜游戏最重要的当然还是谜题本身。作为一个解谜游戏爱好者，对各种游戏原型，我最抵触的就是推箱子。如果把一个谜题中各个元素的每种状态分布视为一个个节点，节点间的关系可以分为两种类型。一种类型节点之",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "触乐夜话：推箱子能有多难？",
-          "url": "http://www.chuapp.com/article/291786.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-11-27T11:05:00+00:00"
+          "published": "2026-11-28T14:02:00+00:00"
         }
       ],
       "score": 22,
@@ -926,93 +302,15 @@
       ],
       "topic": "关卡设计",
       "is_analysis": false,
-      "age_hours": 21.177867889166667,
+      "age_hours": 17.78299198138889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "每关卡30分钟，1000关就是500小时！\n几天前打开《沉星之序》，系统提示我要先下载一个大型更新。进入游戏之后，我很奇怪为什么画面和关卡看上去都没发生任何变化。直到角色开始说话，我感到一种强烈的熟悉感。几秒钟后，我意识到她在说中文。\n当时我正在南方的“飞石成径”绝望地打水漂，水手的声音在感受上突然苍老了好多，我感觉这一切更加悲伤了。一般来说，我不会太在意游戏是否有中文配音。一方面，打开字幕功能就可以快速获取对话信息。另一方面，配音演员在录制时的顺序未必等同于游戏中对话的触发顺序，对母语的敏感让我更容易察觉角色情绪地突兀变化。其他语言则一般没有这种困扰。\n《沉星之序》的情况不太一样，其中的对话大多与当前的谜题无关，而是负责交代角色前史、关系和动机。每次进入关卡，我会立刻被谜题吸引，根本分不出注意力看字幕写了什么。拙劣的英文水平也很难支持我从背景音般的对话中获取有效信息。中文配音推出之前，我几乎完全不知道操作的七八个角色都是谁。有了中文配音的那一天，我立刻从简单的只言片语获得了对整个世界观的模糊认知。\n解谜游戏最重要的当然还是谜题本身。作为一个解谜游戏爱好者，对各种游戏原型，我最抵触的就是推箱子。如果把一个谜题中各个元素的每种状态分布视为一个个节点，节点间的关系可以分为两种类型。一种类型节点之间的连通是双向的，状态之间的变化完全可逆。另一种类型节点之间的连通是单向的，从一个状态到达另一个状态的过程是不可逆的。\n我的解谜经验以前者为主，魔方就是很典型的例子。无论操作中发生什么样的错误，魔方最终都可以复原。这会使玩家的游戏体验连贯起来，很少有被迫终止的挫败感。推箱子则完全相反，其中大量的状态变化是不可逆的。一个最简单的例子，推到墙角的箱子再也推不出来。\n因此，推箱子的游戏体验里，会有大量关卡卡死被迫终止的负面感受。在游戏中缺乏回溯系统，或者回溯步骤有限的时代，推箱子对操作失误的容忍度也很低。回忆起小时候玩的推箱子，我的脑子里出现的不是精妙的谜题，而是重来之后记不住规划好的操作步骤，又再次卡死只能再次重来的负面感受。\n听说一款独立解谜游戏，耗资2700万美元，包含1000多个关卡，并且以推箱子为原型时，我非常好奇它到底长什么样子，又能否让我克服对推箱子的恐惧，踏上这场冒险之旅。\n打开游戏，比谜题更先惊艳到我的是美术表现，精致的画面细节远超我对独立游戏的想象。不过考虑到制作成本，有这样的美术表现似乎并非困难之事。正式进入谜题之后，我发现内容的丰富度也超过我的预期。\n整个游戏地图分为东西南北四大板块。向北前进是由推箱子发展而来的“搬运英雄”，六位拥有不同能力的角色纷纷在推箱子的过程中登场。其中有力大无穷的战士，有顺手牵羊的盗贼，法师、牧师、德鲁伊和吟游诗人等角色也悉数登场，整体上很像一个推箱子版的剑与魔法冒险故事。由于不同角色有不同的技能，谜题逻辑大大扩展。不同角色的相互配合又等于在丰富度上做了乘法。整个北方虽然完全是在推箱子，但体验上毫无重复感。每个机制基本都是一个简单引入，三四次深化和升维，很快新的机制就会进来。不知不觉间，我就推完了上百个关卡。\n向东走是“镜之群岛”，核心机制是利用镜面反射，在被海洋分割的群岛间位移。南面是以打水漂玩法的“飞石成径”。西边是利用七八种不同激光在迷宫里穿梭的“光束发射器之库”。四大板块交界的东南、东北、西南、西北则是不同机制融合在一起的组合谜题。目前我仅仅完成了四大板块的基础谜题和少量的组合谜题，机制的丰富度已经让我赞叹不已。\n社交媒体上关于《沉星之序》的讨论，很大一部分都在强调困难和烧脑。我的感受也是一样。不少关卡我都是借助攻略才能通关。初入“光束发射器之库”遇到的上下两层超级大迷宫也让我大脑彻底过载。但认真思考之后终于解决难题的快乐也让我着迷。\n在推箱子中，有一种体验出现的频率要远高于其他谜题原型。那就是终于想到解法之后，发现解法竟如此简单而怒拍大腿的痛感。《沉星之序》很容易让人看到思维的盲区。在游戏首次出现“三消”谜题的时候，我和朋友的思路完全相反，并各自陷在自己的思维定势里走不出来。\n“三消”谜题要求玩家把三只哥布林凑在一起，让他们两两互相攻击后一起死掉。我执着于把三只哥布林摆成一个拐角，朋友则执着于把三只哥布林摆成一排。于是我在第一个关卡里卡了半个小时，秒通第二关。朋友则秒通第一关后，在第二关卡了半个小时。尽管《沉星之序》并非双人解谜，但和朋友一起玩也许能事半功倍。\n沉迷解谜游戏的我，常常被朋友们抨击爱做题。《沉星之序》则是我近期接触的最像做题的游戏。每个谜题都能分析其内在逻辑，从最终目的到中间过程逐步拆解，甚至在游戏最后玩家还能获得出题指导。从这个过程中获得的快乐，让我不得不承认，我对做题情有独钟，并且无比期待1000关之后，开始出题做老师的新体验。",
+      "body": "11月18日，TGA 2026公布了今年各大奖项的提名名单。以中国武侠为题材的开放世界游戏《燕云十六声》也迎来了一个好消息——获得了“最佳移动游戏”的提名。\n消息一出，国内外的燕云玩家社区顿时热闹了起来。官方第一时间向玩家们发出了投票邀请，并宣布为国服玩家送上5个「袅袅之音·绑」作为答谢。不少玩家也自发地在社交平台上为游戏拉票，在Reddit上甚至有玩家认为，凭借游戏的内容量与品质，燕子完全是此次“最佳移动游戏”奖项的有力竞争者。\n还有玩家已经拿今年科隆游戏展获奖时送出的福利做起了参考，开始琢磨等燕子把TGA的奖杯捧回来，官方究竟得送上多少抽才合适。\n就在同一天，Apple公布的2026年App Store Awards入围名单中也出现了《燕云十六声》的名字，这一次，游戏获得的是“年度iPad游戏”的提名。算上今年8月科隆游戏展的“最佳移动游戏”以及10月GamingonPhone的“年度最佳移动游戏”，《燕云十六声》今年在国际游戏奖项上的表现令人刮目相看。\n而就在TGA公布提名名单的几天前，《燕云十六声》刚刚迎来了海外上线一周年的纪念活动。这么看来，TGA的提名倒也算得上是一份不错的生日礼物。\n这一年来，《燕云十六声》在海外市场取得了相当不错的成绩。去年11月15日，游戏正式登陆Steam、PlayStation、Epic等海外主流游戏平台。上线首月便收获了1500万海外玩家，Steam同时在线人数峰值也突破了25万。随后推出的移动版本更是登顶了超过60个海外国家及地区的应用商店免费游戏榜。截至今年8月，《燕云十六声》的全球累计玩家数量已经突破了1亿。\n上线初期的成绩足以说明海外玩家对于中国武侠游戏的兴趣。但比起这些数字，我更在意的是《燕云十六声》在海外运营一年后的表现。无论是接连获得的国际奖项，还是每逢重要版本更新时海外玩家所表现出的热情，都足以说明这款游戏在海外的影响力仍在不断扩大着。\n对于一款需要长期运营的游戏来说，吸引玩家固然重要，但更重要的是如何留住他们。一年过去了，来自不同文化背景的玩家依然乐于探索这个江湖，甚至开始主动关心游戏未来的发展。\n《燕云十六声》究竟做了什么，能让这么多海外玩家在一年之后，依然对它保持着兴趣？\n作为一名《燕云十六声》的重度玩家，我一直关注着这款游戏在过去一年间的变化。\n游戏刚上线的时候，吸引我的除了那些江湖轶事之外，还有制作组在武侠玩法上的各种尝试——无论是不同兵器之间的武学搭配，还是将点穴、太极等武侠招式运用到大世界探索中的奇术系统，都能让我翻来覆去地研究上百八十回。而随着河西、青州、杭州等一个又一个新地区的开放，我也越来越期待制作组会如何描绘这个愈发广阔的武侠世界。\n就拿近期国际服上线的“滹沱”地区来说。这里的许多故事都与“中渡桥之战”有关。这场战争在《燕云十六声》的整个故事中占据着相当重要的位置，但制作组却并没有将所有的笔墨都放在战场上，反倒花费了不少篇幅去描写那些生活在乱世中的普通人 ——\n在侠迹「奉敕不杀」中，一位平日里连刀剑都害怕的父亲为了寻找失散的儿子，毅然回到了已经被敌军占领的栾城；在封龙书院的「萤烛照夜」中，玩家则需要通过对书院遗址的探索来了解一段往事：当战火已经烧到山门的时候，书院里的先生为何还要坚持给学生们上完最后一课？\n如果只是想让玩家了解战争的残酷，制作组完全可以通过几段过场动画来交代。但在滹沱，那些看似独立于主线之外的人物故事，其实都在为中渡桥之战做着铺垫 —— 毕竟在探索的过程中，我们已经见过了太多因为战乱而失去家园的人，自然也就更容易理解为什么有人明知道这场仗很难打赢，却依然选择奔赴战场。\n这也是我觉得开放世界与武侠题材颇为相配的地方。毕竟一个江湖里并不只有那些身怀绝技的武林高手，还有形形色色的普通人，而开放世界给了制作组足够的空间去描写这些人的故事。从开封的「一叶平生」到河西几代人开凿坎儿井的故事，《燕云十六声》其实一直在试着回答这样一个问题：究竟什么样的人才能被称为“侠”？\n前不久，一位同事跟我分享了一件她在国外旅行时遇到的趣事。她在与一位当地的朋友聊天时偶然提到了《燕云十六声》，没想到对方也是一名燕云玩家。聊到中渡桥的故事时，对方说了一句让同事印象相当深刻的话。后来同事向我转述时，语气里还带着几分不可思议：\n要知道，就算是中国玩家，如果没有玩过《燕云十六声》或者专门了解过五代十国的历史，恐怕也未必知道杜重威是谁。\n对于中国玩家来说，即使没有深入研究过五代十国的历史，过去接触的大量武侠小说与影视作品也足以让我们理解许多关于江湖、侠义与家国的观念。海外玩家虽然未必熟悉这些东西，却同样能够理解一位父亲为何愿意冒着生命危险去寻找自己的孩子，也能理解那些身处绝境的人为何在面对凶残的敌人时，依然愿意挺身而出。\n看到有人遭到背叛，我们会感到愤怒；看到有人为了保护他人而牺牲，我们会感到悲伤；看到有人在危难之际挺身而出，我们也会由衷地感到敬佩。这些本来就是人类共通的情感，而我们自己在接触那些有着不同文化背景的游戏时，不也经常会被其中的人物与故事所打动吗？\n无独有偶，最近在Reddit上也有一位玩家分享了自己游玩中渡桥剧情时的感受。尽管早就知道了故事的发展，但在亲自经历这一切之后，还是没能忍住眼泪。他在帖子中提到自己一直希望有机会和江叔并肩作战，只是没想到这个愿望最终会以这样的方式实现。\n所以在我看来，比起花费大量的篇幅向海外玩家解释什么是武侠，倒不如先把武侠故事讲好。当玩家喜欢上这个江湖之后，自然也会想要去了解这个江湖背后的文化。\n而海外玩家感兴趣的，远不止《燕云十六声》中的那些武侠故事。游戏中随处可见的中国文化元素，也成了他们在社区中经常讨论的话题。\n就拿游戏中的外观来说。今年8月，《燕云十六声》国服与92年播出的电视剧《新白娘子传奇》展开联动，推出了以白素贞和小青为原型的两套外观。早在联动消息公布时，就有玩家在海外社区里科普起了白素贞与许仙的故事，还有人找来了相关影视作品的海报，聊起了《白蛇传》在不同时期的改编作品。\n直到最近，依然有不少海外玩家在询问这两套外观何时能够登陆国际服，有些等不及的玩家甚至已经开始自己动手了。Reddit上就有一位玩家利用游戏现有的外观和染色功能，搭配各种配饰，还原了自己心目中的小青，还为此编了一段故事：失去化为人形能力的白素贞变回了白蛇，就这么一直陪伴在小青身边。\n当然，或许有不少海外玩家最初只是觉得衣服好看，想给自家的少东家换身行头。可如果因为喜欢一套衣服，就对它背后的中国民间故事产生了兴趣，甚至愿意花些时间去还原故事中的人物，我觉得这倒是一件挺耐人寻味的事情。\n同样的，制作组也会根据海外玩家的喜好推出一些专门面向国际服的内容。比如今年4月推出的「牧野纵歌」以及9月上线的「浴火铁骨」，都是国际服专属外观。海外发行团队在9月接受东南亚媒体采访时也曾提到，有些国际服专属外观就是根据社区的反馈与投票推出的。\n一年的时间里，海外玩家在慢慢了解中国人心目中的江湖，制作组也在慢慢了解来自世界各地的少东家们的喜好。\n为了庆祝国际服上线一周年，制作组给海外的少东家们准备了不少礼物。只要登录游戏，玩家就能从12套高级外观中免费领取任意一套。再算上抽奖道具以及其他活动奖励，按照官方的说法，此次周年庆福利的总价值超过了150美元。\n海外玩家对于周年庆的热情，在游戏近期的市场表现上也有所体现——就在此次周年庆期间，《燕云十六声》再次跻身Steam全球畅销榜前四。\n比起一年前游戏刚刚出海时取得的成绩，我其实更乐于看到的是，一年之后的《燕云十六声》依然能够得到这么多海外玩家的支持。毕竟题材带来的新鲜感总会慢慢消退，但这些玩家依然期待着下一个地区的开放，期待着新的武学、新的故事，甚至还在惦记着国服的那几套衣服。\n在我看来，一款游戏在海外市场取得成功的标志，除了有多少玩家愿意尝试它之外，还在于有多少玩家愿意关心它今后的发展。而如今的《燕云十六声》已经在海外积累了一批对游戏有着相当深入的了解，也愿意陪伴着它继续走下去的玩家。\n作为一名燕云玩家，看到这样的变化，我的心里真挺高兴的。\n如果仔细梳理一下游戏过去一年多的获奖经历，就会发现燕子还真是挺争气的。\n去年8月，《燕云十六声》获得了第五届中国游戏创新大赛的“最佳创新游戏大奖”。今年年初，游戏又在2025金葡萄奖的评选中一举拿下了包括年度最佳游戏在内的四项大奖，随后更是在TapTap年度游戏大赏中独揽五项大奖。\n在海外，游戏也陆续获得了不少荣誉。去年游戏刚刚出海的时候，就凭借玩家投票拿下了PlayStation Blog的当月最佳新游戏，还获得了Steam年度大奖的提名。而今年拿下的科隆游戏展“最佳移动游戏”以及GamingonPhone的“年度最佳移动游戏”，又是来自不同游戏行业机构与媒体的认可。\n这些奖项的评选标准与方式各不相同，但一款有着鲜明中国武侠特色的游戏，能够同时得到国内外玩家、游戏媒体以及行业评委的认可，我认为是有着不小的意义的。\n过去在讨论国产游戏出海的时候，我们经常会聊到这样一个问题：那些中国玩家所熟悉、所喜爱的东西，放到海外市场上是否依然能够得到认可？尤其是武侠这样一个与中国历史、文学乃至审美习惯都有着密切联系的题材，要将它做成一款能够让世界各地的玩家都喜欢的游戏，对于国内开发者来说并不是一件容易的事情。\n《燕云十六声》在这一年来获得的奖项中，有对游戏整体品质的肯定，也有对叙事、视觉、声音表现等具体内容的认可。凭借这些方面的出色表现，一款中国武侠游戏也能在国际舞台上与来自不同国家、有着不同文化背景的优秀作品展开竞争。\n更有意思的是，那些我们曾经担心海外玩家难以理解的中国文化元素，反倒有可能成为吸引他们的地方。\n回顾过去几十年的游戏经历，我们曾经通过许多优秀的海外游戏认识了不同国家的历史、文学与艺术。有些原本十分陌生的文化，也因为一款自己喜欢的游戏而逐渐变得熟悉起来。而如今，来自世界各地的玩家也在通过中国人创作的游戏做着同样的事情。\n我想，对于那些有志于创作中国文化题材游戏的开发者来说，《燕云十六声》取得的这些成绩，无疑也是一种鼓舞。\n随着TGA与Apple App Store Awards相继公布提名名单，燕子距离集齐国内外多个主流游戏奖项，似乎也只差最后几步了。\n而最近的好消息还不止这些。就在11月24日，《燕云十六声》正式上线了与英伟达合作的DLSS 5技术。除了持续推出新的游戏内容之外，制作组也在尝试借助新的图形技术，让这个原本就颇具中式美学特色的江湖变得更加漂亮。\n这一年来，海外玩家们在社区里聊起的已经不只是《燕云十六声》本身了——有人开始关心五代十国的那段历史，也有人通过游戏接触到了过去并不熟悉的中国民间传说。这也让我更加相信，足够优秀的游戏，是能够吸引玩家主动去接近、主动去了解那些他们原本并不熟悉的文化的。\n正因如此，我很好奇制作组接下来还会从中国的历史与文化中挖掘出哪些有意思的东西，又会在这个江湖里讲些什么样的故事。只不过现在，和我一起等着听这些故事的，还有来自世界各地的“少东家”们。\n至于今年的TGA，无论是游戏本身的品质，还是这一年来在海外取得的成绩，我觉得《燕云十六声》完全有资格去争一争“最佳移动游戏”的奖杯。当然，我也希望燕子这次能够再争气一回，朝着国内外多个主流游戏奖项的“大满贯”再迈进一步。\n真要是拿下了“大满贯”的话，燕子啊，那可就不是送几抽的事儿了吧？",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "触乐夜话：推箱子解谜游戏《沉星之序》的体验",
-      "what": "作者讲述游玩《沉星之序》的经历：该作以推箱子为原型，含1000多个关卡，分东西南北四大板块，各板块机制不同，另有组合谜题；作者还谈到中文配音对理解世界观的作用，以及推箱子不可逆状态带来的挫败感。",
-      "why": "作者以可逆与不可逆状态区分解谜原型，认为推箱子容错低、易卡死；并称该作靠多角色技能与机制递进避免重复，但难度高，部分关卡需借助攻略。",
-      "for_you": "可研究该作如何用多角色技能扩展推箱子逻辑，以及关卡中不可逆状态的比例与回溯设计如何影响挫败感。",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "42cffa0816d8bf82",
-      "title": "Mastered receives funding to support training for games studios in West of England",
-      "url": "https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-11-27T10:59:20+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Training firm Mastered has secured a Skills Bootcamps contract for studios in the West of England, covering 90% of funding for upskilling staff.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Mastered receives funding to support training for games studios in West of England",
-          "url": "https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-11-27T10:59:20+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 21.27231233361111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Mastered receives funding to support training for games studios in West of England\n90% of funding to be covered by government, with minimum of £25,000 for devs in Bristol, Bath and North East Somerset, and South Gloucestershire\nTraining firm Mastered has secured a Skills Bootcamps contract for studios in the West of England, covering 90% of funding for upskilling staff.\nAwarded by the West of England Combined Authority (WECA), the contract will provide a minimum of £25,000 in funding for developers in Bristol, Bath and North East Somerset, and South Gloucestershire.\nThe contract funds 60 places on a first-come, first-served basis. Training is based around each studio, with a mentor assigned to design a \"curriculum around [its] tools, pipeline, and production schedule.\"\nLast year, Mastered secured funding to support studios and publishers in London, specifically for leadership coaching. It recently offered programmes in advanced Unreal Engine 5 training, intermediate and advanced C++, Houdini and Blender, and the impact of AI on these disciplines.\n\"We're delighted to, once again, be able to support the West of England’s games sector with funded training that moves the needle on strategic objectives – whether that's upgrading pipelines for greater efficiencies to upskill existing teams in hard-to-hire roles,\" said Mastered CEO Perri Lewis.\nMastered has previously utilised Skills Bootcamp funding with over 30 studios, including D3T, Sumo, Avalanche, and Radical Forge.\n\"Mastered are exceptional collaborators who genuinely understand the games industry’s challenges,\" said Radical Forge COO Alison Lacy. \"They designed bootcamps that perfectly met our needs and improved both individual and team performance.\"\nEarlier this week, the government announced the UK gaming sector will benefit from a funding package of over £45 million as part of the Creative Industries Sector Plan, with eight studios receiving grants for projects costing between £110,000 and £500,000.\nThe UK Games Fund also revealed its largest group of funded games companies in July, with 29 studios receiving grants of up to £100,000.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Mastered获资助为英格兰西部游戏工作室提供培训",
-      "what": "培训公司Mastered获得西英格兰联合管理局的技能培训合同，为布里斯托、巴斯及东北萨默塞特、南格洛斯特郡的游戏开发者提供90%资助，最低2.5万英镑，共60个名额，先到先得，培训按工作室工具与流程定制。",
+      "title_cn": "《燕云十六声》获TGA最佳移动游戏提名，海外运营一年回顾",
+      "what": "TGA 2026提名名单公布，《燕云十六声》获最佳移动游戏提名，同日入围App Store Awards年度iPad游戏。文章回顾其海外上线一年来的奖项、玩家规模与运营情况，并讨论武侠题材与中式文化元素在海外玩家中的接受度。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1023,9 +321,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "c0ccdaf521c6cee6",
-      "title": "以前，人们是怎么骂GTA的？",
-      "url": "http://www.chuapp.com/article/291792.html",
+      "key": "a7104b63a7a5390c",
+      "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
+      "url": "http://www.chuapp.com/article/291796.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1033,10 +331,10 @@
       "sources": [
         "触乐"
       ],
-      "published": "2026-11-27T09:21:27+00:00",
+      "published": "2026-11-28T11:03:26+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "乍看之下，这一次《GTA 6》似乎比以往任何一代GTA都更具争议。 在过去的几天里，我们见证了许多惊人的数字：37.9亿美元的首日零售销售额、Metacritic上高达99分的媒体评分，以及与之形成鲜明反差的玩家评分。无论你是否购买了这款游戏，想必多少都看到过一些关于它的讨论。 与《GTA 6》的热度一同到来的是各种各样的批评。有人不满游戏的节奏，觉得自己花了这么多钱，却要在游戏里做家务、买东西；有人质疑媒体的评分；还有一些人对男女主角的关系感到愤怒，甚至认为给女朋友买花这件事有损GTA的精神。 但挨骂对于GTA来说，实在算不上什么新鲜事。 GTA从来就不是在一片掌声中走来的游戏。至少从系列进入3D时代开始，每一部GTA的到来几乎都会引发一场关于电子游戏边界的社会辩论。 ■ 曾经，人们真的害怕它 把时间拨回2001年，当时的Rockstar远不是今天这个被全球玩家捧上神坛的行业巨头，而更像是一个随时可能被主流社会联手封杀的“麻烦制造者”。 那一年10月，《GTA 3》正式发售。距离“9·11”事件发生仅仅过去了一个多月，整个美国社会笼罩在悲痛与愤怒之中，社会氛围也格外敏感。这款游戏恰好讲述了一个人在以美国城市为原型的虚构都市里从事犯罪活动的故事。Rockstar不得不在发售前紧急修改游戏内容：他们改变了游戏中警车的涂装，让它们看起来不再那么像纽约警车，也删掉了一些路人的对话和电台内",
+      "summary_raw": "■ 北京市出版版权协会主办的游戏年会在京举行 11月25日，由北京市出版版权协会主办的游戏年会在北京国家会议中心举行，本次年会由北京朝阳国家文化产业创新实验区管理委员会、北京市朝阳区奥运村街道办事处协办，以“智汇京游，竞驰新程”为主题。 本次年会设置了四场特色配套活动，覆盖产业出海、合规维权、安全防护、政企服务多个维度，在25日下午同步开展。 本次年会是北京市出版版权协会举办的首次年会，集中展示北京游戏产业年度发展成果，畅通政府、企业、属地服务之间的沟通渠道，以平台赋能促进行业协同创新，得到了游戏企业的热烈响应和大力支持，受到了社会各界的广泛关注和良好反响。 ■ 2026北京游戏年会“AI+游戏出海”主题分享会举行 11月25日下午，2026北京游戏年会“AI+游戏出海”主题分享会在北京国家会议中心举办。本次活动由北京市出版版权协会主办、北京中电电子出版社联合支持，汇聚政企代表及头部游戏研发发行企业、AI原生创业产品负责人，围绕“实战痛点”与“技术方案”展开对接，推动AI技术赋能游戏出海全链路降本提质。协会邀请七位兼具深厚一线积淀的研发发行领域从业者与AI生态创业先行者同台分享，从文化叙事、研发管线、全局发行到用户洞察展开全方位剖析。协会公布，2026年上半年，中国自主研发游戏海外市场实际销售收入达123.72亿美元，同比增长30.22%，增速接近国内市场的2倍。针对行业痛点，北京",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -1050,11 +348,11 @@
       },
       "members": [
         {
-          "title": "以前，人们是怎么骂GTA的？",
-          "url": "http://www.chuapp.com/article/291792.html",
+          "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
+          "url": "http://www.chuapp.com/article/291796.html",
           "source": "触乐",
           "lang": "zh",
-          "published": "2026-11-27T09:21:27+00:00"
+          "published": "2026-11-28T11:03:26+00:00"
         }
       ],
       "score": 22,
@@ -1080,365 +378,44 @@
           "value": 0
         }
       ],
-      "topic": "开发动态",
+      "topic": "行业动态",
       "is_analysis": false,
-      "age_hours": 22.9037012225,
+      "age_hours": 20.759103092500002,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GTA曾经面对的舆论风暴，未必比今天的更加温和。\n乍看之下，这一次《GTA 6》似乎比以往任何一代GTA都更具争议。\n在过去的几天里，我们见证了许多惊人的数字：37.9亿美元的首日零售销售额、Metacritic上高达99分的媒体评分，以及与之形成鲜明反差的玩家评分。无论你是否购买了这款游戏，想必多少都看到过一些关于它的讨论。\n与《GTA 6》的热度一同到来的是各种各样的批评。有人不满游戏的节奏，觉得自己花了这么多钱，却要在游戏里做家务、买东西；有人质疑媒体的评分；还有一些人对男女主角的关系感到愤怒，甚至认为给女朋友买花这件事有损GTA的精神。\n但挨骂对于GTA来说，实在算不上什么新鲜事。\nGTA从来就不是在一片掌声中走来的游戏。至少从系列进入3D时代开始，每一部GTA的到来几乎都会引发一场关于电子游戏边界的社会辩论。\n把时间拨回2001年，当时的Rockstar远不是今天这个被全球玩家捧上神坛的行业巨头，而更像是一个随时可能被主流社会联手封杀的“麻烦制造者”。\n那一年10月，《GTA 3》正式发售。距离“9·11”事件发生仅仅过去了一个多月，整个美国社会笼罩在悲痛与愤怒之中，社会氛围也格外敏感。这款游戏恰好讲述了一个人在以美国城市为原型的虚构都市里从事犯罪活动的故事。Rockstar不得不在发售前紧急修改游戏内容：他们改变了游戏中警车的涂装，让它们看起来不再那么像纽约警车，也删掉了一些路人的对话和电台内容，还重新设计了美国版游戏的封面。\n即便如此，这款确立了现代3D开放世界游戏范式的里程碑之作，在当时的许多美国人眼里依然是洪水猛兽。\n2001年12月，NBC的早间节目《周六今日秀》中就提及了这款刚刚走红的游戏。受邀嘉宾、“全国媒体与家庭研究所”创始人戴维·沃尔什博士在镜头前直接点名《GTA 3》，严肃地警告全美家长：“这款游戏的目的就是实施犯罪，你通过变得更精通犯罪来推进游戏进度。说实话，我对这款游戏真的非常反感，它绝对不适合儿童。”类似的担忧也出现在当时的报纸上。被玩家津津乐道的“高自由度”在当时成了GTA遭受批评的重要原因。在一些批评者看来，这种高度自由的“犯罪模拟器”正在模糊现实与虚拟的界限。\n游戏行业内部同样有对该游戏的批评。2002年4月7日，《洛杉矶时报》发表了一篇关于Rockstar的报道。记者采访了一位我们今天非常熟悉的游戏开发者——顽皮狗的联合创始人杰森·鲁宾。\n鲁宾并不反对电子游戏中出现暴力内容。他真正担心的是，《GTA 3》的巨大商业成功会让其他游戏公司争相效仿Rockstar。为了吸引玩家的注意力，游戏开发者可能会竞相制作更加暴力、更加令人不适的内容，最终形成一种难以控制的竞争。他还担心，像自己所制作的那类以角色为中心、适合更多年龄段玩家的游戏，可能会因此沦为小众产品。\n鲁宾的担忧有一定道理。在接下来的几年里，美国游戏行业确实遭遇了一系列棘手的法律麻烦。\n2002年5月2日，美国众议员乔·巴卡与其他21名议员共同提出了一项联邦法案，希望通过修改美国联邦刑法，禁止商家向未成年人销售或出租包含特定内容的电子游戏。这份编号为H.R. 4645的法案十分具体地列举了提案者认为不适合未成年人接触的游戏内容，包括杀人、使用非法毒品、严重暴力犯罪等。其中甚至专门列出了一项：劫持汽车。虽然法案没有直接点名GTA，但很难让人不想到这款连名字都与汽车犯罪有关的游戏。\n同一时期，密苏里州的一家联邦地区法院在审理一起地方政府限制暴力电子游戏的案件时，甚至在判决中否认了电子游戏受到美国宪法第一修正案保护的资格。在法官看来，电子游戏更接近棋盘游戏和体育运动，而不是电影，并不具备足够的思想表达能力。\n正是在这样的时代背景下，一个名叫杰克·汤普森的佛罗里达州律师走到了舞台中央，成为了Rockstar长达数年的头号死敌。\n2003年，美国田纳西州发生了一起刑事案件。两名未成年犯罪者声称自己的行为受到了《GTA 3》的影响。受害者一方随后提起诉讼，要求相关企业为此承担责任。被告除了Rockstar和Take-Two之外，还包括生产PlayStation游戏机的索尼以及销售游戏的沃尔玛。原告索要的补偿性赔偿与惩罚性赔偿合计达到了2.46亿美元。如果这样的责任主张最终成立，所有制作暴力电子游戏的开发商，以及发行、销售这些游戏的公司都不得不重新评估自己的业务所面临的法律风险。\n这起诉讼最终没有成功，但汤普森和GTA长达数年的恩怨就此开始。\n2005年，汤普森登上了CBS新闻节目《60分钟》。在节目中，他将GTA定性为一款不折不扣的“谋杀模拟器”。他认为，在另一起刑事案件中，犯罪者在长期游玩GTA的过程中接受了实施犯罪的训练。如果没有这种来自电子游戏的训练，犯罪者就不会犯下这样的罪行——至少，这是汤普森试图在法庭上证明的事情。\n次年，当Rockstar准备推出校园题材游戏《恶霸鲁尼》时，汤普森再次跳出来向法院申请禁令，试图将游戏扼杀在摇篮里。这一次，Take-Two最终赢得了官司。但考虑到还有游戏即将发售，到了2007年，Take-Two决定抢先一步，主动起诉汤普森，以免他再次尝试通过诉讼阻止旗下游戏的发行。双方最后达成了和解。汤普森同意不再以个人名义发起或威胁发起旨在阻止Take-Two产品发行的诉讼，但他仍然可以公开批评这些游戏。\n一年后，《GTA 4》即将发售的时候，汤普森想出了一个新的办法。当时，《GTA 4》已经收获了许多媒体的满分评价。Take-Two的董事长施特劳斯·泽尔尼克对此非常满意。他开了一个玩笑，大意是，就算让自己的母亲来写评测，恐怕也给不出比这些媒体更好的评价了。\n汤普森注意到了这句话。\n不久之后，他写了一封以泽尔尼克母亲为收信人的公开信。汤普森在信中建议泽尔尼克的母亲自己体验一下儿子公司所制作的游戏。随后，他花费了相当多的篇幅描述GTA中的暴力内容，又引用了《圣经》中的经文，试图从家庭教育的角度解释泽尔尼克为什么会成为一家销售GTA的公司的董事长。\n他的行为最终也没对《GTA 4》造成什么影响，游戏依旧顺利发售。而汤普森以律师身份与游戏公司周旋的日子也所剩无几了。2008年9月，由于一系列职业行为违规，汤普森被佛罗里达州最高法院永久取消了律师执业资格。此后，他很少再以当年的方式出现在游戏新闻里。\n汤普森的故事告一段落了。不过，美国游戏行业与暴力游戏限制措施之间的争论并没有就此结束。\n2005年，加利福尼亚州通过了一项限制向未成年人销售或出租暴力电子游戏的法律，违者将面临罚款。美国娱乐软件协会（ESA）等行业组织为此提起了违宪诉讼。官司一路打到了美国最高法院。\n5年后，美国最高法院就此案举行口头辩论。在法庭上，大法官安东宁·斯卡利亚向加州政府律师提出了一个流传甚广的反问：《格林童话》里也有不少残酷的情节，难道他们也打算禁止这些童话吗？既然传统文学作品中一直存在大量暴力描写，为什么唯独电子游戏需要受到政府的特殊审查与限制？\n2011年6月27日，美国最高法院以7比2的结果作出历史性裁决（布朗诉娱乐商业协会案），正式确认电子游戏与书籍、戏剧、电影一样，受到美国宪法第一修正案的言论自由保护，加州的限制法案因违宪而被推翻。\n当然，GTA并不是这场持续多年争论的唯一导火索。在《GTA 3》出现之前，美国游戏行业就已经开始应对针对暴力电子游戏的各种限制措施。但在这场持续多年的争论中，GTA无疑是最常被提及的游戏之一。\n如今，我们已经习惯了在电子游戏中看到各种各样的内容，也习惯了开发者通过游戏表达他们对现实世界的看法。我很庆幸当年的游戏行业赢得了这场官司，也很难想象，如果当时历史走向了另一条时间线，今天的游戏行业会是什么样子。\n在这些年里，对GTA感到不满的人远不只有那些盯着枪战与暴力的卫道士。由于GTA试图在虚拟世界里还原一个庞杂、粗糙甚至百无禁忌的现实社会，它的每一次扩张，几乎都会在各种意想不到的角落里踩中现实的雷区。\n《GTA 4》就招惹了一个此前极少出现在游戏新闻里的组织。\n在《GTA 4》发售后的第二天，美国反酒驾母亲组织（Mothers Against Drunk Driving，简称MADD，美国规模最大的反酒驾非营利组织之一）便迅速发表声明，点名炮轰这款游戏。原因很简单：在《GTA 4》中，主角尼科可以和朋友去酒吧喝酒，醉酒后屏幕会出现剧烈的摇晃与重影，而玩家依然可以强行坐进驾驶座开车上路。MADD认为，这种设计是在把致命的酒后驾车行为娱乐化，要求ESRB将游戏的评级提高到AO级，甚至希望发行商考虑停止发行这款游戏。\nRockstar对此作出了回应。他们表示尊重MADD的工作，但也相信《GTA 4》的成年玩家有足够的判断力去理解游戏中的内容。正如人们不能凭借一个镜头来评价整部电影或电视剧一样，也不应该仅凭一个玩法细节来评价整款《GTA 4》。\n不过，并不是每一次争议，Rockstar都能如此轻松地应对。\n2003年11月25日，纽约的两个海地裔美国人组织在市政厅门前举行了抗议活动，并号召支持者前往Rockstar位于曼哈顿的办公室示威。引发这场风波的，是前一年发售的《GTA：罪恶都市》。\n游戏中，主角汤米在罪恶都市里会与多个犯罪团伙打交道，其中就包括古巴帮和海地帮。但在一次帮派火拼的任务中，游戏画面上出现了一条直白的任务指令——“杀死所有海地人”（Kill all the Haitians），这点燃了美国海地裔群体的怒火。抗议者走上纽约街头举行示威，指责游戏煽动种族仇恨与暴力。随着事态发酵，连时任纽约市长迈克尔·布隆伯格也公开介入，要求Rockstar对此负责。\n我们时常觉得Rockstar是一家从来不在乎别人怎么看自己的公司，起初它也确实试图辩解，认为虚构角色的台词被从具体的黑帮火拼语境中抽离，开发者并没有冒犯任何现实族群的意图。但在实实在在的街头抗议与政治压力面前，Rockstar最终还是在当年12月发表了公开道歉声明，并在随后发行的部分版本中删除或修改了相关内容。\n但比起两年后那场让Rockstar付出数千万美元代价的风波，这次修改的成本显然还不算太高。\n2004年底，《GTA：圣安地列斯》发售并大获成功。但在2005年6月，一位荷兰Mod制作者在游戏文件中解锁了一段被隐藏但并未删除的内容。\n在游戏的正常流程中，主角CJ可以与女友约会；约会结束后，有时女友会邀请他进屋“喝杯咖啡”。正常情况下，镜头只会停留在屋外，并伴随一些音效，不会展示屋内的具体画面。但这位Mod制作者发现，游戏文件里其实还保留着一段未被启用的成人互动小游戏，他通过修改文件解锁了这段内容，并将这个Mod命名为“热咖啡”（Hot Coffee）。\n最初，这只是Mod社区里的一件趣事。但随着美国政界人士和家长组织开始公开警告家长，提醒他们注意这段隐藏内容，事情逐渐变得不可收拾。\n这些警告甚至起到了某种反效果。据当时负责运营GTAGarage网站的管理员后来回忆，在相关组织发出警告之前，“热咖啡”的下载量不过几千次；而在媒体大量报道这件事之后，它的下载量超过了100万次。\nRockstar起初试图将责任归咎于第三方修改，强调Mod制作者对游戏原有的代码进行了大量改动。但很快，玩家借助第三方工具，也在PS2和Xbox版的原始游戏光盘中调出了这段小游戏。\n事实证明，这些内容并不是Mod制作者凭空捏造的，而是Rockstar在游戏发售前屏蔽却未删除的残留内容——这也意味着，北美娱乐软件分级委员会（ESRB）在当初进行评级时，并未对这部分内容作出评估。\n后来连时任美国参议员希拉里·克林顿也开始关注此事。7月20日，ESRB宣布撤销《圣安地列斯》原有的M级评级，将游戏重新评定为AO级。\n回过头来看，我们也就不难理解，为什么3年后的反酒驾组织会要求ESRB将《GTA 4》的评级提高到AO级了。\nM级适合17岁及以上的玩家，而AO级则仅限18岁及以上的成年人。乍看之下，这似乎只是把适龄门槛向后推了一岁。但在美国，沃尔玛、Best Buy等大型连锁零售商并不销售AO级游戏。这一岁之差，实际上直接决定了《圣安地列斯》能不能摆上主流商店的货架。\n为了挽救这款王牌作品，Rockstar不得不停止原有版本的生产，处理市面上的问题库存，并重新发行剔除了隐藏内容的“干净版本”。他们还制作了一个专门用于屏蔽“热咖啡”的补丁，并为它准备了一个相当直白的网址：nomorehotcoffee.com——再也没有热咖啡了。\n按照后来美国联邦贸易委员会（FTC）公布的数据，仅仅是因重新评级而产生的退货相关成本，就让Take-Two付出了2450万美元。公司也因此下调了当年的财务预期。\n从反酒驾组织到少数族裔群体，从家长组织到政界人士，在过去20多年里，GTA似乎从来没有停止过遭遇争议，但这并不妨碍它继续制造新的争议。它就像一面带着几分恶作剧意味的镜子，无论映照出的是现实社会的哪个角落，似乎总能惹怒一批人。相比于被人告上法庭，只是被玩家打上几个差评，对于Rockstar来说，或许已经算是一件相对轻松的事情了。\n在过去相当长的一段时间里，游戏媒体似乎是GTA最坚定的支持者之一。\n在政客、律师和各种社会组织忙着讨论GTA会不会教坏年轻人的同时，游戏媒体却毫不吝啬地给予了它极高的评价。《GTA 3》在Metacritic上拿到了97分，《GTA 4》更是拿到了98分。2008年，就连《纽约时报》也把《GTA 4》的评测放在了艺术版的头版上。\n当然，玩家并不是总能认同媒体的评价。早在《GTA 4》发售时，就有玩家抱怨游戏的驾驶手感、被削减的娱乐玩法，认为媒体给出的满分有些夸张。\n2013年9月，《GTA 5》发售，全球媒体几乎清一色地给出了满分或接近满分的评价。但在一片赞誉声中，老牌游戏媒体GameSpot的编辑卡罗琳·佩蒂特为游戏打出了9分。\n在任何时代，9分都不是一个低分。佩蒂特在评测中盛赞了《GTA 5》宏大的世界构建、出色的三主角叙事以及令人惊叹的技术细节，但与此同时，她也直白地指出了游戏在女性角色塑造上的不足——在她的观察里，游戏中的女性几乎都被刻画成了拜金女、满腹怨言的妻子，或者供人取笑的女性主义者，缺乏立体感。\n这篇评测发布后，评论区很快就沦陷了。佩蒂特的评测收获了超过2万条评论，其中不乏针对她本人及其性别的恶意攻击。许多玩家指责佩蒂特“用政治正确的眼光毁掉了一款伟大的游戏”，甚至有人在请愿网站上发起联署，要求GameSpot立即解雇她。\n13年之后，事情却朝着另一个方向发展了。《GTA 6》的媒体评测解禁之后，包括IGN、GameSpot在内的许多游戏媒体都给出了满分评价。Metacritic上的媒体平均分达到了99分，一时间，大家都在谈论这款游戏是否会成为电子游戏历史上评价最高的作品之一。\n但在游戏正式发售之后，玩家们的反应却并不那么一致。有人对游戏的节奏感到不满，有人觉得游戏给予玩家的自由不如过去，还有人认为，Rockstar花费如此漫长的时间所制作的游戏，并没有在玩法上带来他们所期待的变化。\n随着这些批评的出现，游戏媒体也受到了质疑。为什么这些评测大多如此正面？为什么有这么多媒体给出了满分？游戏明明存在这样或那样的问题，难道媒体已经失去了独立思考的能力吗？\n截至11月24日，Metacritic上的《GTA 6》玩家评分为5.7分，而媒体评分仍然维持在99分。当然，Metacritic并不要求发表评论的用户证明自己购买或游玩过这款游戏。在PlayStation商店，实际拥有游戏的玩家给出的评价则要高得多。\n但无论如何，媒体与部分玩家之间的分歧是真实存在的。13年前，一名编辑因为没有给GTA打满分而遭到玩家的围攻；13年后，给GTA打出满分的媒体同样遭到了玩家的质疑。\n那么，究竟应该给GTA打多少分才合适呢？\n这个问题显然没有标准答案。就像围绕女性角色的争论一样，13年前《GTA 5》因为女性角色过于边缘化而挨骂，13年后，《GTA 6》引入了极具存在感的女主角，却又被另一批玩家指责“感情线太温情、失去了系列一贯的冷酷与叛逆”。这些来自不同年代、不同立场的批评声音并不会互相抵消，它们只是证明了一个事实：GTA所面对的受众实在太庞大、太复杂了。与此同时，试图触碰现实主义题材的文化产品，总是会被现实所关注。\n发展到今天，GTA承载着无数玩家对这个系列乃至电子游戏本身的想象。有人渴望它永远保持20年前的模样，也有人要求它再一次改写电子游戏的历史。\n人们常说，一千个读者心中有一千个哈姆雷特。而电子游戏或许比文学作品更加复杂。即使是同一款游戏，亲自上手玩和看别人玩，所获得的体验都可能截然不同，更不用说不同玩家有着不同的游玩习惯、成长经历，以及对这个系列长达数年甚至数十年的期待。\n要如何制作一款游戏，让这些人都感到满意？至少以我的水平，我是想象不出来的。\n而对于身处中文互联网的我们来说，之所以会觉得这一次《GTA 6》所引发的争议格外激烈，仿佛全世界的玩家都在吵架，或许还有另一个原因：我们与海外舆论场之间的距离变得前所未有地近。\n回顾前文，在《GTA 3》或《圣安地列斯》的年代，发生在纽约市政厅门口的抗议、美国国会里的争论，或者佛罗里达州法庭上的唇枪舌剑，距离中国玩家的日常游戏生活都非常遥远。\n那时候，国内的许多玩家还坐在网吧的电脑前，抄写着武器秘籍、研究着飞行驾校的通关技巧。大洋彼岸的那些风波，即使传到了我们这里，也往往只是一则门户网站上的转载新闻，或是游戏杂志角落里的一篇简短报道。我们能够看到争议，却很少直接置身于争议之中。\n今天，一切都变了。海外主播在直播间里的一句抱怨、Reddit论坛上的一篇长文吐槽，可能只需要几个小时，就会被翻译成中文，出现在国内的微博、B站和贴吧里，继而在中文互联网上引发新一轮的站队与争吵。我们不仅在同步游玩同一款游戏，也在近乎零时差地共享着全球互联网的情绪噪音。\nGTA仍然在坚持自己嘲讽所有极端主义的态度，另一方面，不同的极端主义在某些维度上又是相似的，这就让它始终迎着风波前进。只不过这一次，我们站得离主战场比13年前更近了。\n20多年前，人们可以通过电视新闻里的几个片段，认识一款名为GTA的“犯罪模拟器”。20多年后，我们也可以通过手机屏幕上的几个片段，对一款尚未亲自玩过的游戏产生强烈的好恶。\n但我始终觉得，看游戏和玩游戏是两件差别很大的事情。就像单独看到杰森买花、组装家具、打扫房子的片段，人们或许会觉得有些莫名其妙。但如果亲自经历了这些看似琐碎的日常，再一路玩到游戏第一章的结尾，至少对我而言，感受已经完全不一样了。\n当然，评价一款游戏是玩家的权利，这种权利甚至不完全和“是否买了游戏”挂钩。我甚至认为玩家通过打分来表达自己的看法也是很正当的事情。但另一方面，我们也应该对自己更负责，这或许就包括认真地对待某些东西，让自己不那么容易被情绪裹挟、被传言左右。在今天，当我们可以如此轻易地“云”完一款游戏、谈论一款游戏时，多花一点时间去亲自感受某些东西总是有收获的。",
+      "body": "还有北京游戏年会、腾讯魔方动作新游《狩》首曝、上海阿佩吉决议解散、2026三角洲行动烽火世界杯开赛、《少女前线：蓝蝶契约》海外首曝，以及其他行业新动向\n11月25日，由北京市出版版权协会主办的游戏年会在北京国家会议中心举行，本次年会由北京朝阳国家文化产业创新实验区管理委员会、北京市朝阳区奥运村街道办事处协办，以“智汇京游，竞驰新程”为主题。\n本次年会设置了四场特色配套活动，覆盖产业出海、合规维权、安全防护、政企服务多个维度，在25日下午同步开展。\n本次年会是北京市出版版权协会举办的首次年会，集中展示北京游戏产业年度发展成果，畅通政府、企业、属地服务之间的沟通渠道，以平台赋能促进行业协同创新，得到了游戏企业的热烈响应和大力支持，受到了社会各界的广泛关注和良好反响。\n11月25日下午，2026北京游戏年会“AI+游戏出海”主题分享会在北京国家会议中心举办。本次活动由北京市出版版权协会主办、北京中电电子出版社联合支持，汇聚政企代表及头部游戏研发发行企业、AI原生创业产品负责人，围绕“实战痛点”与“技术方案”展开对接，推动AI技术赋能游戏出海全链路降本提质。协会邀请七位兼具深厚一线积淀的研发发行领域从业者与AI生态创业先行者同台分享，从文化叙事、研发管线、全局发行到用户洞察展开全方位剖析。协会公布，2026年上半年，中国自主研发游戏海外市场实际销售收入达123.72亿美元，同比增长30.22%，增速接近国内市场的2倍。针对行业痛点，北京市出版版权协会发挥政企桥梁作用，将合规与维权服务前置，同时，为将行业交流转化为常态化服务机制，北京市出版版权协会正联合北京市朝阳区共建北京市游戏出海综合服务平台。\n11月26日，蛮啾网络《蓝色星原：旅谣》开启公测，游戏主打大世界探索、星宠收集与家园玩法，覆盖PC、iOS、安卓、鸿蒙及PS5，预约人数超过2500万。随着游戏上线，二游混战正式打响。从本周到明年春季，二次元与漫改新游档期排满，几乎每隔几天就有一款新品上线：\n米哈游《绝区零》3.4版本官宣12月2日更新，联动《崩坏：星穹铁道》，角色“知更鸟”免费领取。\n米哈游《星布谷地》官宣12月4日全球上线，主打星球建设和生活模拟玩法，全球预约已突破1000万。\n乐元素《白银之城》官宣12月14日公测，以维多利亚风侦探为主题的开放世界游戏，主打城市探索与动作战斗。\n米哈游《原神》7.3版本预计12月16日更新，至冬剧情迎来高潮，冰神“安娜丝塔夏”实装。\n腾讯魔方工作室群《异人之下》官宣12月17日全平台公测，改编自人气漫画《一人之下》的3D格斗游戏，官网实时预约数已突破5000万。\n库洛游戏《鸣潮》4.0版本官宣12月22日更新，推出“永明的烬焰”年度篇章，新联邦剧情与角色登场。\n网易雷火Naked Rain《无限大》官宣2027年1月15日全球上线，都市开放世界，同步登陆PC、PS5及移动端，全球预约突破2700万。原代号Project Mugen，2025年1月首次技术测试，被外界称作网易的“二次元GTA”。\n米哈游《崩坏：因缘精灵》在11月25日开启三测，自走棋捉宠玩法，首次采用“首金不歪”限定卡池，游戏正式定档2027年春公测，届时也是“崩坏”IP诞生的十五周年。\n这也引发了玩家对“算账”的讨论。这涉及到游戏时间怎么分配、如何分配氪金预算、更新后主玩哪些游戏等问题，有玩家称想玩的游戏太多，根本“玩不过来”；而对厂商而言，同一题材的游戏在同一时间段扎堆上线，获客和留存难题被进一步放大。\n11月27日，《蓝色星原：旅谣》制作人鱼丸在蛮啾内部发出了一封全员信，围绕首日全平台公测的情况进行总结：在英语区还未上线的前提下，项目流水截至目前已经破亿。首日收入中，PC端份额超过65%，安卓端也达到了3成的规模。鱼丸在信中称：“英语地区和PlayStation端目前也还未上线，我们还有很大一部分的全球用户还没争取过来，接下来半年也是把他们争取过来的黄金时间。线上项目公测只是起点，未来的每天都会被玩家检验，因为我们做的是一个放眼十年的长线运营项目。”\n《蓝色星原：旅谣》最早于2025年8月开始首轮测试，历经三轮测试后，玩家普遍指出游戏在卡池概率、手感、“奇波”捕捉、养成与家园负担等相关问题；今年10月，项目组发出公开信，明确超过70项优化，游戏正式上线后，关于卡池、捕捉流程、养成负担等主要问题都迎来了不同程度的改善，社区中的玩家评价也迎来一定程度的回升。\n11月24日，沙盒生存手游《饥困荒野》开启全平台公测，该作为Klei《饥荒》IP正版授权，公测前预约人数达3000万，上线2小时登顶iOS免费榜。\n《饥困荒野》由Klei Entertainment授权，腾讯代理，盛趣游戏旗下猪人工作室研发。开发团队在还原原作玩法基础上，增加了“家园”系统和“职业特质”等新玩法，降低新玩家入门门槛的同时，希望进一步适配手机平台的游玩节奏。\n11月25日，多人动作竞技新游《狩》首次曝光，计划明年1月开启首测。魔方工作室群旗下已有《火影忍者》手游、《暗区突围》等产品，《狩》瞄准的是多人动作竞技赛道。此前，《狩》在2024年9月拿到移动端版号，2025年6月又获批增加客户端版本，但直到今年11月25日，魔方才正式公开这款产品的具体信息。\n在过去，魔方工作室群积累了不少横版动作游戏经验，《狩》是继《异人之下》之后的又一款全3D视角动作游戏，也是第一款3D视角下的多人竞技游戏。一定程度上，《狩》的研发也代表着工作室群正在动作游戏赛道进行更多维度的探索。\n11月19日，散爆网络新作《少女前线：蓝蝶契约》宣布定档2027年。该作是《少女前线》IP的第三人称多人合作PVE射击游戏，由散爆旗下黑卡蒂工作室开发，今年5月在《少女前线》十周年音乐嘉年华上官宣，10月底已拿到国内版号。\n前作《少女前线2：追放》于2017年立项，在2023年12月21日上线，国服预约超400万，首日登上iOS免费榜第2，但受“雷蒙夫人”等相关舆情影响，首日iOS流水约140万元，一周后跌出畅销榜；国际服选择更换代理、错开半年重新打磨版本，上线首日新增200万用户，3天流水破亿元、首月流水约4亿，被玩家称为完成“复活赛”。\n北京时间11月27日，2026三角洲行动烽火世界杯（DFI 2026）将在瑞典斯德哥尔摩DreamHack正式打响。来自中国大陆、EMEA、美洲、日本、韩国、泛太平洋六大赛区的12支战队将在为期三天的赛程中，向年度全球总冠军的最高荣誉发起冲击。其中，代表中国大陆赛区参赛的队伍分别为TES、RSG与IBG。\n2025年的首届三角洲行动烽火世界杯中，中国战队Q9拿下了历史性的第一冠。2026年是烽火职业联赛的开局之年，国服赛区通过春、夏两大赛季，24家俱乐部、超百场赛事持续打磨赛事生态，国服赛区逐步建立起职业选手培养、战队竞争与赛事晋级体系，“积分赛点制”等创新赛制也在这一过程中不断完善。\n上海阿佩吉于11月16日完成解散备案，11月23日对外曝光。该公司由前叠纸发行负责人刘子健创办，米哈游、腾讯曾参与投资。\n2021年，其说唱题材乙游《最后的厂牌》首曝，B站PV播放量达204万；2022年10月，游戏曾宣布于同年12月开启首次测试，后因资金问题，受资金紧张和行业行情影响，工作室团队进行了大规模的人员精简，游戏开发工作暂停。2026年8月，腾讯正式退出上海阿佩吉网络科技有限公司的股东名单。\n11月25日，天眼查法律诉讼信息显示，斗鱼及创始人陈少杰新增被执行1.9亿余元，执行法院为都江堰市人民法院。2023年11月，陈少杰因涉嫌开设赌场罪被都江堰警方逮捕，2024年春节后取保候审，案件后由检察机关移送法院，此番执行的1.9亿元是否与该案相关尚未披露。今年8月，陈少杰辞去斗鱼CEO及董事职务；斗鱼曾在2024年主动退缴涉主播非法活动收益1.1172亿元，并于2024年、2025年初两度合计派发约6亿美元特别分红。\n《GTA6》度过了发售后的首个周末。Alinea Analytics估算，截至11月22日，《GTA6》售出超4490万份（PS5占75.1%、Xbox占24.9%），游戏发售四天收入超40亿美元。11月22日（周日）当天，玩过《GTA 6》的玩家数量超过4080万。此前，根据Take-Two的官方口径，游戏预售达3250万份、零售额达37.9亿美元。\n当地时间11月23日，英伟达董事会全票恢复黄仁勋职务，股价单日大涨31.5%；11月25日，英伟达股价持续回吐，单日市值蒸发约9790亿元人民币，标普已将其列入负面信用观察名单。\n11月8日，黄仁勋在致员工的内部信中承认对妻子不忠，董事会同日启动独立调查，但当时表态他将继续担任CEO。11月11日，《纽约时报》又披露黄仁勋与一名直接向其汇报的女性高管存在婚外关系，事件性质由私人道德问题转为公司治理问题。当地时间11月12日，英伟达宣布黄仁勋辞去总裁、首席执行官及董事职务，即刻生效，CFO克雷斯出任临时CEO，哈维·琼斯出任董事会主席，当天英伟达股价收跌4.34%，市值蒸发超1800亿美元。\n11月24日，黄仁勋在约一小时的全员大会上再次致歉，承认违反公司行为准则、犯下严重错误，称自己每天接受约90分钟心理治疗，并承认过去的高压管理伤害了员工。后续，黄仁勋将于12月1日闭门向众议院议员作证，12月3日出席参议院公开听证会。\n据Vertical Slice报道，育碧新项目提案若没有涉及生成式AI，同时不能给出让高管信服的理由，将可能不予批准，有匿名员工称其为“AI psychosis”（AI狂热症）。此前11月19日，育碧刚宣布裁员166人，并成立AI子公司Motherbrain。四年间，育碧员工已从2.07万减至1.55万。\nCDPR在11月24日的财报中确认，已与索尼签署《巫师4》全球营销合作协议，游戏仍为全平台发售，定档2028年。此前CDPR的主机营销合作长期绑定微软，《巫师4》转向索尼的决定，也结束了这一延续十余年的合作关系。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "回顾GTA系列二十余年来的舆论争议",
-      "what": "触乐梳理GTA系列从《GTA 3》到《GTA 6》遭遇的争议：911后修改内容、政客与律师的诉讼、海地裔抗议、《圣安地列斯》热咖啡事件导致重评级与2450万美元退货成本，以及媒体评分与玩家评价的分歧。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    }
-  ],
-  "features": [
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "be19fbe55018f37d",
-      "title": "Breakdown: Designing Large-Scale Soviet-Era Architectural System for VR Game",
-      "url": "https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-11-27T11:51:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Stanislav Petrushin explained how he created authentic-looking Soviet-era brick residential buildings with explorable interiors, covering modular systems, atmosphere, lighting, composition, and practical optimization techniques.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Breakdown: Designing Large-Scale Soviet-Era Architectural System for VR Game",
-          "url": "https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-11-27T11:51:00+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": true,
-      "age_hours": 20.4112012225,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "body": "Breakdown: Designing Large-Scale Soviet-Era Architectural System for VR Game\nStanislav Petrushin explained how he created authentic-looking Soviet-era brick residential buildings with explorable interiors, covering modular systems, atmosphere, lighting, composition, and practical optimization techniques.\nIntroduction\nHi everyone! I'm Stanislav Petrushin, a Senior Environment Artist with nearly eight years of experience in game development. I've worked on a wide range of projects, from Enlisted and Active Matter to AAA titles like Call of Duty and VR games such as Into the Radius 2. I specialize in realistic environments, with a particular focus on architecture, modular systems, and large-scale game environments.\nI've already shared more about my background, career path, and experience in my previous article for 80 Level. If you'd like to learn more about me and my work, feel free to check it out.\nThis time, I'd like to focus on one of the most challenging parts of my work on Into the Radius 2: designing a large-scale architectural system for an entire Soviet-era residential district. I'll explain how multiple interconnected modular systems were designed to work together, how they supported evolving gameplay requirements, and how I optimized the environment for VR.\nFor this showcase, I built a separate scene in Unreal Engine 5 using the original game-ready assets, Lumen lighting, native-resolution textures, and Nanite for the landscape only. I wanted to show the full visual potential of these assets beyond the rendering limitations of VR. Alongside the production breakdown, I'll also share how I approached the showcase's atmosphere, lighting, and composition.\nArchitectural Research, Blockout & VR Testing\nThe task was to create authentic-looking Soviet-era brick residential buildings with explorable interiors. The challenge was that the exact number of buildings and accessible rooms was still unknown. Game designers needed the flexibility to choose which apartments and rooms players could enter, and to change those decisions as the project evolved.\nI started by studying architectural drawings and floor plans of real buildings and adapting them to the project's needs. I created initial grayboxes and tested them directly in VR. Proportions that seemed perfectly reasonable on a monitor could feel very different when I was actually standing inside the space with a headset, so I adjusted the dimensions accordingly.\nIn the end, I settled on seven building configurations: two different lengths of two-entrance buildings with five, three, or two floors, plus a smaller two-story building with a single entrance. I also planned two roof types: gable and hip, to provide additional variety.\nOnce the dimensions and configurations were approved, I prepared blockouts for additional architectural elements, including balconies, foundations, entrances, staircases, railings, and other details. I established their pivots and naming conventions, then passed them to other artists for detailing while I continued working on the buildings and interior system.\nThis initial planning was essential. By thinking through the architecture and its modular structure early on, I could avoid costly redesigns later in production.\nDesigning the Modular Kit\nWith the overall building blockouts in place, I started dividing the main walls, foundations, and roofs into reusable modules. The goal was to turn those large gray boxes into a relatively compact kit of pieces that could be assembled into all seven building configurations without having to model each building separately. I ended up with several modular sets: two variations of ground-floor modules, upper-floor modules with and without balconies, interior wall modules, roof modules, and a separate set for the smaller single-entrance building. Each set was designed to work with the dimensions and architectural requirements of its respective building type.\nFor the exterior wall modules of the main buildings, I divided the architecture into left and right sections to avoid mirrored textures. I also considered adding a central extension module that would allow buildings of virtually any length. However, such long structures weren't needed, so I decided against adding unnecessary complexity. A system doesn't need to do everything. It needs to solve the project's actual problems efficiently.\nHowever, the exterior architecture was only one part of the challenge. The buildings also needed a flexible interior system, configurable windows and doors, and a way for different specialists to work on the same structures independently. This is where the project became much more interesting than a conventional modular building kit.\nInterconnected Modular Systems\nI organized the buildings into four interconnected logical layers, each serving a specific purpose. Each layer could contain multiple Level Instances, all nested within the main building Level Instance.\nThe first layer – Essential Building Elements\nThis included the main building structure, foundations, roofs, balconies, and other architectural details. The layer also included basic interior wall modules, which established the layout of rooms and corridors on each floor. These elements were present in every building, regardless of whether it was accessible to players.\nThe second layer – Interior Spaces\nThe interiors were separated from the main building structure. Fully detailed rooms could be added, removed, or replaced with different variations as gameplay requirements evolved. This allowed the team to configure individual apartments and rooms according to their intended purpose and condition.\nThe third layer – Configurable Elements\nWindows, doors, and light sources were organized into separate levels so that each building could be configured individually. For example, if a window were part of a reusable room Level Instance, opening it in that source room would affect every instance of the same room. Keeping windows independent made it possible to create different configurations for individual buildings.\nThe fourth layer – Gameplay & Supporting Elements\nGameplay actors, spawners, audio components, and other supporting elements were organized into dedicated levels. This allowed environment artists, level artists, game designers, and sound designers to work on the same buildings in parallel.\nWhen deciding how to separate these elements, I followed a simple principle: does this component always need to be present, and does it need to be replaceable? For example, every building needs a roof, but since there were two roof variations, I kept them separate. On the other hand, stairs and railings were essential parts of a stairwell and had no alternative versions, so there was no reason to separate them. The stairwell module itself, however, could be omitted if the building wasn't accessible to players, so it remained independent.\nThe result was a flexible system that worked for both the team and the level design. Different specialists could work on the same buildings in parallel, while game designers could quickly configure each building to suit its specific gameplay needs.\nInterior Architecture & Room Variations\nDepending on the building type, each floor could potentially contain 36 or 40 individual spaces, including rooms, kitchens, corridors, and bathrooms. However, to cover all this variety, I only needed 16 unique room modules.\nI treated each detailed room as a separate Level Instance, with different versions available depending on the needs of the building. The system supported up to five stages of decay, from relatively intact rooms to heavily abandoned interiors. I designed the modular room system and created the geometry and materials, while our Level Artist handled the furnishing and set dressing.\nHow to Show a Room That Doesn't Actually Exist\nWhile this system made it possible to configure accessible interiors, many apartments would remain without detailed room modules. This raised an important question: what would players see when looking through their windows from outside?\nPlayers could freely move their heads, approach windows, and look inside from different angles. Even when an apartment was inaccessible and had no detailed room modules, the building still needed to look believable without the cost of a fully detailed interior.\nThere was also the issue of glass. A fully destructible glass system wasn't feasible within our project's constraints, so simply covering the windows with intact opaque or frosted glass wasn't an option. Fake parallax interiors weren't feasible either, while simple dark boxes would have looked unconvincing.\nSince intact glass panes weren't an option, I decided to keep at least small fragments of broken glass in the window frames. However, this still left the interiors visible.\nThis is where the basic interior wall modules came in. They formed the internal layout of each floor, regardless of whether detailed rooms were present. Simple rectangular floor slabs were scaled to fill the spaces without detailed interiors.\nBoth the basic walls and floor slabs used extremely simple geometry, low-resolution Base Color textures without Normal or Roughness maps, and very low-resolution lightmaps. The floor materials also used world-aligned mapping, allowing the slabs to be resized easily.\nNow, instead of looking into a hollow building, players could see recognizable rooms behind the windows. However, from outside, these spaces still looked like empty boxes. To solve this, some windows were partially covered with curtains, boarded up, or blocked with furniture. There was no need to seal them completely. Even if a small gap remained, the visible walls and depth of the room created the impression of a real interior.\nHow Interior Modules & Collision Work Together\nBut the basic interior walls served another important purpose: they also provided collision for fully detailed rooms.\nThe detailed room modules were essentially visual boxes with s",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "为VR游戏设计苏联时期大型建筑模块系统",
-      "what": "资深环境美术师Stanislav Petrushin以《Into the Radius 2》为例，讲述如何用多套互连模块系统搭建可探索的苏联时期砖砌住宅区，涵盖建筑研究、VR灰盒测试、模块分层、房间变体与优化取舍。",
-      "why": "作者先按真实图纸做灰盒并在VR中校正尺度，再拆分为建筑主体、室内空间、可配置门窗灯、玩法元素四层，按“是否必需、是否可替换”决定拆分粒度。",
-      "for_you": "可研究四层嵌套Level Instance如何让美术、关卡与策划并行修改，以及基础内墙兼作碰撞与窗外假室内时，性能与可信度如何权衡。",
-      "degraded": null
-    },
-    {
-      "source_id": "indienova-members",
-      "source_url": "https://indienova.com/blogs/all",
-      "platform": "开发者社区",
-      "evidence_kind": "community_post",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": true,
-      "publication_scope": "public",
-      "body": "元气骑士3D · 碎星地牢 打开即玩 一份写给开发者的复盘。这个项目没有美术资源、没有构建工具、没有 npm 依赖,全部代码手写,产出可双击运行的单目录网页游戏。 全文会重点讲那些踩过的坑 —— 因为顺利的部分不值得写。 一、先定约束:这个项目能跑起来的前提 在写第一行代码之前,有三条硬约束决定了整个技术选型: 约束 影响 双击 index.html 就能玩 不能用 ES Module(file:// 下 CORS 会拦死),不能用 TextureLoader 加载图片,不能有任何 CDN 依赖 零美术资源 所有贴图用 Canvas 程序化生成,所有音效用 WebAudio 合成,所有模型用 BoxGeometry 堆 无头可验收 必须能跑在 SwiftShader 软渲染下,并且能断言运行时状态,而不只是截图 这三条直接排除了现代前端游戏开发的大部分\"标准解法\",反而让架构变得非常干净。 技术栈 为什么是 r128? 因为 r128 是 Three.js 最后一个还在 npm 包里稳定提供 build/three.min.js 的 UMD 版本(后续版本 ESM 化)。更早的版本 API 差异大,更晚的版本 file:// 加载麻烦。 二、模块划分:靠全局命名空间,靠加载顺序 file:// 下不能用 import,所以模块化只能靠顺序加载 + 全局命名空间: 依赖方向必须严格单向:core → textures → models → world → entities → fx → ui → game。任何反向依赖都会在加载顺序上炸掉,而且报错会非常难读。 注意 models.js 引用了 FC.Mats.solid(),而 FC.Mats 定义在 world.js 里 —— 之所以能工作,是因为 Mats.solid() 只在函数体内被调用(角色 build() 何时被调用是运行时的事),不在加载期求值。 三、程序化纹理:Canvas 2D 画布即贴图 所有贴图都是运行时 document.createElement('canvas') 画出来的。 基础工具:字符网格画像素图 用字符网格描述图形,比用命令式 API 一块块画要快得多,也更容易修改。角色立绘、敌人形象都是这样定义的: 地砖和砖墙:程序化 + 可平铺 NearestFilter 是体素风格的关键 —— 用线性过滤会让像素画糊掉,失去\"方块感\"。 一个容易忽略的坑:画布宽高比 角色立绘的字符网格是 14 列 × 16 行,不是正方形。如果直接 drawImage 到固定尺寸的 canvas,立绘会被拉伸变形。修法是居中放进正方形画布: 四、几何合并:自己写,不依赖 examples/js Three.js 官方的 BufferGeometryUtils 在 examples/js/ 目录下,是个额外依赖。为了保持\"只有 three.min.js 一个外部文件\",我自研了合并器。 核心难点是属性对齐 —— 不同来源的几何体属性集可能不同(有的有 uv 有的没有),直接拼 position 会导致 color 和 position 错位,画面直接花掉。 解法是统一转非索引 + 补齐全部四种属性: 顶点数换内存,换来的是一次 draw call 画完整堵墙。实测效果: 场景 draw call 三角形 标题预览 70 1092 战斗进行中 47~82 1052~1602 一个布满柱子和障碍物的地牢房间 + 5 个敌人 + 几十发弹幕 + 数百个粒子,稳定在 50~80 draw call。对浏览器游戏来说这个数字非常健康。 五、空间哈希碰撞:必须真的插入 地牢里到处是墙和柱子,碰撞查询会非常频繁。做法很常规 —— 均匀网格空间哈希: 查询时只取 3×3 邻域: ⚠️ 这里有一个非常容易犯的致命错误 如果构造了 colliders 数组但忘记调用 insertCollider,那么: colliders.length 看起来完全正常(数据都在) 碰撞检测静默失效,玩家直接穿墙 小地图、门点判定全部失效 而且不报任何错 这类 bug 靠肉眼看代码几乎发现不了。所以我在验收脚本里加了断言: 关键在于:不能只断言\"数据非空\",要断言\"行为正确\"。同一个道理,我还断言了\"房间里存在不阻挡的点\" —— 防止出现\"整个地图都是墙\"这种反向失败。 六、三个真实的 Bug(以及它们教给我的东西) 这一节是本文最有价值的部分。 Bug 1:共享材质被\"毒化\",全场一起变红 现象:玩家受击一次后,场上所有物体都变成了诡异的红色。 根因:FC.Mats.solid() 是一个带缓存的材质工厂: 所有角色、所有道具共用同一份材质对象。而受击闪红的实现是: 遍历到的是共享材质。改一个,全场 50 个网格一起变红。而且这段代码只在 hitFlash > 0 时执行,闪完之后没有任何还原逻辑,红色会永久留下。 修法:给需要独立染色的对象克隆材质。 并在闪红结束时必须还原: 教训:材质缓存是一种优化,但它是一把双刃剑。任何对 material 的属性修改,都必须先确认这个材质是不是独占的。 Three.js 里 material.clone() 是廉价的(不会重新编译 shader),拿不准就克隆。 验收方式:不能靠肉眼,要比对共享材质前后状态: Bug 2:朝向差 90°,子弹从枪管外侧飞出去 现象:角色总是\"侧身\"对着敌人。子弹飞出的方向和枪口指向不一致。 根因:模型是按\"本地 +Z 面朝前\"建的(眼睛、枪管都在 +Z 侧),但旋转写成了: 绕 Y 轴旋转 θ 时,本地 +Z 映射到世界方向 (sin θ, 0, cos θ)。要让它等于瞄准方向 (cos aim, 0, sin aim),解得: 正确写法是: 但修完这个还不够。 修完之后枪口仍然偏了 22.2°(而且四个方向上角度恒定,说明是固定偏移)。因为枪挂在 gun.position.set(0.44, 1.1, 0.2) —— 偏在身体侧面 x=0.44,枪口自然不在瞄准线上。 修法是让枪挂到中轴前方: 验收方式:不要用\"看起来对不对\",要数学断言。取枪口的世界坐标,算出它相对玩家的方位角,和 aim 比对: 修前:22.2° / 22.2° / 22.2° / 22.2° 修后:0° / 0° / 0° / 0° 教训:恒定的角度误差 = 固定的空间偏移,不是公式错了。分两步排查:先验公式(误差是否随角度变化),再验几何(模型部件挂载位置)。 同一个公式错误也出现在近战斩击的扇形上。RingGeometry 的 theta 参数经过 rotateX(-90°) 后,世界方向是 (cos θ, 0, -sin θ),所以起始角必须取反: Bug 3:全局 CSS 选择器误伤了 UI 里的 canvas 现象:标题页的角色立绘全部叠在屏幕顶部中央,叠成一个\"小人\";而角色卡片里空空如也。 根因:CSS 里为了给游戏画布铺满,写的是: 这个选择器命中了页面上所有 canvas,包括用 document.createElement('canvas') 生成的 UI 立绘。它们全被 position:fixed 拉到视口左上,再因为 margin:auto 而水平居中 —— 正好叠在标题上方。 修法:把选择器收窄到游戏画布本身,并给 UI 立绘一个专用类: 排查手法:用 getBoundingClientRect() 对比元素和父容器的位置: 同时用 getImageData 采样像素,证明画的内容本身是对的(中心是骑士蓝 #4fb0ff),从而把问题精确定位到 CSS 布局而不是绘制逻辑。 教训:先用数据把\"绘制错\"和\"布局错\"分开,再动手。 这个项目里至少三次,我都靠\"先测量再修改\"避免了瞎改。 七、输入层:双通道归一化 最初我这样写: 无头测试时按键完全没反应 —— 因为测试只派发了 e.code,没有 e.key。但这暴露了一个真实问题:某些输入法 / IME 场景下 e.key 会被改写或置空,只看 key 会丢按键。 修法:优先用 e.code(物理键位),回退到 e.key。 同样地,鼠标事件不能只挂在 canvas 上 —— 遮罩层的某些区域可能拦截事件。改成挂在 window 上,但排除 UI 覆盖层: 八、无头验收:断言 > 截图 这是整个项目里性价比最高的一环。截图只能告诉你\"看起来对不对\",断言才能告诉你\"逻辑对不对\"。 启动参数(缺一个就黑屏) 物理探针:批量推 update,不要等帧 SwiftShader 是 CPU 软渲染,一帧 1~2 秒。等 waitForTimeout 推进物理是纯浪费。正确做法是直接批量调用 update: 按键仍然发真实事件(走完整的\"按键 → 输入标志 → 物理\"链路),但物理推进直接批量执行。这样 30 步物理只需要毫秒级。 验收清单(节选) 检查项 断言方式 空间哈希生效 墙中心 blocked() 必须 true;房间内必须有 false 的点 换层后哈希仍有效 loadFloor() 后重新断言 _gridSize > 0 玩家能移动 按 D,x 必须显著增大 能开火 按住左键,Bullets.list.length 必须 > 0 伤害生效 hurt(1) 后 hp 必须下降 拾取生效 collect('coin', 10) 后 gold 必须 +10 伤害数字可见 DOM 元素的 display !== 'none' 升级卡正确 恰好 3 张 商店购买 gold 必须减少 结算界面 #overOv 必须有 on 类 渲染开销 renderer.info.render.calls JS 异常数 必须为 0 错误兜底要分级 区分\"启动前\"和\"启动后\"很关键:启动前的错误是\"黑屏无声\"的唯一线索,必须让用户看到;游戏跑起来之后的偶发错误不应该弹红条打断体验。 九、几个值得单独说的实现细节 帧率无关的插值 用指数逼近代替 lerp(a, b, 0.1),好处是dt = 0 时恒等于原值 —— 暂停时画面天然冻结,不需要额外分支。 子弹的命中去重 激光枪可以贯穿,所以同一发子弹可能同时命中多个敌人。给子弹加 hitIds 数组,记录已命中的敌人 id: 粒子系统:单个 Points,一次 draw call 用环形缓冲区复用固定数量的粒子,每帧更新属性数组。粒子死亡时把 y 设为 -999 藏到视野外,而不是删除 —— 零 GC 压力。 伤害数字:DOM 池 + 3D 投影 用 DOM 元素而不是 Canvas 贴图渲染数字,好处是文字渲染质量高、可以自由用 CSS 动画,而且池化后没有创建销毁开销。 十、手感改造:一次\"操纵不灵活\"的诊断 这一节记录了一次针对\"操纵不灵活\"反馈的完整调优过程。 它是全文最实战的部分 —— 因为手感问题恰恰最容易被误诊。 症状与直觉 玩家反馈\"操纵不太灵活\"。最直觉的解法是:把速度调快、灵敏度调高。 但实测数据否定了这个方向。 逐项拆解后,发现真正的问题是四个具体机制在互相打架。 病灶 1:速度是瞬时赋值的,没有加减速 按键瞬间跳到全速,松键瞬间归零。没有中间状态,结果就是: 感觉\"推一下才动\"(起步没有推力) 感觉\"像在冰上滑\"(停不下来,也停不干脆) 急停和急转都做不到 修法:分离\"意图速度\"与\"实际速度\",用加速度趋近。 approach 是带最大步长的线性趋近(比 damp 更可控): 实测曲线(60fps,采样 40 帧): 关键参数:accel = 46、decel = 34。减速度略小于加速度,急停依然干脆但不会\"弹一下\"。 病灶 2:后坐力被移动逻辑完全吞掉 这是最隐蔽的一个。 但下一帧的移动逻辑是 this.vx = ax.x * speed —— 整个覆盖。后坐力被完全丢弃,枪没有\"打击感\"。 更糟的是,即使不覆盖,后坐力和移动共用一个向量,边后退边射击时两者会互相打架。 修法:引入独立的冲击层。 实测:开火后 impX = -0.85,而 vx 保持 6.4 不变 —— 后坐力生效了,且没有污染移动速度。 病灶 3:转向无限快,但敌人转向极慢 玩家侧我加了转向平滑,但敌人那边是 4.5 rad/s —— 转身 180° 要 0.7 秒。敌人会\"背对着你冲过来\",整个战斗节奏显得拖沓。 同时把敌人的移动从 damp(…, 6, dt) 换成加速度趋近,启动更干脆: 实测:114° 转身从原来的 ~24 帧降到 19 帧。 病灶 4:接触伤害没有前摇,伤害\"看不见\" 这一条和操作延迟无关,但它是\"掌控感\"最大的杀手。 改造前,敌人每帧判定接触: 玩家会在毫无预兆的情况下掉血。那种\"我不知道为什么受伤\"的失控感,比任何操作延迟都更让人烦躁。 修法:加入前摇(lunge)状态机。 配合红色脉冲预警(复用受击闪白的材质通道): 实测:敌人贴身时血量先保持不变(hp: 4 → 4),前摇结束后才扣血(→ 3)。 加法:相机阻尼与准星前瞻 相机的阻尼系数原本是 6。相机滞后是\"操作迟钝\"的重要来源 —— 玩家按了键,但画面里的角色还在慢慢滑过去,视觉上就像\"命令没被执行\"。 另外加了准星前瞻(look-ahead):相机注视点朝准星方向偏移 3.2 个单位。 这样往准星方向射击时,视野里能看到更多目标。这是双摇杆射击游戏提升\"掌控感\"的标准手法 —— 玩家会明确感到\"我看得更清楚了\"。 但这个改动引入了一个必须验证的风险:准星解算依赖相机矩阵,而相机又依赖准星方向,构成一个反馈回路。如果设计不当会振荡。 实测(固定鼠标,采样 14 帧): 收敛,无振荡 ✅ 同时验证了弹道没有因为前瞻而与准星脱节(四方向测试): 目标 瞄准误差 子弹误差 命中 (10, 0) 0.00° 0.19° ✅ (0, 12) 0.00° 1.09° ✅ (-11, -6) 0.00° 0.22° ✅ (7, -9) 0.00° 0.73° ✅ 附:一个被误诊为游戏 bug 的测试缺陷 改造后跑回归,偶尔出现 FAIL: 开火后没有产生子弹。连跑几轮又是好的 —— 典型的偶发失败。 排查后确认是测试脚本的时序缺陷,不是游戏 bug: 手枪的射速间隔是 0.26 秒。测试推进的时间短于一个射速间隔,所以只要 fireCd 的相位不巧,这一轮就一枪都打不出来。而 fireCd 的初值受上一次射击影响,于是随机。 修法是推进足够多的帧数: 教训:偶发失败要先分清是\"产品有 bug\"还是\"测量方法不可靠\"。 判断依据是构造性证据 —— 如果能说清\"在什么条件下必然失败\",那就是测量问题; 说清不了,就是产品问题。 手感参数总表 调参原则:数字要能解释,不能靠感觉试。 比如\"8 帧到全速\"可以翻译成\"0.13 秒起步\",玩家能感知; 而\"感觉有点飘\"这种描述无法验证。 十一、复盘:如果重做一次,我会怎么改 会改的: 内容数据与逻辑分离。现在武器、敌人、强化卡都是硬编码在 JS 对象里,改数值要翻代码。应该抽成独立的 JSON 配置,方便平衡性调整和社区 Mod。 加一层\"关卡编辑器\"。既然房间生成已经是种子驱动的,做一个可视化编辑器调参会让关卡设计效率高很多。 把手感参数抽成配置文件。这次调优暴露了一个问题:手感数值散落在代码各处,如果一开始就集中到一个 feel.js,调参会高效得多。 加入手柄支持。这类游戏的操作密度天然适合手柄,而 Gamepad API 在各浏览器支持已经足够好了。 把音频抽成独立模块。现在音效内联在 entities.js 里,应该拆出去并支持音量分组。 不会改的: 不用打包工具。单目录 file:// 可运行带来的分发便利性,远大于模块化语法带来的开发便利性。对这个体量的项目,顺序加载完全够用。 不用美术资源。程序化生成让整个项目可以塞进一个几百 KB 的文件夹,还顺手避免了版权问题。 不做过度抽象。一个 FC 命名空间 + 8 个文件,任何人都能读完。 不做纯视觉的\"手感优化\"。这次调优之所以有效,是因为每一处改动都有对应的实测曲线支撑。 十二、一句话总结 《碎星地牢》的技术含量不在于用了什么引擎 —— 它用的是最老的 Three.js UMD 版本,连打包都没有。 它的技术含量在于约束之下做减法的能力:在没有美术、没有构建、没有网络的条件下,把《元气骑士》的玩法内核完整地复刻进 3D 空间;并且在开发过程中,用测量和断言代替直觉,把每一个\"看起来没问题\"都变成\"已经被证明正确\"。 三个关键 bug —— 共享材质毒化、90° 朝向偏差、CSS 全局选择器误伤 —— 全部是先测量、后修改揪出来的。 而手感调优这件事,同样如此。\"操纵不灵活\"这五个字本身没有任何信息量,拆成加减速曲线、后坐力通道、转向速率、伤害前摇、相机阻尼五个可测量的具体项之后,每一次修改都有了明确的方向和验证标准。 这大概是工程实践里最朴素也最有效的一条:别猜,去量。 代码在 game/ 目录,双击 game/index.html 即可运行。验收脚本 game/vtest.js,截图脚本 game/shot.js。 0)) R.FAIL = 'colliders 未插入空间哈希';\\n\\n// 真的往墙里走,必须被挡住\\nconst c = W.colliders[0];\\nR.blockedInsideWall = W.blocked(c.x, c.z, 0.4);\\nif (!R.blockedInsideWall) R.FAIL = '空间哈希未生效:墙内竟然判定不阻挡';\"]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"T8Q26KRuNjMwH57Z4jqhrR\",\"blockSubtree\":{\"block\":{\"T8Q26KRuNjMwH57Z4jqhrR\":{\"role\":\"editor\",\"value\":{\"id\":\"T8Q26KRuNjMwH57Z4jqhrR\",\"parentId\":\"\",\"type\":\"text\",\"props\":{\"title\":[[\"关键在于:不能只断言\\\"数据非空\\\",要断言\\\"行为正确\\\"\",[[\"b\"]]],[\"。同一个道理,我还断言了\\\"房间里存在不阻挡的点\\\" —— 防止出现\\\"整个地图都是墙\\\"这种反向失败。\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"oXtUfwYX4ULcKK2l9zr7Hu\",\"blockSubtree\":{\"block\":{\"oXtUfwYX4ULcKK2l9zr7Hu\":{\"role\":\"editor\",\"value\":{\"id\":\"oXtUfwYX4ULcKK2l9zr7Hu\",\"parentId\":\"\",\"type\":\"divider\",\"props\":{},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"CXMH3XU0XIjJnlfylQORCD\",\"blockSubtree\":{\"block\":{\"CXMH3XU0XIjJnlfylQORCD\":{\"role\":\"editor\",\"value\":{\"id\":\"CXMH3XU0XIjJnlfylQORCD\",\"parentId\":\"\",\"type\":\"header2\",\"props\":{\"title\":[[\"六、三个真实的 Bug(以及它们教给我的东西)\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"hbanpWqFSqYc8FJ55hEBVP\",\"blockSubtree\":{\"block\":{\"hbanpWqFSqYc8FJ55hEBVP\":{\"role\":\"editor\",\"value\":{\"id\":\"hbanpWqFSqYc8FJ55hEBVP\",\"parentId\":\"\",\"type\":\"text\",\"props\":{\"title\":[[\"这一节是本文最有价值的部分。\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"E3WjxnHEl9HZiqtTOTjAsV\",\"blockSubtree\":{\"block\":{\"E3WjxnHEl9HZiqtTOTjAsV\":{\"role\":\"editor\",\"value\":{\"id\":\"E3WjxnHEl9HZiqtTOTjAsV\",\"parentId\":\"\",\"type\":\"header3\",\"props\":{\"title\":[[\"Bug 1:共享材质被\\\"毒化\\\",全场一起变红\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"OdJcDLu6dvCRD8RQV7Khkq\",\"blockSubtree\":{\"block\":{\"OdJcDLu6dvCRD8RQV7Khkq\":{\"role\":\"editor\",\"value\":{\"id\":\"OdJcDLu6dvCRD8RQV7Khkq\",\"parentId\":\"\",\"type\":\"text\",\"props\":{\"title\":[[\"现象\",[[\"b\"]]],[\":玩家受击一次后,场上所有物体都变成了诡异的红色。\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"svR9qDyTdZJLMdt8pafUQ0\",\"blockSubtree\":{\"block\":{\"svR9qDyTdZJLMdt8pafUQ0\":{\"role\":\"editor\",\"value\":{\"id\":\"svR9qDyTdZJLMdt8pafUQ0\",\"parentId\":\"\",\"type\":\"text\",\"props\":{\"title\":[[\"根因\",[[\"b\"]]],[\":\",null],[\"FC.Mats.solid()\",[[\"c\"]]],[\" 是一个\",null],[\"带缓存的材质工厂\",[[\"b\"]]],[\":\",null]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"tseMAt0CPip6r3lMAnQXzg\",\"blockSubtree\":{\"block\":{\"tseMAt0CPip6r3lMAnQXzg\":{\"role\":\"editor\",\"value\":{\"id\":\"tseMAt0CPip6r3lMAnQXzg\",\"parentId\":\"\",\"type\":\"code\",\"props\":{\"codeLanguage\":\"js\",\"title\":[[\"solid: function (hex) {\\n var key = 'solid|' + (hex || '');\\n if (this._cache[key]) return this._cache[key];\\n var m = new THREE.MeshLambertMaterial({ vertexColors: true, ... });\\n this._cache[key] = m;\\n return m;\\n}\"]]},\"children\":[],\"parentTable\":\"block\",\"enabled\":true}}}}},{\"blockId\":\"TijnWyq6R1wrYq1VxY9MZz\",\"blockSubtree\":{\"block\":{\"TijnWyq6R1wrYq1VxY",
-      "has_body": true,
-      "body_truncated": true,
-      "classic_discovery": false,
-      "key": "25dc4fdbe7a4ffb0",
-      "title": "从零手搓一个 3D 体素肉鸽:碎星地牢的技术拆解",
-      "url": "https://indienova.com/u/13730655179/blogread/39646",
-      "lang": "zh",
-      "tier": 3,
-      "tier_weight": 2,
-      "coverage": 1,
-      "sources": [
-        "indienova 会员日志"
-      ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "元气骑士3D · 碎星地牢 打开即玩 一份写给开发者的复盘。这个项目没有美术资源、没有构建工具、没有 npm 依赖,全部代码手写,产出可双击运行的单目录网页游戏。 全文会重点讲那些踩过的坑 —— 因为顺利的部分不值得写。 一、先定约束:这个项目能跑起来的前提 在写第一行代码之前,有三条硬约束决定了整个技术选型: 约束 影响 双击 index.html 就能玩 不能用 ES Module(file:// 下 CORS 会拦死),不能用 TextureLoader 加载图片,不能有任何 CDN 依赖 零美术资源 所有贴图用 Canvas 程序化生成,所有音效用 WebAudio 合成,所有模型用 BoxGeometry 堆 无头可验收 必须能跑在 SwiftShader 软渲染下,并且能断言运行时状态,而不只是截图 这三条直接排除了现代前端游戏开发的大部分\"标准解法\",反而让架构变得非常干净。 技术栈 为什么是 r128? 因为 r128 是 Three.js 最后一个还在 npm 包里稳定提供 build/three.min.js 的 UMD 版本(后续版本 ESM 化)。更早的版本 API 差异大,更晚的版本 file:// 加载麻烦。 二、模块划分:靠全局命名空间,靠加载顺序 file:// 下不能用 import,所以模块化只能靠顺序加载 + 全局命名空间: 依赖方向必须严格单",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "从零手搓一个 3D 体素肉鸽:碎星地牢的技术拆解",
-          "url": "https://indienova.com/u/13730655179/blogread/39646",
-          "source": "indienova 会员日志",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 14,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 2
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "title_cn": "从零手搓3D体素肉鸽《碎星地牢》的技术复盘",
-      "what": "开发者复盘一款无美术资源、无构建工具、无npm依赖、双击index.html即可运行的3D体素射击游戏，讲述约束下的技术选型、程序化纹理与几何合并、空间哈希碰撞、三个真实Bug的排查，以及将“操纵不灵活”拆成可测量项的手感调优过程。",
-      "why": "作者以三条硬约束（file://可运行、零美术、无头可验收）决定架构，主张用测量与断言代替直觉：先区分绘制错与布局错，再定位公式错与几何偏移，并把手感拆成加减速、后坐力、转向、前摇、相机阻尼逐项验证。",
-      "for_you": "可研究其“断言行为而非数据非空”的验收思路如何迁移到自己的项目：哪些运行时状态值得写成断言，哪些只能靠截图判断？",
-      "degraded": null,
-      "reviewed": true
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "e31d03e9a07ab46a",
-      "title": "Designing Environments That Tell a Story for 007 First Light",
-      "url": "https://80.lv/articles/designing-environments-that-tell-a-story-for-007-first-light/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-11-27T11:31:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Thomas Pulluelo talked about building ambient environments for a James Bond story, discussed the intricate process of crafting spaces that subtly guide gameplay, and explained how he used IO Interactive's Glacier engine to create detail-rich areas for the game.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Designing Environments That Tell a Story for 007 First Light",
-          "url": "https://80.lv/articles/designing-environments-that-tell-a-story-for-007-first-light/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-11-27T11:31:00+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": true,
-      "age_hours": 20.744534555833336,
-      "evergreen": false,
-      "content_type": "分析",
-      "body": "Designing Environments That Tell a Story for 007 First Light\nThomas Pulluelo talked about building ambient environments for a James Bond story, discussed the intricate process of crafting spaces that subtly guide gameplay, and explained how he used IO Interactive's Glacier engine to create detail-rich areas for the game.\nIntroduction\nHey there! I'm Thomas Pulluelo, a Senior Level Designer at IO Interactive in Copenhagen. Like many developers, my love for video games is rooted in childhood. I realized early on that I loved creating experiences even more than just playing them, so I started exploring the modding community and experimenting with tools like Hammer, Garry's Mod, and the Far Cry map editors.\nI pursued that passion professionally by studying Game Design at Supinfogame in northern France. Right after graduating, I joined Ubisoft Paris as a World Designer on the Ghost Recon franchise, precisely Wildlands and Breakpoint. Working side by side with a senior-level artist, I learned a lot about macro- and micro-level design, world logic, and architecture. I also got to explore level art, terraforming, and Houdini.\nI've always loved learning beyond the job, whether through GDC talks, podcasts like Level Design Lobby, or creators like GameMaker's Toolkit, Peter Field, and Steve Lee.\nAfter five years, I joined IO Interactive to work on the 007 project. I quickly realized that IOI is a studio built around designers, and the Glacier engine really reflects that. It's intuitive to pick up, and it makes prototyping and iteration incredibly fast. Honestly, I keep asking if I can take a version home to play around with (still hoping for a yes).\nAs a Track Lead on three levels: Against the Odds, Uninvited, and Knightfall, I held creative and technical ownership from initial narrative sketches through to ship, leading multidisciplinary teams across every production gate and deadline.\nUninvited\nWhen I joined the project, my role was to support the mission on layout creation, implement gameplay, and prototype ideas to highlight story beats. The first thing I made was the MI6 apartment, where Bond stays with the other recruits.\nShortly after, most of the core loops and game mechanics started to click, and the studio decided to work toward a Vertical Slice (VS) prototype. For anyone not familiar with the term, it is a condensed version of the experience that combines every final-quality layer (such as gameplay mechanics, art, audio, UI, story, etc.) to show how the finished product will look, sound, and play. That's the moment I stepped up and took over Uninvited. I was in charge of going through each segment of the level and elevating the experience to meet the VS expectations.\nThe idea was to create a game level that showcases the IOI DNA as well as the James Bond fantasy and tone we all have enjoyed. The goal was clear: the level needed to show how we can tell a James Bond story, while supporting player agency and a creative approach, meaning they could solve any situation in multiple ways.\nWe also wanted to prove that a level could go from linear segments to wide-open ones seamlessly without breaking the intensity curve. This mission had a lot of different versions and went through many iterations. Ultimately, it was used as a guiding anchor for what the 007 First Light game structure is today.\nInitial Layout\nFor context, Uninvited was the very first mission IOI worked on during the 007 project. It was used as a space to prototype ideas and game mechanics, while also iterating on a level structure that would fit IOI's vision for a story-driven game.\nOnce I took over, I had to make sure each space felt different and highlighted the proper gameplay systems. I started by writing down all the intentions, then I slowly updated the level layout to enhance navigation and define landmarks. Another important thing was to ensure scripted events and important story beats would feel seamless, always experienced from Bond's perspective.\nCrafting the Gameplay\nWhen each segment was defined, I was able to add the proper gameplay set pieces, dialogue, social interactions, trespassing volumes, layout opportunities, etc. I spent a lot of time playing (alone or with other devs) to make sure each problem was explained clearly, along with ways to solve it.\nMost of the spaces went through a lot of iterations; I think the Courtyard area was the one that I changed the most. The main challenge was to ensure it shows the creative approach in the best way, all that while still iterating on combat and AI systems at the same time. It became a real scientific lab at some point.\nHowever, the beauty of Glacier is that you can work while the game is playing. Meaning you can update the scene as you go, and the systems around will update accordingly. Is any NPC animation incorrect? Is the distraction set piece placed too far? Should the door be locked instead to create more challenge? Do you want to add another desk for cover? You can do all that without stopping the game engine.\nGameplay Systems & Scripted Events\nGlacier requires level designers to have scripting knowledge. Most of it is done through visual scripting entities (nodes, if you prefer), and anything more complex can be requested from gameplay programmers.\nI was able to create a first version of any set piece I had in mind and test it in-game right away. This allowed me to quickly test and iterate multiple ideas to find the ones that worked best with the space I was building. We could also reuse some of the Hitman content to support our designs, which led to a few funny prototypes and a bunch of very polished ones. Once the setpiece gets approved, we send it through a proper creation pipeline where each discipline will contribute to make it final.\nGameplay systems and scripted events are made differently since they require collaboration between multiple departments. Big scripted events like the crane sequence/sniper chase are a group effort, driven by the Tech Art and Tech Design department, while Level Design has more of a supporting role. We make sure the experience stays stable and connects properly.\nAny combat spaces like the Exhibition room are driven by level design and supported by the combat team. Together, we talk about archetypes, combat configurations, NPC behaviour, defend areas, and more. All that to make sure I have the necessary tools to create the best combat encounter possible, supporting the mission story beat.\nOn the other hand, systemic spaces like the Gala or the Courtyard are entirely made by level design using the toolset at our disposal. This type of level design approach is something that gets very close to how Hitman levels were made.\nEnvironmental Storytelling & Narrative Design\nFirst Light tells the origin story of the James Bond we all know from the movies. As players, we experience and learn at the same time as Bond, which was a great canvas to play with. Narrative Design is something I approach with writers; we usually spend hours talking about each beat and brainstorming about what Bond would say or do. The goal is to nail the fantasy and how the world around should react to him.\nEnvironmental storytelling is a bit different to some extent. While the story will dictate the emotions of a moment, most of it relies on level design to find ways to elevate it. I usually try to come up with a lot of different ideas, then I share these with departments like Audio and Art. Together, we try to bring these to life and see how they can highlight the experience.\nEnvironments as Guides in the Game\nThe amazing thing with environmental storytelling is that it can help highlight almost anything gameplay-related, or just bring more lore to those who find it. It helps player engagement and agency, allowing them to experience the world and uncover opportunities without the game telling them exactly what to do.\nI was able to use inspectable objects, ambient dialogs, secret passages, and hidden quest items to provide the world with a layer of unknown that is up to the player to discover. The game being set in real, believable world locations helped us to challenge players' common sense. I would sometimes think, \"Hey, what would you do?\" or \"Where would you find this?\" if you were actually there, and make sure the player gets rewarded for it. Games like Half-Life 2, BioShock, and The Last of Us were great sources of inspiration for me.\nCollaborating with Other Teams\nLevel designers are central at IO Interactive. They own the experience from start to finish, ensuring it plays correctly. It means that we have to be able to support any department and answer any question whenever necessary. Anything in the level will at some point be in the hands of the level designer in charge.\nCollaboration is key; to some extent, I think I spend as much time talking to other departments as talking to level designers. This constant back-and-forth with other teams is a good way to learn more about other people's craft, facilitating cross-discipline collaboration.\nCreative Challenges\nThere are a lot of things to take into consideration when you want to create a story-driven game. We wanted to create an experience that inherently breathes IOI, bringing elements that players loved about Hitman. At the same time, we also needed to translate the core pillars of the Bond license through gameplay systems that truly embody him.\nWe also had a quality bar to meet: the game needed to stand alongside the best of its genre. Games like this usually guide players through a linear structure, which lets developers polish every moment to look its best. By bringing our creative approach and studio DNA to Bond, we wanted every open segment to offer players opportunities that felt equally polished. That pushed us to think outside the box and find solutions that kept us from over-scoping.\nConclusion\nDuring 007 First Light, I learnt a lot about the genre, how it is structured and what it requires to work. Collaborating clo",
-      "has_body": true,
-      "body_truncated": true,
-      "section": "features",
-      "title_cn": "007 First Light关卡设计师谈环境叙事与关卡引导",
-      "what": "IO Interactive高级关卡设计师Thomas Pulluelo介绍其在《007 First Light》三个关卡中的工作，包括以垂直切片原型确立线性与开放段落衔接、用Glacier引擎实时迭代场景、以可检视物件和环境对话等引导玩家探索。",
-      "why": "作者以自身项目经验说明：关卡设计师主导体验，脚本事件由技术美术与设计驱动、战斗空间与战斗团队协作、系统性空间由关卡设计独立完成；环境叙事需与音频、美术共同实现。",
-      "for_you": "可追问：在同时迭代战斗与AI系统时，如何判断某个空间改动是在服务叙事引导还是掩盖系统问题？",
-      "degraded": null
-    }
-  ],
-  "ai": [
-    {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "aa526962248dd918",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-11-28T05:54:46+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "url": "https://www.qbitai.com/2026/11/513428.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-11-28T05:54:46+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 2.348423444722222,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛\n这种大模型现做的即时交互工具，能不能来一波知识付费？\nhenry发自 凹非寺\n量子位 | 公众号QbitAI\n亏贼！卡帕西的AI造《文明》，竟然被玩成了全球接力赛！\n就在两天前，大神卡帕西在推上晒了一个船新玩法：\n让Claude把美国的真实数据，塞进一张《文明》风格的地图。\n在这张可交互的网页地图里，美国的城市、产业、电厂、港口和大学，全被搬进了文明风格的、六边形地块组成的地图。\n现实里的GDP变成了金币，各地的产业特长也变成了不同的城区。\n在卡帕西的网页里，它看起来大概是这样的～\n（有一说一，我在网页端拖动的时候有点卡，不是卡黑）\n据卡帕西透露，为了搓出这玩意儿，Claude硬是连跑了约7小时，直接干掉他半周的额度，狂写了4.5万行代码。\n而且，还顺手做了一个预告片。\n在刚看到这个项目时，我相信大部分人跟我一样，也就是围观大神最近的新项目，看个热闹。\n可没想到的是，就在这两天，网友们突然发力：全世界都快被Claude重做一遍了——\n完全一整个新的token maxxing大赛。\n什么澳大利亚、西班牙、菲律宾、英国……各国网友排队给自家安排上。\n真就AI让执行变得免费呗。\n卡帕西用Claude，搓出了原版“教材”\n咱先看卡帕西的原版“教材”。\n第一眼看上去，确实很有《文明》味儿：六边形地块铺开，山脉、森林、农田和城市各占一方。\n在页面里，我们可以随便缩放滑动，或者直接搜索跳转。\n先来一个究极鸟瞰图：东西海岸，上下友邻这一块。\n据卡帕西介绍，整个项目收录了524个都市区及小都市区，点进任意一座城市，人口、GDP、就业结构、收入、住房这些指标全给列得明明白白。\n拿洛杉矶来说，现实里强大的影视产业，直接被翻译成了城市里的“剧院广场”；\n旁边配着航空区和港口，城市头上还顶着一个“电影之都”的标签。\n卡帕西在推特中透露，这些数据全都来自老美真实数据。\n我还特地问了一下GPT，洛杉矶都市区电影与录音业的岗位占比，确实是全美平均水平的约6.9倍。\n接下来，我又滑了滑，发现侧边栏还能进一步查看人口、街道、经济等属性。\n虽然不同的城市都有不同介绍，但玩法基本一致，主要是逛地图、查数据、比城市。\n也就是说，它目前还不能像正经《文明》一样自由演化、还停留在一个欣赏玩味的阶段。\n但就像评论区有网友说的，虽然只能看，但这也不影响它成为一种新的教材形态。\n放到经济地理课上，让学生挑两座城市比人口、产业和收入，再顺着港口、大学和基础设施找原因，比干啃课本直观多了。\n而且，这玩意做起来也非常简单，非常适合有额度的同学上手。\n卡帕西在推上透露，他用的是Claude Code桌面应用，模型选Opus 5.5，推理强度调成medium，再打开ultracode……\n就是没分享提示词～\n不过，看网友的分享，大概率也可以反向一波！\n值得一提的是，卡帕西表示这个还是他用自己的订阅套餐做的，A\\公私分明这一块。\n网友整活接棒：换国家、加历史，甚至直接开打\n一开始刷到卡帕西这个，我真没想到热度能冲这么高。\n（马斯克可能给当了一波人形抖+）\n现在推特上，最火的玩法，就是先拿自己国家开整。\n比如，网友David Gil直接搓出了西班牙版，把公开数据铺上10公里六边形网格，86个城市区域变成城市，16座国家公园直接封成“奇观”。\nGary Devenay也紧跟着端出了英国版～\n菲律宾版则由网友Carlos E. Perez接棒。\n演示里，一边逛群岛，一边就能拉出人口、收入、住房等数据面板。\n切到Explorer，还能把不同地区拉进表格里横评。\n到了澳大利亚版，网友还嫌光看不过瘾，直接加上了战斗玩法，还塞进了极具澳洲特色的——\n变异鸸鹋。\n此外，还有网友做出了印度版本，并且加了3D山脉，城市天际线、列车和航线，地区卡牌……等多个功能。\n卡帕西看完也是专门跑去点赞，还顺带推销了一波自己的新概念——\ndigital twin（数字孪生），也就是给现实物体或系统搭一个动态虚拟模型。\n只不过这一次，对象直接干到了整个国家。\n再往下，评论区甚至还有人直接一步到位，端出了自己正在做的全球六边形地图Hexagonal Earth：\n可以调整投影、看气候和河流，还能叠加历史路线，把整个地球都包圆了。\n这就是卡帕西的号召力！\n除了地图之外，不少网友也是把这个思路延伸到了其他领域。\n比如，网友Techartist就用Gemini 4 Neon，直接把生物课本里《进化论》一整章，做成了一本包含10节课的互动田野手册。\n还有网友Pranav Reddy用Gemini和Three.js搓了个可交互的四冲程发动机。\n还有网友Sonu做了个名叫FERRO-08的磁性液滴实验：\n600个金属液滴实时演算，可以切换材质和运动状态，甚至还能让画面跟着声音一起动。\n当然了，你越刷什么，推特就越给你推什么。\n但看完这一圈，有个共性就是，用提示词驱动大模型，已经把很好地把数据和知识做成能交互的网页。\n卡帕西今年5月就提过，让大模型的输出从Markdown走向HTML。\n现在看下来，这种形态已经有了一个挺具体的落点——“活教材”。\n话说，这种大模型现做的即时交互工具，能不能来一波知识付费？\n毕竟token都烧了，多少得琢磨一下怎么回本吧。（doge）\n参考链接\n[1]https://x.com/karpathy/status/2125779541952246039\n- Claude Opus 5.6灰测效果来了2026-11-25\n- “Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了2026-11-23\n- GPT-6.2难产！OpenAI怕了2026-11-18\n- 思维链一作Jason Wei离职！怎么去Meta待一年都跑路2026-11-18",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "卡帕西用Claude生成美国文明风格交互地图，网友接力制作各国版本",
-      "what": "卡帕西用Claude Code生成一张《文明》风格的美国交互网页地图，收录524个都市区的人口、GDP、就业等数据，城市产业被映射为不同城区。网友随后仿制西班牙、英国、菲律宾、澳大利亚等版本，部分加入战斗玩法或3D地形。",
+      "title_cn": "触乐本周行业大事：GTA6首周末销量预估、蓝色星原流水破亿与年末二游档期",
+      "what": "触乐汇总本周游戏行业动态：Alinea Analytics估算《GTA6》首周末售出超4490万份；《蓝色星原：旅谣》公测首日流水破亿，制作人称英语区与PS端尚未上线；多款二次元新游公布12月至明年春季档期；另有北京游戏年会、魔方《狩》首曝、上海阿佩吉解散等消息。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
+      "source_id": "web-15489e2ed4",
+      "source_url": "https://www.gamesindustry.biz/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "7a52b9455c9b4781",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "key": "4ad35322177a73d8",
+      "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
+      "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Simon Willison"
+        "GamesIndustry"
       ],
-      "published": "2026-11-27T23:57:17+00:00",
+      "published": "2026-11-27T14:43:20+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
+      "summary_raw": "I'm sorry in advance. I know we'd all far prefer to be spending our time running around the sun-soaked dystopia of Vice City this week rather than spending it reading yet another column about the game, but we need to talk about GTA 6 again. Specifically, we need to talk about the side story that's spun off from the game's launch – namely the scramble to get it running on PC, before Rockstar itself has so much as officially announced a PC version. It's a story that's getting an outsized amount of attention precisely because GTA 6 is involved, but the consequences of what's playing out will reac",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "ai",
+      "category": "games",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -1449,167 +426,11 @@
       },
       "members": [
         {
-          "title": "datasette-charts 0.4a0",
-          "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-          "source": "Simon Willison",
+          "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
+          "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
+          "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-11-27T23:57:17+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 8.306479000277779,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "27th November 2026\nThe new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.\nI've also added a website for the plugin, at charts.datasette.io. The new website includes a tutorial for plugin authors, and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite.\nRecent articles\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026\n- Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026\n- Locating the source of a mysterious beep with Claude - 9th November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "datasette-charts 0.4a0：改进图表插件钩子并上线官网",
-      "what": "Simon Willison发布datasette-charts 0.4a0，针对此前用Claude Opus 5.5试写实验性图表插件时暴露的设计摩擦点改进了插件钩子，并上线charts.datasette.io网站，含插件作者教程与核心图表、标注的交互演示画廊。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "fc028bd760313a74",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-11-27T14:07:33+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-          "url": "https://www.qbitai.com/2026/11/513352.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-11-27T14:07:33+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 18.135367889166666,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了\n一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。\n晏林 发自 凹非寺\n量子位 | 公众号 QbitAI\n搞具身智能，有时候还真不是光有技术就够了。\n好不容易搞出一套算法，仿真里跑得飞起，想上真机试试吧，手边压根儿没有机器人。\n有的团队倒是在真机上跑通了，想找个真实场景检验一下技术成色，还得四处打听。\n还有一些团队已经走到了产品化阶段，万事俱备，就差客户了……\n仔细一琢磨，你缺的东西，没准儿别人手里正好有。只是大家鲜少有机会坐到一张桌子上好好聊。\n11月25日，在2026众擎全球开发者大会上，众擎机器人打算给伙伴们搭把手。\n众擎创始人兼CEO赵同阳认为，人形机器人要走进千行万业，靠的是生态协同。\n众擎想做的，不光是让伙伴之间的资源对接起来，还要让技术成果能够接续。\n一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。\n甭管你带来的是一段代码、一台样机，还是一款产品、一个客户，都能在众擎生态里找到眼下最需要的支持。\n我们愿意把花了十年摸索出来的经验，手把手教给大家，陪着大家把平台用起来。\n会上，赵同阳还表示，机器人、数据和算力都向伙伴们开放。\n为了让生态真正跑起来，众擎重磅宣布将联合河南投资集团、元禾辰坤等产业链基金，为优秀生态伙伴提供产业级支持。\n手笔还真不小，10个小目标！\n10亿元产业支持，让CoRun转起来\n做了十年机器人，赵同阳对人形机器人产业的下一阶段给出判断：\n2027年，将是人形机器人从整机量产走向商业化应用的关键一年。\n量产考验的是能不能把每一台机器人造好，商业化考验的则是能不能把每一个客户服务好。\n这事儿还真不是一家机器人厂商能包圆的。\n光是工厂里的活儿，就有搬运、装配、上下料、巡检等各种类型。再往外看，智慧交通、商业服务、家庭生活，每个领域都有自己的技术门槛和行业Know-how。\n技术再强的机器人厂商，又能吃透多少个行业？\n赵同阳想得很清楚：千行百业，不必行行都做。\n仓库里的哪些活儿适合交给机器人，做物流的人更清楚；马路上的哪些工作可以交给机器人，做交管的人更有发言权。\n众擎只需把通用机器人平台搭好，让伙伴把各自的行业积累变成具身智能时代的新生意。\n当前，各大具身智能厂商都在探索不同的生态打法。\n国内有的从强化学习训练、真机部署工具切入，有的通过开放平台支持不同本体与应用适配，也有围绕端侧算力和开发工具做生态的。\n海外的Figure AI，则侧重于自研整机、模型与客户实际生产场景的结合。\n众擎这次还盯上一个环节：让技术成果在不同团队之间的接续和传递。\n他们提出了一套跨团队协作与接续开发机制「CoRun」，还给衡量开放价值这件事定义了一个新单位，共创单元「CoRunit」。\n比如，一支团队在众擎全尺寸人形机器人T800上跑通了一套舞蹈动作，另一支团队独立复现后，又通过算法优化让机器人转身时更稳。\n新增贡献经过真机验证，就形成了一个CoRunit。\n等第三支、第四支团队加入进来，可以根据已有版本和测试结果，选择从哪一步开始开发。\n别小看这个变化。\n搞机器人，很多功夫恰恰花在了代码之外。\n哪些参数需要调整，哪些动作容易出错，什么样的测试条件下才能稳定复现，都是开发者一点点摸索出来的。\nCoRun强调的「价值传递」，就是让这些来之不易的技术成果和工程经验，成为后来者创新的起点。\n想让这样的共创持续发生，还得让更多团队有条件参与进来。\n毕竟，搞具身智能的门槛可不低。\n对于不少开发者而言，能不能拿到一台可以反复调试的机器人，就是一个技术想法能不能继续往下走的分水岭。\n为了让「CoRun」转起来，众擎计划未来五年，通过「引擎计划」和产业基金，为全球开发者及生态伙伴提供10亿元产业级支持。\n具体覆盖开发者支持、科研合作、人才培养和商业生态合作四个方向。\n据众擎生态负责人赵飞宇介绍，除了提供开发教程、工具包和训练示例，众擎还将通过技术沙龙、真机开发体验城市行、黑客松等活动，给开发者创造交流和上机的机会。\n科研团队可以按课题需求申请设备借测，经专项评估还可获得设备捐赠，也能与众擎联合开展课题研究、共建实验室。\n人才培养方面，从一门课程、一项实验、一道赛题入手，众擎将与院校共建真机实训课程，开展师资培训、机器人竞赛和能力认证。\n技术跑通了，想拿到市场上闯一闯，众擎也能搭把手。\n前期做PoC（概念验证），可按项目评估提供样机支持；到了商业化阶段，可以共享商机、共同打磨方案，还能探索设备金融租赁、择优对接众擎直投及产业链基金。\n10亿元产业级支持的背后，赵同阳还在算一笔更长远的账。\n他希望借助产投一体的方式，把简单的商业合作变成长期的共同成长，让整个生态产生网络效应。\n伙伴越多，机器人能解锁的应用就越多；场景越丰富，积累的数据就越充分；技术能力越来越强，又能吸引更多伙伴加入。\n这个循环一旦转起来，推动人形机器人能力边界不断扩大的，就不只是众擎自己的研发团队了。\n众擎拿什么支撑整个生态？\n开发者能在机器人身上玩出多少新花样，取决于众擎交到他们手里的技术底座有多强。\n而想让这些创新成果被更多团队复用，光是机器人能力强还不够，本体的一致性也得有保障。\n总不能一套算法在这台机器人上跑得好好的，换台同型号的机器，又得重新调一遍吧？\n按照赵同阳分享的工程经验，研发阶段大约有2%至5%的问题，要到大规模生产制造时才能被发现。\n做十台、一百台时可能都没问题，做到一千台时，就可能有那么一两台机器人不太「听话」。\n甚至同一台机器人，关节用久了也会出现磨损，这就需要软件具备足够的容错能力。\n众擎成立刚满三年，其中两年半的时间，都在打磨产品的每一个细节。\n硬件上，自研核心关节覆盖力控行星、力控谐波、力控直线三种类型，兼顾爆发力、精度和使用寿命，目前已具备万台级量产交付能力。\nAI方面，众擎拥有超6000卡GPU级别的云端算力储备。\n众擎在本体、算法上积累的技术能力，也在逐步转化为生态伙伴可以直接使用的开发资源。\n此前，众擎已公开机器人结构描述文件（URDF）、强化学习训练工具和原生SDK，这次，众擎连自研大小脑的核心技术也要开放了！\n先看大脑最新进展。\n众擎机器人CTO李力耘详细介绍了仿人脑架构EngineAI Awaken。\n该团队还构建了5万小时规模的人类全身移动操作数据集Awaken-Human，让人类动作数据直接参与机器人动作模型训练。\n当预训练中的人类全身数据从5000小时增加到5万小时，具身基础模型Awaken-HI在相应真机测试中的任务成功率，从56.7%提升到了90%。\n团队还观察到了组合泛化能力的涌现。\n众擎通过Awaken-Agent进行任务规划与调度，通过Awaken-RSI将执行过程中积累的经验转化为后续任务可复用的能力。\n小脑这边，众擎首发了行为基座模型EngineAI-BFM。\n据众擎机器人创始核心成员、运控负责人唐安南介绍，众擎做运控，围绕的是五个关键词：敏捷、安全、泛化、自主、开放。\nEngineAI-BFM正是支撑这些能力的技术底座。\n它从近5000小时、覆盖五类行为的人类动作数据中学习，可适配T800、轻量级人形机器人PM01等不同本体，支撑超过35公斤的稳定搬运。\n众擎团队还推出了城市复杂地形导航避障系统，面对自动扶梯、人流、强光干扰等复杂场景，已累计稳定运行超过200小时。\n敲重点！\n以上核心技术资产，众擎都准备拿出来和开发者共享。\n大脑方面，包括全身移动操作基础模型、评测基准、仿真环境及部分训练数据。\n小脑方面，包括高质量人类动作数据集、BFM模型权重与使用接口，以及感知、运控和避障能力API。\n基于众擎此前开放的机器人平台，开发者们已经玩出了不少新花样。\n苏黎世联邦理工学院博士研究生张翀，就用PM01教会了人形机器人像猴子一样荡云梯。\n双手换成被动式挂钩，头部装上激光雷达，通过强化学习和师生蒸馏，让机器人学会起跳抓杠、连续摆荡、跳下落地，全程无需外部动捕和预先建图。\n15次真机测试，14次完整跑通，成功率达93%，连受力后会晃动的框架也没难住它。\n一家整机厂商未必会专门立项研究怎么让机器人荡云梯，但开放一个足够成熟的平台，就会有感兴趣的开发者把这件事做出来。\n科研团队可以借此探索技术的边界，产业伙伴也能寻找更多商业机会。\n人形机器人这门生意，众擎打算怎么和伙伴一起做？\n在众擎设想的生态里，一家企业不必具备从本体研发到应用开发、商业交付的所有能力，也能做成一门机器人生意。\n毕竟，造好一台机器人，和把机器人用好，是两件事。\n众擎负责提升机器人的通用能力，至于这些能力还能玩出什么花样、做成什么生意，众擎把想象空间留给了生态伙伴。\n赵同阳衡量生态价值的标准也很朴素：生态的价值，最终要看伙伴做成了什么。\n眼下，众擎的伙伴们已经给出了不同的答案。\n众擎URKL全球人形机器人自由格斗联赛，给全球算法团队搭了一个同台竞技的擂台。\n参赛团队统一使用T800，众擎开放SDK、运动控制API和感知接口，大家不用自己研发机器人，比拼的是算法。\n观众看的是机器人打得有来有回，搞算法的人琢磨的却是，连续遭遇外力冲击，机器人怎么保持平衡？摔倒了，又怎么快速恢复姿态？\n这些在常规场景中很难充分验证的能力，到了擂台上，可以反复接受压力测试。\n赛场上积累的数据和算法经验，还有机会反哺T800通用底座，让工业、巡检等领域的生态伙伴也能从中受益。\n赛事本身又能衍生出赛事运营、品牌赞助、文旅体验等新生意。\n搞算法的人找到了施展拳脚的地方，懂行业的人呢？\n本次大会，多伦科技技术研究院院长张铁监表示，让机器人读懂一盏信号灯，需要交通行业的经验；让它站稳路口、打准手势，需要扎实的运动控制。\n两者结合，机器人才真正具备上岗的本领。\n在路口，机器人可以做出标准指引手势并进行语音劝导；到了车管所，又能承担业务咨询、辅助查验等工作。\n多伦不用从头研发人形机器人，众擎也不必重新摸索交管行业的业务流程和交付体系。\n一个打开了新的业务增长空间，一个打开了新的整机应用市场。\n飞阔科技CEO胡凌鹏表示，飞阔不仅要实现场景的成功交付，更要通过全周期运维保障与产业人才供给，真正打通机器人从落地到持续运营的完整闭环。\n同样是众擎的机器人，交到不同伙伴手里，长出了完全不同的生意！\n- 渠道伙伴发掘客户需求、促成采购，获得购销收益；\n- 二次开发伙伴将算法或行业知识做成软件产品，收取许可费或订阅费；\n- 系统集成伙伴通过部署、联调获得项目收入；\n- 服务伙伴则可以长期经营培训、运维等业务。\n众擎提供整机、开发工具和工程支持，也能随着应用市场的扩大，获得更多整机订单。\n第一单生意做完了，软件可以再次授权，集成方案可以继续复用，还能带动新的整机订单和服务需求。\n一个客户需求带动多门生意，一次联合开发又有机会带来更多客户。\n不er，怎么越来越有移动互联网生态那味儿了？\n苹果和谷歌提供开发环境，第三方开发者在上面做出各种各样的App。\n开发者凭借软件或服务赚钱，每多一款好用的App，也给用户多了一个购买手机的理由。\n众擎的生态打法，已经有了类似的苗头。\n一边打造有辨识度、有竞争力的人形机器人品牌，一边开放自研技术、搭建自己的开发者生态，让伙伴有条件基于众擎的平台，把各种奇思妙想变成真正的应用。\n只不过，物理世界里的「App」更复杂，还需要行业专家、系统集成商、交付工程师和服务商共同参与。\nOne More Thing\niOS生态最厉害的地方，是让一个只有几个人的软件团队，也有机会做出服务全球用户的产品。\n具身智能同样在等这样一个时刻。\n未来，哪款应用会率先引爆人形机器人市场？眼下恐怕还没人能给出确定的答案。\n但众擎已经有了一个明确的判断：他们相信，超级应用最终将诞生于开发者之手。\n这也就不难理解，为什么众擎在死磕本体和大小脑技术的同时，还要花这么大力气做开放生态了。\n伙伴越多，应用越丰富，机器人从真实世界学到的东西也就越多。这正是赵同阳看重的网络效应。\n就像当年iOS和安卓刚问世的时候，恐怕他们自己都没想到，后来会有那么多App改变人们的生活方式。\n众擎的机器人身上，还能长出多少连众擎自己都没想到的应用？\n这才是接下来值得看的地方。\n- 昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来2026-11-20\n- 具身机器人进入真机时代，华为云CloudRobo开始组队发力了2026-11-20\n- 潜伏小红书48h：AI时代，顶尖技术人才都在聊什么？2026-11-18\n- 大模型都能控机器人，Human Data还得怎么卷？2026-11-13",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "众擎开放人形机器人大脑小脑技术并推出10亿元生态支持计划",
-      "what": "众擎在2026全球开发者大会上宣布开放自研大脑与小脑核心技术资产，包括全身移动操作基础模型、评测基准、仿真环境、部分训练数据、人类动作数据集、BFM模型权重与接口及感知运控避障API，并计划五年内联合产业基金投入10亿元支持开发者、科研、人才培养与商业合作。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "1ca91aeb721a84c0",
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-11-27T00:26:17+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "rss_content": "",
-      "content_kind": "rss_summary",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "datasette-mcp 0.4",
-          "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-11-27T00:26:17+00:00"
+          "published": "2026-11-27T14:43:20+00:00"
         }
       ],
       "score": 17,
@@ -1637,30 +458,501 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 31.823145666944445,
+      "age_hours": 41.0941030925,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "GTA 6's pirate PC ports: new tools, old problem | Opinion\nTake-Two can play whack-a-mole on GitHub, but ubiquitous new tools mean recompiled games are a genie that won't go back in the bottle. The only fix is to beat the pirates on convenience\nI'm sorry in advance. I know we'd all far prefer to be spending our time running around the sun-soaked dystopia of Vice City this week rather than spending it reading yet another column about the game, but we need to talk about GTA 6 again. Specifically, we need to talk about the side story that's spun off from the game's launch – namely the scramble to get it running on PC, before Rockstar itself has so much as officially announced a PC version. It's a story that's getting an outsized amount of attention precisely because GTA 6 is involved, but the consequences of what's playing out will reach far beyond Rockstar or Take-Two.\nThe short version of events: within a day of GTA 6's launch last week, game files from an Xbox build were circulating online, and a project called Leonida appeared on GitHub with the aim of recompiling the Xbox code into a native Windows application. Within days, it had a Discord server with close to 180,000 members and almost 3,000 forks of its code had sprung up. On Monday, GitHub enforced a DMCA notice from Take-Two against the entire network of 3,007 repositories, and Leonida's creator – reportedly a 15-year-old – threw in the towel.\nThe DMCA notice was never going to be the end of this story; if anything, the Streisand effect kicked in with a vengeance, with reporting of the takedown bringing awareness of the porting efforts to an even wider audience. Copies of Leonida's code have been picked up and carried on elsewhere, and multiple rival projects are pressing ahead. At least one of them claims to have the game booting on Windows already – albeit running at very low framerates once you get out into the world.\nThere's more than a hint of Canute commanding the tide about Take-Two's legal efforts, as they're no doubt aware. The people involved are numerous and largely anonymous, the tools they're using are freely available, and anyone with the skills to contribute to a port project like this can certainly spin up a private git server to hold their code without breaking a sweat.\nAggressive legal whack-a-mole will slow things down and give some of the people involved in the various projects cold feet, no doubt. But it still seems very likely that there will be a working – or some degree of \"working\" – pirate version of GTA 6 running on PCs well ahead of any official PC release from Rockstar.\nIt's worth noting that in this particular case, leaked files are a key part of the story. Leonida was built on top of stolen files, making Take-Two's legal position even more straightforward than it would be otherwise – but from a technical standpoint, the leak probably gave the port projects only a marginal head start.\nGTA 6 has made headline news out of a problem that's even more concerning for smaller companies and games\nEven without the leaked Xbox copy of the game, the ground beneath us has shifted with regard to situations like this. The effort and skill required to turn a console game into a PC one without the publisher's involvement have been dramatically dialled down, a change which applies whether the code comes from a leaked build or a retail copy.\nA few weeks ago I wrote about the wave of AI-driven, semi-automated \"decompilations\" that has swamped the retro gaming scene; those same techniques are now being turned on brand new releases. In an interview on this site earlier this week, Tinybuild's Alex Nichiporchik talked about how easy it had been for someone to make an unauthorised port of Graveyard Keeper using REA (Reverse Engineer Anything). This isn't a problem unique to the world's biggest game – it's just that GTA 6 has made headline news out of a problem that's even more concerning for smaller companies and games.\nWill any of this take the lustre off GTA 6's launch? Not really. The vast majority of people interested in the game are not going to start messing around with dodgy torrent trackers and arcane terminal commands to get a juddering, half-functional build running on their PCs – especially with fake \"GTA 6 PC\" downloads already doing the rounds as malware delivery vehicles. But in all likelihood, next week's build will judder less and function more, and so will the one the week after that.\nNonetheless, when the game launches officially on PC, it will still be enormous. But it won't escape people's notice that the pirate version got there first, and that's a notion the industry really doesn't want taking root in consumers' minds.\nA game like GTA 6 can more or less shrug it off – that's not necessarily the case for a smaller game\nBrought down to brass tacks, of course, you could argue that this is just old-fashioned software piracy being done with fancy new tools. Piracy has always been an issue for games – sometimes a genuinely huge problem, sometimes more of an obsessive fixation for executives – but the specifics of this case will still be seriously troubling for a lot of people.\nA game like GTA 6 can more or less shrug it off – whatever commercial damage is done by these projects will be a rounding error on the game's success in the end. That's not necessarily the case for a smaller game. Think of a title whose console exclusivity period is part of a deal that helped to fund its development, or one that was never planned for PC at all because the studio simply didn't have the resources to support another platform. Suddenly having a pirate version pop up on a platform where there's no legitimate way to buy the game could be devastating – not just in lost sales, but in what it does to the game's reputation, its community, and its eventual official launch on that platform, if that ever comes. (Adding insult to injury, there have already been cases where developers have found themselves fielding bug reports and angry reviews for versions of their games they never made.)\nIf there's one thing that has the potential to cause even more damage than the piracy itself, though, it's a misguided knee-jerk reaction to it. I described piracy as an obsessive fixation for some, and I really do mean that. I've met many senior people in the industry who have expended more time and effort seething about pirates than they did thinking about how to improve the experience of their paying customers, the results of which are exactly what you'd imagine. All too often, \"anti-piracy\" measures – like DRM dreck peddled by salesmen who know exactly which obsession they're feeding in their exec-level customers – have made things worse for paying customers while doing nothing to curb piracy. In fact, they've frequently had quite the opposite effect, making the pirate version of a game (which strips out the DRM and other cumbersome and ineffective protections) into a better, more seamless experience than the legitimate, paid-for one.\nWe can fully expect, in the coming weeks and months, to see all manner of technical solutions to the decomp problem trotted out. Encryption, obfuscation, phone-home systems, and quite probably some daft nonsense involving the blockchain will all be on offer – sometimes with decent intentions, more often with a huckster's eye on how much cash can be grifted out of games execs desperate to Do Something about this new form of piracy.\nPiracy, for most people, isn't really about getting stuff for free; it's about getting stuff in the most convenient way possible\nIn truth, none of them will work. Code that runs on a machine in a consumer's living room can, ultimately, be understood and recreated by someone sufficiently determined to understand it, and the tools now available mean that \"sufficiently determined\" is a much lower bar than it used to be. Every layer of protection might buy a few days, or maybe weeks; it will also cost money, eat into performance, and very likely introduce bugs and headaches for the paying customers it's supposed to be serving.\nWhat does work has been proven time and again. Piracy, for most people, isn't really about getting stuff for free; it's about getting stuff in the most convenient way possible, for a calculation of \"convenience\" that includes accessibility, safety, and any other barriers to entry that may exist, of which pricing is only one factor. The solution, therefore, is for companies to ensure that their legitimate, paid-for products are the most convenient and accessible versions of themselves. That's why Steam being a great digital storefront did more to combat piracy in the PC market than every DRM solution ever dreamed up.\nPricing really only comes into it where there's a genuine market problem with pricing strategy, a point which Nichiporchik also made in the same interview: that the best way to curb piracy is to lower prices in regions where the cost of games is high relative to average incomes. That's also a factor in convenience. Accessibility isn't only about how easy something is to buy, but whether it's within reach at all. If your game costs a week's wages in a given market, you're not really losing out to the pirate version – you never had a realistic offering in that market to begin with.\nThe simple, unglamorous solution to PC decomps, then, is going to be ensuring that games have a good-quality, reasonably priced version sitting on Steam for consumers to buy instead – sooner rather than later, and priced sensibly for the markets where it's sold. Most people will happily pay for that rather than muck around with weird pirate software. For studios with long console exclusivity windows, or no PC plans at all, that may mean some uncomfortable rethinking of release strategy; the gap between a console launch and a PC launch is now a gap that someone else may be all too happy to fill.\nThe problem is a new version of an old issue. The solution, reassuringly or otherwise, remains the same as ever.",
+      "has_body": true,
+      "body_truncated": true,
+      "title_cn": "GTA 6主机版被重编译为PC版：新工具下的旧盗版难题",
+      "what": "文章称GTA 6发售一天内Xbox版文件外流，GitHub项目Leonida试图将Xbox代码重编译为Windows应用，数日内获大量关注与分支；Take-Two发出DMCA通知后项目停止，但代码被复制、多个同类项目继续推进，其中一个据称已能在Windows启动但帧率很低。",
+      "why": "作者认为AI辅助反编译等工具大幅降低了非官方移植门槛，法律打击只能延缓；真正有效的是让正版在Steam等渠道更便利、定价更符合各地收入，而非DRM。",
+      "for_you": "可追问：当主机与PC发售间隔成为空窗期，发行方应如何权衡独占协议、移植排期与区域定价，以减少非官方移植的吸引力？",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "8b3beb9a964e19d6",
+      "title": "Beautiful Shimmering Veil In Blender Inspired By Foundation Title Sequence",
+      "url": "https://80.lv/articles/beautiful-shimmering-veil-in-blender-inspired-by-foundation-title-sequence/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-11-27T14:01:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Learn how to recreate it by following Marinko Tambur's tutorial.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Beautiful Shimmering Veil In Blender Inspired By Foundation Title Sequence",
+          "url": "https://80.lv/articles/beautiful-shimmering-veil-in-blender-inspired-by-foundation-title-sequence/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-11-27T14:01:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 41.799658648055555,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Beautiful Shimmering Veil In Blender Inspired By Foundation Title Sequence\nLearn how to recreate it by following Marinko Tambur's tutorial.\nThis beautiful project by scorching_crab is a tribute to Wuthering Waves, the open-world RPG developed by Kuro Games, featuring Aemeath and Rover, two characters connected by a deep emotional bond. The idea actually draws inspiration from the opening title sequence of the TV series Foundation, particularly its banner made of glowing particles.\nOf course, Houdini would make this kind of work much easier, but seeing what scorching_crab achieved using Blender is very impressive. The sparkles look particularly great. The artist explained that the effect comes from specular reflections on the particle material, while the particle shapes themselves are generated using simulation nodes in Geometry Nodes.\nBelow, you can watch the original tutorial by Marinko Tambur, where he explains how to recreate the flowing banner. The project was created using Blender 4.5:\nIf you're looking to bring some of Houdini's capabilities into Blender, check out Carnage Grains, a GPU-powered tool for creating a wide range of effects, from familiar ones like sand, mud, and snow to more unusual simulations. Hurricane is another interesting option: it lets fluids, cloth, soft bodies, and granular materials such as sand all interact with each other within a single simulation.\nINSYDIUM also offers a Blender edition of NeXus, its powerful GPU-accelerated particle and fluid simulation system, which was previously available exclusively for Cinema 4D.\nWant more ways to enhance your VFX projects? Casey Sheep has a nice collection of over 100 procedural effects, Geometry Nodes generators, shaders, hand-drawn animation effects, compositor effects, and VFX assets. Wuthering Waves fans and NPR artists might also be interested in Weyant's hair shader, inspired by the game. You can either follow a guide to learn how to set it up in Goo Engine and Blender or simply download a Blender add-on that works right out of the box.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Blender制作《基地》片头风格闪烁粒子帷幕",
+      "what": "80.lv介绍创作者scorching_crab用Blender 4.5制作的发光粒子帷幕项目，灵感来自《基地》剧集片头，并附Marinko Tambur的复现教程。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "6964468dd5bbb5d4",
+      "title": "This Blender Tool Lets You Sculpt Directly Along Curves On 3D Surfaces",
+      "url": "https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-11-27T12:55:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "You can edit and reuse your curves at any time, making it easy to try different brushes, strengths, and effects.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "This Blender Tool Lets You Sculpt Directly Along Curves On 3D Surfaces",
+          "url": "https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-11-27T12:55:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 42.899658648055556,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "This Blender Tool Lets You Sculpt Directly Along Curves On 3D Surfaces\nYou can edit and reuse your curves at any time, making it easy to try different brushes, strengths, and effects.\nMark Kingsnorth, probably best known for creating the Maya-inspired retopology Blender add-on Quad Maker, regularly releases handy Blender tools, and this is his latest addition. Curve Sculpt 3D lets you use Blender's sculpt brushes along curves drawn directly onto a mesh's surface.\nBlender already has a Curve Stroke method, but it only draws curves flat on the screen. Curve Sculpt 3D lets curves follow the actual surface of the mesh, meaning they wrap around the shape of the object, can be edited from any angle, and remain attached to the object for as long as you need them.\nThe add-on offers a simple workflow. Choose a brush and draw a curve directly onto the surface. Then adjust its control points, shape, and pressure, and when you're happy with the result, press Enter to apply the brush along the curve. You can edit the curve, switch brushes, or add more strokes without starting over. Curve Sculpt 3D can be very useful for creating clean panel lines, grooves, raised seams, rows of bumps, or intricate patterns.\nCurve Sculpt 3D uses Blender's built-in brushes, so performance depends on the brush you use, how complex your model is, and how long the stroke is, just like regular sculpting.\nPlease note that the add-on is still in its early stages, so feedback and bug reports are welcome. It requires Blender 5.2 or newer. You can purchase Curve Sculpt 3D here.\nIf you're interested in sculpting using Blender, we recommend checking out CL Sculpt Assistant. It adds useful features that make sculpting easier, like the ability to draw guides to create wrinkles exactly where you want them. Also, Blender 5.3 arrived this month, bringing plenty of cool new features, including 3D Gaussian Splats, a DLSS denoiser, native dispersion support in Cycles, and more.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting\nEdit Your Blender Animations Just Like Editing Mesh With This Free Tool\nCreate Gross Organic Webs With This Blender Generator\nHoudini-Style GPU-Accelerated Grain Simulations In Blender\n3DCoat Dev Launches New Tool To Convert CAD Models Into Polygon Meshes\nHow To Model & Texture PS1-Style Character In Blender\nThis Blender Shader Turns Any 3D Object Into Woodcut Illustration",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Blender插件Curve Sculpt 3D支持沿模型表面曲线雕刻",
+      "what": "80.lv报道Mark Kingsnorth发布Blender插件Curve Sculpt 3D，可在网格表面直接绘制曲线并沿曲线应用雕刻笔刷，曲线可随时编辑、换笔刷或追加笔画，适用于面板线、凹槽、凸起接缝等细节，需Blender 5.2及以上，仍处早期阶段。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-15489e2ed4",
+      "source_url": "https://www.gamesindustry.biz/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "e9caa46afe72c96a",
+      "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
+      "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GamesIndustry"
+      ],
+      "published": "2026-11-27T09:24:20+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
+          "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
+          "source": "GamesIndustry",
+          "lang": "en",
+          "published": "2026-11-27T09:24:20+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 46.41076975916667,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts\n2022 game launcher also ranked second on the firm's revenue charts for console within a week\nWhile October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week.\nApart from Call of Duty, annual sports titles continued to dominate. EA Sports FC 27 held first place on console for a second month, with NBA 2K27 in fourth and EA Sports Madden NFL 27 in fifth.\nNewzoo noted that EA Sports FC 27 and NBA 2K27 are leading the January to October rankings for new games by revenue, despite only having launched in September.\nAmong new PC releases, five entered the Top 20 for revenue. Planet Zoo 3, Star Wars: Galactic Racer, and Aion 2 rounded out the Top 10, while Gears of War: E-Day and Phantom Blade Zero ranked No.17 and No.18 respectively.\nOn console, only Phantom Blade Zero (No.8) and Star Wars: Galactic Racer (No.9) reached the Top 10. Nintendo Switch Sports Resort, BeamNG.drive, and Ace Combat 8: Wings of Theve were also in the Top 20.\nUpdates pushed three games into the Top 20 for monthly active users (MAU). Valve's invite-only playtest Deadlock was the only one to enter the Top 10 after its City Never Sleeps update.\nArc Raiders jumped 32 places to No.18 on the PC MAU charts and entered the Top 20 for console revenue, driven by the Frozen Tail 2.0 update and discounts.\nFor PC revenue, Cyberpunk 2077 climbed 51 places to No.13 after the Edgerunners 2 update on October 22. It also rose 22 places to No.19 on the MAU console charts and 20 places to No.19 on PC.\nShared exclusively with GamesIndustry.biz, here are the Top 20 PC games by revenue in the US, UK, Germany, France, Spain, and Italy for October 2026, according to Newzoo:\n| Rank | Title |\n|---|---|\n| 1 | Call of Duty HQ |\n| 2 | Fortnite |\n| 3 | EA Sports FC 27 |\n| 4 | Valorant |\n| 5 | League of Legends |\n| 6 | World of Warcraft |\n| 7 | Counter-Strike 2 |\n| 8 | Planet Zoo |\n| 9 | Star Wars: Galactic Racer |\n| 10 | Aion 2 |\n| 11 | Overwatch |\n| 12 | Wardogs |\n| 13 | Cyberpunk 2077 |\n| 14 | DressMaker |\n| 15 | Minecraft |\n| 16 | The Sims 4 |\n| 17 | Gears of War: E-Day |\n| 18 | Phantom Blade: Zero |\n| 19 | Marvel Rivals |\n| 20 | Dead by Daylight |\nAnd here are the Top 20 console games by revenue:\n| Rank | Title |\n|---|---|\n| 1 | EA Sports FC 27 |\n| 2 | Call of Duty HQ |\n| 3 | Fortnite |\n| 4 | NBA 2K27 |\n| 5 | EA Sports Madden NFL 27 |\n| 6 | Roblox |\n| 7 | Minecraft |\n| 8 | Phantom Blade Zero |\n| 9 | Star Wars: Galactic Racer |\n| 10 | Grand Theft Auto 5 |\n| 11 | Nintendo Switch Sports Resort |\n| 12 | EA Sports College Football 27 |\n| 13 | Marvel Rivals |\n| 14 | BeamNG.drive |\n| 15 | Disney Dreamlight Valley |\n| 16 | Minecraft Dungeons 2 |\n| 17 | Ace Combat 8: Wings of Theve |\n| 18 | Marvel's Wolverine |\n| 19 | Tom Clancy's Rainbow Six Siege |\n| 20 | Arc Raiders |",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《现代战争4》发售推动《使命召唤HQ》登顶Newzoo PC收入榜",
+      "what": "Newzoo数据显示，2026年10月《使命召唤：现代战争4》发售后一周内，《使命召唤HQ》升至PC收入榜第一、主机收入榜第二；EA Sports FC 27连续第二个月居主机收入榜首。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "5861804558442012",
+      "title": "重磅官宣！咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商",
+      "url": "https://www.gameres.com/901203728.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes"
+      ],
+      "published": "2026-11-27T08:05:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "11月27日官宣咪咕游戏为《仙剑奇侠传四：重制》实体版独家发行商。12月5日合肥将举办“寻仙之夜”仙剑嘉年华，咪咕将设主题展区并推出线上福利活动。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "重磅官宣！咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商",
+          "url": "https://www.gameres.com/901203728.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-11-27T08:05:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 47.73299198138889,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "昆仑之约，久候相逢。时隔十九载，牵动无数玩家心弦的《仙剑奇侠传四：重制》，即将与大家相见。11月27日，游戏官方正式官宣，咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商，为玩家带来咪咕专属惊喜福利活动与定制化社区内容。\n十九载寻仙之约，重燃青春仙侠记忆\n作为国产仙侠游戏的经典里程碑，《仙剑奇侠传四》自2007年问世以来，凭借饱满的人物塑造、极具东方美学的仙侠世界观与戳中人心的剧情叙事，成为一代玩家的青春记忆。“十九年以后，我们再在昆仑山上相见”，一句看似遥不可及的承诺，演变成十九年坚守的动力。\n恰逢《仙剑奇侠传四》十九周年，为感谢大家长久以来的支持，“寻仙之夜”仙剑大型嘉年华活动将于2026年12月5日在安徽合肥举办。现场将首次公开全新游戏PV、音乐、实机演示，同时揭晓定价、发售时间与实体版相关消息。\n共聚合肥，多重玩法助力玩家赴约\n作为实体版独家发行商，咪咕游戏将在现场打造“寻仙之旅”主题展区，设置情景打卡、AI合拍、仙剑主题趣味互动等多元体验，玩家可参与集章打卡解锁专属礼品。除现场丰富互动体验之外，咪咕游戏同步上线晒锁座赢机酒报销福利活动。玩家可在小红书、小黑盒、微博、B站任一平台发布锁座截图，按要求参与咪咕游戏社区投稿评选，即有机会赢取机酒报销奖励。\n十九年寻仙长路，情怀终有归处。咪咕游戏以实体版独家发行之责，承载仙迷长久期盼，以线下相聚与社区活动搭建起热爱的桥梁，让经典不只留存于往昔回忆。静待12月5日合肥相会，重拾仙剑记忆。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商",
+      "what": "游戏官方宣布咪咕游戏为《仙剑奇侠传四：重制》实体版独家发行商。12月5日合肥“寻仙之夜”嘉年华将首次公开全新PV、音乐与实机演示，并公布定价、发售时间及实体版消息；咪咕设主题展区与社区投稿活动。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "1916f49d24b62ba2",
+      "title": "敢作弊就遭天打雷劈!《失控进化》拿出行业独一份惩戒",
+      "url": "https://www.gameres.com/901203726.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes"
+      ],
+      "published": "2026-11-27T03:46:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "《失控进化》S3赛季开启「净岛行动」，业内首创天罚反作弊机制，开挂及主动坐挂车玩家将遭天雷劈毁领地，同时从多环节系统性治理外挂黑产，升级安全体系。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "敢作弊就遭天打雷劈!《失控进化》拿出行业独一份惩戒",
+          "url": "https://www.gameres.com/901203726.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-11-27T03:46:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "系统设计",
+      "is_analysis": false,
+      "age_hours": 52.049658648055555,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "“坏事做多了会遭雷劈”，这句熟悉的俗语，在《失控进化》这款生存对抗游戏中，有了全新的演绎——开挂被实锤，真的会被“雷劈”！\n随着S3赛季上线，「净岛行动」同步开启。《失控进化》针对外挂作弊、非法组队等破坏游戏公平的违规行为展开新一轮集中治理。其中，全新天罚系统不仅会封禁开挂玩家，主动坐挂车的队友也会受到连带惩罚，其队伍所在领地上空会降下天雷，将领地完全摧毁。从封号到雷劈领地，《失控进化》开创了游戏反作弊的全新惩戒方式，让作弊行为的代价直接呈现在游戏世界中。\n当然，行业首创的天罚系统只是此次「净岛行动」的一部分。从外挂使用端的严厉惩处，到售卖渠道清理、黑产源头的打击，再到新一轮安全系统升级，《失控进化》正持续将反作弊从单一处罚，进一步延伸至使用、售卖、制作等环节的系统性治理。\n业内首创天罚机制，开挂玩家迎来公开处刑\n传统游戏发现作弊行为，处罚往往是封号、封设备，其他玩家看到的可能只是一条封禁公告。而在《失控进化》中，S3赛季上线的天罚系统，则打破了这一常规——开挂被实锤，不仅要封号，还将面临全服公示、领地封锁，最终被天雷劈毁。将作弊惩戒具象化为游戏内的「公开处刑」，也开创了反作弊的新形式。\n值得注意的是，惩罚范围不止外挂使用者本人，主动坐挂车的队友同样会被天罚。这种将处罚过程公开化、具象化的方式，也让反作弊有了更直观的威慑力。当然，天罚并非简单地对整支队伍一刀切，对于由系统匹配进入队伍的正常玩家，则不在连带处罚范围内，尽可能避免误伤。\n天罚系统带来的冲击力固然是不少玩家关注的焦点，但其价值并不止于惩戒力度。通过扩大警示范围、强化违规成本，并配套物资回收与补偿设计，游戏让处罚机制更加公开、合理，在震慑违规者的同时，尽可能减少对正常玩家体验的影响。\n从封禁账号到追查黑产，反作弊不止于游戏内\n对于生存对抗游戏而言，作弊行为的影响往往不止于一场战斗。玩家在荒岛上搜集资源、建设领地、积累装备，投入的时间和精力可能远超一场普通对局。作弊者破坏的不只是一次战斗的公平，还可能影响其他玩家长期经营的成果，以及整个服务器的生态。因此，《失控进化》的反作弊行动并没有停留在游戏内处罚，而是逐步向外挂使用、售卖及制作等环节延伸。\n在使用端，游戏持续强化作弊账号的识别与追责机制，截至目前已有超过25万个账号被封禁10年。此前推出的「打脸」「封脸」「抓脸」三大安全计划，分别针对账号身份核验、严重违规账号关联追查。对于严重违规者，官方不仅处罚当前账号，还将根据实名信息追查关联账号，截止11月初，实名封禁9402例，关联账号封禁24662例，进一步提高违规者通过更换账号逃避处罚的成本。\n在售卖端，官方持续联合相关平台清理外挂传播与销售渠道，截止目前已下架2000多条外挂相关视频、清理500多家售挂店铺，压缩外挂黑产的传播和交易空间。\n在制作端，官方此前还联合江山警方开展外挂案件打击行动，游戏上线1个月便成功破获“FuckTool”外挂，抓获制售外挂的犯罪嫌疑人。由游戏内封禁到线下追查，《失控进化》的反作弊行动也进一步向外挂制作源头延伸。\n外挂背后的开发、销售与运营并非孤立行为，只有持续追查产业链源头，才能进一步提高作弊及经营外挂的成本。无论是游戏内的违规者，还是外挂背后的黑产链条，《失控进化》都在持续推进治理。\n查得稳、罚得狠、追到底，安全体系持续升级\n被雷劈固然大快人心，但前提是实锤查得稳，避免误伤同样关键，因此如何判断异常行为、如何留存证据、如何让玩家参与监督，也成为本次安全升级的重要方向。\n例如在玩家在战斗中被击倒后，「淘汰回放系统」会自动录制被击倒前后的战斗数据，并在死亡界面提供\"淘汰回放\"按钮进行观看。既可以帮助玩家复盘预瞄、时机与走位失误，也能通过回放更直观地了解对手的战斗表现，为异常行为判断提供参考。\n针对恶意「坐挂车」行为，游戏也将通过「恶意挂车识别系统」进行溯源，在实锤外挂玩家后，系统会回溯其队伍成员，核查其他玩家是主动组队加入还是系统匹配，以及与外挂玩家同行的时长，从而进一步判断是否存在恶意利用外挂获益的行为。\n当然，反外挂只是《失控进化》反作弊行动中的一部分，「非法组队识别」2.0、「坐挂车」和「撞车开挂」以及「魔法子弹」等针对各种作弊行为的策略，都将在S3赛季迎来全面升级。\n此外“查得稳”还体现在游戏安全治理的公开透明上。荒岛监察中心将整合游戏内多项安全能力，举报进度查询则让玩家能够查看举报记录、处理进度及审核结果，进一步提升治理过程的透明度。信誉分体系也将通过记录玩家行为、约束违规者，并逐步与服务器匹配及部分核心模式参与资格关联，推动形成更加健康的对局环境。\n从识别作弊行为，到强化处罚力度，再到玩家能够参与监督，「净岛行动」的安全升级不只是增加几种处罚手段，更是逐步完善反作弊的识别、处理与反馈机制。\n从开挂被雷劈到净岛行动，公平环境需要长期守护\n从游戏内天罚机制的公开惩戒，到对外挂使用者、售卖渠道和制作黑产的持续追查，再到淘汰回放、举报查询、信誉分等安全能力的升级，《失控进化》正在将反作弊从单一的账号封禁，推进为覆盖游戏内外的系统性治理。\n对于生存对抗游戏而言，玩家投入的资源、建造的领地，以及与其他玩家展开的真实博弈，构成了游戏体验的重要部分。公平环境不仅关系一场战斗的胜负，也关系玩家是否愿意长期留在荒岛。\n开挂被雷劈，是《失控进化》这次反作弊行动最直观的体现，也成为行业反作弊的全新范式。而在这道天雷背后，持续升级的安全机制、覆盖多环节的治理行动，以及对玩家反馈的重视，才是「净岛行动」希望长期推进的方向。让违规行为付出代价，让正常玩家能够安心生存与对抗，荒岛的公平秩序仍将持续建设。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《失控进化》S3上线天罚系统：作弊者领地被雷摧毁",
+      "what": "《失控进化》S3赛季「净岛行动」上线天罚系统，被实锤开挂的玩家除封号外，其队伍领地上空会降下天雷摧毁领地，主动坐挂车队友连带受罚，系统匹配队友除外；官方称同时推进外挂售卖渠道清理与制作者追查。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    }
+  ],
+  "features": [],
+  "ai": [
+    {
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "8061b5fd479261db",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "Simon Willison"
+      ],
+      "published": "2026-11-28T17:45:40+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-11-28T17:45:40+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 14.055214203611111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "",
-      "has_body": false,
+      "body": "Code-driven AI illustrations are more useful than images from dedicated image models\n28th November 2026\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\nPoster design with Gemini 4 Neon\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\nIt took some iteration, partly because AI Studio doesn’t render SVGs, so the models there can’t spot visual mistakes without assistance.\nMake the kakapo a bit more realistic, especially the face (image search for references)\nThen:\n[IMAGE]\nThe text here doesn't fit the pill, fix it\nAnd:\n[IMAGE 2], [IMAGE 3]\nAlso these\nHere’s the full transcript, exported from AI Studio as Markdown because I couldn’t find a way to share a session that didn’t require a Google login to view.\nThe end result is pretty solid:\nAI Studio ran Google searches to find those numbers—I’ve checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.\nWhether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\nIt’s not just SVG\nI have a well documented fondness for SVG generation, but it’s not the only game in town.\nA model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities—generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\nOne of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets—3D models, textures, sprites, etc—entirely through writing code.\nBuilding them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\nIn comparison to image models\nMost AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google’s Nano Banana and OpenAI’s ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.\nThey still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don’t get the same guaranteed consistency that you would have with a real font-based typography system.\nThey are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can’t take control of an individual element or layer and directly manipulate it to get exactly what you want.\nUpdate: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims “bounding-box layout control” through structured JSON prompting.\nImages created through generated code solve all of those problems.\nIf you are generating photorealistic images then dedicated image models still have their place. For most of what I care about—explanatory diagrams, editable poster designs, UI components, visualizations, assets for games—code-driven images feel to me like a better bet.\nI thought Anthropic was at a disadvantage\nAfter Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.\nOpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models—Google still does with Veo and now Omni, OpenAI sunset Sora.\nThe business world still runs on PowerPoint, so if you’re selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.\nThese days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images!\nThis feels like another variant of the bitter lesson: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.\nMore recent articles\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026\n- Running the full server-side Datasette Python app in the browser with service workers and Pyodide - 17th November 2026\n- Locating the source of a mysterious beep with Claude - 9th November 2026",
+      "has_body": true,
       "body_truncated": false,
-      "title_cn": "datasette-mcp 0.4 发布：适配 Datasette 1.0a44",
-      "what": "Simon Willison 发布 datasette-mcp 0.4，说明该版本修复了与 Datasette 1.0a44 的兼容性问题；该工具与 model-context-protocol 相关。",
+      "title_cn": "代码生成图像比专用图像模型更实用",
+      "what": "作者Simon Willison认为，2026年下半年发布的前沿大语言模型在视觉推理和设计能力上明显提升，用代码（如SVG、HTML/CSS、Canvas、Blender脚本等）生成图像比专用图像模型更实用，因为生成结果可直接编辑、复用和修改。他以Gemini 4 Neon生成Kakapo保护海报为例说明。",
       "why": "",
       "for_you": "",
-      "degraded": "source_excerpt"
+      "degraded": null
     }
   ],
   "ai_features": [],
   "stats": {
-    "events": 198,
-    "news": 14,
-    "features": 3,
-    "ai": 4,
+    "events": 174,
+    "news": 11,
+    "features": 0,
+    "ai": 1,
     "ai_features": 0,
-    "review_candidates": 14,
+    "review_candidates": 15,
     "multi_source": 0,
-    "deep_read": 3,
+    "deep_read": 0,
     "ai_deep_read": 0
   }
 }
