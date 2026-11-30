@@ -4,105 +4,113 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 11 条，策划精选 0 篇，AI 快讯 1 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 9 条，策划精选 1 篇，AI 快讯 3 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 15:48:58 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 16:50:13 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>超游播客聊BLG夺冠与《团战经理2》</title>
-  <link>https://www.gcores.com/radios/222884</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-bb9723122caa35187d4c4a61</guid>
-  <pubDate>Sun, 29 Nov 2026 03:30:00 +0000</pubDate>
+  <title>《群星漫卡》首测：多IP电子集换式卡牌手游的收藏与对战设计</title>
+  <link>https://www.gameres.com/901203748.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b2b8518190c3981b09127063</guid>
+  <pubDate>Mon, 30 Nov 2026 07:40:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核播客节目预告：主播蛋挞、小朱、野人讨论BLG夺冠的电竞赛事话题，并介绍《团战经理2》；因该游戏体量较小，单独难以撑满一期常规节目，故与BLG夺冠内容合并为一期。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/radios/222884">机核</a></small></p><p><small>原文发布：2026-11-29 11:30（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>阅文集团与姚记集团联合打造的多IP电子集换式卡牌手游《群星漫卡》于11月27日开启首测。文章介绍其卡面工艺分层、拆卡仪式感、图鉴收集线，以及同步回合加三路站位的对战规则和IP支援羁绊机制。</p><p><small>来源：<a href="https://www.gameres.com/901203748.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 15:40（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Blender制作的绘本风水滴鱼地铁回家动画短片</title>
-  <link>https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ae7596d722680e58953d4d56</guid>
-  <pubDate>Sat, 28 Nov 2026 18:30:00 +0000</pubDate>
+  <title>任天堂香港开启《绘图方块 PICROSS S》试玩同乐会</title>
+  <link>https://www.gcores.com/articles/222897</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2d5e3f0a720a7294793d22cb</guid>
+  <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Painterly Blender Animation of a Sad Blobfish&#x27;s Subway Ride Home</small></p><p>3D艺术家Heatwers在Reddit分享了一部全流程用Blender制作（音效除外）的风格化动画，讲述拟人化水滴鱼独自乘地铁回家的伤感故事，画面呈儿童绘本式的柔和形状与色彩，该片为其正在制作的水滴鱼迷你剧集第一集。</p><p><small>来源：<a href="https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/">80.lv</a></small></p><p><small>原文发布：2026-11-29 02:30（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>任天堂香港于今日12时开启新一期试玩同乐会，Nintendo Switch Online订阅玩家可在eShop免费下载并游玩Jupiter发行的《绘图方块 PICROSS S》，活动12月6日结束，期间游戏售价29港币。</p><p><small>来源：<a href="https://www.gcores.com/articles/222897">机核</a></small></p><p><small>原文发布：2026-11-30 10:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>机核周报：GTA6补丁、昭和米国物语延期与多款游戏停服消息</title>
-  <link>https://www.gcores.com/radios/222590</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-4bd99bbf39b7c885fa1c54d6</guid>
-  <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+  <title>Outsight用Unity在安装前验证LiDAR传感器布点</title>
+  <link>https://unity.com/blog/outsight-unity-lidar-simulation</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-019f5f658cf60990f912c7b4</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核Gadio News周报汇总近期游戏资讯，包括《GTA6》发售后补丁01.002.002上线、《昭和米国物语》延期至2027年10月28日、《Exoprimal》将于2027年9月停服、《仁王3》DLC第二弹12月17日推出，以及黑五特卖、Steam Machine评价与供货、Steam大奖提名等。</p><p><small>来源：<a href="https://www.gcores.com/radios/222590">机核</a></small></p><p><small>原文发布：2026-11-28 23:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation</small></p><p>Outsight的SHIFT Simulator基于Unity 6构建，在虚拟机场或体育场场景中放置多厂商虚拟LiDAR传感器并模拟人群行为，以射线检测验证覆盖与盲区，并导出真实格式的LiDAR数据供其感知软件处理。</p><p><small>来源：<a href="https://unity.com/blog/outsight-unity-lidar-simulation">Unity</a></small></p><p><small>原文发布：2026-11-30 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《燕云十六声》获TGA最佳移动游戏提名，海外运营一年回顾</title>
-  <link>https://www.gcores.com/articles/222877</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c6783540ad3721c808fd0752</guid>
-  <pubDate>Sat, 28 Nov 2026 14:02:00 +0000</pubDate>
+  <title>《一起搬家吧！Carry On Together》登陆Steam，支持四人合作</title>
+  <link>https://www.gcores.com/articles/222908</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3c7b0484bc43004f6e28b97c</guid>
+  <pubDate>Mon, 30 Nov 2026 05:57:05 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>TGA 2026提名名单公布，《燕云十六声》获最佳移动游戏提名，同日入围App Store Awards年度iPad游戏。文章回顾其海外上线一年来的奖项、玩家规模与运营情况，并讨论武侠题材与中式文化元素在海外玩家中的接受度。</p><p><small>来源：<a href="https://www.gcores.com/articles/222877">机核</a></small></p><p><small>原文发布：2026-11-28 22:02（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>由Butiq Games开发、Red Axe Games发行的物理模拟合作搬家游戏《一起搬家吧！Carry On Together》于北京时间2026年11月27日晚登陆Steam，支持单人及最多四人在线合作，提供简体中文界面与字幕。</p><p><small>来源：<a href="https://www.gcores.com/articles/222908">机核</a> · <a href="https://www.gameres.com/901203747.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 13:57（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>触乐本周行业大事：GTA6首周末销量预估、蓝色星原流水破亿与年末二游档期</title>
-  <link>http://www.chuapp.com/article/291796.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a6c84f280b8422960d2ca299</guid>
-  <pubDate>Sat, 28 Nov 2026 11:03:26 +0000</pubDate>
+  <title>2026腾讯游戏创作大赛揭晓：2800余份Demo与AI赛道获奖作品</title>
+  <link>https://www.gameres.com/901203750.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-cbf6876e639e22964e4781db</guid>
+  <pubDate>Mon, 30 Nov 2026 08:02:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐汇总本周游戏行业动态：Alinea Analytics估算《GTA6》首周末售出超4490万份；《蓝色星原：旅谣》公测首日流水破亿，制作人称英语区与PS端尚未上线；多款二次元新游公布12月至明年春季档期；另有北京游戏年会、魔方《狩》首曝、上海阿佩吉解散等消息。</p><p><small>来源：<a href="http://www.chuapp.com/article/291796.html">触乐</a></small></p><p><small>原文发布：2026-11-28 19:03（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026腾讯游戏创作大赛在武汉颁奖，主赛区征集超2800份完整游戏demo，覆盖94个国家和地区；国内主赛区收到1356份作品，AI游戏赛道360份。文章列出AI游戏、自由创意、小红花游戏三大赛道及四个共创赛区、GWB大奖赛的获奖作品与数据。</p><p><small>来源：<a href="https://www.gameres.com/901203750.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 16:02（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>GTA 6主机版被重编译为PC版：新工具下的旧盗版难题</title>
-  <link>https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9a98a65e8440f964af888dad</guid>
-  <pubDate>Fri, 27 Nov 2026 14:43:20 +0000</pubDate>
+  <title>中式梦核恐怖解谜游戏《余影》12月4日Steam发售</title>
+  <link>https://www.gameres.com/901203749.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8a39978de18a9d0e7e22ba03</guid>
+  <pubDate>Mon, 30 Nov 2026 07:43:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：GTA 6&#x27;s pirate PC ports: new tools, old problem | Opinion</small></p><p>文章称GTA 6发售一天内Xbox版文件外流，GitHub项目Leonida试图将Xbox代码重编译为Windows应用，数日内获大量关注与分支；Take-Two发出DMCA通知后项目停止，但代码被复制、多个同类项目继续推进，其中一个据称已能在Windows启动但帧率很低。</p><p><strong>背景与变化</strong><br>作者认为AI辅助反编译等工具大幅降低了非官方移植门槛，法律打击只能延缓；真正有效的是让正版在Steam等渠道更便利、定价更符合各地收入，而非DRM。</p><p><strong>策划视角</strong><br>可追问：当主机与PC发售间隔成为空窗期，发行方应如何权衡独占协议、移植排期与区域定价，以减少非官方移植的吸引力？</p><p><small>来源：<a href="https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion">GamesIndustry</a></small></p><p><small>原文发布：2026-11-27 22:43（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《余影》是一款中式梦核风格的2D心理恐怖解谜游戏，故事设定在2000年，玩家扮演兰兰在小镇寻找失踪的父亲。游戏将于12月4日在Steam发售，售价28元，首发14天九折。</p><p><small>来源：<a href="https://www.gameres.com/901203749.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 15:43（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Blender制作《基地》片头风格闪烁粒子帷幕</title>
-  <link>https://80.lv/articles/beautiful-shimmering-veil-in-blender-inspired-by-foundation-title-sequence/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-acbbdde44b44d633970803cc</guid>
-  <pubDate>Fri, 27 Nov 2026 14:01:00 +0000</pubDate>
+  <title>John Romero称Quake系列需要更多关注</title>
+  <link>https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3f2f6f6200534267d68ba9b7</guid>
+  <pubDate>Mon, 30 Nov 2026 06:36:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Beautiful Shimmering Veil In Blender Inspired By Foundation Title Sequence</small></p><p>80.lv介绍创作者scorching_crab用Blender 4.5制作的发光粒子帷幕项目，灵感来自《基地》剧集片头，并附Marinko Tambur的复现教程。</p><p><small>来源：<a href="https://80.lv/articles/beautiful-shimmering-veil-in-blender-inspired-by-foundation-title-sequence/">80.lv</a></small></p><p><small>原文发布：2026-11-27 22:01（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：id Software Co-Founder John Romero Says Quake Needs More Attention</small></p><p>id Software联合创始人John Romero在FRVR播客中表示，尽管工作室近期经历首次大规模裁员，他认为团队当前决策方向正确，并称赞游戏总监Hugo Martin在Doom上的工作；他同时指出Quake这一IP设计独特、值得投入更多关注。</p><p><small>来源：<a href="https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/">80.lv</a></small></p><p><small>原文发布：2026-11-30 14:36（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Blender插件Curve Sculpt 3D支持沿模型表面曲线雕刻</title>
-  <link>https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-078030469a2478933fab3667</guid>
-  <pubDate>Fri, 27 Nov 2026 12:55:00 +0000</pubDate>
+  <title>《想要成为影之实力者！Phantom Echoes》简中版定于2027年5月14日发售</title>
+  <link>https://www.gcores.com/articles/222903</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5b6609e5fbf656a37816ab74</guid>
+  <pubDate>Mon, 30 Nov 2026 03:17:14 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Blender Tool Lets You Sculpt Directly Along Curves On 3D Surfaces</small></p><p>80.lv报道Mark Kingsnorth发布Blender插件Curve Sculpt 3D，可在网格表面直接绘制曲线并沿曲线应用雕刻笔刷，曲线可随时编辑、换笔刷或追加笔画，适用于面板线、凹槽、凸起接缝等细节，需Blender 5.2及以上，仍处早期阶段。</p><p><small>来源：<a href="https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces/">80.lv</a></small></p><p><small>原文发布：2026-11-27 20:55（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>云豹娱乐宣布，Aiming开发的家用主机游戏《想要成为影之实力者！Phantom Echoes》简体中文版与繁体中文版将于2027年5月14日与日文版同步发售，即日起开放预购，并公布典藏版、数字版特典及与剧场版《残响篇》联动的原创故事。</p><p><small>来源：<a href="https://www.gcores.com/articles/222903">机核</a></small></p><p><small>原文发布：2026-11-30 11:17（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《现代战争4》发售推动《使命召唤HQ》登顶Newzoo PC收入榜</title>
-  <link>https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b9ba383d1438d1f85e43f23a</guid>
-  <pubDate>Fri, 27 Nov 2026 09:24:20 +0000</pubDate>
+  <title>GTA 6发售一周：对游戏行业的多方面影响</title>
+  <link>https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-29f6c1eab81140c4bccba960</guid>
+  <pubDate>Fri, 27 Nov 2026 16:38:10 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo&#x27;s PC revenue charts</small></p><p>Newzoo数据显示，2026年10月《使命召唤：现代战争4》发售后一周内，《使命召唤HQ》升至PC收入榜第一、主机收入榜第二；EA Sports FC 27连续第二个月居主机收入榜首。</p><p><small>来源：<a href="https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts">GamesIndustry</a></small></p><p><small>原文发布：2026-11-27 17:24（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：One week on, here&#x27;s the impact GTA 6&#x27;s launch had on the industry so far</small></p><p>GamesIndustry采访分析师与同期发行商，梳理GTA 6发售一周的影响：Sensor Tower数据显示《使命召唤》和《堡垒之夜》日活分别下降46%和25%，Steam整体未见明显玩家流失，部分小体量游戏同期销量尚可；100美元终极版贡献了大部分预购；IGN等媒体流量与Twitch观看时长显著上升。</p><p><small>来源：<a href="https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far">GamesIndustry</a></small></p><p><small>原文发布：2026-11-28 00:38（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商</title>
-  <link>https://www.gameres.com/901203728.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7e8641c25464ae2145f97996</guid>
-  <pubDate>Fri, 27 Nov 2026 08:05:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>游戏官方宣布咪咕游戏为《仙剑奇侠传四：重制》实体版独家发行商。12月5日合肥“寻仙之夜”嘉年华将首次公开全新PV、音乐与实机演示，并公布定价、发售时间及实体版消息；咪咕设主题展区与社区投稿活动。</p><p><small>来源：<a href="https://www.gameres.com/901203728.html">GameRes</a></small></p><p><small>原文发布：2026-11-27 16:05（北京时间）</small></p>]]></description>
+  <title>机核专访《韵律源点》团队：立体轨道、谱面难度与叙事设计</title>
+  <link>https://www.gcores.com/articles/222175</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-895630cd7a328cb36640b492</guid>
+  <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>机核采访音乐游戏《Arcaea 韵律源点》开发团队lowiro，围绕立体轨道设计、谱面难度理念、角色技能与世界观关联、选曲标准、剧情与玩法结合方式及长期运营经验展开问答。</p><p><strong>设计选择</strong><br>团队称难度设计遵循“从下往上也能接近”的理念，让超出能力的玩家仍能感受进步；创新谱面克制使用，保留基础玩法；角色技能与世界观定位挂钩；剧情通过动画、机制等非文本方式传递。</p><p><strong>策划视角</strong><br>可研究“从下往上也能接近”的难度理念如何落到具体谱面配置与失败反馈上，以及非剧情玩家能从机制与动画中读出多少叙事信息。</p><p><small>来源：<a href="https://www.gcores.com/articles/222175">机核</a></small></p><p><small>原文发布：2026-11-30 10:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《失控进化》S3上线天罚系统：作弊者领地被雷摧毁</title>
-  <link>https://www.gameres.com/901203726.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6605b4bc705a3a51e538a1b1</guid>
-  <pubDate>Fri, 27 Nov 2026 03:46:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《失控进化》S3赛季「净岛行动」上线天罚系统，被实锤开挂的玩家除封号外，其队伍领地上空会降下天雷摧毁领地，主动坐挂车队友连带受罚，系统匹配队友除外；官方称同时推进外挂售卖渠道清理与制作者追查。</p><p><small>来源：<a href="https://www.gameres.com/901203726.html">GameRes</a></small></p><p><small>原文发布：2026-11-27 11:46（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>代码生成图像比专用图像模型更实用</title>
-  <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0808ea259a26eac8e20dad9b</guid>
-  <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
+  <title>物原科技发布物理世界模拟器TensorOrbit</title>
+  <link>https://www.qbitai.com/2026/11/513865.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e16ae6a79d6d706cbcb54561</guid>
+  <pubDate>Mon, 30 Nov 2026 06:34:16 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Code-driven AI illustrations are more useful than images from dedicated image models</small></p><p>作者Simon Willison认为，2026年下半年发布的前沿大语言模型在视觉推理和设计能力上明显提升，用代码（如SVG、HTML/CSS、Canvas、Blender脚本等）生成图像比专用图像模型更实用，因为生成结果可直接编辑、复用和修改。他以Gemini 4 Neon生成Kakapo保护海报为例说明。</p><p><small>来源：<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison</a></small></p><p><small>原文发布：2026-11-29 01:45（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>物原科技发布物理世界模拟器TensorOrbit，称其可直接从图像或第一视角视频构建可交互环境，让代码智能体在模拟中反复试错学习操作技能，无需传统仿真器或真机迭代，并称已完成100万个可交互场景转换。</p><p><small>来源：<a href="https://www.qbitai.com/2026/11/513865.html">量子位</a></small></p><p><small>原文发布：2026-11-30 14:34（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>范式智能开源Phai-A1与Phai-M1模型权重</title>
+  <link>https://www.qbitai.com/2026/11/513820.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8f8cc6a33d031883b4111f7a</guid>
+  <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>范式智能（原第四范式）于11月25日开源首批自研基础模型Phai-A1和Phai-M1，权重已在Hugging Face与ModelScope上线，支持本地部署、二次开发和领域微调。Phai-A1为35B MoE架构，面向代码与Agent场景；Phai-M1面向视频生成。</p><p><small>来源：<a href="https://www.qbitai.com/2026/11/513820.html">量子位</a></small></p><p><small>原文发布：2026-11-30 11:41（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Simon Willison谈编程智能体普及后工程师角色的变化</title>
+  <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d5e9d4641b97f940f33e5457</guid>
+  <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</small></p><p>Simon Willison在Lenny播客中回顾过去十二个月编程智能体普及给软件工程带来的变化，认为写代码这一环节正在淡化，而判断该做什么、权衡取舍、保证性能与安全等仍是工程师职责。</p><p><small>来源：<a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Simon Willison</a></small></p><p><small>原文发布：2026-11-30 07:58（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>
