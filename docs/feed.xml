@@ -4,113 +4,185 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 9 条，策划精选 1 篇，AI 快讯 3 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 15 条，策划精选 2 篇，AI 快讯 5 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:50:13 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:25:14 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>《群星漫卡》首测：多IP电子集换式卡牌手游的收藏与对战设计</title>
-  <link>https://www.gameres.com/901203748.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b2b8518190c3981b09127063</guid>
-  <pubDate>Mon, 30 Nov 2026 07:40:00 +0000</pubDate>
+  <title>《Weiß Schwarz Online》Steam体验版限时开放，公开部分追加DLC参战作品</title>
+  <link>https://www.gcores.com/articles/222944</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7de9b6b4054e3b05e634cbb8</guid>
+  <pubDate>Tue, 01 Dec 2026 03:26:57 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>阅文集团与姚记集团联合打造的多IP电子集换式卡牌手游《群星漫卡》于11月27日开启首测。文章介绍其卡面工艺分层、拆卡仪式感、图鉴收集线，以及同步回合加三路站位的对战规则和IP支援羁绊机制。</p><p><small>来源：<a href="https://www.gameres.com/901203748.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 15:40（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Bushiroad宣布《Weiß Schwarz Online》Steam体验版于12月1日至14日限时开放，收录8部作品共12种卡组，并开放新手教程与故事模式序章；同时首次公开部分追加DLC参战作品，计划2027年秋季前推出共8款DLC。</p><p><small>来源：<a href="https://www.gcores.com/articles/222944">机核</a></small></p><p><small>原文发布：2026-12-01 11:26（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>任天堂香港开启《绘图方块 PICROSS S》试玩同乐会</title>
-  <link>https://www.gcores.com/articles/222897</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2d5e3f0a720a7294793d22cb</guid>
-  <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+  <title>V社取消2027年2月Steam新品节，改进审核与浏览机制</title>
+  <link>https://www.gcores.com/articles/222937</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f844a9f61273271171dbde1d</guid>
+  <pubDate>Tue, 01 Dec 2026 02:05:46 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>任天堂香港于今日12时开启新一期试玩同乐会，Nintendo Switch Online订阅玩家可在eShop免费下载并游玩Jupiter发行的《绘图方块 PICROSS S》，活动12月6日结束，期间游戏售价29港币。</p><p><small>来源：<a href="https://www.gcores.com/articles/222897">机核</a></small></p><p><small>原文发布：2026-11-30 10:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>V社宣布取消2027年2月版Steam新品节，称在帮助玩家发现新作、帮助开发者接触受众方面面临三重挑战，需要更多时间完成改进，目标在6月新品节前准备就绪，并推迟原定12月8日的开发者问答活动。</p><p><small>来源：<a href="https://www.gcores.com/articles/222937">机核</a> · <a href="https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements">Game Developer</a> · <a href="https://80.lv/articles/steam-next-fest-february-2027-cancelled-as-valve-struggles-with-game-submissions/">80.lv</a> · <a href="https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes">GamesIndustry</a></small></p><p><small>原文发布：2026-12-01 10:05（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Outsight用Unity在安装前验证LiDAR传感器布点</title>
-  <link>https://unity.com/blog/outsight-unity-lidar-simulation</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-019f5f658cf60990f912c7b4</guid>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+  <title>Unity访谈：VR叙事游戏《Eddie and I》的无HUD交互设计</title>
+  <link>https://unity.com/blog/eddie-and-i-unity-vr-storytelling</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-659673d2f7e03c01abe33edc</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation</small></p><p>Outsight的SHIFT Simulator基于Unity 6构建，在虚拟机场或体育场场景中放置多厂商虚拟LiDAR传感器并模拟人群行为，以射线检测验证覆盖与盲区，并导出真实格式的LiDAR数据供其感知软件处理。</p><p><small>来源：<a href="https://unity.com/blog/outsight-unity-lidar-simulation">Unity</a></small></p><p><small>原文发布：2026-11-30 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Building responsive VR storytelling in Eddie and I</small></p><p>Unity发布对MOOSH Studio创始人Maya Shekel与主开发者Dan Pollak的访谈，介绍6DoF VR叙事作品《Eddie and I》如何用菜单教学交互、以角色和环境替代HUD、通过CARL手势识别支持手语，并在Timeline动画与交互系统间切换。</p><p><strong>背景与变化</strong><br>作者归纳团队的具体取舍：用萤火虫等场景元素分层引导注意力，手势识别录制多人样本并设宽容回退，以“影子切换”衔接程序交互与预制动画，同时为Quest性能简化动画数据。</p><p><strong>策划视角</strong><br>可研究：在无HUD的线性VR叙事中，分层引导与宽容识别回退如何平衡玩家自由度与叙事意图？</p><p><small>来源：<a href="https://unity.com/blog/eddie-and-i-unity-vr-storytelling">Unity</a></small></p><p><small>原文发布：2026-12-01 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《一起搬家吧！Carry On Together》登陆Steam，支持四人合作</title>
-  <link>https://www.gcores.com/articles/222908</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3c7b0484bc43004f6e28b97c</guid>
-  <pubDate>Mon, 30 Nov 2026 05:57:05 +0000</pubDate>
+  <title>TGA 2026玩家之声提名公布，《原神》《影之刃零》《鸣潮》入围</title>
+  <link>https://www.gcores.com/articles/222942</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1ffeac8ef6f3391c6fc41796</guid>
+  <pubDate>Tue, 01 Dec 2026 02:48:13 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>由Butiq Games开发、Red Axe Games发行的物理模拟合作搬家游戏《一起搬家吧！Carry On Together》于北京时间2026年11月27日晚登陆Steam，支持单人及最多四人在线合作，提供简体中文界面与字幕。</p><p><small>来源：<a href="https://www.gcores.com/articles/222908">机核</a> · <a href="https://www.gameres.com/901203747.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 13:57（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>TGA 2026「玩家之声」提名名单公布，共30款游戏入围，其中包括《原神》《影之刃零》《鸣潮》三款国产游戏。该奖项由玩家100%票选决定，投票于12月2日上午10点截止，最终获胜者将在TGA舞台揭晓。</p><p><small>来源：<a href="https://www.gcores.com/articles/222942">机核</a> · <a href="https://80.lv/articles/the-game-awards-invites-players-to-choose-their-game-of-the-year/">80.lv</a></small></p><p><small>原文发布：2026-12-01 10:48（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>2026腾讯游戏创作大赛揭晓：2800余份Demo与AI赛道获奖作品</title>
-  <link>https://www.gameres.com/901203750.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-cbf6876e639e22964e4781db</guid>
-  <pubDate>Mon, 30 Nov 2026 08:02:00 +0000</pubDate>
+  <title>腾讯旗下Yager Development向柏林法院申请破产</title>
+  <link>https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9a56f26926781533264677f1</guid>
+  <pubDate>Mon, 30 Nov 2026 19:15:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026腾讯游戏创作大赛在武汉颁奖，主赛区征集超2800份完整游戏demo，覆盖94个国家和地区；国内主赛区收到1356份作品，AI游戏赛道360份。文章列出AI游戏、自由创意、小红花游戏三大赛道及四个共创赛区、GWB大奖赛的获奖作品与数据。</p><p><small>来源：<a href="https://www.gameres.com/901203750.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 16:02（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Tencent-owned Yager files for insolvency after over a decade of tumultuous projects</small></p><p>曾开发《特殊行动：一线生机》、参与《沙丘：觉醒》的德国工作室Yager Development已向柏林法院提交初步公开破产申请。该工作室1999年成立，2021年起由腾讯持有多数股权，此前曾负责《死亡岛2》后被移出项目，参与开发的《Hyenas》于2023年被取消。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century">Game Developer</a> · <a href="https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy">GamesIndustry</a></small></p><p><small>原文发布：2026-12-01 03:15（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>中式梦核恐怖解谜游戏《余影》12月4日Steam发售</title>
-  <link>https://www.gameres.com/901203749.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8a39978de18a9d0e7e22ba03</guid>
-  <pubDate>Mon, 30 Nov 2026 07:43:00 +0000</pubDate>
+  <title>Niko Partners预测2026年亚洲与中东游戏支出达928亿美元</title>
+  <link>https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-dc13c763fe0213d59b3e06dc</guid>
+  <pubDate>Tue, 01 Dec 2026 15:12:30 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《余影》是一款中式梦核风格的2D心理恐怖解谜游戏，故事设定在2000年，玩家扮演兰兰在小镇寻找失踪的父亲。游戏将于12月4日在Steam发售，售价28元，首发14天九折。</p><p><small>来源：<a href="https://www.gameres.com/901203749.html">GameRes</a></small></p><p><small>原文发布：2026-11-30 15:43（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026</small></p><p>Niko Partners预测，2026年亚洲与中东13个市场的玩家支出将达928亿美元，同比增长4.5%，玩家规模增至17.6亿；到2030年该区域支出将超过1050亿美元，高于此前1030亿美元的预估。</p><p><small>来源：<a href="https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026">GamesIndustry</a></small></p><p><small>原文发布：2026-12-01 23:12（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>John Romero称Quake系列需要更多关注</title>
-  <link>https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3f2f6f6200534267d68ba9b7</guid>
-  <pubDate>Mon, 30 Nov 2026 06:36:00 +0000</pubDate>
+  <title>DromEd与ShockEd：打造《神偷》和《网络奇兵》的编辑器</title>
+  <link>https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e215dcf02476badd65763bad</guid>
+  <pubDate>Tue, 01 Dec 2026 15:08:23 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：id Software Co-Founder John Romero Says Quake Needs More Attention</small></p><p>id Software联合创始人John Romero在FRVR播客中表示，尽管工作室近期经历首次大规模裁员，他认为团队当前决策方向正确，并称赞游戏总监Hugo Martin在Doom上的工作；他同时指出Quake这一IP设计独特、值得投入更多关注。</p><p><small>来源：<a href="https://80.lv/articles/id-software-co-founder-john-romero-says-quake-needs-more-attention/">80.lv</a></small></p><p><small>原文发布：2026-11-30 14:36（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Behind DromEd and ShockEd: The tools that made Thief and System Shock</small></p><p>Marc LeBlanc回顾Looking Glass Studios的DromEd与ShockEd编辑器历史，涉及《神偷》从Dark Camelot到成型的演变、Dark Engine的渲染与光照取舍、四视图界面与笔刷系统，以及对象层级和Act/React刺激系统。</p><p><small>来源：<a href="https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock">Game Developer</a></small></p><p><small>原文发布：2026-12-01 23:08（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《想要成为影之实力者！Phantom Echoes》简中版定于2027年5月14日发售</title>
-  <link>https://www.gcores.com/articles/222903</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5b6609e5fbf656a37816ab74</guid>
-  <pubDate>Mon, 30 Nov 2026 03:17:14 +0000</pubDate>
+  <title>《Hexed》动画总监分享真人参考表演制作角色动作</title>
+  <link>https://80.lv/articles/animation-supervisor-on-disney-s-hexed-shared-a-fun-live-action-reference-for-the-characters/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-63f13c27bc6ee9af931c373e</guid>
+  <pubDate>Tue, 01 Dec 2026 14:44:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>云豹娱乐宣布，Aiming开发的家用主机游戏《想要成为影之实力者！Phantom Echoes》简体中文版与繁体中文版将于2027年5月14日与日文版同步发售，即日起开放预购，并公布典藏版、数字版特典及与剧场版《残响篇》联动的原创故事。</p><p><small>来源：<a href="https://www.gcores.com/articles/222903">机核</a></small></p><p><small>原文发布：2026-11-30 11:17（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Animation Supervisor on Disney&#x27;s Hexed Shared a Fun Live-Action Reference for the Characters</small></p><p>迪士尼动画电影《Hexed》动画总监David Stodolny分享幕后做法：为角色Nigel及变成负鼠的Billie拍摄自己表演的真人参考视频，用于设计动作，最终成片几乎未作改动。</p><p><strong>背景与变化</strong><br>作者引用Stodolny的说法，称其社区剧场表演经验有助于通过角色表演；并指出迪士尼自1937年《白雪公主》起就将真人参考纳入动画制作流程。</p><p><strong>策划视角</strong><br>可研究真人参考视频在角色动作设计中具体替代或补充了哪些环节，以及“几乎未改动”在制作流程中意味着什么。</p><p><small>来源：<a href="https://80.lv/articles/animation-supervisor-on-disney-s-hexed-shared-a-fun-live-action-reference-for-the-characters/">80.lv</a></small></p><p><small>原文发布：2026-12-01 22:44（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>GTA 6发售一周：对游戏行业的多方面影响</title>
-  <link>https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-29f6c1eab81140c4bccba960</guid>
-  <pubDate>Fri, 27 Nov 2026 16:38:10 +0000</pubDate>
+  <title>Blender新增基于节点的多物理仿真框架Flo-Dynamics</title>
+  <link>https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c4b580ab114a5fc058caa08c</guid>
+  <pubDate>Tue, 01 Dec 2026 13:53:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：One week on, here&#x27;s the impact GTA 6&#x27;s launch had on the industry so far</small></p><p>GamesIndustry采访分析师与同期发行商，梳理GTA 6发售一周的影响：Sensor Tower数据显示《使命召唤》和《堡垒之夜》日活分别下降46%和25%，Steam整体未见明显玩家流失，部分小体量游戏同期销量尚可；100美元终极版贡献了大部分预购；IGN等媒体流量与Twitch观看时长显著上升。</p><p><small>来源：<a href="https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far">GamesIndustry</a></small></p><p><small>原文发布：2026-11-28 00:38（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Blender Gets New Node-Based Multiphysics Simulation Framework</small></p><p>3D艺术家Theodor Flo-Groeneboom发布Blender仿真框架Flo-Dynamics，可在单一节点图中处理粒子、布料、软体、液体、烟雾、火焰及刚体破碎等，GPU在独立进程中运行，支持USD与OpenVDB导出，需NVIDIA GPU、64位Windows或Linux及Blender 5.2以上。</p><p><small>来源：<a href="https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/">80.lv</a></small></p><p><small>原文发布：2026-12-01 21:53（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>机核专访《韵律源点》团队：立体轨道、谱面难度与叙事设计</title>
-  <link>https://www.gcores.com/articles/222175</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-895630cd7a328cb36640b492</guid>
-  <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+  <title>用Unity URP与Shader Graph制作全屏全息效果的工作流</title>
+  <link>https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7bbce8046b58b6cc85d76719</guid>
+  <pubDate>Tue, 01 Dec 2026 13:48:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How to Create Hologram Effects in Unity URP with Shader Graph</small></p><p>资深3D美术Kaz Chang分享在Unity URP中用Shader Graph制作全屏全息效果的方法，包括自定义UV投影、基于世界法线与屏幕颜色的双重边缘检测、程序化点阵遮罩、动画表面线条，以及配合Bloom后处理实现发光。</p><p><strong>背景与变化</strong><br>作者用世界法线与位置叉乘生成UV，以两种边缘检测加阈值控制细节，用伪随机函数与Smoothstep塑造点阵，并复用UV驱动线条动画，同时用物体遮罩避免背景受影响。</p><p><strong>策划视角</strong><br>可研究自定义UV投影与屏幕空间边缘检测结合时，阈值和点阵密度如何影响全屏效果的可读性与性能。</p><p><small>来源：<a href="https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/">80.lv</a></small></p><p><small>原文发布：2026-12-01 21:48（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>工会称《星球大战：日蚀》团队受Quantic Dream重组影响</title>
+  <link>https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7bc01dd4a1ce0914c84ca1bd</guid>
+  <pubDate>Tue, 01 Dec 2026 12:25:30 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring</small></p><p>法国游戏工会STJV向媒体表示，Quantic Dream重组已波及《星球大战：日蚀》项目员工，两个团队合计约100人受影响。公司称会优先内部转岗，并称《日蚀》开发按计划推进，但自2021年公布以来无新消息。</p><p><small>来源：<a href="https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring">GamesIndustry</a></small></p><p><small>原文发布：2026-12-01 20:25（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《星球大战：银河赛车手》：Criterion老将的街机赛车新作</title>
+  <link>http://www.chuapp.com/article/291803.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b77533ba86afe1062233acd2</guid>
+  <pubDate>Tue, 01 Dec 2026 11:05:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐介绍Fuse工作室开发的《星球大战：银河赛车手》，梳理其源自Criterion的团队背景、封闭赛道与Roguelite生涯模式的设计取舍，以及虚幻引擎5优化、音效制作和外包分工等开发实践。</p><p><small>来源：<a href="http://www.chuapp.com/article/291803.html">触乐</a></small></p><p><small>原文发布：2026-12-01 19:05（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Fenris Creations雷克雅未克裁员，伦敦工作室拟类似调整</title>
+  <link>https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ce4809b42d04ecad28a26af3</guid>
+  <pubDate>Tue, 01 Dec 2026 10:48:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio</small></p><p>《EVE Online》开发商Fenris Creations宣布缩减雷克雅未克团队，伦敦工作室提出类似调整方案但尚在咨询期、未作最终决定，上海工作室不受影响。公司称此举源于游戏行业商业环境变化，EVE Online、EVE Frontier与EVE Vanguard的计划不变。</p><p><small>来源：<a href="https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio">GamesIndustry</a></small></p><p><small>原文发布：2026-12-01 18:48（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《星布谷地》主创谈慢生活星球的设计取舍</title>
+  <link>http://www.chuapp.com/article/291801.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-341be0058c15c498c504ce22</guid>
+  <pubDate>Tue, 01 Dec 2026 02:15:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>米哈游首款星球题材生活模拟游戏《星布谷地》主创团队接受采访，介绍小星球与UGC编辑、弱数值与跨天节奏、轻社交与AI NPC娜洛的设计思路，以及只卖外观的商业化选择。</p><p><small>来源：<a href="http://www.chuapp.com/article/291801.html">触乐</a></small></p><p><small>原文发布：2026-12-01 10:15（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Rockstar英国员工投票否决工会承认，员工公开说明投票理由</title>
+  <link>https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-aff75945e4d50d5cefada612</guid>
+  <pubDate>Mon, 30 Nov 2026 16:55:06 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Rockstar employees share thoughts on unsuccessful union recognition vote</small></p><p>Rockstar英国多个办公室就IWGB下属Rockstar游戏工人工会的正式承认举行投票，1544人参与、投票率93.2%，1163票反对、381票赞成。部分员工在社交媒体说明投票理由，IWGB表示将继续组织，Rockstar出版负责人称结果体现员工支持直接沟通。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides">Game Developer</a></small></p><p><small>原文发布：2026-12-01 00:55（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《饥困荒野》制作人谈手游版如何降低《饥荒》门槛</title>
+  <link>http://www.chuapp.com/article/291804.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-372860258ae5883ac3e5ee14</guid>
+  <pubDate>Tue, 01 Dec 2026 12:35:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>机核采访音乐游戏《Arcaea 韵律源点》开发团队lowiro，围绕立体轨道设计、谱面难度理念、角色技能与世界观关联、选曲标准、剧情与玩法结合方式及长期运营经验展开问答。</p><p><strong>设计选择</strong><br>团队称难度设计遵循“从下往上也能接近”的理念，让超出能力的玩家仍能感受进步；创新谱面克制使用，保留基础玩法；角色技能与世界观定位挂钩；剧情通过动画、机制等非文本方式传递。</p><p><strong>策划视角</strong><br>可研究“从下往上也能接近”的难度理念如何落到具体谱面配置与失败反馈上，以及非剧情玩家能从机制与动画中读出多少叙事信息。</p><p><small>来源：<a href="https://www.gcores.com/articles/222175">机核</a></small></p><p><small>原文发布：2026-11-30 10:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>触乐采访《饥困荒野》发行制作人黑豆，介绍这款腾讯发行、盛趣研发的《饥荒》授权手游在保留生存机制的同时，调整新手引导、家园建设、角色特质组合与商业化，取消抽卡，并规划赛季与UGC玩法。</p><p><strong>设计选择</strong><br>作者借访谈呈现团队取舍：新手引导只教机制不规定路线；家园提供可长期保留的建造积累；角色能力拆为可组合特质；排行榜只给荣誉不给数值；因IP用户反感抽卡而取消该商业化。</p><p><strong>策划视角</strong><br>可追问：把角色能力拆成可组合特质后，原作“选角色即选生存方式”的局限感如何保留？访谈中“用户需求变化”的判断是否有测试数据支撑？</p><p><small>来源：<a href="http://www.chuapp.com/article/291804.html">触乐</a></small></p><p><small>原文发布：2026-12-01 20:35（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>物原科技发布物理世界模拟器TensorOrbit</title>
-  <link>https://www.qbitai.com/2026/11/513865.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e16ae6a79d6d706cbcb54561</guid>
-  <pubDate>Mon, 30 Nov 2026 06:34:16 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>物原科技发布物理世界模拟器TensorOrbit，称其可直接从图像或第一视角视频构建可交互环境，让代码智能体在模拟中反复试错学习操作技能，无需传统仿真器或真机迭代，并称已完成100万个可交互场景转换。</p><p><small>来源：<a href="https://www.qbitai.com/2026/11/513865.html">量子位</a></small></p><p><small>原文发布：2026-11-30 14:34（北京时间）</small></p>]]></description>
+  <title>游戏剧情设计：情感、时间与空间节奏的拆解</title>
+  <link>https://www.gameres.com/901203752.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5d8e87382b8867a424005e74</guid>
+  <pubDate>Tue, 01 Dec 2026 00:53:00 +0000</pubDate>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>网易游戏设计师石老师从代入感、阶段性、拓展性、表现力四方面分析游戏剧情特点，将剧情节奏拆为情感、时间、空间三类，结合《一梦江湖》华山新手主线说明开端、发展、高潮、结局的写法，并给出看、思、静、听、练五条日常方法。</p><p><strong>设计选择</strong><br>作者以情感曲线为框架，主张开端平缓加小突变并埋伏笔，发展避免情感重复，高潮分善恶对决与引发思考的抉择两类，结局求情理之中意料之外；短剧情直接切入高潮，章节间需有成长感。</p><p><strong>策划视角</strong><br>可对照《一梦江湖》案例，检验作者提出的情感曲线与伏笔设置，在具体任务链中是否可操作、如何量化验证。</p><p><small>来源：<a href="https://www.gameres.com/901203752.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-01 08:53（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>范式智能开源Phai-A1与Phai-M1模型权重</title>
-  <link>https://www.qbitai.com/2026/11/513820.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8f8cc6a33d031883b4111f7a</guid>
-  <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
+  <title>DR Tulu 2：在模拟环境中训练的开放深度研究智能体</title>
+  <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-36907bd558b3514052cf42c5</guid>
+  <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>范式智能（原第四范式）于11月25日开源首批自研基础模型Phai-A1和Phai-M1，权重已在Hugging Face与ModelScope上线，支持本地部署、二次开发和领域微调。Phai-A1为35B MoE架构，面向代码与Agent场景；Phai-M1面向视频生成。</p><p><small>来源：<a href="https://www.qbitai.com/2026/11/513820.html">量子位</a></small></p><p><small>原文发布：2026-11-30 11:41（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</small></p><p>发布DR Tulu 2开放深度研究智能体及DR-Anything框架，后者可从文档集合与种子问题自动生成训练问题、评分标准和本地搜索环境。4B参数模型在10项基准中的9项上超过开放DR智能体基线，并公开模型权重、方法、训练基础设施与模拟环境。</p><p><small>来源：<a href="https://huggingface.co/blog/allenai/dr-tulu2">HuggingFace Blog</a></small></p><p><small>原文发布：2026-12-01 23:56（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Simon Willison谈编程智能体普及后工程师角色的变化</title>
-  <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d5e9d4641b97f940f33e5457</guid>
-  <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+  <title>Netomi推出基于OpenAI模型的企业智能体数字体验平台</title>
+  <link>https://openai.com/business/customer-stories/netomi-2026</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d9e97c04f89fc18908a69aac</guid>
+  <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</small></p><p>Simon Willison在Lenny播客中回顾过去十二个月编程智能体普及给软件工程带来的变化，认为写代码这一环节正在淡化，而判断该做什么、权衡取舍、保证性能与安全等仍是工程师职责。</p><p><small>来源：<a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Simon Willison</a></small></p><p><small>原文发布：2026-11-30 07:58（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Netomi unlocks the agentic web for the enterprise</small></p><p>Netomi发布Agentic Digital Experience Studio，基于OpenAI模型，用流式智能体架构、图结构数字世界模型和预推理三项技术，在品牌网站与App中根据用户行为实时调整内容、布局与推荐，并提供模拟测试与效果观测工具。</p><p><small>来源：<a href="https://openai.com/business/customer-stories/netomi-2026">OpenAI</a></small></p><p><small>原文发布：2026-11-30 16:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>阶跃发布旗舰模型Step 5：600B参数、主打编程与办公场景</title>
+  <link>https://www.qbitai.com/2026/12/514193.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-edabe9710b57ddd5dd35c0ce</guid>
+  <pubDate>Tue, 01 Dec 2026 09:39:13 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>阶跃星辰发布旗舰基座模型Step 5，延续600B总参数、27B激活参数架构，支持1M上下文，主打Coding与Working场景。据Artificial Analysis评测，其综合智能指数为40分，在参数低于万亿的模型中居首，单任务输出Token与API成本较Preview版下降。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/514193.html">量子位</a></small></p><p><small>原文发布：2026-12-01 17:39（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>初光2026 AI游戏论坛：AI如何改变游戏创作与生产管线</title>
+  <link>https://www.qbitai.com/2026/12/514008.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-444490935d8f53b4d350ede0</guid>
+  <pubDate>Tue, 01 Dec 2026 00:33:12 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位报道腾讯游戏学堂主办的初光2026 AI游戏论坛，介绍论坛上讨论的AI游戏趋势：跨界创作者增多、AI工具从单次生成延伸到资产加工与代码验证、腾讯GIGA与GNPC团队在FPS智能体和游戏AI教练上的技术方案，以及ARC实验室在世界模型方向的研究。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/514008.html">量子位</a></small></p><p><small>原文发布：2026-12-01 08:33（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Simon Willison制作周进度可视化工具对比Claude Code配额</title>
+  <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d714851773711cf8f43abbe7</guid>
+  <pubDate>Mon, 30 Nov 2026 19:57:27 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Week Progress</small></p><p>Simon Willison称其Anthropic订阅配额每周三上午11点重置，而Claude Code以百分比显示用量；他因此做了一个把一周时间进度可视化为百分比的工具，便于与配额消耗对比。</p><p><small>来源：<a href="https://simonwillison.net/2026/Nov/30/week-progress/">Simon Willison</a></small></p><p><small>原文发布：2026-12-01 03:57（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>
