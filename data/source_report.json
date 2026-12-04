@@ -1,6 +1,141 @@
 {
-  "checked_at": "2026-12-02T21:51:04.124465+00:00",
+  "checked_at": "2026-12-04T01:19:12.371972+00:00",
   "sources": [
+    {
+      "id": "steam-factorio",
+      "name": "Steam · Factorio",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/427520/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-23（北京时间）"
+    },
+    {
+      "id": "steam-rimworld",
+      "name": "Steam · RimWorld",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/294100/",
+      "state": "ok",
+      "count": 1,
+      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-04（北京时间）"
+    },
+    {
+      "id": "steam-hades",
+      "name": "Steam · Hades",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/1145360/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-24（北京时间）"
+    },
+    {
+      "id": "steam-slay-the-spire",
+      "name": "Steam · Slay the Spire",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/646570/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-10-30（北京时间）"
+    },
+    {
+      "id": "steam-dead-cells",
+      "name": "Steam · Dead Cells",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/588650/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-06-15（北京时间）"
+    },
+    {
+      "id": "steam-balatro",
+      "name": "Steam · Balatro",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/2379780/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-05-05（北京时间）"
+    },
+    {
+      "id": "steam-stardew-valley",
+      "name": "Steam · Stardew Valley",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/413150/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-21（北京时间）"
+    },
+    {
+      "id": "steam-civilization-vi",
+      "name": "Steam · Sid Meier's Civilization VI",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/289070/",
+      "state": "ok",
+      "count": 1,
+      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-04（北京时间）"
+    },
+    {
+      "id": "steam-dwarf-fortress",
+      "name": "Steam · Dwarf Fortress",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/975370/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-25（北京时间）"
+    },
+    {
+      "id": "steam-no-mans-sky",
+      "name": "Steam · No Man's Sky",
+      "platform": "steam",
+      "url": "https://store.steampowered.com/news/app/275850/",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-25（北京时间）"
+    },
+    {
+      "id": "factorio-friday-facts",
+      "name": "Factorio · Friday Facts",
+      "platform": "developer_blog",
+      "url": "https://factorio.com/blog/rss",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 10 条，收录 0 条；早于最近 720 小时 10 条；本轮最新原文日期 2026-10-23（北京时间）"
+    },
+    {
+      "id": "riot-tech-blog",
+      "name": "Riot Games · Tech Blog",
+      "platform": "developer_blog",
+      "url": "https://www.riotgames.com/en/news?q=tech%20blog",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 13 条，收录 0 条；早于最近 720 小时 13 条；本轮最新原文日期 2025-10-16（北京时间）"
+    },
+    {
+      "id": "riot-league-design",
+      "name": "League of Legends · Dev",
+      "platform": "developer_blog",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/",
+      "state": "ok",
+      "count": 1,
+      "detail": "读取正常，共检查 7 条，收录 1 条；早于最近 720 小时 6 条；本轮最新原文日期 2026-11-17（北京时间）"
+    },
+    {
+      "id": "itch-kenney-shape",
+      "name": "itch.io · Kenney Shape",
+      "platform": "itch",
+      "url": "https://kenney.itch.io/kenney-shape/devlog.rss",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 10 条，收录 0 条；早于最近 72 小时 10 条；本轮最新原文日期 2026-10-15（北京时间）"
+    },
+    {
+      "id": "itch-gmtk-platformer-toolkit",
+      "name": "itch.io · GMTK Platformer Toolkit",
+      "platform": "itch",
+      "url": "https://gmtk.itch.io/platformer-toolkit/devlog.rss",
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 3 条，收录 0 条；早于最近 720 小时 3 条；本轮最新原文日期 2022-11-25（北京时间）"
+    },
     {
       "id": "youtube-gmtk",
       "name": "Game Maker’s Toolkit",
@@ -83,148 +218,13 @@
       "detail": "公开会员日志候选；作者身份、经验与论证需编辑审核"
     },
     {
-      "id": "steam-factorio",
-      "name": "Steam · Factorio",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/427520/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-23（北京时间）"
-    },
-    {
-      "id": "steam-rimworld",
-      "name": "Steam · RimWorld",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/294100/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-28（北京时间）"
-    },
-    {
-      "id": "steam-hades",
-      "name": "Steam · Hades",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/1145360/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-24（北京时间）"
-    },
-    {
-      "id": "steam-slay-the-spire",
-      "name": "Steam · Slay the Spire",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/646570/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-10-30（北京时间）"
-    },
-    {
-      "id": "steam-dead-cells",
-      "name": "Steam · Dead Cells",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/588650/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-06-15（北京时间）"
-    },
-    {
-      "id": "steam-balatro",
-      "name": "Steam · Balatro",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/2379780/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-05-05（北京时间）"
-    },
-    {
-      "id": "steam-stardew-valley",
-      "name": "Steam · Stardew Valley",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/413150/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-21（北京时间）"
-    },
-    {
-      "id": "steam-civilization-vi",
-      "name": "Steam · Sid Meier's Civilization VI",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/289070/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-24（北京时间）"
-    },
-    {
-      "id": "steam-dwarf-fortress",
-      "name": "Steam · Dwarf Fortress",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/975370/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-25（北京时间）"
-    },
-    {
-      "id": "steam-no-mans-sky",
-      "name": "Steam · No Man's Sky",
-      "platform": "steam",
-      "url": "https://store.steampowered.com/news/app/275850/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-25（北京时间）"
-    },
-    {
-      "id": "factorio-friday-facts",
-      "name": "Factorio · Friday Facts",
-      "platform": "developer_blog",
-      "url": "https://factorio.com/blog/rss",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 10 条，收录 0 条；早于最近 720 小时 10 条；本轮最新原文日期 2026-10-23（北京时间）"
-    },
-    {
-      "id": "riot-tech-blog",
-      "name": "Riot Games · Tech Blog",
-      "platform": "developer_blog",
-      "url": "https://www.riotgames.com/en/news?q=tech%20blog",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 13 条，收录 0 条；早于最近 720 小时 13 条；本轮最新原文日期 2025-10-16（北京时间）"
-    },
-    {
-      "id": "riot-league-design",
-      "name": "League of Legends · Dev",
-      "platform": "developer_blog",
-      "url": "https://www.leagueoflegends.com/en-us/news/dev/",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取正常，共检查 7 条，收录 1 条；早于最近 720 小时 6 条；本轮最新原文日期 2026-11-17（北京时间）"
-    },
-    {
-      "id": "itch-kenney-shape",
-      "name": "itch.io · Kenney Shape",
-      "platform": "itch",
-      "url": "https://kenney.itch.io/kenney-shape/devlog.rss",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 10 条，收录 0 条；早于最近 72 小时 10 条；本轮最新原文日期 2026-10-15（北京时间）"
-    },
-    {
-      "id": "itch-gmtk-platformer-toolkit",
-      "name": "itch.io · GMTK Platformer Toolkit",
-      "platform": "itch",
-      "url": "https://gmtk.itch.io/platformer-toolkit/devlog.rss",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 3 条，收录 0 条；早于最近 720 小时 3 条；本轮最新原文日期 2022-11-25（北京时间）"
-    },
-    {
       "id": "web-b8285cb6e3",
       "name": "Game Developer",
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "state": "ok",
-      "count": 9,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 9 条候选"
+      "count": 11,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 11 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -259,8 +259,8 @@
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
       "state": "ok",
-      "count": 4,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 4 条候选"
+      "count": 5,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 5 条候选"
     },
     {
       "id": "web-70e4da96dc",
@@ -277,8 +277,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gcores.com/rss",
       "state": "ok",
-      "count": 20,
-      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 20 条候选"
+      "count": 18,
+      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 18 条候选"
     },
     {
       "id": "web-68554a31d0",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 11,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 11 条候选"
+      "count": 12,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 12 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -295,8 +295,8 @@
       "platform": "网站 / RSS",
       "url": "https://danfelder.net/feed/",
       "state": "ok",
-      "count": 5,
-      "detail": "读取 10 条订阅记录；720 小时时间窗内取得 5 条候选"
+      "count": 4,
+      "detail": "读取 10 条订阅记录；720 小时时间窗内取得 4 条候选"
     },
     {
       "id": "web-e9d4bd9534",
@@ -314,7 +314,7 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 20,
-      "detail": "读取 1437 条订阅记录；720 小时时间窗内取得 20 条候选"
+      "detail": "读取 1444 条订阅记录；720 小时时间窗内取得 20 条候选"
     },
     {
       "id": "web-0ea3c11e0b",
@@ -322,8 +322,8 @@
       "platform": "网站 / RSS",
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
-      "count": 15,
-      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 15 条候选"
+      "count": 14,
+      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 14 条候选"
     },
     {
       "id": "web-33e649875b",
@@ -332,7 +332,7 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 20,
-      "detail": "读取 923 条订阅记录；720 小时时间窗内取得 20 条候选"
+      "detail": "读取 926 条订阅记录；720 小时时间窗内取得 20 条候选"
     },
     {
       "id": "web-d1c587ecba",
@@ -358,8 +358,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/list/25",
       "state": "ok",
-      "count": 6,
-      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 6 条候选"
+      "count": 3,
+      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 3 条候选"
     },
     {
       "id": "web-2c4b61fbd7",
@@ -376,8 +376,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-news/",
       "state": "ok",
-      "count": 4,
-      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 4 条候选"
+      "count": 5,
+      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 5 条候选"
     },
     {
       "id": "manual-inbox",
