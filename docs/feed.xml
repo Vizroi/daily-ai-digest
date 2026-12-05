@@ -4,177 +4,169 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 15 条，策划精选 1 篇，AI 快讯 3 条，AI 精选 2 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 14 条，策划精选 3 篇，AI 快讯 3 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 09:20:07 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 16:13:54 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>库洛公布多人动作游戏《不完全燃烧》</title>
-  <link>https://www.gcores.com/articles/223094</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e9b55fa1852775c170e541ae</guid>
-  <pubDate>Thu, 03 Dec 2026 10:56:59 +0000</pubDate>
+  <title>《燕云十六声》二周年发布会公布新版本与2027年计划</title>
+  <link>https://www.gcores.com/articles/222767</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c987883df6d9d6cebc563bd0</guid>
+  <pubDate>Fri, 04 Dec 2026 14:30:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>库洛公布自研首款多人动作游戏《不完全燃烧》，玩家可在机械与魔法融合的幻想世界中探索各大陆，化身能力与个性各异的燃烧者，体验立体机动、构筑养成与自由探索，并可召集其他玩家共同战斗；官网已开放技术性测试招募问卷。</p><p><small>来源：<a href="https://www.gcores.com/articles/223094">机核</a> · <a href="http://www.chuapp.com/article/291809.html">触乐</a></small></p><p><small>原文发布：2026-12-03 18:56（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《燕云十六声》12月4日举行全球周年发布会，公布12月25日上线的二周年版本内容，包括身形自定义、盘龙棍武学、姑苏志怪地图与渡尘墟焕新，并预告2027年风云模式、重返河朔及与杨紫琼的合作。</p><p><small>来源：<a href="https://www.gcores.com/articles/222767">机核</a></small></p><p><small>原文发布：2026-12-04 22:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《天外世界2》首个剧情DLC“确保副作用”发售</title>
-  <link>https://www.gcores.com/articles/223080</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5867561d4c1cc37bc1ab7845</guid>
-  <pubDate>Thu, 03 Dec 2026 07:21:46 +0000</pubDate>
+  <title>W4 Games向Godot基金会捐赠主机移植技术</title>
+  <link>https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a631ebee416bf425c522d39a</guid>
+  <pubDate>Fri, 04 Dec 2026 18:09:10 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>黑曜石娱乐推出《天外世界2》首个剧情拓展DLC“确保副作用”，登陆Xbox Series X|S、Xbox PC App、Steam及PS5。玩家随求救信号登上废弃飞船，前往伊甸星球新区域“极乐谷”调查，选择将影响2027年春季推出的第二个DLC。</p><p><small>来源：<a href="https://www.gcores.com/articles/223080">机核</a></small></p><p><small>原文发布：2026-12-03 15:21（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Developers using Godot Engine can now port to console without going through W4 Games</small></p><p>W4 Games将其主机移植技术捐赠给Godot基金会，基金会将向获授权开发者免费提供移植工具，并计划近期支持PS5和Xbox Series X/S，同时推进对Nintendo Switch的支持。过渡阶段将于2027年某个未公布的时间开始。</p><p><small>来源：<a href="https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4">Game Developer</a> · <a href="https://80.lv/articles/godot-makes-console-porting-tools-free-for-developers/">80.lv</a> · <a href="https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation">GamesIndustry</a></small></p><p><small>原文发布：2026-12-05 02:09（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《碧蓝幻想Relink 无尽黄昏》ver.2.1.1更新上线</title>
-  <link>https://www.gcores.com/articles/223027</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6884aae00faa347546ecaa9e</guid>
-  <pubDate>Thu, 03 Dec 2026 03:52:59 +0000</pubDate>
+  <title>PUBG创作者工作室破产，地球级沙盒项目前景未明</title>
+  <link>https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ab3f04d09bf1997f14862946</guid>
+  <pubDate>Sat, 05 Dec 2026 00:25:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Cygames宣布《碧蓝幻想Relink 无尽黄昏》于12月3日发布ver.2.1.1更新，新增娜露梅与希耶提付费角色皮肤，切换后3D模型、主菜单立绘、奥义连锁立绘及部分战斗语音随之变化；同时追加随机匹配时由支援角色自动补齐队伍的功能。</p><p><small>来源：<a href="https://www.gcores.com/articles/223027">机核</a></small></p><p><small>原文发布：2026-12-03 11:52（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：PUBG Creator’s Studio Goes Bankrupt, Leaving Its Earth-Scale Sandbox in Limbo</small></p><p>由PUBG创作者Brendan Greene创办的阿姆斯特丹工作室PlayerUnknown Productions于8月18日被荷兰法院宣告破产。其生存游戏Prologue: Go Wayback!销量未达预期，公司未能获得新融资或找到买家，剩余25名员工的合同于8月21日终止。Project Artemis及Melba引擎的未来尚不明确。</p><p><small>来源：<a href="https://80.lv/articles/pubg-creator-s-studio-goes-bankrupt-leaving-its-earth-scale-sandbox-in-limbo/">80.lv</a> · <a href="https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy">Game Developer</a></small></p><p><small>原文发布：2026-12-05 08:25（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《边缘世界》1.7更新上线，从Unity迁移至自研引擎</title>
-  <link>https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575126</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-49905ce0371ce5196bbfa7b7</guid>
-  <pubDate>Thu, 03 Dec 2026 21:20:32 +0000</pubDate>
+  <title>《潜渊症》团队新作《雪原列车》2027年1月21日开启抢先体验</title>
+  <link>https://www.gcores.com/articles/223133</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6f026d6ec5266eba58f32f99</guid>
+  <pubDate>Fri, 04 Dec 2026 07:16:51 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Update 1.7 is out now</small></p><p>Ludeon Studios宣布《边缘世界》1.7更新上线，游戏从Unity迁移到自研的Waylith引擎。官方称画面与玩法不变，测试中运行速度提升2-4倍，1500个模组的加载时间从14分钟降至6分钟，旧存档与多数模组兼容。</p><p><small>来源：<a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575126">Steam · RimWorld</a></small></p><p><small>原文发布：2026-12-04 05:20（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>FakeFish开发、Shiro Unlimited发行的第一人称合作生存游戏《雪原列车》在PC GAMING SHOW公布发售日与售价：2027年1月21日登陆Steam抢先体验，国区70元，首两周九折。</p><p><small>来源：<a href="https://www.gcores.com/articles/223133">机核</a></small></p><p><small>原文发布：2026-12-04 15:16（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity与Google Play在尼日利亚、南非和肯尼亚推出免费游戏开发者培训</title>
-  <link>https://unity.com/blog/google-play-unity-program</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ccd77a2cb61ee4300e944e35</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <title>Itch.io在Steam Next Fest取消后推出新游戏与试玩节</title>
+  <link>https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-befb56955614dcab207bbe9b</guid>
+  <pubDate>Wed, 02 Dec 2026 14:30:40 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya</small></p><p>Unity与Google Play开放Unity x Google Play游戏开发者培训项目申请，面向尼日利亚、南非和肯尼亚的18岁以上人士，提供五个月免费线上课程，含Unity Academy自学、直播课、考试辅导和Unity Certified Associate考试券，申请截止2026年12月13日。</p><p><small>来源：<a href="https://unity.com/blog/google-play-unity-program">Unity</a></small></p><p><small>原文发布：2026-12-03 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest</small></p><p>Itch.io宣布举办首届“新游戏、试玩及更多”节，提交于2027年2月15日截止，活动随后举行。首次发布或重大更新项目可参加，需可试玩、有项目页并披露AI使用；平台将审核，禁止低质、垃圾及批量提交。</p><p><small>来源：<a href="https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest">GamesIndustry</a></small></p><p><small>原文发布：2026-12-02 22:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>neexo介绍AI生成PLC代码并用Unity数字孪生测试的工作流</title>
-  <link>https://unity.com/blog/ai-plc-testing-unity-digital-twin</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-99ab2a504a1f8ca1f68184cb</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <title>Unity公布2026年11月Made with Unity游戏发行回顾</title>
+  <link>https://unity.com/blog/games-made-with-unity-november-2026-releases</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-458de9957ec376d63fbbf177</guid>
+  <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：What happens when AI can test your machine software?</small></p><p>neexo公司CEO介绍其工作流：AI在工程师设定的范围内修改PLC代码，先在代码仓库做编译、需求与回归检查，再在Unity数字孪生中按物理行为测试，由工程师审批后才上真机。文中称预期可缩短调试、减少FAT问题，但尚无测量数据。</p><p><small>来源：<a href="https://unity.com/blog/ai-plc-testing-unity-digital-twin">Unity</a></small></p><p><small>原文发布：2026-12-03 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Games made with Unity: November 2026 in review</small></p><p>Unity官方文章汇总2026年11月使用Unity引擎发行或进入抢先体验的游戏，按动作、卡牌、模拟、策略等类型列出作品与发行日期，并提及Unite Tokyo 2026上的Unity CLI 1.0、Synty Studios加入及Unity Fellowship计划。</p><p><small>来源：<a href="https://unity.com/blog/games-made-with-unity-november-2026-releases">Unity</a></small></p><p><small>原文发布：2026-12-04 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>育碧谈《雷曼传奇》重制版3D化与7000余段手K动画</title>
-  <link>https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b0b3e8b5f35a95054a932859</guid>
-  <pubDate>Fri, 04 Dec 2026 00:17:00 +0000</pubDate>
+  <title>Unity U/Day Houston：能源与海工企业谈实时3D中的数据整合与AI应用</title>
+  <link>https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e1300a437f1cea0fa8928001</guid>
+  <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How Ubisoft Rebuilt Rayman Legends in 3D With Over 7,000 Handcrafted Animations</small></p><p>育碧蒙彼利埃与米兰工作室受访介绍《雷曼传奇》重制版：在Snowdrop引擎中把原2D平台游戏重建为2.5D，角色在ZBrush建模、Maya绑定，制作超过7000段全手K动画，并新增过场与配音。</p><p><small>来源：<a href="https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations/">80.lv</a></small></p><p><small>原文发布：2026-12-04 08:17（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Data is king: What energy &amp; offshore leaders are saying about AI-driven opportunities in real-time 3D simulation</small></p><p>Unity于2026年11月3日在休斯敦举办U/Day活动，雪佛龙、埃克森美孚、壳牌等企业代表讨论如何整合分散的3D数据、保障数据完整性，并用AI加速实时仿真开发、在应用中嵌入对话式AI。</p><p><small>来源：<a href="https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai">Unity</a></small></p><p><small>原文发布：2026-12-04 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>研究称2026年11月Steam超八成新作峰值未过10人</title>
-  <link>https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1f846ea17668e2a70b540028</guid>
-  <pubDate>Thu, 03 Dec 2026 23:23:00 +0000</pubDate>
+  <title>Netflix动画总监分享《Steps》角色动画幕后</title>
+  <link>https://80.lv/articles/netflix-s-animation-supervisor-shared-a-behind-the-scenes-look-at-steps/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2f1d80ad069efa5cde424780</guid>
+  <pubDate>Fri, 04 Dec 2026 17:24:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Steam&#x27;s Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players</small></p><p>据Alinea Analytics研究，2026年11月Steam上11127款游戏、试玩与DLC中约83%未超过10名同时在线玩家；2026年至今发布量已超7.4万，Valve因审核积压取消2027年2月Steam Next Fest。</p><p><small>来源：<a href="https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/">80.lv</a></small></p><p><small>原文发布：2026-12-04 07:23（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Netflix&#x27;s Animation Supervisor Shared a Behind-the-Scenes Look at Steps</small></p><p>Netflix动画总监Abby Boyce展示新片《Steps》中粉发反派Priscilla的动画制作过程：她亲自拍摄真人表演作为动作参考，并公开从blockout到抛光阶段的片段，涉及两场戏及一段舞蹈参考。</p><p><small>来源：<a href="https://80.lv/articles/netflix-s-animation-supervisor-shared-a-behind-the-scenes-look-at-steps/">80.lv</a></small></p><p><small>原文发布：2026-12-05 01:24（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>动视收购Methodical Games，由其主导开发下一部《光环》</title>
-  <link>https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b0db40289b3477c055c8c5dc</guid>
-  <pubDate>Thu, 03 Dec 2026 20:30:00 +0000</pubDate>
+  <title>Nodevember 2026程序化艺术挑战作品精选</title>
+  <link>https://80.lv/articles/nodevember-2026-highlights-from-annual-procedural-art-challenge/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b62fbac8fb556a356181b919</guid>
+  <pubDate>Fri, 04 Dec 2026 17:09:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Activision acquires Methodical Games to develop next Halo title</small></p><p>动视与Xbox收购了由Epic、Respawn和Infinity Ward前员工组成的北卡罗来纳工作室Methodical Games，该工作室将主导下一部《光环》的开发，交易价格未披露。此前Xbox旗下Halo Studios曾推出初代重制版，但未获选开发新作。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title">Game Developer</a></small></p><p><small>原文发布：2026-12-04 04:30（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Nodevember 2026: Highlights From Annual Procedural Art Challenge</small></p><p>80.lv汇总了2026年Nodevember程序化艺术挑战的部分作品。该活动要求参与者按每日提示，用自选软件的程序化技术创作。文中提到部分艺术家免费公开作品，如Alex Martinelli的羽毛设置和CMZW的动画材质。</p><p><small>来源：<a href="https://80.lv/articles/nodevember-2026-highlights-from-annual-procedural-art-challenge/">80.lv</a></small></p><p><small>原文发布：2026-12-05 01:09（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《空洞骑士：丝之歌》同人3D作品呈现2D画风</title>
-  <link>https://80.lv/articles/this-awesome-3d-hollow-knight-fan-art-looks-like-a-2d-artwork/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e6a0f207b96cde731ff458d1</guid>
-  <pubDate>Thu, 03 Dec 2026 19:34:00 +0000</pubDate>
+  <title>前EA高管谈AI工具、游戏教育与好莱坞模式</title>
+  <link>https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9dfafabb0aaada9d97d74023</guid>
+  <pubDate>Fri, 04 Dec 2026 17:05:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Awesome 3D Hollow Knight Fan Art Looks Like a 2D Artwork</small></p><p>80.lv报道，创作者TheMathewFlames用Blender制作了《空洞骑士：丝之歌》资料片Sea of Sorrow的同人场景，画面中Hornet在钓鱼，模仿2D插画质感；该作品在Team Cherry直播两天后发布。</p><p><small>来源：<a href="https://80.lv/articles/this-awesome-3d-hollow-knight-fan-art-looks-like-a-2d-artwork/">80.lv</a></small></p><p><small>原文发布：2026-12-04 03:34（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：&quot;They&#x27;re making entertainment in a factory, not a studio&quot; – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model</small></p><p>GamesIndustry采访前EA首席创意官Bing Gordon与前THQ高管、现南加州大学游戏项目负责人Danny Bilson，讨论游戏教育如何应对就业压力、游戏业向好莱坞项目制雇佣模式转变，以及生成式AI工具对创作流程的影响。</p><p><small>来源：<a href="https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model">GamesIndustry</a></small></p><p><small>原文发布：2026-12-05 01:05（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>动视QA测试员工会合同获批准，涵盖加薪与AI使用限制</title>
-  <link>https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-fa7520d3f32cc9e93757280f</guid>
-  <pubDate>Thu, 03 Dec 2026 19:30:00 +0000</pubDate>
+  <title>英国政府研究：45%儿童在开箱上花钱，推出四点计划加强保护</title>
+  <link>https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-139a3b4a12e67143656dac3d</guid>
+  <pubDate>Fri, 04 Dec 2026 15:12:20 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Activision QA testers win a victory with a ratified union contract</small></p><p>动视QA测试员工会AQAU-CWA经两年谈判批准三年期合同，覆盖260名测试员，内容包括加薪、正式申诉程序、限制强制加班、对单方面引入AI设限及裁员召回权，工会称罢工得以避免。</p><p><small>来源：<a href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract">Game Developer</a></small></p><p><small>原文发布：2026-12-04 03:30（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards</small></p><p>英国数字、文化、媒体和体育部援引2024年对2500余名儿童和2300名家长的调查称，45%的儿童曾用真钱购买开箱，三分之一家长不了解这一随机机制；该部门在与行业及UKIE会商后发布四点计划，涵盖年龄验证、风险认知、信息透明和监测报告。</p><p><small>来源：<a href="https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards">GamesIndustry</a></small></p><p><small>原文发布：2026-12-04 23:12（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Future公司游戏品牌称处于转型期，全年亏损2.02亿英镑</title>
-  <link>https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f688136af097a54da8a16e35</guid>
-  <pubDate>Thu, 03 Dec 2026 16:11:20 +0000</pubDate>
+  <title>米哈游《星布谷地》公测：生活模拟与慢社交设计</title>
+  <link>http://www.chuapp.com/article/291813.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-4f5af35a586d0b838492aa6a</guid>
+  <pubDate>Fri, 04 Dec 2026 11:15:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Media publisher Future says its gaming brands are &quot;in transition&quot; as it posts £202m loss</small></p><p>Future PLC公布全年亏损2.02亿英镑，将PC Gamer、GamesRadar+等游戏品牌列为“转型中”，称PC Gamer转向真人原创专业内容、短视频与会员制，并减少对谷歌搜索流量的依赖。</p><p><small>来源：<a href="https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss">GamesIndustry</a></small></p><p><small>原文发布：2026-12-04 00:11（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐报道米哈游首款生活模拟游戏《星布谷地》于12月4日公测，介绍其星球概念、慢生活玩法、AI NPC娜洛、非强制社交与外观付费设计，以及季节活动和长线运营思路。</p><p><small>来源：<a href="http://www.chuapp.com/article/291813.html">触乐</a></small></p><p><small>原文发布：2026-12-04 19:15（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Google Labs推出AI游戏创作工具Pillowfort</title>
-  <link>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-24965ea167ec2dc4b5908594</guid>
-  <pubDate>Thu, 03 Dec 2026 15:55:13 +0000</pubDate>
+  <title>触乐夜话：从老北京拔根大赛谈非电子复古游戏</title>
+  <link>http://www.chuapp.com/article/291810.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-553702077a4b470469a70873</guid>
+  <pubDate>Fri, 04 Dec 2026 11:15:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Google unveils new AI game dev tool called Pillowfort</small></p><p>Google Labs发布实验性网页工具Pillowfort，基于Gemini 4，可从想法或草图快速生成可玩的2D或3D游戏，支持在实时游戏画面上圈画标注并对话式修改，成品可通过浏览器链接游玩或导出ZIP。</p><p><small>来源：<a href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort">Game Developer</a></small></p><p><small>原文发布：2026-12-03 23:55（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐作者由2026年第四届老北京拔根大赛的UP主vlog谈起，介绍拔根这一北方秋季叶柄对拉游戏的规则、养根与作弊方式，以及现场设读书盲盒、更像户外游园会的情况，并设想做一款拔根题材电子游戏。</p><p><small>来源：<a href="http://www.chuapp.com/article/291810.html">触乐</a></small></p><p><small>原文发布：2026-12-04 19:15（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>游戏工作室集体模式：独立开发者的第三条路</title>
-  <link>https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a9672517691c52d238b4bf3b</guid>
-  <pubDate>Thu, 03 Dec 2026 15:51:40 +0000</pubDate>
+  <title>中国音数协臧永清在2026电竞产业年会致辞谈四点发展意见</title>
+  <link>http://www.chuapp.com/article/291816.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a99a1020e1908e7fa53cac75</guid>
+  <pubDate>Fri, 04 Dec 2026 10:04:11 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward</small></p><p>文章介绍游戏行业出现的工作室集体模式，以Kepler Interactive、Isle of Strays、Nova Assembly等为例，说明这类组织通过股权互换或控股结构让各工作室保持独立，同时共享资金、法务、营销等资源以分散风险。</p><p><strong>背景与变化</strong><br>作者通过采访三个集体的创始人，归纳其具体结构：Isle of Strays采用交叉持股，Nova Assembly由控股公司持各工作室51%股份；并记录创始人关于风险分散、摆脱发行商依赖的论据。</p><p><strong>策划视角</strong><br>可追问：交叉持股与控股两种结构在决策权、退出机制和失败工作室处置上有何差异，采访中的说法是否有独立数据支撑？</p><p><small>来源：<a href="https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward">GamesIndustry</a></small></p><p><small>原文发布：2026-12-03 23:51（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026年度中国电竞产业年会在北京石景山举办，中国音像与数字出版协会理事长臧永清致辞，称行业已由流量规模导向转向质量效益优先，并提出内容供给、电竞+业态融合、科技创新、国际合作四点意见。</p><p><small>来源：<a href="http://www.chuapp.com/article/291816.html">触乐</a> · <a href="http://www.chuapp.com/article/291815.html">触乐</a> · <a href="http://www.chuapp.com/article/291814.html">触乐</a></small></p><p><small>原文发布：2026-12-04 18:04（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Dino Patti讲述与Playdead商标版权诉讼庭审经过</title>
-  <link>https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-072399a8aa4d70f67db3177f</guid>
-  <pubDate>Thu, 03 Dec 2026 14:58:20 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Dino Patti: &quot;Playdead&#x27;s lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge&quot;</small></p><p>Playdead联合创始人Dino Patti在LinkedIn发文，讲述Arnt Jensen以商标和版权侵权起诉他的三天庭审情况，称对方律师态度强硬，并列出关于创始人身份、公司成立时间、和解尝试和头衔使用等争议点；判决将于2027年1月26日公布。</p><p><small>来源：<a href="https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge">GamesIndustry</a></small></p><p><small>原文发布：2026-12-03 22:58（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>《Greak 2》如何用同一套玩法支撑单人、本地与在线合作</title>
-  <link>https://unity.com/blog/greak-2-unity-solo-local-online-co-op</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-089a79557cf0e4f786f19912</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <title>《怪物猎人 荒野》NS2版评测：掌机模式的取舍</title>
+  <link>https://www.gcores.com/articles/222977</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-fc82e4e9ff6abb604a1b45c9</guid>
+  <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p><small>原标题：Designing Greak 2: Alliance of the Storms for solo, local, and online co-op</small></p><p>Unity官方文章采访Navegante团队，介绍《Greak 2: Alliance of the Storms》围绕Greak与Adara两个角色而非两名玩家设计，让单人切换、本地双人和在线合作共用同一套玩法系统，并说明Photon Fusion联机架构、双维度渲染与性能优化做法。</p><p><strong>设计选择</strong><br>作者归纳团队取舍：以“单人即只有一名活跃玩家的多人会话”为原则，关卡、能力与Paired Usables在各模式复用；联机用Host/Client与状态同步，表现层本地运行；本地合作不分屏，用着色器按角色距离控制透明度。</p><p><strong>策划视角</strong><br>可追问：把单人视为多人会话的特例，在哪些机制上会带来额外复杂度？文中“部分关卡帧率提升近50%”来自团队自述，可考察其测量条件与可复现性。</p><p><small>来源：<a href="https://unity.com/blog/greak-2-unity-solo-local-online-co-op">Unity</a></small></p><p><small>原文发布：2026-12-03 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>作者体验12月4日登陆NS2的《怪物猎人 荒野》，指出掌机模式画面明显缩水，但30fps锁定模式运行稳定、狩猎乐趣基本保留；同时提到Joy-Con 2手感、小屏幕UI阅读和续航消耗等问题，并说明不支持跨平台存档共享。</p><p><strong>设计选择</strong><br>作者以掌机与底座两种模式的实际游玩为依据，比较画质、帧率稳定性与操作手感，认为稳定30fps比解锁后更流畅但波动明显的帧率更适合狩猎，并强调便携与离线游玩是其核心价值。</p><p><strong>策划视角</strong><br>可关注：在性能受限的掌机上，稳定低帧率与高帧率波动之间如何取舍，以及UI缩放、手柄手感等移植适配问题对长时间狩猎体验的影响。</p><p><small>来源：<a href="https://www.gcores.com/articles/222977">机核</a></small></p><p><small>原文发布：2026-12-05 09:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Momentic用GPT模型构建随产品变化自维护的软件测试</title>
-  <link>https://openai.com/business/customer-stories/momentic</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9a221c0236cb68162914bbe2</guid>
-  <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+  <title>触乐专访《崩落之国》制作人：Cygames小团队如何做减法</title>
+  <link>http://www.chuapp.com/article/291812.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f7929b2e093e4653f64d25de</guid>
+  <pubDate>Fri, 04 Dec 2026 05:30:00 +0000</pubDate>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>Cygames成立新品牌CygamesEdge，首作《崩落之国》由不到10人核心团队与ZEREO共同开发，约一年半完成。制作人滨田修一郎谈玩法、操作手感、关卡与美术取舍，以及压缩剧情规模的过程。</p><p><strong>设计选择</strong><br>作者借访谈呈现团队的具体取舍：把操作改为强惯性以制造紧张感，关卡由创意总监一人完成，因预算限制砍掉剧情内容，改用留白式叙事。</p><p><strong>策划视角</strong><br>可研究：在不到10人、一年半周期的约束下，强惯性操作与留白叙事如何共同服务于“向下”这一核心体验？</p><p><small>来源：<a href="http://www.chuapp.com/article/291812.html">触乐</a></small></p><p><small>原文发布：2026-12-04 13:30（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《剑隐侠踪录》制作人谈武侠游戏的设计</title>
+  <link>https://www.gcores.com/radios/223163</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-06ee78c0f5dacb3f580f3465</guid>
+  <pubDate>Fri, 04 Dec 2026 10:06:09 +0000</pubDate>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>机核播客节目邀请《剑隐侠踪录》制作人三黄，围绕武侠游戏展开对谈，讨论武侠味如何呈现。页面仅提供节目介绍与音频，未给出具体观点。</p><p><small>来源：<a href="https://www.gcores.com/radios/223163">机核</a></small></p><p><small>原文发布：2026-12-04 18:06（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Talk Python播客：Python 3.15与3.11使用话题</title>
+  <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9c6ef9564a5aa8c2cda51808</guid>
+  <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Momentic builds software tests that adapt as products change</small></p><p>Momentic介绍其基于GPT-6.2 Sol与GPT-6 Luna的测试代理：从自然语言意图生成测试，自动识别流程变化并修复用例，另推出AI QA工程师Mo，可并行测试应用并提交含复现步骤、日志和录屏的缺陷报告。</p><p><small>来源：<a href="https://openai.com/business/customer-stories/momentic">OpenAI</a></small></p><p><small>原文发布：2026-12-02 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Talk Python: Hello Python 3.15, now we can use 3.11</small></p><p>Simon Willison称其做客Talk Python播客，与Michael Kennedy讨论Datasette Lite、Datasette Agent、他关于Python 3.15意味着可以开始使用Python 3.11的文章等话题，并在结尾宣传PSF年度筹款和PyCon US 2027提案征集。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/4/talk-python/">Simon Willison</a></small></p><p><small>原文发布：2026-12-05 07:54（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Datasette 中创建表与录入数据：Advent 第三天</title>
-  <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c855b9ac2b4248990fb6abe2</guid>
-  <pubDate>Thu, 03 Dec 2026 23:59:21 +0000</pubDate>
+  <title>Datasette Lite：用WebAssembly在浏览器运行Datasette</title>
+  <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-21846300550cca5eb87278cb</guid>
+  <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Creating tables and data entry in Datasette (Datasette Advent Day 3)</small></p><p>Simon Willison 介绍 Datasette 中创建表、插入与更新数据、修改表结构以及设置外键和多对多关系的操作，并演示 Datasette 1.0a47 新增的为表设置“标签列”功能，使关系引用时能自动选取用于概括该表的列。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Simon Willison</a></small></p><p><small>原文发布：2026-12-04 07:59（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</small></p><p>Simon Willison介绍Datasette Lite：借助WebAssembly和Pyodide，在浏览器中运行原本服务端的Datasette Python Web应用，并附视频说明其用途，演示使用2019年松鼠普查数据在地图上展示。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">Simon Willison</a></small></p><p><small>原文发布：2026-12-05 07:34（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>datasette-graphql 3.1a0 发布：查询以登录用户身份运行</title>
-  <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-98ea0402b2831b3843a31420</guid>
-  <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
+  <title>腾讯发布分层具身智能架构Apexio-1.0并开源</title>
+  <link>https://www.qbitai.com/2026/12/514888.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a26b590548689437cb78eb05</guid>
+  <pubDate>Fri, 04 Dec 2026 01:39:44 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：datasette-graphql 3.1a0</small></p><p>Datasette 的 GraphQL 插件发布 3.1a0 版：GraphQL 查询改为以已登录用户身份执行，可访问需要认证的实例和数据表；GraphiQL 从 1.5.1 升级到 4.1.2，并修复 base_url 下的端点指向；要求 Datasette 1.0a47 及以上。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">Simon Willison</a></small></p><p><small>原文发布：2026-12-04 03:04（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>OpenAI介绍衡量模型对齐的三种方法</title>
-  <link>https://openai.com/index/how-we-measure-alignment</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b156332bec32d2585b4d391d</guid>
-  <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-  <category>AI 精选</category>
-  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：How we measure alignment</small></p><p>OpenAI发文说明其衡量模型对齐的三类手段：针对已知风险的静态评测、训练与部署环境中的行为观察，以及用审计智能体对抗性诱发失准行为，并讨论各自的局限与互补关系。</p><p><small>来源：<a href="https://openai.com/index/how-we-measure-alignment">OpenAI</a></small></p><p><small>原文发布：2026-12-03 20:00（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>Intuit与OpenAI合作开发NightFalcon安全审查系统</title>
-  <link>https://openai.com/business/customer-stories/intuit</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5b37da69361d6d37524c4982</guid>
-  <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-  <category>AI 精选</category>
-  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：Intuit and OpenAI build NightFalcon to secure complex workflows</small></p><p>Intuit与OpenAI联合构建NightFalcon，利用OpenAI模型审查跨服务和仓库的业务流程安全漏洞，连接问题与业务影响，提供证据和修复步骤。Intuit称其发现的87%为已修复确认漏洞，其余为良性。</p><p><strong>背景与变化</strong><br>作者介绍NightFalcon的方法：先构建代码图映射服务与工作流，再由代理调查潜在漏洞，高严重性发现经对抗性审查，最终生成含证据与修复建议的报告。</p><p><strong>阅读问题</strong><br>可关注其代码图与代理对抗审查如何降低误报，以及87%这一自报数据缺少独立验证的问题。</p><p><small>来源：<a href="https://openai.com/business/customer-stories/intuit">OpenAI</a></small></p><p><small>原文发布：2026-12-03 22:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>腾讯Robotics X、福田实验室与混元团队联合发布并开源分层具身架构Apexio-1.0：常驻感知行动层持续执行并预测后果，快慢认知层按需介入，反射执行层负责高频控制。团队称真机长程任务成功率95%，认知成本较固定轮询降低约74%。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/514888.html">量子位</a></small></p><p><small>原文发布：2026-12-04 09:39（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>
