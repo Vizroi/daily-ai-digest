@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T07:57:46.453874+00:00",
+  "checked_at": "2026-12-07T08:44:58.810220+00:00",
   "sources": [
     {
       "id": "steam-factorio",
@@ -15,9 +15,9 @@
       "name": "Steam · RimWorld",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/294100/",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-04（北京时间）"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-12-04（北京时间）"
     },
     {
       "id": "steam-hades",
@@ -69,9 +69,9 @@
       "name": "Steam · Sid Meier's Civilization VI",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/289070/",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-04（北京时间）"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-12-04（北京时间）"
     },
     {
       "id": "steam-dwarf-fortress",
@@ -223,8 +223,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "state": "ok",
-      "count": 6,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 6 条候选"
+      "count": 2,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -232,8 +232,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamesindustry.biz/feed",
       "state": "ok",
-      "count": 14,
-      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 14 条候选"
+      "count": 7,
+      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 7 条候选"
     },
     {
       "id": "web-9667abeb70",
@@ -258,18 +258,18 @@
       "name": "Unity",
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
-      "state": "ok",
-      "count": 2,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 0 条候选"
     },
     {
       "id": "web-70e4da96dc",
       "name": "GameRes",
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/rss.xml",
-      "state": "ok",
-      "count": 20,
-      "detail": "读取 25 条订阅记录；72 小时时间窗内取得 20 条候选"
+      "state": "error",
+      "count": 0,
+      "detail": "网络请求超时；重试后仍失败"
     },
     {
       "id": "web-be9919cef9",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 9,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 9 条候选"
+      "count": 6,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 6 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -357,9 +357,9 @@
       "name": "GameRes 策划",
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/list/25",
-      "state": "ok",
-      "count": 3,
-      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 3 条候选"
+      "state": "degraded",
+      "count": 2,
+      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 2 条候选；其中 2 篇未能读取（ConnectionError）"
     },
     {
       "id": "web-2c4b61fbd7",
@@ -367,8 +367,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-development/",
       "state": "ok",
-      "count": 7,
-      "detail": "读取 16 篇文章页面；720 小时时间窗内取得 7 条候选"
+      "count": 6,
+      "detail": "读取 16 篇文章页面；720 小时时间窗内取得 6 条候选"
     },
     {
       "id": "web-5be5c101f0",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 202,
-    "deduplicated": 202,
-    "retained": 202,
+    "raw": 162,
+    "deduplicated": 162,
+    "retained": 162,
     "restricted_withheld": 0
   }
 }

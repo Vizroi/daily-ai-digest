@@ -1,30 +1,30 @@
 {
   "schema_version": 3,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T15:58:00.795325+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T16:45:55.816142+08:00",
   "news": [
     {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "89eb5de31aee7426",
-      "title": "经典射击手游如何迭代破圈？CFM周年庆暗藏版本答案",
-      "url": "https://www.gameres.com/901203804.html",
+      "key": "79af14664972ccfd",
+      "title": "《深空当铺：可能是偷的》废料客免费内容更新将于12月11日实装",
+      "url": "https://www.gcores.com/articles/223206",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GameRes"
+        "机核"
       ],
-      "published": "2026-12-04T10:12:00+00:00",
+      "published": "2026-12-07T01:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "CFM十一周年庆落地杭州，推出性能优化、地图焕新、安全升级等产品更新，公布CFML十周年赛制改革，联动西湖十景做线下快闪，为经典手游长线运营提供范式。",
+      "summary_raw": "《深空当铺：可能是偷的》废料客免费内容更新将于12月11日上线。此次更新将推出全新的废料客初始场景，并扩展枪匠玩法以支持玩家自行制作弹药。开发团队表示，目前公开的只是本次更新的一小部分，其余新增内容将在更新上线当天揭晓。“枪匠扩展：弹药复装”的内容包括： 新弹药：12号口径霰弹 新机器：弹药复装机，可在店铺打烊后的夜间制作弹药 原料：每发弹药都需要一个弹壳、一个弹头、底火和火药 口径规则：每种口径都需要专属的弹壳和弹头。底火和火药适用于所有口径。 回收利用：你可以清洗用过的弹壳并重复使用 火药：使用全新的化学配方制作 其他一切：其余复装材料均可通过3D打印制作 冬季特卖期间，《深空当铺：可能是偷的》 还将开启10%的限时折扣。",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -36,14 +36,14 @@
       },
       "members": [
         {
-          "title": "经典射击手游如何迭代破圈？CFM周年庆暗藏版本答案",
-          "url": "https://www.gameres.com/901203804.html",
-          "source": "GameRes",
+          "title": "《深空当铺：可能是偷的》废料客免费内容更新将于12月11日实装",
+          "url": "https://www.gcores.com/articles/223206",
+          "source": "机核",
           "lang": "zh",
-          "published": "2026-12-04T10:12:00+00:00"
+          "published": "2026-12-07T01:00:00+00:00"
         }
       ],
-      "score": 25,
+      "score": 30,
       "score_parts": [
         {
           "label": "来源",
@@ -55,7 +55,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -68,42 +68,120 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 45.76688759027778,
+      "age_hours": 7.765504483888889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "作为国内早期成熟的公平竞技FPS手游，穿越火线手游（CFM）已走过十一年时光。过去十年，它持续打磨射击手感、迭代玩法内容，积累起庞大的核心玩家群体。从长线运营的坐标来看，作为开启下一个十年的重要节点，这次周年庆典，注定非同一般。\n11月28日，CFM十一周年庆典正式落地杭州奥体中心“小莲花，本次周年庆典不仅基于玩家长期反馈，公布了游戏后续的更新规划，高光舞台更是轮番登场：特邀嘉宾姚晓棠登台献唱全新主题曲，Heartshot女团coser带来走秀表演，歌手那奇沃夫献上说唱演出。29日，西湖十景也首次对游戏IP开放合作，展开线下快闪活动，一次周年庆，放大成了一件城市级的热闹景象，把游戏氛围延伸到城市文旅场景之中。\n经典产品的迭代路径：从玩家心声到产品新生\n如果只用一句话概括CFM此次周年庆的产品动作，那就是：把玩家长期的吐槽，逐条做成了看得见的更新。11月上线的“火线新生”版本，是“新生计划”落地的首个版本，其核心逻辑是把游戏性能放在第一位，提升每一位CFer的游戏体验。\n引擎与性能：把跟手当成第一优先级。最硬的指标是Tick值（每秒服务器响应次数）从20提升到64，目前已完成团队普通爆破、超能爆破等模式的升级，后续将逐步拓展到生化、个人战等更多模式。对于Tick值提升带来的效果，在产品发布会环节策划用三个可量化指标说明：小卡顿发生频次、严重卡顿发生频次，以及代表极端场景最低帧率的“1%低帧”指标——三项均获改善。把性能优化放在玩法创新之前，并用可复核的指标对外披露，这本身就是长线运营进入精细化阶段的标志。\n地图焕新：品质升级，习惯不变。目前CFM已经完成4张经典地图的完全重制，并对8张爆破地图、6张团队竞技地图进行光影升级，但点位、手感、武器数值保持不变。这条“不动玩家肌肉记忆”的边界，是老IP焕新最容易被忽视、也最见功力的分寸感。明年，光影升级将延伸到生化地图，异域小城、回廊、卫星基地等地图还将做结构调整，改善攻守双方的对局环境，给玩家更多战术发挥的空间。对一款竞技游戏而言，“焕新而不改手感”可能比“推倒重来”更难，也更尊重核心用户。\n安全体系系统性升级：从严打击外挂，优化玩家体验。明年CFM将在游戏内上线“火线追击令”，核实外挂作弊后在现有分数补偿之外，扣除作弊者等额钻石平分给受影响玩家，账号封禁最高年限也从10年提升到20年。此外，安全智能助手小安接入举报通道，让玩家的外挂举报更方便。把补偿、封禁、举报做成闭环，意味着官方把公平视为竞技产品的底层基建，而非运营点缀。\n情怀资产与福利：让老玩家被看见。潜能突破系统将于1月上线，玩家可消耗赏金币与钻石升级经典武器、解锁更强性能，正面回应玩家“喜欢某把经典武器但强度不足、无法在对局中使用”的痛点。福利侧，CFM史上首次免费赠送王者级近战武“王者之铭”，支持ID自定义刻字——这把此前曾在游戏内预告的神秘福利，于发布会现场正式揭晓，成为周年庆最具诚意的抓手。\n2027路线图：把“新生”做成持续承诺。发布会预告了明年的内容：1月羊年专属挑战玩法。成功击败BOSS通关后， 可以获得端游经典复刻武器「阐释者三」；同时明年生化模式将推出六大赛季，陆续上线更多新地图、新角色、和全新玩法，并且白骨终结者、救赎猎手等人气老角色按“平衡性调整＋新技能机制”两个方向重做。不留悬念，只放真诚，真正把玩家的心声放在首位。\n电竞答卷：CFML十周年与移动电竞的“生态扩容”\nCFML自2016年开赛，走过十年，是国内最早一批移动电竞职业联赛之一，也是CF手游最高级别的职业竞技舞台。S20秋季赛总决赛作为十周年节点，不仅是一场冠军争夺，更是一次联赛未来形态的预演。\n决赛本身足够有叙事张力。KZ.斗鱼与Q9.快手打满六图：新异域小城Q9加时12:10先下一城，黑色城镇KZ 10:4扳平，离岛Q9 10:5再度领先，新供电所KZ 10:5追平，沙漠灰KZ 10:7反超，新鹰眼KZ 10:8锁定胜局，大比分4:2。KZ阵中，天意、念语、林准三名老将稳定输出，热恋、五岁两名小将快速成长；正是这套“老将压阵＋新人接班”的结构，让队伍在经历五连亚、时隔2436天后终结亚军魔咒。天意拿下FMVP，为这段漫长的等待画上句号。对联赛而言，一个“苦尽甘来”的冠军故事，恰恰是电竞内容最稀缺的情感资产。\n但真正的行业看点在赛制改革。面向2027年，CFML宣布三大方向：\n• 重构赛事布局：全年赛事由2个赛季扩充为春季赛、夏季赛、秋季赛共3个赛季，多轮接连开打，延长赛事热度与商业周期。\n• 扩容赛事生态：总参赛队伍扩充至16支，含10支职业战队与6支草根战队，6支草根战队全部通过大众赛事选拔产生，职业选手与民间高手同台，打破壁垒。\n• 革新赛制机制：常规赛全部改为瑞士轮，16队按战绩分组、战绩相近者直接交手，三胜晋级季后赛、三败止步，最终8队突围；季后赛保留双败淘汰，胜者组、败者组双线比拼，两队会师总决赛。\n把这三条放在一起看，指向的是移动电竞从观赏性向生态性的升级。三赛季解决的是“全年内容供给”问题，让联赛不再有明显的休赛空窗；草根通道解决的是“人才供应链”问题，把大众赛事与职业舞台打通，为联赛持续输送新鲜血液与本土叙事；瑞士轮解决的是“对抗密度与观赛体验”问题，让战绩相近的队伍更早相遇，减少垃圾时间。在移动电竞普遍面临用户增长放缓的当下，CFML选择在十周年节点做生态扩容而非单纯包装升级，提供了一个值得同行参照的思路：联赛的长期价值，最终取决于参与面的广度与对抗的质量，而非仅靠头部战队的明星效应。\n西湖快闪#会下雪的沙漠灰 玩家玩梗官方回应\n如果说产品与电竞是对内深耕，那么此次周年庆的线下布局则是向外破圈。随着周年庆版本更新，经典爆破地图沙漠灰推出雪景版本“寒沙初雪”，溅雪、雪坑、融雪、白雾、脚印一应俱全，天气会随射击与爆炸实时回应。\n沙漠灰下雪本是玩家多年来的梗与P图反差素材，配上“沙漠灰下雪了，你还会回来吗？”一类伤感文案流传；官方把这个梗真正做进游戏，话题#CFM沙漠灰真的下雪了 登上抖音热榜TOP1。这是一次典型的UGC梗文化官方收编——玩家的情感记忆被产品接住，再反哺为破圈话题。\nCFM周年庆的After Party中把这张会下雪的地图放到西湖十景（据了解这是西湖十景首次与游戏IP对外合作），线下雪景由中国美术学院游戏与动画学院共创，师生均参与其中，宣学君院长亦亲自投入。\n在我们看来，高校共创让游戏IP的内容生产多了一层产学研意味，也把“沙漠灰下雪”的线上梗实体化为可触摸的城市景观。活动以女团主角“云悠悠”为核心视觉，呼应游戏内新上的“角色看腿”功能，设置面向大众开放的走秀舞台，主打“人人都可以展现自己”。\n游戏IP不再局限于屏幕内的版本更新，而是走向城市公共空间，与文旅、商圈、高校形成共创联动。西湖十景的“首次“具有标志意义——顶级文旅地标向游戏IP开放，意味着游戏作为文化载体的社会认可度在提升。对长线IP而言，线下事件不仅是品牌曝光，更是把核心玩家的情感认同扩散为泛人群文化记忆的高效路径。\n结语\n杭州这一夜的金色雨，既属于KZ，也属于一个老IP的新生。十一年，足够让一款游戏从新品变成经典，也足够让一个联赛从探索走向成熟。此次CFM周年庆把产品发布、电竞比赛、线下文旅三条线收束到一起，让游戏IP扩展为文化载体与城市经济的连接器，在当下市场经济环境下更具有可圈可点之处。\n对于CFM这样一款11年的经典FPS手游，“听玩家的话”并不是一句公关话术，而是被拆解成引擎、地图、安全、福利、排期的具体工程。这为存量时代的长线产品提供了一个可参照的范式：产品新生不在于颠覆，而在于持续、可信地回应玩家心声。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "《深空当铺：可能是偷的》废料客免费更新12月11日上线",
+      "what": "《深空当铺：可能是偷的》将于12月11日推出废料客免费内容更新，新增废料客初始场景，并扩展枪匠玩法支持玩家自制弹药，包括12号口径霰弹、弹药复装机、弹壳清洗复用与化学配方制作火药等；开发团队称公开内容仅为更新的一部分。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "6a9179f5b6f0e9ea",
+      "title": "Fortnite Infinite Adds Barrier Bay Map, First-Person Mode & More",
+      "url": "https://80.lv/articles/fortnite-infinite-adds-barrier-bay-map-first-person-mode-more/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-07T08:24:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "After a win, you can start a new match with the loadout from the previous one.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Fortnite Infinite Adds Barrier Bay Map, First-Person Mode & More",
+          "url": "https://80.lv/articles/fortnite-infinite-adds-barrier-bay-map-first-person-mode-more/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-07T08:24:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 0.36550448388888884,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Fortnite Infinite Adds Barrier Bay Map, First-Person Mode & More\nAfter a win, you can start a new match with the loadout from the previous one.\nEpic Games has launched Fortnite Infinite, a new chapter for its online multiplayer game that introduces new gameplay features, alongside a fresh map and weapons. It went live on December 5 through the v44.00 update.\nBuilt as a \"next era,\" Fortnite Infinite lets players become Infinites after winning and carry their winning loadout into the next match. Fortnite Infinite also adds Battle Royale First-Person, a limited-time Zero Build mode where players fight from a first-person view.\nInfinite features a new map, Barrier Bay, with farmland, seaside towns, and Slurp-soaked terrain along a vast lake and remote mountains. The Storm can randomly split the map into separate safe zones, each with its own winner. The map is surrounded by a giant wall, which Epic teases is a mystery, at least for now. Barrier Bay hides new sprites, and players can track every one, along with all previous generations, in the new SpriteDeck.\nEpic Games\nEpic Games\nInfinite Rarity weapons, \"the most powerful gear in the game,\" include the Infinite Shatterpoint Shotgun, which fires a slug that explodes into cluster grenades on impact; the Infinite Stampede SMG, which grants players overdrive and faster fire while sprinting; and the Infinite Last Gasp Pistol, which inflicts extra damage with its last round.\nWall Walkers let players cling to the side of a building or cliff and climb without lowering their weapon. Fortnite Infinite also features Thor's Stormbreaker, Cyclops' Visor, and Mjolnir, alongside the ability to eliminate Infinites, eight new outfits, and more.\nEpic Games\nRead more about Fortnite Infinite here and subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "CFM十一周年：性能升级、CFML扩军与西湖联动",
-      "what": "穿越火线手游在十一周年庆典上公布“火线新生”版本进展：服务器Tick值由20提升至64，重制4张经典地图并对14张地图做光影升级，同时预告安全处罚、潜能突破系统及2027年内容规划；CFML宣布2027年扩至三赛季、16支队伍并改用瑞士轮。",
+      "title_cn": "《堡垒之夜》推出Infinite章节：新地图Barrier Bay与第一人称模式",
+      "what": "Epic Games于12月5日通过v44.00更新上线《堡垒之夜》新章节Fortnite Infinite，加入新地图Barrier Bay、限时第一人称零建造模式、可继承上局装备的胜利机制、新稀有度武器与攀墙能力等内容。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "5274d62be3ca1eb0",
-      "title": "中世纪奇幻生存游戏《神葬之岛》将于2027年2月5日发售EA版本 免费Playtest明日开启",
-      "url": "https://www.gameres.com/901203800.html",
-      "lang": "zh",
+      "key": "34815c63e606341f",
+      "title": "Concept101 Launches a New Series of Free Events for Concept Artists",
+      "url": "https://80.lv/articles/concept101-launches-a-new-series-of-free-events-for-concept-artists/",
+      "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GameRes"
+        "80.lv"
       ],
-      "published": "2026-12-04T08:26:00+00:00",
+      "published": "2026-12-07T08:22:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "中世纪奇幻生存游戏《神葬之岛》将于2027年2月5日在Steam开启EA，免费Playtest明日开启，支持150+人同服，玩家可在神明遗骸岛屿上探索生存。",
+      "summary_raw": "Concept101, the London-based non-profit community for concept artists, is changing its format. After bringing hundreds of artists together at its annual conference since 2022, the team will now run up to six smaller events a year, each capped at 100 attendees.",
       "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
+      "content_kind": "rss_summary",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -114,14 +192,14 @@
       },
       "members": [
         {
-          "title": "中世纪奇幻生存游戏《神葬之岛》将于2027年2月5日发售EA版本 免费Playtest明日开启",
-          "url": "https://www.gameres.com/901203800.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-04T08:26:00+00:00"
+          "title": "Concept101 Launches a New Series of Free Events for Concept Artists",
+          "url": "https://80.lv/articles/concept101-launches-a-new-series-of-free-events-for-concept-artists/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-07T08:22:00+00:00"
         }
       ],
-      "score": 25,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -129,11 +207,11 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 8
+          "value": 0
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -144,44 +222,44 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 47.53355425694445,
+      "age_hours": 0.39883781722222217,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "中世纪奇幻生存游戏《神葬之岛》将于2027年2月5日在Steam开启抢先体验，Playtset明日开启！在游戏中，玩家们将作为幸存者，被带到一座建立在陨落神明遗骸之上的神秘岛屿。在这里，你需要从零开始收集资源、制作装备、建造据点，并通过不断探索提升自己的生存能力。\nSteam商店链接：https://store.steampowered.com/app/1531180/\n在神明遗骸上探索未知世界\n游戏采用第一人称战斗系统，玩家需要把握攻击方向与时机，灵活运用近战武器、弓箭或魔法应对敌人。岛屿上分布着不同的生物群系和特殊地形，你可以通过探索、狩猎收集资源，制作装备并建造自己的据点。随着世界周期性重置，地形、地标以及武器装备的属性也会发生变化，每次登岛都将带来不一样的生存挑战。\nPlaytest明日开启\n游戏将于12月5日开启免费 Playtest「调皮还是乖巧」！玩家可以选择「调皮」或「乖巧」阵营，获得对应的限定皮肤，该外观将在游戏正式上线后保留。本次测试还将首次开放突袭2.0，感受全新的玩法与工具。在本次免费测试后，还可以期待于2027年2月5日开启的EA版本。\n150+人同服，叫上朋友一起来吧\n游戏有 PvP 与 PvE 两种服务器可供选择，覆盖北美、南美、欧洲、亚洲及澳大利亚，每台服务器最多容纳150名幸存者。玩家可以选择与其他人结盟，合作探索、狩猎和建造，也可以在 PvP 对抗中争夺资源、袭击其他玩家的基地，体验不同的生存方式。\n由Wunder Entertainment制作，2P Games发行的《神葬之岛》预计将于2027年2月5日在Steam开启抢先体验，Playtest明日开启。目前游戏商店页面已经开放，感兴趣的玩家可以即刻添加愿望单，期待一同踏上这座神明遗骸上的神秘岛屿！\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
+      "body": "",
+      "has_body": false,
       "body_truncated": false,
-      "title_cn": "中世纪奇幻生存游戏《神葬之岛》2027年2月5日开启抢先体验",
-      "what": "GameRes报道，Wunder Entertainment制作、2P Games发行的中世纪奇幻生存游戏《神葬之岛》将于2027年2月5日在Steam开启抢先体验，12月5日开启免费Playtest。玩家在陨落神明遗骸构成的岛屿上采集资源、制作装备、建造据点，采用第一人称战斗，支持PvP与PvE服务器，单服最多150人。",
+      "title_cn": "Concept101将年度大会改为每年最多六场小型活动",
+      "what": "伦敦非营利概念艺术家社区Concept101宣布调整活动形式：自2022年起每年举办年度大会后，今后改为每年举办最多六场规模较小的活动，每场限100人参加。",
       "why": "",
       "for_you": "",
-      "degraded": null
+      "degraded": "source_excerpt"
     },
     {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "0be59de843403b38",
-      "title": "《石器时代》12月4日14:00开启公测 八大版本优化同步上线",
-      "url": "https://www.gameres.com/901203789.html",
-      "lang": "zh",
+      "key": "9a1ae0143e7a85c3",
+      "title": "Next Mortal Kombat Won't Be a Reboot, Says Ed Boon",
+      "url": "https://80.lv/articles/next-mortal-kombat-won-t-be-a-reboot-says-ed-boon/",
+      "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GameRes"
+        "80.lv"
       ],
-      "published": "2026-12-04T02:03:00+00:00",
+      "published": "2026-12-07T07:09:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "网石正版授权《石器时代》复刻新作定档12月4日14:00开启不删档付费公测，同步上线八大版本优化，推出开服专属活动，邀玩家重返尼斯大陆。",
+      "summary_raw": "NetherRealm's next game, possibly Injustice 3, might be revealed at The Game Awards next week.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -192,21 +270,14 @@
       },
       "members": [
         {
-          "title": "《石器时代》12月4日14:00开启公测 八大版本优化同步上线",
-          "url": "https://www.gameres.com/901203789.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-04T02:03:00+00:00"
-        },
-        {
-          "title": "《石器时代》12月4日14:00开启公测 八大版本优化同步上线",
-          "url": "https://www.gameres.com/901203788.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-04T02:00:00+00:00"
+          "title": "Next Mortal Kombat Won't Be a Reboot, Says Ed Boon",
+          "url": "https://80.lv/articles/next-mortal-kombat-won-t-be-a-reboot-says-ed-boon/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-07T07:09:00+00:00"
         }
       ],
-      "score": 25,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -214,11 +285,11 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 8
+          "value": 0
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -229,17 +300,17 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 53.91688759027778,
+      "age_hours": 1.6155044838888888,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "2026-12-04 2758\n创天互娱联合银河聚阵正式公布，由 Netmarble（网石）正版授权的经典端游 IP《石器时代》复刻新作，定档 12 月 4 日 14:00，开启不删档付费公测。公测将带来丰富开服专属活动，海量游戏道具与石器主题限定周边悉数放送。诚邀每一位原始人重返尼斯大陆，重拾当年的回合冒险回忆。\n本次公测在重聚测试优质内容的基础上，进一步还原初代端游的核心体验。游戏完整保留原版角色设定、经典剧情、宠物体系，以及地水火风四属性相克、回合策略对战、多人组队竞技等标志性玩法。研发团队结合两轮测试的玩家反馈与游玩数据，在保留原作经典内容的基础上，完成多轮体验优化升级，既延续老玩家的青春情怀，也大幅降低新手入门门槛，让新老玩家都能畅享纯粹的石器冒险乐趣。\n公测八大版本优化内容详情\n一、上线官方珍宝阁交易行，规范游戏交易生态\n公测正式开启官方全程监管的珍宝阁交易系统，开放合规的账号、角色自主交易通道，所有交易规则公开透明、全程可查。杜绝线下私下交易带来的账号被盗、财物被骗、道具丢失等问题，全方位保障玩家游戏资产安全流转，规范游戏交易环境，完善服务器经济体系。\n二、狩猎场全面升级，新增自动抓宠功能\n本次版本对狩猎场场景进行全面扩充，丰富狩猎场景种类，提升全品类宠物刷新数量，同时大幅提高稀有宠物刷新概率。新增便捷自动抓宠功能，告别传统手动反复捕捉的繁琐操作，帮助玩家轻松完成宠物图鉴收集，高效筛选高成长极品宠物，极大减轻宠物养成的重复劳作负担。\n三、成长宠物伴随 降低培养门槛\n游戏新增成长型宠物机制，玩家可通过宠物进修玩法，持续提升宠物品质、成长率及四维核心属性。宠物可全程陪伴玩家从新手阶段成长至满级毕业，无需频繁洗宠、更换主力战宠，有效节省大量养成时间与资源，休闲玩家、轻度玩家也能轻松培育高强度专属战斗宠物。\n四、 开放宠物闪光特效，丰富宠物养成外观\n公测新增宠物闪光外观特效系统，闪光效果仅为专属视觉装饰，不改动宠物任何战斗数值、不影响游戏竞技平衡。玩家可通过游玩获取专属闪光宠物，解锁独特外观标识，丰富宠物收集玩法，提升养成成就感，在公平竞技的前提下解锁个性化游玩体验。\n五、 开放装备打孔与宝石镶嵌，拓展装备养成玩法\n游戏完整保留原版全部武器、防具道具，同时全新开放装备打孔、宝石镶嵌养成玩法。玩家可自主为成型装备开槽打孔，自由镶嵌各类属性宝石，个性化调整装备属性，打破原版装备固定数值局限，解锁多元化配装思路，让角色养成与阵容搭配更具策略性。\n六、个性化掉落调整，适配玩家个人养成节奏\n针对野外刷怪、副本闯关、BOSS挑战等全场景掉落规则进行优化升级，系统将根据每位玩家的实时养成进度，动态调整道具掉落品类与产出概率，减少无效、低价值道具掉落，让每一次冒险收益都能贴合自身养成需求，全面提升玩家刷本、探险的游玩收益。\n七、全新上线大型家族据点争夺战玩法\n全新大型家族PVP玩法——据点争夺战正式上线，玩法以庄园归属权争夺为核心，支持多家族同图混战攻防。玩家可组队攻占据点、击败守军累积积分，也可协同家族成员布防守点、抵御外敌。玩法配套势力排行榜、功勋体系、战场增益及专属丰厚奖励，补齐大型家族团战内容，为玩家带来沉浸式多人回合竞技体验。\n八、修复测试遗留问题，全面优化任务体验\n针对重聚测试期间玩家集中反馈的任务卡点、无效跑图、指引缺失、流程繁琐等问题，项目组完成专项修复与优化。游戏完整保留原版主线、转生等经典剧情，删减冗余往返流程，完善全程任务指引提示。老玩家可流畅重温经典剧情，新玩家可快速推进主线任务，整体游玩体验大幅升级。\n本次公测所有优化内容，均基于玩家真实游玩反馈打磨迭代，旨在保留《石器时代》经典内核的同时，解决各类游玩痛点，为全体玩家带来更流畅、更公平、更舒适的尼斯大陆冒险体验。\n想要了解最新版本资讯、游戏实用攻略，可前往游戏官方网站查看详情；欢迎各位玩家加入官方QQ社群，与众多石器爱好者交流玩法、组队冒险，携手开启全新原始部落之旅。\n官方Q群：石器5群：121606488\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "body": "Next Mortal Kombat Won't Be a Reboot, Says Ed Boon\nNetherRealm's next game, possibly Injustice 3, might be revealed at The Game Awards next week.\nEd Boon, co-creator of Mortal Kombat, has dispelled rumors that the next game in the franchise will be a reboot.\nThe creative director of NetherRealm Studios, the developer of the beloved fighting game, took to X/Twitter with a short but definitive message: \"Next MK not another reboot.\" The tweet comes after rumors that the next game would start the franchise over began circulating following a report.\nBack in May, Boon confirmed that a new title in the Mortal Kombat series is in the works, while staying tight-lipped on the details: \"But we're definitely pursuing another Mortal Kombat game, and we're definitely doing more, as well, so there are a lot of parts on the stove, not just with games, though, with other forms of media and whatnot.\"\nSome speculate that NetherRealm's next project will be Injustice 3, possibly revealed at The Game Awards on December 10.\nThe franchise has been rebooted several times. The latest was Mortal Kombat 1, released in 2023. It received an expansion, Mortal Kombat 1: Khaos Reigns, in 2024, and a year later, Mortal Kombat 1: Definitive Edition was released with all DLC included. Previously, Boon shared that MK1 reset the entire series because it had become too massive to grow further.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou might find this interesting",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《石器时代》复刻新作12月4日开启不删档付费公测",
-      "what": "创天互娱与银河聚阵公布，Netmarble授权的《石器时代》复刻新作于12月4日14:00开启不删档付费公测，保留原版角色、剧情、宠物体系与四属性相克等玩法，并同步上线交易行、自动抓宠、装备打孔镶嵌、家族据点争夺战等八项版本调整。",
+      "title_cn": "Ed Boon称下一部《真人快打》不会是重启作",
+      "what": "《真人快打》联合创作者、NetherRealm工作室创意总监Ed Boon在X上表示下一部《真人快打》不会是又一次重启。此前有报道称新作将重启系列。Boon今年5月曾确认新作在开发中，但未透露细节；有猜测认为NetherRealm的下一项目可能是《不义联盟3》。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -250,9 +321,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "937d5c41f2e9f1a0",
-      "title": "大结果，核周报 12.5",
-      "url": "https://www.gcores.com/radios/222861",
+      "key": "9485b73285dc97cb",
+      "title": "疗愈自然：治愈模拟游戏《绿意新生》现已上线",
+      "url": "https://www.gcores.com/articles/223216",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -260,10 +331,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-05T15:00:00+00:00",
+      "published": "2026-12-07T03:45:37+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "本期时间轴制作：西楼 本期要闻：库洛新作《不完全燃烧》正式公布；《烽火十四》全新实机演示公开；EA公布《漫威钢铁侠》首个正式预告；《GTA6》原声专辑登顶 Billboard ；Valve 首次取消2027年2月Steam 新品节；微软接近把 Arkane Lyon 卖给「非育碧」的神秘买家；《战锤40K：战争黎明4》与《雷曼：传奇再叙》首批媒体评分出炉等。",
+      "summary_raw": "发行商Gamirror Games宣布，由Positive Impact Games开发的治愈系种植模拟游戏《绿意新生》现已在Steam平台上线，目前好评率高达94%。 <内嵌内容，请前往机核查看> 在《绿意新生》中，你可以种植植物，为回归的野生动物创造栖息地，可以升级再造材料，与古老精灵交朋友，而且最重要的是，可以拥抱所有动物！ 沉浸在温暖的民间童话中 《绿意新生》是一款温馨的模拟游戏，讲述如何治愈世界。您将化身为栖息地的修复者，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于你的天堂。 从一颗小小的种子开始，逐步恢复这里的生态环境。播下种子、净化土地、恢复湿地、重建栖息地……随着你的每一次行动，沉寂已久的世界都会一点点苏醒：让种子长成大树，让荒漠重新变成绿洲；让青蛙回到湿地，让甘霖再次落下。 当你逐渐修复这片土地，还会遇见自然之灵。这些神秘精灵将与你一同见证世界的复苏。与它们建立联系，你或许能够获得强大的特殊能力——当然，也可能顺手得到几件……闪闪发光的小玩意儿。 为休闲玩家打造 无压力的绿化之旅：没有倒计时，没有紧迫感。按照自己的节奏，慢慢修复这片土地。 看得见的生态复苏：感受你的影响力！你的一举一动都在助力自然复苏。 沉浸式自然氛围：自适应背景音乐 + ASMR 级自然音效，让风声雨声水流声成为旅程的一部分。 直观玩法 × 民俗传说：轻松易上手的玩法，结合充满地方色彩",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -277,11 +348,11 @@
       },
       "members": [
         {
-          "title": "大结果，核周报 12.5",
-          "url": "https://www.gcores.com/radios/222861",
+          "title": "疗愈自然：治愈模拟游戏《绿意新生》现已上线",
+          "url": "https://www.gcores.com/articles/223216",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-05T15:00:00+00:00"
+          "published": "2026-12-07T03:45:37+00:00"
         }
       ],
       "score": 22,
@@ -309,15 +380,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 16.96688759027778,
+      "age_hours": 5.005226706111111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n88:08\n33k\n参与者\nRyoma\nNadya\n雪豆\n大结果，核周报 12.5\n好烧\n16 小时前\n发布于\nGadio News\n本期时间轴制作：西楼\n本期要闻：库洛新作《不完全燃烧》正式公布；《烽火十四》全新实机演示公开；EA公布《漫威钢铁侠》首个正式预告；《GTA6》原声专辑登顶 Billboard ；Valve 首次取消2027年2月Steam 新品节；微软接近把 Arkane Lyon 卖给「非育碧」的神秘买家；《战锤40K：战争黎明4》与《雷曼：传奇再叙》首批媒体评分出炉等。\n烽火十四\nGTA6\n战锤40K：战争黎明4\n空洞骑士 丝之歌\n游戏\n资讯\n不完全燃烧\n漫威钢铁侠\n雷曼：传奇再叙\n204\n25\nGadio News\n15253 人关注\n订阅\n60:36\n121k\nGadio News\n最后的我们，核周报 6.27\nRyoma 等 3 人\n2026-06-29\n676\n178\n亲历不同的战场\n资讯\n《烽火十四》全新实机演示公开，走进十四年抗战\nYT17\n2 天前\n28\n24\n71:00\n76.6k\n游戏茶话会\n40 小时、110 小时和二周目：我们玩的是同一个《GTA 6》吗？\n西蒙 等 3 人\n2 天前\n393\n443\n评论区\n发送\n共 66 条评论\n热门\n最新\n时刻\n回到顶部\n外观样式\n建议反馈",
+      "body": "发行商Gamirror Games宣布，由Positive Impact Games开发的治愈系种植模拟游戏《绿意新生》现已在Steam平台上线，目前好评率高达94%。\n在《绿意新生》中，你可以种植植物，为回归的野生动物创造栖息地，可以升级再造材料，与古老精灵交朋友，而且最重要的是，可以拥抱所有动物！\n《绿意新生》是一款温馨的模拟游戏，讲述如何治愈世界。您将化身为栖息地的修复者，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于你的天堂。\n从一颗小小的种子开始，逐步恢复这里的生态环境。播下种子、净化土地、恢复湿地、重建栖息地……随着你的每一次行动，沉寂已久的世界都会一点点苏醒：让种子长成大树，让荒漠重新变成绿洲；让青蛙回到湿地，让甘霖再次落下。\n当你逐渐修复这片土地，还会遇见自然之灵。这些神秘精灵将与你一同见证世界的复苏。与它们建立联系，你或许能够获得强大的特殊能力——当然，也可能顺手得到几件……闪闪发光的小玩意儿。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "机核周报12.5：库洛新作公布与多款游戏新消息",
-      "what": "机核Gadio News周报汇总本期要闻：库洛新作《不完全燃烧》正式公布，《烽火十四》公开全新实机演示，EA公布《漫威钢铁侠》首个正式预告，《GTA6》原声专辑登顶Billboard，Valve首次取消2027年2月Steam新品节，微软接近将Arkane Lyon出售给非育碧买家，《战锤40K：战争黎明4》与《雷曼：传奇再叙》首批媒体评分出炉。",
+      "title_cn": "治愈系种植模拟游戏《绿意新生》上线Steam",
+      "what": "发行商Gamirror Games宣布，Positive Impact Games开发的治愈系种植模拟游戏《绿意新生》已在Steam上线，当前好评率94%。玩家可种植植物、为野生动物重建栖息地、升级再造材料、与自然之灵交朋友，逐步恢复荒地生态。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -328,9 +399,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "82e753dc9eb5966a",
-      "title": "《仙剑奇侠传四》重制版定于27年5月28日发售",
-      "url": "https://www.gcores.com/articles/223186",
+      "key": "57ad0217ab3220b1",
+      "title": "《GTA5》在线模式“冬季庆典”预热开启，本月17日迎来雪景地图",
+      "url": "https://www.gcores.com/articles/223208",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -338,10 +409,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-05T13:05:28+00:00",
+      "published": "2026-12-07T01:10:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "《仙剑奇侠传四》重制版定于2027年5月28日发售。本作是由UP software研发、方块游戏发行的回合制RPG单机游戏。游戏基于虚幻引擎5开发，在原作基础上以最新的技术完全重制。玩家将和主角云天河等人一同踏上寻仙之旅，一段尘封已久的秘闻也将随之揭开。 <内嵌内容，请前往机核查看> 定价方面，游戏数字版及包含礼盒的精装实体版均为198元，豪华收藏版560元。",
+      "summary_raw": "为庆祝南圣安地列斯一年之中最美妙的时节,《GTA5》在线模式“冬季庆典”预热活动现已正式开幕。即日起至12月9日，R星将展示洛圣都的隐秘一面，借此炒热节日气氛。“FIB档案”奖励双倍GTA游戏币和声望值，“觅迹行动”和洗钱任务派发三倍GTA游戏币和声望值。 12月10日至16日：飞来横财，空运货物出售提供双倍回报，“颠覆计划”任务提供三倍GTA游戏币和声望值，还有拉机能量高空跳伞提供四倍GTA游戏币和声望值。在飞行学校课程中磨练空中技巧，基础报酬变为双倍GTA游戏币和声望值，然后参加“LSA行动”炫技，并赚取双倍GTA游戏币和声望值。 12月17日至1月6日：节日期间的洛圣都白雪茫茫，一场覆盖全州的罕见降雪在十二月底裹住了洛圣都和布莱恩郡，随之而来的是特殊的节日装饰以及节庆模式，包括“古奇”、“威泽尔广场枪战”和“雪怪狩猎”。此外，不要错过可卡因出售任务、街头毒贩和雪球死斗游戏的额外报酬、节日礼物、新年套装，及更多内容。本月，每周进入GTA在线模式，发现最新生意提升和奖励。 在此期间，玩家可在游戏内的南圣安地列斯超级汽车网站上领取 免费的麦霸子城域怪兽 （越野车），试驾一番，让积雪老老实实臣服车底。 前往洛圣都车友会内拜访阿浩，将自己的城域怪兽提升到极致：在此期间，所有符合条件的座驾均可享受 阿浩特别工坊升级六折 优惠。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -355,11 +426,11 @@
       },
       "members": [
         {
-          "title": "《仙剑奇侠传四》重制版定于27年5月28日发售",
-          "url": "https://www.gcores.com/articles/223186",
+          "title": "《GTA5》在线模式“冬季庆典”预热开启，本月17日迎来雪景地图",
+          "url": "https://www.gcores.com/articles/223208",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-05T13:05:28+00:00"
+          "published": "2026-12-07T01:10:00+00:00"
         }
       ],
       "score": 22,
@@ -387,327 +458,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 18.875776479166667,
+      "age_hours": 7.598837817222222,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n《仙剑奇侠传四》重制版定于27年5月28日发售\n十九年之约如期而至\nYT17\n18 小时前\n发布于\n资讯\n《仙剑奇侠传四》重制版定于2027年5月28日发售。本作是由UP software研发、方块游戏发行的回合制RPG单机游戏。游戏基于虚幻引擎5开发，在原作基础上以最新的技术完全重制。玩家将和主角云天河等人一同踏上寻仙之旅，一段尘封已久的秘闻也将随之揭开。\n定价方面，游戏数字版及包含礼盒的精装实体版均为198元，豪华收藏版560元。\n仙剑奇侠传四(Chinese Paladin：Sword and Fairy 4)\n游戏\n36\n4\n最热资讯\n文章精选\n近50万玩家测试、峰值在线突破24万\n资讯\n独特乐趣：《战狗 WARDOGS》销量突破125万份\nYT17\n2026-09-11\n16\n8\n“中国人讲的故事就是中国故事”\n安利大帝\n《湮灭之潮》试玩手记\n机核编辑部 等 2 人\n2026-08-17\n57\n11\n一段关于勇气和救赎的故事\n资讯\n类银河战士恶魔城游戏《9 Years of Shadows》现已发售，国区特价60.8元\nYT17\n2023-03-28\n31\n19\n评论区\n发送\n共 43 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
+      "body": "为庆祝南圣安地列斯一年之中最美妙的时节,《GTA5》在线模式“冬季庆典”预热活动现已正式开幕。即日起至12月9日，R星将展示洛圣都的隐秘一面，借此炒热节日气氛。“FIB档案”奖励双倍GTA游戏币和声望值，“觅迹行动”和洗钱任务派发三倍GTA游戏币和声望值。\n12月10日至16日：飞来横财，空运货物出售提供双倍回报，“颠覆计划”任务提供三倍GTA游戏币和声望值，还有拉机能量高空跳伞提供四倍GTA游戏币和声望值。在飞行学校课程中磨练空中技巧，基础报酬变为双倍GTA游戏币和声望值，然后参加“LSA行动”炫技，并赚取双倍GTA游戏币和声望值。\n12月17日至1月6日：节日期间的洛圣都白雪茫茫，一场覆盖全州的罕见降雪在十二月底裹住了洛圣都和布莱恩郡，随之而来的是特殊的节日装饰以及节庆模式，包括“古奇”、“威泽尔广场枪战”和“雪怪狩猎”。此外，不要错过可卡因出售任务、街头毒贩和雪球死斗游戏的额外报酬、节日礼物、新年套装，及更多内容。本月，每周进入GTA在线模式，发现最新生意提升和奖励。\n在此期间，玩家可在游戏内的南圣安地列斯超级汽车网站上领取免费的麦霸子城域怪兽（越野车），试驾一番，让积雪老老实实臣服车底。\n前往洛圣都车友会内拜访阿浩，将自己的城域怪兽提升到极致：在此期间，所有符合条件的座驾均可享受阿浩特别工坊升级六折优惠。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《仙剑奇侠传四》重制版定于2027年5月28日发售",
-      "what": "机核资讯称，《仙剑奇侠传四》重制版将于2027年5月28日发售，由UP software研发、方块游戏发行，是基于虚幻引擎5完全重制的回合制RPG单机游戏。数字版与精装实体版均198元，豪华收藏版560元。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "70c16fce1163fdb7",
-      "title": "Give Your Models More Detail With This Extensive Fastener Library",
-      "url": "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-05T12:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Richard Gysler offers 636 film-ready, real-size fasteners and a handy placement tool.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Give Your Models More Detail With This Extensive Fastener Library",
-          "url": "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-05T12:00:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 19.96688759027778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Give Your Models More Detail With This Extensive Fastener Library\nRichard Gysler offers 636 film-ready, real-size fasteners and a handy placement tool.\nLike a physical fastener box in your workshop, Richard Gysler's one is an essential resource for any 3D artist working with hard-surface modeling. It gives you instant access to a wide range of ready-made nuts, bolts, and other fasteners, plus a built-in placement tool that lets you drop them onto your models easily.\nRichie's Nuts comes packed with 636 film-ready meshes, covering 309 unique fasteners across 38 designs, including screws, bolts, nuts, rivets, and washers in sizes ranging from M3 to M10. Everything is modeled from CAD reference data at real-world metric scale, so you get accurate dimensions and thread pitches rather than parts that have simply been resized. The models also feature clean quad topology for subdivision, fully unwrapped UVs, and up to three levels of detail: Detailed, Simple, and Head Only, making it easy to choose the right amount of geometry for your scene. Even the pivots are properly positioned beneath the fastener heads, so everything sits where it should.\nThe included Fastener Placer tool lets you click fasteners directly onto a surface, paint an entire row, or automatically place them along every selected edge, all at true scale.\nRichie's Nuts is available for Maya 2022 and newer, as well as Blender 4.2 and newer. It's been tested on Windows, but should also work on macOS and Linux. A handy 14-page illustrated manual is included to help you get started.\nRichie's Nuts comes with both Indie and Studio licensing options, so you can choose the one that best fits your needs. Learn more and purchase it here.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Richard Gysler发布636个真实尺寸紧固件模型库",
-      "what": "Richard Gysler推出Richie's Nuts紧固件资产库，含636个网格、309种紧固件、38种设计，覆盖M3至M10规格，基于CAD参考数据按真实公制尺寸建模，提供四边面拓扑、展开UV与三级细节，并附带可点击、沿边自动放置的Fastener Placer工具，支持Maya 2022+与Blender 4.2+。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "159ed6bfab8859ba",
-      "title": "11月版号下发，网易《雾海之下》过审，2026年度中国电竞产业年会召开，Valve宣布取消2月Steam新品节",
-      "url": "http://www.chuapp.com/article/291817.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-05T11:05:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "■ 11月游戏版号下发，网易《雾海之下》过审，B站三七灵犀各有收获 11月30日，国家新闻出版署公布2026年10月国产网络游戏审批信息，同步更新进口网络游戏审批信息及审批变更信息。本月共212款游戏过审，其中国产网络游戏205款，进口网络游戏7款，另有14款游戏进行了版号信息变更。 和10月相比，11月版号供给依然保持高位常态化节奏，环比小幅走高。从品类结构来看，移动端相关产品依然占据绝对主体。11月国产版号里，移动类127款、移动-休闲益智类56款，另有移动+客户端双端、移动+网页双端产品，同时保留少量纯客户端、游戏机专属品类。 截至11月，2026年全年累计版号来到1978款，其中国产1913款、进口65款。 名单内有多款市场关注度较高的产品。国产方面，网易雷火俯视角撤离玩法新作《雾海之下》、B站战棋《三国火凤燎原》受到较多关注；三七互娱、灵犀互娱等厂商也有休闲、模拟类新品获批。进口名单中，牧雅辰《纪念碑谷3》、上海数龙《彩虹岛：经典》等产品入选，兼具长线IP价值与差异化玩法。整体来看，版号供给稳定、品类结构持续丰富，既保留手游基本盘，也持续给双端、主机、休闲创新产品留出空间。 《雾海之下》由网易雷火织屋工作室研发，是一款俯视角“吃打撤”撤离游戏，采用类似MOBA的技能操作，区别于传统FPS撤离玩法，绘本幻想画风辨识度较高。这款游戏在8月5日正式首曝，8月17日开启名为“大狩",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "11月版号下发，网易《雾海之下》过审，2026年度中国电竞产业年会召开，Valve宣布取消2月Steam新品节",
-          "url": "http://www.chuapp.com/article/291817.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-05T11:05:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 20.883554256944443,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "还有《旅行青蛙·中国之旅》官宣“复活”。《白荆回廊》日服停运。《异环》透露PC与PS5玩家占全球活跃玩家70%。《物华弥新》风波继续，发行研发并行运营。\n11月30日，国家新闻出版署公布2026年10月国产网络游戏审批信息，同步更新进口网络游戏审批信息及审批变更信息。本月共212款游戏过审，其中国产网络游戏205款，进口网络游戏7款，另有14款游戏进行了版号信息变更。\n和10月相比，11月版号供给依然保持高位常态化节奏，环比小幅走高。从品类结构来看，移动端相关产品依然占据绝对主体。11月国产版号里，移动类127款、移动-休闲益智类56款，另有移动+客户端双端、移动+网页双端产品，同时保留少量纯客户端、游戏机专属品类。\n截至11月，2026年全年累计版号来到1978款，其中国产1913款、进口65款。\n名单内有多款市场关注度较高的产品。国产方面，网易雷火俯视角撤离玩法新作《雾海之下》、B站战棋《三国火凤燎原》受到较多关注；三七互娱、灵犀互娱等厂商也有休闲、模拟类新品获批。进口名单中，牧雅辰《纪念碑谷3》、上海数龙《彩虹岛：经典》等产品入选，兼具长线IP价值与差异化玩法。整体来看，版号供给稳定、品类结构持续丰富，既保留手游基本盘，也持续给双端、主机、休闲创新产品留出空间。\n《雾海之下》由网易雷火织屋工作室研发，是一款俯视角“吃打撤”撤离游戏，采用类似MOBA的技能操作，区别于传统FPS撤离玩法，绘本幻想画风辨识度较高。这款游戏在8月5日正式首曝，8月17日开启名为“大狩猎”的限号删档不计费首测；11月27日上线网页捏脸试玩，同时放出冬季新一轮测试计划。目前《雾海之下》全网预约量已经突破500万。\n《三国火凤燎原》改编自老牌港漫《火凤燎原》，B站拥有这款产品的动画出品、改编权，这款产品也由B站自研自发。今年6月，《三国火凤燎原》首曝并开启测试招募，为一款三国题材策略RPG游戏，目前它已官宣将于2027年内上线。\n本次一并公示 14 款游戏审批变更，涵盖更名、更换运营/出版单位、新增移动端版本等情况，包括《潮汐守望者》《懒懒喵都市》《缪斯计划》等产品变更运营单位、《希望 OL》更名《希望：缘起》并追加移动端等。\n12月4日，2026年度中国电竞产业年会在北京召开，会上正式发布《2026年中国电子竞技产业报告》。报告显示，全年电竞产业实际销售收入300.61亿元，用户规模超4.96亿人，用户增速明显放缓，行业进入存量竞争阶段。\n报告同时梳理了俱乐部、城市、出海等板块数据。国内活跃电竞俱乐部集中在上海、北京、深圳；出海赛事热度持续走高，头部出海赛事累计观看时长、峰值观赛人数创下新高。在国际成绩上，名古屋亚运会电竞项目中中国队斩获3金1银，国内俱乐部也拿下电竞世界俱乐部杯首个总冠军。\n目前，直播收入仍是产业最主要收入来源，占总收入80.49%；全年省级以上、有职业选手参与的非表演类赛事共162项，较去年增加20项。年会也在现场提出行业转向目标，电竞产业正在从流量规模导向，转向质量效益优先。后续方向包括挖掘传统文化内容、深化“电竞+”城市融合、运用AI等技术赋能产业链，以及从单纯赛事产品出海，迈向品牌与生态出海。\n12月4日，《旅行青蛙·中国之旅》突然迎来运营反转，在原定关服前夕官宣继续运营。\n《旅行青蛙》原版由日本 Hit-Point 株式会社开发；国服《旅行青蛙·中国之旅》由灵犀互娱负责本土化开发与运营，这款游戏在2020年12月正式上线，在原作放置玩法基础上加入大量国内地标、国风内容，是当年现象级治愈向手游。前段时间（9月8日），游戏官方发布停运公告，称IP授权合作到期，计划于12月8日18时停止服务器、关闭服务，同步关闭下载、注册与充值入口，并开启退款通道，消息随即引发大量玩家讨论。\n让人意外的是，12月4日，《旅行青蛙·中国之旅》运营团队发布了一则新公告，宣布已和版权方达成新的合作方案，停运安排取消，游戏得以“复活”，原定于2026年12月8日停止运营的安排将不再执行。\n本次公告也进一步确认，玩家账号内三叶草、道具、旅行明信片、图鉴等全部数据完整保留；全平台下载、新用户注册与充值功能恢复，部分渠道陆续重新上架；此前已经提交退款申请的玩家，官方将通过邮件、客服逐一确认是否撤回退款。\n12月3日外媒Push Square对幻塔工作室进行了专访。访谈中披露，目前，《异环》PC与 PS5玩家合计占全球活跃玩家的70%，这意味着这款开放世界产品的核心受众集中在 PC、主机大屏平台，而非移动端。\n《异环》由完美世界幻塔工作室开发，国服4月23日公测、海外版4月29日上线，上线首日全球流水突破1亿元；截至三季报披露时点，全球累计流水已经超过 27 亿元。产品在日本等主机市场表现突出，多次登上 PlayStation 商店热门榜前列。团队在采访中表示，多平台策略目的是让玩家自由选择游玩场景，同时也透露了一周年版本的更新方向。\n值得注意的是，前段时间上线的《蓝色星原：旅谣》也出现相似趋势：11月 27日，蛮啾制作人鱼丸的内部信对外披露，游戏在英语区尚未上线的情况下流水破亿，首日收入中PC端占比超过65%。这或许意味着，对于当下的开放世界新作来说，PC、主机已经成为核心玩家池，移动端更多作为补充入口。\n12月1日，《白荆回廊》日服官宣停运，目前官方已于12月3日推送最终更新、关闭充值与下载入口，服务器将在2027年1月13日正式关停。\n《白荆回廊》由上海烛龙研发、腾讯发行，是《古剑奇谭》IP 衍生的即时策略二次元RPG。这款产品于2021年7月首次对外曝光，历经四轮测试，2024 年1月12日全平台公测，上线初期表现亮眼，被视作腾讯二次元赛道重要产品。这款产品具备烛龙单机团队带来的美术与叙事质感，加之古剑IP加持，场景、角色画风辨识度高，同时在玩法上区别于当时大量回合制二游，策略战斗自由度高。但在正式上线后，由于玩法门槛、产能不足等原因，后续流水疲软。\n2026 年1月14日，《白荆回廊》国服宣布自2月26日起，将停止周期性新版本、新角色产出，转为维持服务器、复刻旧活动的长线维护模式。更早之前，国际服也已经在 6 月 18 日停服。这款产品的走向也反映出二次元赛道竞争加剧、项目投入回报的压力。\n12月1日，《物华弥新》的发行方B站与研发团队之间风波迎来阶段性节点：B站服于当日14点恢复上线，但宣告暂时无法获得后续版本更新；研发方词牌社的独立服则同步推进新版本。\n由此，《物华弥新》似乎进入了发行方和研发方两条并行的运营路线。\n《物华弥新》由龙渊网络旗下词牌社工作室研发、B站游戏发行，2024年公测，以国宝器物拟人、传统文化题材为核心特色，上线后口碑与商业表现亮眼，当年流水突破2亿元，在国风二游赛道占据一席之地。\n10月31日凌晨，词牌社单方面公告将《物华弥新》的运营主体收回自研团队，随即切断原服务器访问，引导玩家迁移；同日下午，B站发文，指责龙渊网络未经协商、单方面违约，称其受债务压力影响，将走法律途径维权，公告还提到龙渊网络“近期因自身原因陷入债务纠纷”。\n在争议发酵期间，词牌社方的独立服《物华弥新》继续运营、照常更新版本内容。11月16日，B站方发布公告，表示已依法就相关争议提起诉讼和仲裁，并再次强调龙渊网络及其关联公司的相关债务纠纷已进入司法执行程序，其单方授权第三方的运营及收款均未获B站方认可。\n12月1日，B站侧恢复B服登录，给停服期间的玩家发放补偿，服务器维持原有内容稳定运行，但明确无法拿到新版本内容，相当于“冻结版本”的存量陪伴服；词牌社这边则继续推进3.5版本更新，同时公布iOS小程序、原生客户端的后续规划。\n12月2日，词牌社再度发布声明，指责原发行方未能如约履行合作协议约定的核心义务，且双方就后续履约及运营方向经多次正式沟通无果，并同样表示自身已完成公证取证，正依法全力推进维权程序。\n在整个事件中，玩家们大多因为被卡在两套官方说法中感到困惑，两方各自运营、版本不同步，也给玩家带来账号数据、福利区分的麻烦。关于产品的未来走向，还需要进一步观望。\n12月1日，Valve宣布，将取消原定2027年2月22日至3月1日的新一期Steam新品节，下一期排期顺延至同年6月，不再设置替代场次。\n根据Valve的官方公告，本次新品节的取消主要在于平台游戏、试玩版、DLC 提交量暴涨造成审核积压；新品节参展作品持续变多，需要重新设计活动分发与推荐算法；Steam Direct新开发者注册量激增，入驻流程耗时拉长。公告没有直接指出AI的影响，但行业普遍认为大量低成本AI生成游戏、Demo涌入，是Steam游戏提交量膨胀的重要推手。\n此前，在10月27日的韩国首尔的Steam Indie Connect开发者活动上，已有独立制作者在交流中向Valve表示：新品节的推荐算法越来越难让中小工作室突围，同时大家担忧试玩放出后被AI快速克隆、抄袭。当时Valve回应称平台已经知晓AI克隆与低质内容泛滥的现状，但不会通过封禁AI工具来管控，建议开发者依靠社区积累、持续更新建立差异化优势，同时说明了Steam的新品节推荐机制和愿望单算法。\n对于开发者来说，目前，已经报名本次新品节活动的项目会自动取消报名，可转入6月场次，但如果游戏在此期间提前发售，就将错过下一次新品节展示机会。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "11月212款游戏过审，网易《雾海之下》获批；Steam新品节取消2月场次",
-      "what": "11月国产与进口网络游戏审批共212款过审，网易雷火《雾海之下》、B站《三国火凤燎原》等在列；Valve宣布取消原定2027年2月Steam新品节，顺延至6月，称提交量暴涨造成审核积压。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "652b2bb84ed665d1",
-      "title": "Mutate, Build Custom Tools & Fight Alien Creatures in This Open-World Survival Horror",
-      "url": "https://80.lv/articles/mutate-build-custom-tools-fight-alien-creatures-in-this-open-world-survival-horror/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-04T16:21:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Blind Descent by Pokuch takes you down into Martian depths.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Mutate, Build Custom Tools & Fight Alien Creatures in This Open-World Survival Horror",
-          "url": "https://80.lv/articles/mutate-build-custom-tools-fight-alien-creatures-in-this-open-world-survival-horror/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-04T16:21:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 39.616887590277784,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Mutate, Build Custom Tools & Fight Alien Creatures in This Open-World Survival Horror\nBlind Descent by Pokuch takes you down into Martian depths.\nBlind Descent is a trippy open-world survival adventure where you play as one of the pioneers sent on an expedition, only to crash at a Martian excavation site during a rescue mission gone wrong. Peculiar things hide beneath the surface of the Red Planet, and now you have to survive the flora and fauna of this unfamiliar place.\nAfter falling into the Martian underworld, you are infected with a mysterious alien growth that can mutate you far beyond your human form. You must adapt to unexpected circumstances and find ways to take advantage of where you are and what you are, while trying to uncover what happened to the missing scientists and rescue team.\nYou can literally make the newly found world your oyster and use its quirks to your advantage. By studying lifeforms and inspecting the environment around you, you can gather resources, craft tools, and get a better understanding of how alien creatures behave.\nPokuch\nPokuch\nPokuch\nOnce you reach the abandoned base of the missing team, you can make it your new home by cleaning and repairing it. Everything comes at a price, though: deadly vines, fungal growths, and other organisms can take over your little safe corner if you don't maintain it properly. When you're out in the wild exploring your surroundings, beware of underground storms and toxic gases, as well as blood-hungry aliens.\nThe game lets you choose your survival strategy from the start: you can either get through the horrors of the Martian underground world by crafting tools and equipment or undergo mutations to blend right into the bizarre fauna of this place.\nWhat's more, you can dive into this adventure together with up to three friends. Together, you can gather and share resources, build shelters, and explore the underground world. Whether you are planning to do this all alone or rely on your companions to make it through the depths of the Red Planet, you can get the game on Steam for 10% off while the introductory offer is on until December, 9.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《Blind Descent》：火星地下开放世界生存恐怖游戏",
-      "what": "80.lv介绍Pokuch开发的《Blind Descent》：玩家在火星挖掘点坠落后感染外星生长物，可采集资源、制作工具、修复废弃基地，并选择制作装备或变异融入当地生物；支持最多四人合作，Steam首发九折至12月9日。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "d3fdf816711c4fe2",
-      "title": "Free Fan-Made Hatchling Character Rig From Outer Wilds",
-      "url": "https://80.lv/articles/free-fan-made-hatchling-character-rig-from-outer-wilds/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-04T16:16:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Multiple outfits, animatable jetpack flames, and more.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Free Fan-Made Hatchling Character Rig From Outer Wilds",
-          "url": "https://80.lv/articles/free-fan-made-hatchling-character-rig-from-outer-wilds/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-04T16:16:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 39.70022092361111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Free Fan-Made Hatchling Character Rig From Outer Wilds\nMultiple outfits, animatable jetpack flames, and more.\nOuter Wilds fans, you might want to check out this amazing project by 3D Rigger Thomas Godechot. After getting into the game back in 2023, he started working on a full-body rig based on Hatchling, the character you play as. After three years of work, he finally felt it was ready to share with the community.\nThe rig is compatible with Maya 2020 and newer and comes with multiple outfit options, including None, Casual, and Space Suit, along with animatable jetpack flames. It's a lightweight, matrix-based rigging setup. More features are on the way, including props like the Translator, Signaloscope, Can, Marshmallow, and Stick, plus textures, a pose library, and a picker.\nThomas Godechot was responsible for the custom character design, 3D modeling, and rigging. Animations were done by Mario Latcher. Just a heads-up: this is a character animation rig, not a game-ready asset. Keep in mind this is an early release, so bugs and missing features are expected as development continues.\nYou're free to use and modify the rig for personal, non-commercial projects, and share any renders or animations you create with it. Don't redistribute, re-upload, or sell the rig files, whether modified or not, or claim the original rig as your own. Thomas also welcomes bug reports and suggestions.\nDownload the Hatchling rig here and take a look behind the scenes at how the project came together. It was Thomas' first time modeling a character, that's why it took him a while to finish.\nLooking for more free rigs to study or practice your animation skills? TBSF has made all of their Sonic the Hedgehog character rigs free forever. You can also grab Krysidian's fantastic Hornet rig or Speen's Zenless Zone Zero mascot. If you need something more general, STUDIOJOIN offers a free humanoid rig with plenty of controls.\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《星际拓荒》玩家自制幼体角色绑定模型免费发布",
-      "what": "3D绑定师Thomas Godechot发布基于《星际拓荒》主角Hatchling的免费全身角色绑定，兼容Maya 2020及以上，含多套服装与可动画喷气背包火焰，仅限个人非商业使用，属早期版本。",
+      "title_cn": "《GTA5》在线模式冬季庆典活动分阶段开启，17日起洛圣都降雪",
+      "what": "《GTA5》在线模式冬季庆典预热活动开启，12月9日前部分任务提供双倍或三倍游戏币与声望值；12月10日至16日空运货物、飞行学校等提供多倍回报；12月17日至1月6日洛圣都降雪，并推出节日装饰、节庆模式、免费越野车及阿浩工坊升级折扣。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -718,9 +477,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "bafe9fb9bc9ffef0",
-      "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
-      "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "key": "40bb2b3f2735fd8e",
+      "title": "Activision acquires Methodical Games to lead development on next Halo title",
+      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -728,10 +487,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-04T12:15:50+00:00",
+      "published": "2026-12-04T14:15:50+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk.",
+      "summary_raw": "Activision has acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -745,89 +504,11 @@
       },
       "members": [
         {
-          "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
-          "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+          "title": "Activision acquires Methodical Games to lead development on next Halo title",
+          "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-04T12:15:50+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 43.70299870138889,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk\nLayoffs come as mobile developer faces ongoing revenue challenges and a need for smaller teams following AI integration\nMobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk.\nIn a letter to employees (via tech site Calcalistech), Playtika CEO Robert Antokol attributed the decision to cut 15% of its workforce on ongoing revenue challenges \"across much of [its] organic portfolio\" and integrating AI into its operating model.\n\"AI is changing our world and our business. AI tools and agents have matured and are reshaping how we operate,\" said Antokol. \"Almost every employee is using AI daily. By integrating advanced capabilities into our workflows, we are evolving toward smaller, more agile, and autonomous teams.”\n\"SuperPlay continues to grow strongly [acquired in 2024 for $700 million], and June's Journey remains one of our strongest and most durable casual titles. However, revenue is challenging across much of our organic portfolio.\"\nAntokol concluded: “We recognise the impact these changes will have on the people affected, as well as their families and teams. We are committed to managing this process with care, fairness, and respect.\"\nPlaytika recently published its Q3 financial results, with year-on-year revenue unchanged at $673.8 million and down 7.8% sequentially. Net income rose 3% to $40.4 million, while direct-to-consumer revenue rose 31.4% year-on-year.\nThe company's latest cuts follow January layoffs that impacted 15% of its workforce, affecting more than 450 employees. The restructuring plan was estimated to cost between $12 million and $15 million.\nThis is the fifth round of layoffs at Playtika since June 2022, when it closed its Montreal, Los Angeles, and London offices.\nMore than 600 jobs were eliminated in December 2023, along with the cancellation of three titles. In January 2024, the company reduced its headcount by an additional 10% and streamlined its executive team. In June, up to 160 jobs were reportedly cut in Poland and Israel.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Playtika今年第二次裁员15%，约375个岗位受影响",
-      "what": "Playtika宣布再次裁减15%员工，约375个岗位面临风险。CEO Robert Antokol将原因归于自有产品组合收入承压，以及AI工具与代理融入运营流程后团队趋于更小、更自主。公司Q3营收同比持平、环比下降7.8%。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "47743e7fe019bd1a",
-      "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
-      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-12-04T11:10:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Back in October, I wrote about the \"slop grenade\" problem facing digital storefronts – the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The trigger for that column was criticism of the recent Steam Next Fest, which had turned out to be riddled with lazily churned out titles stuffed with AI assets. This week, the grenade went off; Valve has cancelled February's Next Fest entirely .",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
-          "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-04T11:10:00+00:00"
+          "published": "2026-12-04T14:15:50+00:00"
         }
       ],
       "score": 17,
@@ -855,255 +536,105 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 44.800220923611114,
+      "age_hours": 66.501615595,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Steam's slop problem won't be solved by an algorithm | Opinion\nAfter decades of dominance, it's hard to imagine anything replacing Steam as the default PC gaming storefront – but this discoverability crisis may make its sheer scale into a disadvantage\nBack in October, I wrote about the \"slop grenade\" problem facing digital storefronts – the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The trigger for that column was criticism of the recent Steam Next Fest, which had turned out to be riddled with lazily churned out titles stuffed with AI assets. This week, the grenade went off; Valve has cancelled February's Next Fest entirely.\nValve's explanation was weird, in that it completely skirted around the incredibly obvious root cause of the cancellation. It blamed a substantial increase in games coming to the platform and new developers signing up, causing delays in its review process. It pointedly did not say anything about the reason for that spike in volume – a failure to name the problem which doesn't inspire confidence in the company's will to solve it.\nDevelopers and publishers who spoke to this site about the cancellation were less coy. Some reactions were sympathetic – even hopeful that the cancellation meant Valve was taking the situation seriously and working to update its discoverability strategy for the AI age. It's hard to disagree with the point made by No More Robots' Mike Rose, though: that Valve responded to its pipeline being clogged with slop by axing a marketing beat that thousands of legitimate developers were relying on and planning around.\nWhether the cancellation of Next Fest represents Steam trying to grapple with the torrent of AI slop or simply surrendering to it is, for now, largely a matter of perspective. Until we see how the company plans to replace Next Fest and overhaul its review processes, everything is speculation. However, the platform's competitors aren't standing still. If Valve has been caught wrong-footed by the unprecedented challenge of ensloppification, there are others who will be quick to step into the breach.\nItch.io was the first to throw its hat into the ring, announcing its own festival for new games and demos within a few days of Next Fest's cancellation. The submission guidelines make the intention clear. Entries must comply with Itch's quality guidelines and provide AI disclosure, and the platform will review submissions for eligibility, stating that \"low effort, spammy pages, [and] bulk submissions are not allowed.\" Ordinarily a modest set of rules, but in today's context it feels pointed. Itch wants to be clear that someone – a human person – will be looking at what goes into this event and making a judgement about it. In saying this, Itch has taken a gleeful fistful of precisely the nettle that Valve is still desperately trying not to grasp.\nThat nettle is human curation, and it's the theme that ran through almost every response to Next Fest's cancellation. PlayStack's Harvey Elliott argued that curation will become increasingly important as volume grows; former Assassin's Creed director Alexandre Amancio called for editorial curation to filter out slop; Simon Byron from Yogscast pointed out that their experience running curated events showed players engage far more with a focused collection than with thousands of unfiltered demos; and Size Five's Dan Marshall admitted he'd long hoped Steam would work its way back to a more curated storefront.\nCuration has been floated as the answer to discoverability problems for as long as there have been discoverability problems. It has never really been embraced by store operators, for two reasons. The first is that doing it properly is hard and expensive, and involves paying fleshy humans to make the judgements – something many tech companies find almost physically painful, convinced as they are that every problem will eventually yield to a sufficiently well-tuned algorithm. The second is that even after storefronts like Steam abandoned meaningful human review processes, there was still a gatekeeper of sorts in place: making a game, even a terrible one, took time, skill, and some proficiency with development tools.\nThat second barrier is now gone. The only thing standing between an unscrupulous operator and releasing several cloned, copied, low-effort games every week is a submission fee and a bill for LLM credits. Even the laziest asset flips of the past at least required someone to open Unity and figure out what buttons to push.\nEven the laziest asset flips of the past at least required someone to open Unity and figure out what buttons to push\nIt's not just about volume, either. AI tools have also demolished many of the heuristics that once made low-effort games easy to spot. Janky screenshots, horrible key art, trailers cobbled together from asset store footage – those were all useful tells, both for consumers and for anyone trying to moderate a storefront. Now an operator can generate a listing, screenshots, and even a trailer that look genuinely professional at first glance. The problem has ballooned not just in scale, but in complexity, and in the likelihood of customers being misled.\nWhat hasn't grown, on the other side of the equation, is the willingness to throw warm bodies at the problem. It doesn't help that there's still a live argument about where to draw the line on AI content in the first place – a real triumph for the obfuscation strategy of pretending that every kind of deep learning model, neural network, or code completion tool is technically and ethically equivalent to generative systems that copy art, music, and even people's voices.\nTo its credit, Valve has been responsive to consumers' desire to see AI content labelled, but there's little to suggest that it's willing to move back towards a human curation layer. If anything, the signals point the other way; Valve's recently announced overhaul of Steam's Discount & Events section promises a more \"dynamic and personalised\" system that will surface far more games each day.\nValve's historic instinct on curation has been to outsource it\nIt's a typical tech company move, fuelled by the belief that the only way to stop bad guys with algorithms is a good guy with an algorithm. Valve's historic instinct on curation has been to outsource it – to algorithms, to the Steam Curators system, to user reviews, to the wisdom of the crowd – rather than to build in-house, human-led systems. In this era, that's doomed to failure, not least because the slop is being produced by models trained to look exactly like the things those algorithms reward.\nSteam's dilemma is real enough. The scale of its platform makes human curation into a mammoth, incredibly expensive task, not to mention that the breadth of content it needs to accommodate makes establishing any kind of consistent human review policy very daunting.\nIt's instructive to look at how other platforms are handling – or not handling – the pressure. Apple's App Store has always relied on human review, and it has been having a rough time of it. Developers report apps stuck in review for weeks (Apple's stated target is to review most submissions within 48 hours) after a wave of \"vibe-coded\" apps reportedly increased new submissions by 84% in a single quarter. Apple says that every app is held to the same standards regardless of how it was built, and that it's evolving its process to cope with growth.\nApple's experience shows that human review at scale is possible – but it buckles under a sufficiently large flood. More importantly, though, review isn't curation. Apple's reviewers check whether an app works, follows the rules, and isn't a scam; they don't decide whether it deserves anyone's attention. The App Store pairs review with a dedicated editorial team – and editorial picks aside, much of the store remains a sea of low-effort clones. Review decides what can be sold; curation decides what gets seen. Steam needs to think hard about the second of those, not just the first.\nThis is where Steam's position starts to look a lot more fragile than its dominance would suggest. Steam has been the default PC storefront for so long that it's hard to imagine anything replacing it – but unlike the stores on consoles or mobile devices, there's no hardware lock-in protecting it, no walled garden keeping players in and competitors out. People use Steam because it offers good service and good value. That's a strong position, but it's a position that must be continually re-earned.\nIt's also a position that increasingly rests on Steam the client – the library, launcher, friends list, achievements – rather than Steam the store. This week a survey from distributor Rokky found that 69% of Steam users buy games off-platform, with 56% citing lower prices as their main reason. The caveat is that the vast majority of those off-platform purchases are still Steam keys. Players aren't leaving the Steam platform; they're leaving the Steam store.\nRight now, that off-platform behaviour is driven by price. It's not hard to imagine it being driven by curation instead. If Steam's storefront becomes a discoverability nightmare filled with slop, the role of telling players what's worth their time – and the revenue that comes with that role – is up for grabs.\nIt has to please all the people all of the time, which means falling back on algorithms and broad-brush rules\nThe challenge for Steam is that its own sheer ubiquity may be a disadvantage in that fight. A storefront that must serve everyone, everywhere, across every genre and taste, can't easily curate for anyone in particular. It has to please all the people all of the time, which means falling back on algorithms and broad-brush rules. A smaller storefront focused on horror, visual novels, deep strategy games, or cosy titles can curate with a clear sense of who it's s",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "Valve取消Steam Next Fest，人工策展能否应对AI游戏泛滥",
-      "what": "Valve取消明年2月的Steam Next Fest，称因游戏与开发者数量激增导致审核延迟，未提及AI生成游戏泛滥这一背景。Itch.io随即宣布自办新游戏节，要求AI披露并人工审核。文章讨论人工策展与算法审核在商店发现机制中的取舍。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "121dde2f9a56cf7b",
-      "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
-      "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-12-04T08:51:30+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
-          "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-04T08:51:30+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 47.10855425694445,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO\nMiika Tams joins Outfit7 as SVP of Talking Tom & Friends franchise, Midwest Games CEO and founder Ben Kvalo partners with Raptor PR as strategic advisor\nIt can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups.\nIf you have new appointments or transitions in your company that belong here, please send the names of appointees, new role and company, and prior role and company to newhires@gamesindustry.biz.\nTwin Harbour Interactive appoints Philip Brook as CEO\nPhilip Brook has been appointed CEO at Twin Harbour Interactive. Brook has 15 years experience in free-to-play mobile games, having previously led teams at Hutch and Zynga.\nBrook will report to Stillfront Group COO Adam Schaub.\n\"I'm really excited to be joining Twin Harbour Interactive. These are games people play for years, and the community around Supremacy is something special. I can't wait to get to know the teams in Hamburg and Malta and start building what comes next together.\"\nMiika Tams joins Outfit7 as SVP of Talking Tom & Friends franchise\nOutfit7 has appointed Miika Tams as SVP of its Talking Tom & Friends franchise. Tams previously served as SVP of puzzle games at Rovio, having joined in 2014 as vice president of games.\nHe also held senior roles at Digital Chocolate and RedLynx.\nMidwest Games CEO and founder Ben Kvalo partners with Raptor PR as strategic advisor\nMidwest Games CEO and founder Ben Kvalo has partnered with Raptor PR as a strategic advisor.\nKvalo will provide \"strategic guidance on their US growth trajectory, business strategy, and their agency positioning.\"\nAli Payne | PR director, UberStrategist\nAli Payne has been appointed PR director at UberStrategist.\nPayne previously served as PR director at Decibel PR, and was PR director at Honest and senior global communications and events manager at Deep Silver.\nTaylan Küçükali | Studio manager, Lion Studios\nTaylan Küçükali has been appointed studio manager at Lion Studios. Küçükali previously served as product manager at Rovio Entertainment, as well as Falan Games and Silverzen Games.\nOllie Wood | Software development engineer in test (SDET), Lego Digital Play\nLego Digital Play has hired Ollie Wood as a software development engineer in test (SDET).\nWood previously served as lead QA engineer at Improbable, and also freelances as a QA tutor at the Game Academy and is a producer at indie studio Bearwaves.\nKeenan Moralicz | Senior community manager, Gylee Games\nKeenan Moralicz has been appointed senior community manager at Gylee Games.\nMoralicz previously worked at Iron Galaxy Studios as community and social media manager. He is also contracted as a community manager at Motion Logic Studios.\nDestinee Cleveland | Influencer relations manager, Akupara Games\nDestinee Cleveland has joined Akupara Games as influencer relations manager.\nCleveland is the founder and executive director of Dames 4 Games, and senior marketing manager at the IGDA Foundation.\nPaulina Sanchez | Creative production manager, Pokémon Go at Scopely\nPaulina Sanchez has been appointed creative production manager for Pokémon Go at Scopely.\nSanchez previously served as social media lead for Latin America at Xbox.",
+      "body": "Activision acquires Methodical Games to lead development on next Halo title\nMethodical Games is led by industry veterans \"known for gameplay and player experiences that have defined generations\", says Activision president\nActivision has acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title.\nThis follows Xbox’s transfer of the Halo franchise to Activision as part of ongoing restructuring, which resulted in significant staff reductions at Halo Studios.\nAt that time, 268 positions were eliminated across Halo Studios, other first-party studios, and Xbox Game Studios management and central functions.\nMethodical Games was founded in 2022 by CEO Francesco Gigliotti, design director Adam Bellefeuil, and technical director Dave Ratti.\nGigliotti served as an engineering fellow and senior programmer at Epic Games, was a founding member of Respawn, and oversaw gameplay engineering on Call of Duty at Infinity Ward. Bellefeuil spent 15 years at Epic on the Fortnite team, while Ratti worked at Epic for ten years as a director for Unreal Engine.\nMethodical Games raised $15 million in a funding round led by Lightspeed Ventures to support a \"multiplayer action adventure game with an emphasis on close-quarters combat set in a fantastical world.\" It is unclear whether this project has been discontinued or is being adapted for Halo.\nThe remainder of Methodical Games’ team comprises industry veterans with experience on Halo, Titanfall, Gears of War, Fortnite, Call of Duty, Destiny, and Apex Legends.\n\"The Methodical Games team brings together industry veterans known for gameplay and player experiences that have defined generations,\" said Activision president Rob Kostich.\n\"That experience, combined with their detail-oriented, gameplay-focused approach and passion for creating amazing experiences, makes them the right choice to lead Halo. Together, we're focused on creating the best Halo game in history while staying true to the universe, gameplay, and experiences that have made the franchise so special to players around the world.\"\nMethodical studio head Frank Gigliotti added: \"Halo had a significant impact on many of us here at Methodical, both as gamers and as game developers. We're committed to building on what players love while staying true to what makes Halo unique. We want to make a game worthy of the Halo legacy.\"\n\"We appreciate Activision's trust in our team, and we’re excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers.\"\nAfter transferring Halo to Activision, Microsoft said that the next game in the franchise would be \"led by a new, purpose-built team that is separate from ongoing development and plans for Call of Duty\" while a \"small team at Halo Studios will continue supporting the Halo community and games in-market.\"\nHalo Studios launched as 343 Industries in 2007 and rebranded in 2024 when it switched from its in-house engine Slipspace to Epic's Unreal Engine.\nIt shipped Halo: Campaign Evolved earlier this year – a remake of the story component of 2007's Halo: Combat Evolved.",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "2026年12月游戏业人事变动：Twin Harbour任命Philip Brook为CEO",
-      "what": "GamesIndustry汇总2026年12月游戏行业人事变动：Twin Harbour Interactive任命有Hutch和Zynga免费手游经验的Philip Brook为CEO，向Stillfront Group COO汇报；Outfit7任命前Rovio益智游戏SVP Miika Tams为Talking Tom & Friends品牌SVP；另有多家公司任命公关、社区、测试等岗位。",
+      "title_cn": "动视收购Methodical Games，由其主导下一部《光环》开发",
+      "what": "动视收购了位于罗利的Methodical Games，交易金额未披露，该公司将主导下一部《光环》的开发。此前Xbox将《光环》系列转交给动视，Halo Studios因此裁员268人。Methodical成立于2022年，创始团队来自Epic、Respawn和Infinity Ward。",
       "why": "",
       "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "3fc29ff3be512983",
-      "title": "Xbox outlines new developer initiatives, including an overhauled review process",
-      "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-03T16:33:29+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Xbox outlines new developer initiatives, including an overhauled review process",
-          "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-03T16:33:29+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 63.408832034722224,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Xbox outlines new developer initiatives, including an overhauled review process\nXbox is making changes to its developer pipeline that promises major technical and logistical improvements.\nXbox is looking to make developing for the console a little more developer-friendly, according to a new blog post entitled \"Making It Easier to Build and Ship Games on Xbox\". These improvements include technological tools now available on the console, policy changes to get games through the approval process faster, changes in code distribution for marketing purposes, and a promise for more improvements to come.\nThe full list is twelve items in total with more thorough explanations at the blog post, but the general bullet points are listed below.\nAMD FSR 4.1.2 and FSR 4.1.2 Lite upscaling are now available on Xbox\nImproved shader performance\nUse precompiled shaders on Xbox on PC\nPlayFab foundation features shared cross-platform\nUp-front concept approval step removed\nUse a retail Xbox as a devkit\nEstablishing Xbox PC remote tools\nXbox developer documentation now archived at Docs.Xbox.com\nAutomate setup work with the new CLI\nUse Playtest to gather private build feedback\nSingle-use Playtest codes for reviewers\nUpdating achievement policies\nThe list of changes and improvements may be encouraging for developers hoping for more reasons to ship on Xbox, and likely likely has much to do with Xbox building toward unveiling its next console in the coming months. In a post on social media site X announcing these changes, Xbox CEO Asha Sharma states \"We want developers of every size to have access to our tools and players and will be doing more here in the new year.\"\nRead more about:",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Xbox公布十二项开发者支持举措，含审核流程改革",
-      "what": "Xbox发布博客列出十二项面向开发者的调整，包括在Xbox上提供AMD FSR 4.1.2及Lite超分、改进着色器性能、PC端使用预编译着色器、取消前置概念审批、可用零售Xbox作开发机、新增CLI自动化工具、Playtest私密测试与一次性测试码、更新成就政策等。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "49195357d660a2be",
-      "title": "触乐夜话：从无敌号到火场大救援",
-      "url": "http://www.chuapp.com/article/291808.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-03T14:18:56+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 真美！（图/小罗） 命运就是如此神奇。前几天在网上找图，无意间刷到一个叫做《Into the Fire》的游戏，主打的是“单人撤离生存”，玩家要深入火山灾变区，搜寻物资、营救幸存者和动物。每次成功撤离都能扩建营地，面对致命的火焰异象与不断变化的地形，必须设法脱身，否则辛苦搜集的一切都可能付诸东流…… 看简介似乎并无过人之处，就真的是单人撤离生存，然而再看美术，就越看越眼熟，这圆润的人物和写实的场景，外加一点细腻的油光，这不就是《无敌号》那个风格吗？再看制作组，果不其然，是《无敌号》团队Starward Industries的第二个游戏。 《无敌号》是一款科幻题材的步行模拟器，我的同事们写过几次《无敌号》，无不为它复古又古怪的氛围以及曼妙的美术所倾倒。它也是个剧情向游戏，悬疑的外星环境和动感十足的高潮戏份令人沉醉，但大多数时候，你只是伴着舒缓且极为克制的音乐慢节奏地徜徉在异星，在阴谋和险境中反而获得了极大的心安。 还有开放式结局，结局很多，在第一次完全凭直觉的选择中，你很难选到自己喜欢的那个，就像人生…… 带着古怪的装备探索异星，总是令人着迷 我真的喜欢《无敌号》，我愿意向任何人推荐它。唯一令人伤感的是，这个游戏销量并不好。发售之初口碑不错，可就是卖得不够多。 数据显示，《无敌号》的开发加宣发总预算约为420万美元，其中一半来自发行",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "触乐夜话：从无敌号到火场大救援",
-          "url": "http://www.chuapp.com/article/291808.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-03T14:18:56+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 65.65133203472223,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "《无敌号》的团队似乎走了极端……\n命运就是如此神奇。前几天在网上找图，无意间刷到一个叫做《Into the Fire》的游戏，主打的是“单人撤离生存”，玩家要深入火山灾变区，搜寻物资、营救幸存者和动物。每次成功撤离都能扩建营地，面对致命的火焰异象与不断变化的地形，必须设法脱身，否则辛苦搜集的一切都可能付诸东流……\n看简介似乎并无过人之处，就真的是单人撤离生存，然而再看美术，就越看越眼熟，这圆润的人物和写实的场景，外加一点细腻的油光，这不就是《无敌号》那个风格吗？再看制作组，果不其然，是《无敌号》团队Starward Industries的第二个游戏。\n《无敌号》是一款科幻题材的步行模拟器，我的同事们写过几次《无敌号》，无不为它复古又古怪的氛围以及曼妙的美术所倾倒。它也是个剧情向游戏，悬疑的外星环境和动感十足的高潮戏份令人沉醉，但大多数时候，你只是伴着舒缓且极为克制的音乐慢节奏地徜徉在异星，在阴谋和险境中反而获得了极大的心安。\n还有开放式结局，结局很多，在第一次完全凭直觉的选择中，你很难选到自己喜欢的那个，就像人生……\n我真的喜欢《无敌号》，我愿意向任何人推荐它。唯一令人伤感的是，这个游戏销量并不好。发售之初口碑不错，可就是卖得不够多。\n数据显示，《无敌号》的开发加宣发总预算约为420万美元，其中一半来自发行商的投资，但是游戏首周的收入只有72万美元，似乎几乎不可能靠后续发行收回成本。后来游戏进了PS会免，算是一次雪中送炭，至少让开发者们挺下来了。再后来，他们就决定要转向，投入现在这个《Into the Fire》。\n虽然没有像很多其他制作组一样，一步跨越到开发流行网游，可从一个精致的艺术品级别的《无敌号》变成如今的火场大救援，融合了生存、探索、基地建设等多个元素，显然至少转了270度的弯，拥抱了玩法为先的模式。\n制作者做出这个决定应该比我想象的还要困难，他们承认《无敌号》没有达到预期，而且身为步行模拟类别的作品，即使适合慢慢品，也不可能玩上百小时，那么为了活下去，端上来这个《Into the Fire》也就顺理成章了。而且目前看来，他们失去了之前的发行商11 bit studios，改为自己发行。\n我的脑海里会闪过那个瞬间——北京软星当年做了个卡通风格网游，邀请媒体朋友前去体验，于是姚状宪为我们手把手演示怎么在游戏里PK。我觉得这没什么错，也是时代潮流，但情感上有些错位，总觉得怪怪的。\n不论身为大型还是小型制作组，虽然怀着塑造艺术品的梦想而来，但终究生存才是第一位的，为了生存，他们的选择是能够被理解的。单机、一次性消费，本来就对开发者而言风险比较大，另一面又是水涨船高的美术等各方面成本，或许还有发行商的压力，必须做出“更理智”的选择。\n大型项目里的例子更经常被看见。BioWare产出了《圣歌》，一度还传出“龙腾世纪”的新作也要加入合作模式；Arkane Studios尝试了《死亡循环》和《红霞岛》，《死亡循环》还是不错的；Rocksteady在“阿卡姆”三部曲后耗时多年，开发了一款绑定全程联网、主打赛季制与装备数值驱动的4人合作射击网游《自杀小队：消灭正义联盟》。就算是讲故事的大家Remedy Entertainment，也有一款共享《控制》世界观的合作射击游戏《FBC: Firebreak》。\n只是这其中很多产品，结局并不比做单机更好，即使迈入所谓“主流赛道”，更容易被看见，可这个赛道也竞争激烈啊！原本的核心开发人员，如果没有网游经验，或者不忍心逼着玩家花钱，那么这个游戏大概率就不会成功。\n我没有恶毒诅咒，好像他们转型去做网游，做垮了活该，没有这个意思，我只是感到悲伤，如果他们的转型产品再没有起色，实际上也没有可能再回去做自己喜欢的产品了。\n我深信Starward Industries这家制作组的朋友最喜欢的还是剧情向，毕竟他们都来自波兰的知名厂商，而任何新成立的制作组，它的第一个游戏无疑都是自己最擅长也最喜欢的类型，如今他们必须向现实低头，也许是暂时的，也许是永久。不过看看《影之刃零》的故事，谁又知道未来不会有希望呢？",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "触乐夜话：从《无敌号》到《Into the Fire》的团队转向",
-      "what": "触乐作者由《无敌号》团队新作《Into the Fire》谈起，回顾《无敌号》销量不佳、预算与首周收入差距，以及团队失去原发行商、转向玩法优先的撤离生存类型并自行发行。",
-      "why": "作者以《无敌号》的销售数据与团队自述为据，认为单机一次性消费风险高，小团队为生存转向主流玩法可以理解，并列举多家大厂转型案例说明该路径未必成功。",
-      "for_you": "可对照《无敌号》与《Into the Fire》的设计取舍，思考剧情向小团队转向玩法驱动类型时，哪些核心能力可以迁移、哪些会被牺牲。",
       "degraded": null
     }
   ],
-  "features": [],
+  "features": [
+    {
+      "source_id": "indienova-members",
+      "source_url": "https://indienova.com/blogs/all",
+      "platform": "开发者社区",
+      "evidence_kind": "community_post",
+      "requires_transcript": false,
+      "discovery_only": false,
+      "requires_review": true,
+      "publication_scope": "public",
+      "body": "先说进度：免费试玩版 11 月 20 日在 Steam 上线了，前两章（雾中小镇、精灵之森）免费玩，Steam 搜「午夜机台」，或者点这里：https://store.steampowered.com/app/2892960/?utm_source=indienova&utm_medium=social&utm_campaign=seg2&utm_content=1206-nova 谢谢玩过、留过言的各位。遇到 bug、哪里看不懂、想加什么，直接在这个帖子里说，或者去 Steam 讨论区的「试玩反馈」帖；改好了会在开发日志里写。 这次讲首领建筑。 每个区域最后的首领，都有一座自己的建筑，图纸只从它自己身上掉：打倒它不一定掉，没掉就再来一次。这是反复去打同一个首领的理由。 拿到图纸，在地下基地里建起来，房间中间立着这个首领的雕像，地面的城镇上也会升起同一尊像。首领建筑一共 20 座，都是最高的那一档「不朽」品质。 地下能开的地有限，图纸却越拿越多，最后留哪几座，就是这一局的打法。 图一是第 3 章废弃游乐园的最终首领木马公主（在正式版里，试玩版到第 2 章为止），图二是她的旋转木马图纸。",
+      "has_body": true,
+      "body_truncated": false,
+      "classic_discovery": false,
+      "key": "9a4203e305d9d679",
+      "title": "《午夜机台》开发日志 #3：首领身上掉的图纸",
+      "url": "https://indienova.com/u/saveapoint/blogread/39720",
+      "lang": "zh",
+      "tier": 3,
+      "tier_weight": 2,
+      "coverage": 1,
+      "sources": [
+        "indienova 会员日志"
+      ],
+      "published": null,
+      "undated": true,
+      "published_precision": null,
+      "summary_raw": "先说进度：免费试玩版 11 月 20 日在 Steam 上线了，前两章（雾中小镇、精灵之森）免费玩，Steam 搜「午夜机台」，或者点这里：https://store.steampowered.com/app/2892960/?utm_source=indienova&utm_medium=social&utm_campaign=seg2&utm_content=1206-nova 谢谢玩过、留过言的各位。遇到 bug、哪里看不懂、想加什么，直接在这个帖子里说，或者去 Steam 讨论区的「试玩反馈」帖；改好了会在开发日志里写。 这次讲首领建筑。 每个区域最后的首领，都有一座自己的建筑，图纸只从它自己身上掉：打倒它不一定掉，没掉就再来一次。这是反复去打同一个首领的理由。 拿到图纸，在地下基地里建起来，房间中间立着这个首领的雕像，地面的城镇上也会升起同一尊像。首领建筑一共 20 座，都是最高的那一档「不朽」品质。 地下能开的地有限，图纸却越拿越多，最后留哪几座，就是这一局的打法。 图一是第 3 章废弃游乐园的最终首领木马公主（在正式版里，试玩版到第 2 章为止），图二是她的旋转木马图纸。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "《午夜机台》开发日志 #3：首领身上掉的图纸",
+          "url": "https://indienova.com/u/saveapoint/blogread/39720",
+          "source": "indienova 会员日志",
+          "lang": "zh",
+          "published": null
+        }
+      ],
+      "score": 14,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 2
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 0
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": true,
+      "age_hours": null,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "features",
+      "title_cn": "《午夜机台》开发日志：首领掉落图纸与基地建造取舍",
+      "what": "开发者介绍《午夜机台》试玩版11月20日在Steam上线，前两章免费。日志说明首领建筑机制：每个区域首领有专属建筑图纸，击败后概率掉落，可重复挑战；图纸用于在地下基地建造雕像，城镇同步升起同一雕像，共20座，均为最高品质。",
+      "why": "作者以重复挑战首领作为获取图纸的理由，并用地基有限与图纸增多的矛盾，让玩家决定保留哪几座建筑，形成每局打法差异。",
+      "for_you": "可研究概率掉落与可重复挑战如何平衡刷取节奏，以及有限建造位如何促使玩家做取舍而非全收集。",
+      "degraded": null,
+      "reviewed": true
+    }
+  ],
   "ai": [
     {
       "source_id": "web-5590904e33",
@@ -1111,9 +642,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "ed676cc822dd6764",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "key": "7459c3f8ce2d0dc9",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1121,10 +652,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-06T04:13:24+00:00",
+      "published": "2026-12-07T07:21:56+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Agent框架也有苦涩的教训",
+      "summary_raw": "还有福利可以领取",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1138,11 +669,11 @@
       },
       "members": [
         {
-          "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-          "url": "https://www.qbitai.com/2026/12/515599.html",
+          "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+          "url": "https://www.qbitai.com/2026/12/515753.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-06T04:13:24+00:00"
+          "published": "2026-12-07T07:21:56+00:00"
         }
       ],
       "score": 22,
@@ -1170,171 +701,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 3.743554256944444,
+      "age_hours": 1.3999489283333333,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness\nAgent框架也有苦涩的教训\nhenry 发自 凹非寺\n量子位 | 公众号 QbitAI\n把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！\n最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness——\nFreehand。\n在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。\n取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。\n在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。\n目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以上手体验了！\nFreehand：当「苦涩的教训」撞上Agent脚手架\n与强化学习之父Sutton在《苦涩的教训》里「人工规则终将被通用方法超越」的判断相呼应，Freehand团队指出，当前的Agent框架几乎都在做加法：系统提示词越堆越长，专用工具越包越多，上下文满了就再套一层外部压缩逻辑。\n简单来说，就是大家都在拼命往脚手架里塞各种人类先验。\n而为了摸清当下的Agent脚手架到底混杂了多少人工先验，研究团队通过源码审读与API抓包，审计了Codex CLI、Claude Code、Gemini CLI、DeepSeek Harness、OpenCode、Pi等主流框架。\n结果发现，在模型甚至还没看到具体任务之前，各大框架通常就已经提前预设了三件事：\n- 策略指导：在数千词的系统提示词里写死工作流。比如Gemini CLI硬性规定了「研究→策略→执行」生命周期，Codex用约3.3K词规定rg优先检索与并行读取，Claude Code则强制「先读后改」并在运行中反复注入<system-reminder>。\n- 执行接口：把本可以在终端解决的操作拆成十几个甚至三十多个专用工具，并写死了超时与轮询间隔。\n- 记忆管理：对话历史只增不减，模型毫无自主删改权，只能等上下文撞上80%或90%的硬性阈值，被外部框架生硬截断或强制做摘要。\n研究认为，面对早期能力较弱的模型，这些保姆级预设确实能挡住死循环与低级失误。\n但对如今已经足够智能的前沿模型来说，面对具体的报错信息与测试反馈，这些写死的条条框框反而成了限制与束缚，每轮交互还要白白烧掉大笔静态Token。\n于是，Freehand采取了极简设计：给模型一个Shell、一份它自己的记忆和一块仪表盘，其余交给模型决定。\n在Freehand面向模型的一侧，初始静态前缀被砍到了仅约0.35K Token，核心设计包含四个组件：\n1、约200词的客观描述性提示词\n系统提示词只客观说明循环如何运转、有哪些工具、如何修改记忆文件以及状态栏各项数字的含义，不规定具体工作流，运行途中也不插入额外提醒。\n2、可自设超时的bash接口\n只暴露一个bash(command, timeout_s?)接口，由模型自行指定超时参数（默认120秒，可在1到86,400秒间选择）。遇到长耗时任务，模型可一次等完或转入后台；需要特定解析器或批处理脚本时，模型可直接现场编写。\n3、模型完全自主编辑的原生记忆文件\n每轮结束后，Freehand把当前完整对话按原生API消息格式写入transcript.json。后续执行bash时，模型可以用脚本直接修改该文件以清理日志或压缩历史。遇到需要查看截图时，也可以直接把图片以原生image block塞入该文件，无需单独的视觉工具入口。\n4、每轮单行的资源仪表盘（Meter）\n每轮末尾，框架追加一行状态数据：\n[harness] turn <t> | context <c> tokens | total in <i> (cached <k>) out <o> | $<d> | <m> min elapsed\n客观显示账单、轮次、上下文体积与耗时，供模型在长任务时参考并自行判断是否清理上下文。\n而在面向用户交互这一侧，，Freehand则支持终端流式Markdown、打断、会话续接、按轮次撤回、供应商切换，并提供浏览器界面和桌面客户端。\n不过，值得注意的是，Freehand目前没有内置沙箱和执行审批弹窗，命令以本地用户权限运行，想尝试的朋友最好在容器或虚拟机中进行隔离测试。\n评测与实验结论\n在实验阶段，为了验证这套思路的正确性，团队在隔离Docker容器和QEMU/KVM虚拟机中，在Terminal-Bench 4（终端操控任务）、Terminal-Bench Science（前沿科学计算）、Agents’Last Exam/ALE（高难度知识工作）、OSWorld 2.1（Ubuntu桌面GUI系统级计算机操控）以及AutomationBench（端到端复杂工作流自动化）上展开了评测。\n涉及的模型则覆盖GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon，对阵各家官方原厂Harness以及OpenCode、Pi、DeepSeek Harness等第三方框架。\n具体的，在实验中，团队主要得出以下三方面结论：\n第一，在前沿模型评测中，Freehand在得分与成本上均优于官方Harness。\n在涵盖11组前沿模型维度的综合对比中，Freehand平均提分达到+5.1%，单任务平均耗费更从7.34近乎腰斩至3.73（暴降49.2%）！\n此外，在同机器、同网络端点的5路同步复测中，Freehand平均每题仅耗时6.25分钟，运行速度比起其他竞品框架足足快了17%到62%。\n消融实验进一步证实：性能提升的关键，在于卸掉了写死的工作流提示词与繁复的专用接口。\n而在长程交互中之所以能省下巨额Token开支，核心就归功于模型能够按照真实意图，主动读写和裁剪transcript.json。\n第二，一旦换回中低档模型，官方原厂Harness则重新占优。\n团队紧接着在Terminal-Bench 4上对同门中低档模型进行了反向验证：\n| 中低档模型 | 第一方官方Harness得分 | Freehand得分 | 差值（Freehand−第一方） |\n|---|---|---|---|\n| GPT-6 Sol（Codex） | 34.9% | 29.2% | -5.7 pp |\n| Claude Sonnet 5.5（Claude Code） | 41.6% | 34.9% | -6.7 pp |\n| DeepSeek V4.1 Flash（DeepSeek Harness） | 28.9% | 23.8% | -5.1 pp |\n结果表明，预设规则对较弱模型仍有明显的辅助作用，而在前沿模型上则可能构成限制。\n最后，团队在论文末尾，接下来将进一步探究「拐杖」与「牢笼」发生逆转的关键能力边界，发掘专门面向极简基础接口的模型后训练方法，探索针对极简接口的模型后训练，以及将类似原则拓展到多智能体协作中。\n作者团队\n最后，让我们简单介绍一下freehand背后的研究团队。\n该项目由微软亚洲研究院（MSRA）牵头，联合西安交通大学、浙江大学与复旦大学的研究者共同完成：\n- Zezi Zeng：共同一作，西安交通大学学生，微软亚洲研究院实习生。\n- Yuke Zhao：共同一作，浙江大学ZIP Lab硕士生（导师Bohan Zhuang），微软亚洲研究院实习生。\n- Muzhao Tian：复旦大学计算机科学技术学院硕士生，微软亚洲研究院实习生。\n- Yifan Yang：共同通讯作者，微软亚洲研究院高级研究员，本科毕业于同济大学，硕士毕业于北京大学，研究方向为自进化AI系统、通用智能体与基础模型后训练。\n- Qi Dai：微软亚洲研究院主管研究员，本科毕业于华东理工大学，博士毕业于复旦大学，研究方向为计算机视觉、视频理解与生成、多模态学习。\n- Bei Liu：微软亚洲研究院高级研究员，本科毕业于南京大学，硕士和博士毕业于京都大学，研究方向为多模态学习、具身智能、人机交互与智能体。\n- Kai Qiu：微软亚洲研究院高级研究员，硕士毕业于中国科学院大学，研究方向为计算机视觉、视频理解与生成、多模态大模型后训练与智能体。\n- Bohan Zhuang：浙江大学计算机科学与技术学院百人计划研究员、博士生导师，曾任莫纳什大学助理教授，研究方向为高效AI、算法与系统协同设计、多模态大模型。\n- Jihua Zhu：共同通讯作者，西安交通大学软件学院教授、博士生导师，博士毕业于西安交通大学，研究方向为计算机视觉与机器学习。\n- Chong Luo：微软亚洲研究院研究科学总经理兼上海实验室负责人，IEEE高级会员，本科毕业于复旦大学，硕士毕业于新加坡国立大学，博士毕业于上海交通大学，研究方向为多模态AI、图像与视频理解生成、大模型与智能体。\n值得一提的是，Freehand是微软亚洲研究院AgentOpt系列项目之一，此前团队已开源SkillLens、SkillOpt、Resource2Skill、EnvOpt、EvalOpt等相关工作，持续探索智能体系统各个组件的优化方案。\n参考链接：\n[1]论文地址：https://arxiv.org/abs/2612.02442\n[2]GitHub开源仓库：https://github.com/microsoft/FreeHand\n[3]项目主页：https://microsoft.github.io/FreeHand/\n- 刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！2026-12-02\n- 马斯克围观“Claude攻破RSA”，反转了2026-11-30\n- 200亿美元…史上最贵AI自媒体2026-11-28\n- 谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则2026-11-28",
+      "body": "中国电信的285B大模型正式发布！我们一口气测了7个场景\n还有福利可以领取\n金磊 发自 凹非寺\n量子位 | 公众号 QbitAI\n那个纯用8192张昇腾训出来的285B大模型，正式发布了。\n它，就是前不久在AI圈引发不少关注的中国电信星辰大模型——Xing4.1-Preview。\n这款模型总参数量为2850亿，其中激活参数量为170亿，支持百万Token上下文，主打的就是Coding和长程Agent任务。\n根据此前SuperCLUE发布的成绩，它在代码和智能体场景中，都挤进了前三名：\n而这一次，Xing4.1-Preview在中国电信生态大会上迎来了正式发布。\n在现场，我们也在展区中亲自体验了一把它的实力，比如让Xing4.1-Preview从零开发一款2D太空射击游戏，效果是这样的：\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\n颇有几分小时候在街机厅打飞机游戏的感觉。\n玩家除了可以控制战机躲避敌人的弹幕、发射子弹之外，还能放出一道贯穿整个屏幕的蓝色激光。\n而且打到第三波，画面上方还真出现了一艘体型大了好几倍的Boss战舰，攻击方式也随之变成了扇形弹幕。\n从战机的操控、碰撞检测，到计分系统、不同波次的敌人设计，Xing4.1-Preview把这些游戏逻辑都给串联了起来。\n除此之外，我们又尝试着让Xing4.1-Preview现场做一个3D交互式模拟器，效果是这样的：\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\n黑洞周围的金色吸积盘在画面中扭曲成一道弧形光带，绕过黑洞阴影上方。\n切换到正面俯视，画面变成一个巨大的光环；把视角压低，吸积盘又会横过整个黑洞，下方也能看到一圈弯曲的光带。\n它甚至还做了一个科学解释模式，点开就能看到什么叫光子环、引力透镜、多普勒增亮，以及相应的光线轨迹示意图。\n不过光看这两个例子，还不足以给Xing4.1-Preview的能力盖棺定论。\n于是乎，我们特意跟中国电信要了内测的方式，对这款主打Coding和长程Agent任务的千亿参数大模型的能力边界，做了一番探索。\n各种维度都来一波\n老规矩，先来介绍一下实测的操作方式和环境。\n我们是在ZCode中调用Xing4.1-Preview的API来进行实测：\n在开头的游戏实测中，我们已经体验了一把Xing4.1-Preview的2D游戏开发能力。这次，我们再给它增加一个空间维度，让它纯靠代码搭建一个3D微缩景观。\n我们在提示词中设定了一个雨夜街角的场景，要求模型将便利店、室内陈设、周边建筑、道路、降雨动画以及灯光效果都做出来，并支持用户从不同角度观察整个场景。\n最终，Xing4.1-Preview在网页中搭建出了这样一个微缩世界：\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\n将镜头逐渐拉近，透过便利店的落地玻璃窗，可以看到里面的货架、商品和收银台。店外的自动售货机、路灯，甚至连门口的垃圾桶、路面上的积水，也都有相应的设计。\n这个案例比较考验模型对三维空间的理解和组织能力。\n毕竟，当我们转动镜头时，从货架上的一瓶饮料，到便利店的墙壁、门窗，再到整条街道，所有物体都得保持正确的空间关系。同时，模型还要兼顾材质、光照以及实时渲染的效果。\n经过两轮提示词的调整，Xing4.1-Preview也基本完成了我们设定的任务。\n不过，便利店的布局可以留给模型自由发挥，机械产品内部的结构可就没那么大的发挥空间了。如果我们把对象换成一台精密的机械设备呢？\n为此，我们又让Xing4.1-Preview做了一个3D机械相机拆解动画。\n我们在提示词中指定了一台35mm机械胶片单反相机，要求模型将镜头、机械光圈、五棱镜、反光镜、焦平面快门、胶片输送机构等部件进行3D建模，并按照相机的结构关系，实现可交互的拆解和装配效果。\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\nXing4.1-Preview最终做出了一个名为Mechanical 35的交互式网页。我们可以通过拖动进度条来控制相机的拆解程度，也可以单独选中某个零部件来查看它的功能介绍。除此之外，模型还设计了从f/1.8到f/16的光圈档位，以及快门、过片、光路展示等交互功能。\n这个案例对模型的空间理解能力提出了更高的要求，因为机械产品内部的零部件都有各自的位置、朝向和装配关系，模型在生成代码之前，需要对相机的工作原理有一定的认知。\n而Xing4.1-Preview能够将这些机械知识转化为可视化的3D结构和交互功能，也体现出了它在专业知识理解、空间建模和复杂交互开发方面的能力。当然，如果要将这套动画用于专业的机械教学，其中的结构和运动精度还需要进一步验证。\n测完几个Coding案例之后，我们也想看看，Xing4.1-Preview在另一项主打的能力——长程Agent任务上，究竟能做到什么程度。\n恰好，中国电信自身的业务就给我们提供了一个很好的实测思路。\n假如让Xing4.1-Preview当一回网络运维工程师，它能不能自己找出用户上不了网的原因？\n我们为此搭建了一套模拟电信网络运维的环境，其中包含用户投诉、设备日志、网络拓扑、监控指标、历史配置变更等数据，并提前设置了一个故障根因和多个具有迷惑性的异常告警。\n整个任务的背景也很简单，两个小区的居民突然开始集中投诉宽带拨号失败，短时间内投诉量达到了158条，但与此同时，部分用户依旧能够正常上网。\n我们在提示词中只向Xing4.1-Preview交代了故障现象、可调用的查询工具，以及最终需要交付的诊断报告。至于应该从哪台设备查起、哪些告警与故障有关、问题究竟出在哪里，则全部交给模型自行判断。\n最终，Xing4.1-Preview完成的故障诊断报告是这样的：\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\n从报告来看，Xing4.1-Preview通过对网络拓扑和监控指标的分析，发现两个受影响的小区都连接到了同一台宽带接入网关BNG-E1，其新连接认证成功率从约99%骤降至3%左右。模型随后又结合设备日志和历史配置变更记录，将故障追溯到了14点05分01秒发生的一次设备标识符变更。\n具体来说，BNG-E1向认证系统报出的设备标识发生了变化，但后端认证系统的策略映射没有同步更新，因此新发起的拨号请求无法通过认证，已经建立连接的用户则依旧可以正常上网。\n这个结果与我们提前设置的故障根因完全一致。\n而且，Xing4.1-Preview还成功排除了光功率异常、CPU负载升高等干扰项，并给出了配置回退、风险评估和业务恢复验证等一系列建议。\n我们之所以设计这样一个实测，是因为在真实的Agent任务中，用户往往只能告诉AI自己遇到了什么问题，很难再给出一套详细的操作步骤。\n这就需要模型具备自主规划和多步推理的能力，知道在当前掌握的信息下，接下来应该调用什么工具、获取什么数据，以及如何利用新的信息来验证之前的判断。\n从这次模拟网络故障排查的结果来看，Xing4.1-Preview已经能够通过多轮工具调用，将分散在不同系统中的信息串联起来，完成一项有明确业务目标的Agent任务。\n而类似的能力，其实在我们日常办公中也有很大的用武之地。\n比如老板突然扔给你几万条公司的经营数据，让你看看最近的业务到底出了什么问题。\n于是，我们又给Xing4.1-Preview安排了一项企业经营数据分析任务。\n这次我们模拟了一家连锁消费电子零售企业，将其2026年1月至11月的销售订单、退款记录、商品档案、门店信息、营销费用和经营目标，分别放在6张CSV表格中，涉及的数据记录超过3.6万条。\n为了增加实测的难度，我们还特意在这些数据中加入了重复订单、无效退款、缺失字段、日期格式不统一等问题，并设置了几个需要通过跨表分析才能发现的经营异常。\n我们在提示词中要求Xing4.1-Preview自行完成数据清洗、跨表关联、经营指标计算，找出企业存在的经营问题，并最终交付一份Excel报告和可交互的BI分析看板。\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\nXing4.1-Preview最终交付的BI看板中，包含经营总览、渠道分析、区域及门店分析、商品经营矩阵、经营异常诊断等多个模块，我们可以通过切换月份、渠道和商品类别来查看相应的经营数据。\n不过相比这个看板的视觉效果，我们更关心的是，Xing4.1-Preview到底有没有把账算对，以及它能不能从这些数据中发现问题。\n以我们提前埋下的一个经营异常为例，这家企业11月份的净销售额达到了925.46万元，环比增长了91.6%，但其贡献利润却从10月份的盈利78.39万元，变成了11月份的亏损18.57万元。\nXing4.1-Preview发现了这一现象，并进一步将问题定位到了第三方电商平台。\n该渠道11月份的净销售额虽然增长到了543.92万元，但退款金额率也随之攀升至20.73%，再加上大幅折扣、渠道交易费用和营销支出，最终导致该渠道当月的贡献利润亏损了88.27万元。\n对于企业数据分析这类任务而言，模型需要具备的能力其实横跨了多个领域。它既要通过编程来处理大量的原始数据，又要理解不同业务表之间的关系和财务指标的计算口径，还要结合计算结果去判断企业的经营状况。\n尤其是在这次实测中，我们并没有提前告知Xing4.1-Preview哪个月份、哪个渠道存在问题，模型需要在完成数据处理之后，自己发现销售额和利润之间的异常，并进一步下钻寻找原因。\n这一点还是比较有实用价值的。\n而最后一个实测，我们则将Coding和Agent这两项能力结合起来，看看Xing4.1-Preview在面对一个大型代码仓库时，能否独立完成一次Bug修复任务。\n我们提前准备了一个模拟电商系统的代码仓库，其中包含订单、会员、支付、营销、退款、财务结算等多个业务模块，整个工程共有592个文件，代码和文档加起来将近4.7万行。\n我们在其中设置了一个比较隐蔽的Bug。\n假设一位会员购买了3件单价20元的商品，使用了一张10.01元的优惠券，最终实际支付49.99元。但当这位会员分三次退掉这3件商品时，系统却只给他退了39.99元。\n我们在提示词中向Xing4.1-Preview描述了这一故障现象，要求它自主理解整个代码仓库，复现Bug、定位故障代码、完成修复，并通过原有测试和新增的回归测试来验证修复结果。\n视频地址：\nhttps://mp.weixin.qq.com/s/RONPl0Z5InVzjc4qzC2c4w\nXing4.1-Preview最终将问题定位到了会员模块下的\ncommerce/membership/compat.py文件，发现其中的一段历史兼容逻辑错误地使用了客户端传来的旧数据，覆盖了财务账本中已经记录的累计优惠券冲回金额，导致系统在后续退款时重复扣减优惠券。\n而在修复这个Bug时，Xing4.1-Preview也没有对整个退款系统大动干戈，仅针对存在问题的兼容逻辑进行了修改。\n相比从零开始开发一个项目，在已有的大型代码仓库中修复Bug，对于模型而言还有一个额外的难点，那就是它必须先理解别人写的代码。\n尤其是像电商系统中的退款业务，涉及会员、优惠券、订单、支付、财务等多个模块，模型需要理解这些模块之间的调用关系，以及分散在不同文件中的业务规则，才能判断究竟是哪一环出了问题。\n从这次实测来看，Xing4.1-Preview在跨文件代码理解、复杂问题定位以及自主工程交付方面，已经展现出了不错的能力。\n当然，我们此次采用的是Agent按需读取代码仓库的方式，并未对Xing4.1-Preview所支持的百万Token上下文进行一次性满载测试。\n整轮实测下来，我们对Xing4.1-Preview印象比较深的，其实是后面几个偏实际生产力的案例。\n因为无论是网络故障排查、企业数据分析，还是大型代码仓库的Bug修复，我们都提前设置了可以量化、可以验证的答案，而Xing4.1-Preview需要自己想办法，一步步找到这些答案。\n这也让我们对中国电信此次在模型能力上的侧重点，有了更为直观的理解。\n一款为Coding和长程Agent而生的大模型\n其实在前不久Xing4.1-Preview开放权重的时候，我们就曾结合中国电信发布的技术报告，对这款模型背后的技术做过一次详细的拆解。\n彼时中国电信在设计这款模型之初，就给自己定下了两个目标——总参数量控制在300B以内，单Token激活参数量控制在20B以内。\n之所以这么做，其实和Coding、Agent任务本身的特点有关。\n就拿我们刚才实测的大型代码仓库修复来说，模型在完成一次任务的过程中，需要反复进行代码检索、文件读取、逻辑分析、代码修改和测试验证，遇到测试不通过的情况，还得再回过头来分析原因。\n一项任务下来，模型可能需要经历几十轮甚至更多轮的调用，单次推理的计算开销和响应速度，都会影响整个任务的执行效率。\n因此，中国电信最终采用了总参数量为285B、单Token激活参数量为17B的MoE架构，兼顾模型的能力容量与推理效率。\n而对于长程Agent任务中另一个比较棘手的问题——上下文越来越长，中国电信也做了针对性的优化。\n具体而言，Xing4.1-Preview将MLA、DSA和IndexShare三项技术进行了结合。\nMLA可以压缩模型在推理过程中需要保存的KV Cache，DSA则让模型能够从大量历史信息中筛选出与当前任务更相关的内容，IndexShare进一步让多个网络层共享注意力索引，减少重复计算带来的开销。\n根据中国电信此前公布的技术报告，在256K上下文的仿真实验中，这套技术组合相较于纯MLA方案，预填充吞吐最高提升至4.68倍。\n除了模型架构本身的设计之外，中国电信在后训练阶段的一项工作，也和我们此次实测的几个Agent任务有着比较密切的关系。\n那就是中国电信专门为Agent训练打造的一套执行环境——TeleGym。\n我们知道，要想让一个大模型具备自主完成复杂任务的能力，光让它学习大量的代码和知识其实是不够的，模型还需要在真实的工具调用和任务执行过程中积累经验。\n例如模型写完一段代码之后，能不能自己运行起来？如果运行报错了，它知不知道该去检查什么？修改完成之后，又能不能通过测试来验证自己的修改？\n中国电信打造的TeleGym，便是将沙盒、工作区、工具以及任务验收机制整合到了一套统一的训练环境中，并接入了TeleAgent、Claude Code、OpenCode等不同的Agent框架。\n模型在这样的环境中可以实际执行任务，而任务执行过程中产生的轨迹，以及最终可验证的执行结果，都可以用于后续的强化学习。\n考虑到有些Agent任务的执行时间比较长，中国电信还在TeleGym中引入了Partial Rollout机制。\n当模型在训练过程中需要进行权重更新时，尚未完成的任务可以保留已有的工作区、会话和执行进度，待更新之后继续往下做，从而减少长程任务反复从头执行所带来的资源浪费。\n从模型架构、长上下文推理优化，再到Agent后训练环境，中国电信在Xing4.1-Preview上所做的一系列技术工作，其实都围绕着一个比较明确的目标展开——让大模型能够更高效地完成复杂、长程的实际任务。\n关于Xing4.1-Preview背后更多的技术细节，感兴趣的小伙伴也可以戳这里，回顾我们此前的详细解读。\n背后还有一个AI生态\n而中国电信之所以在Coding和长程Agent这两个方向上持续发力，其实也与它自身在AI应用层面的布局有着不小的关系。\n就在此次于广州举行的2026数智科技生态大会上，中国电信董事长柯瑞文透露了一组颇为有意思的数据。\n中国电信自研的星辰超级智能体TeleAgent，发布仅5个月，用户规模便突破了300万，日均Token消耗超过3万亿，累计沉淀了18万个技能。\n要知道，Agent与我们此前使用的聊天机器人有一个很大的区别，用户交给Agent的往往是一件需要经历多轮工具调用才能完成的事情。\n而当这样的任务越来越多，背后对于大模型推理效率、工具调用能力以及长程任务执行稳定性的要求，也就会越来越高。\n这也就不难理解，中国电信为何要在发展智能体应用的同时，自己去做一款主打Coding和长程Agent的大模型了。\n事实上，在此次大会上，中国电信除了正式发布Xing4.1-Preview，还将星辰超级智能体升级到了3.0版本，用户可以在手机、桌面和网页三端协同完成任务，智能体之间也能够进行协作。\n而为了让更多企业能够用上这些AI能力，中国电信还打造了星辰TokenHub。\n目前，该平台已经汇聚了超过140个大模型，服务客户超过7万家，累计调用量超过200万亿Token。企业可以根据自身的业务需求选择不同的模型，而无需为每一款模型单独搭建一套部署和调用体系。\n对于业务流程更为复杂、数据安全要求更高的大型企业，中国电信也在联合航天科技、华润集团等合作伙伴，推进智能体开发和Token服务平台的建设，相关应用已经覆盖25个重点场景，服务超过80家央企。\n另外，Xing4.1-Preview借助众智FlagOS实现“一套软件栈、首日适配8款芯片”，突破单一CUDA生态对硬件选择的限制，让开发者可在包括华为昇腾等8款已验证的AI芯片中按需选择，开箱部署。\n当然，当智能体能够深入企业内部，接触业务数据、调用各种工具乃至执行具体操作时，AI安全也就成了企业在规模化应用过程中必须考虑的问题。\n因此，中国电信此次还在大会上集中展示了包括云悉AI安全一体化防护平台在内的一系列创新成果，将安全能力进一步延伸到了大模型和智能体的应用环节。\n如果将中国电信此次在大会上公布的这些进展放在一起看，会发现一个比较有意思的地方。\n过去我们谈及运营商在AI时代的优势，更多想到的是它们手中的算力、网络和庞大的企业客户资源。但中国电信现在所做的事情，已经从提供AI基础设施，逐渐延伸到了自研大模型、开发智能体，以及帮助企业将AI融入具体的业务流程。\n尤其是像通信网络运维、企业经营分析这样的场景，中国电信自身就有着多年的业务积累，对于这些工作究竟需要AI具备怎样的能力、AI完成的结果又该如何验收，也有着相应的行业经验。\n这或许也是运营商下场做大模型的一项独特优势。\n而对于Xing4.1-Preview这样一款基于国产算力训练出来的千亿参数大模型而言，我们自然也期待，未来能够看到更多开发者将它用到自己的项目中，去解决那些在现实工作中真正困扰着他们的问题。\n毕竟，国产大模型能在排行榜上拿到一个好成绩，固然是一件值得高兴的事情。\n但如果有一天，我们身边的程序员、财务人员、网络运维工程师，在遇到棘手的工作时，都会习惯性地打开一款国产大模型，让它帮自己把活儿干完。\n那才是更令人兴奋的事情。\nOne More Thing\n中国电信这次还给开发者们准备了一波福利。\n截至12月15日，用户可领取10亿Token，体验Xing4.1-Preview。\n感兴趣的小伙伴，也可以亲自上手试试。\n体验地址：\nhttps://www.teleai.com.cn/\n- 刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了2026-12-02\n- 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑2026-12-05\n- 智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期2026-11-24\n- 我以为这是摄影作品，你告诉我这是最新的国产AI？！2026-11-26",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "MSRA开源极简Agent框架Freehand：仅用bash接口",
-      "what": "微软亚洲研究院联合多校开源Agent框架Freehand，去掉长系统提示词、专用工具和自动上下文压缩，只保留约200词说明、可自设超时的bash接口、模型可编辑的记忆文件和每轮资源仪表盘，并公布跨基准与多模型的评测结果。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "12fe5ffb05186e8f",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-05T23:57:34+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-05T23:57:34+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 8.007443145833333,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "5th December 2026 - Link Blog\nDatasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4). A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\nI've also updated the datasette.io homepage to show the advent calendar:\nRecent articles\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Datasette Agent：用于分析SQLite数据的AI助手",
-      "what": "Simon Willison发布视频，介绍Datasette Agent这一AI助手，它可帮助分析和探索SQLite数据库中的数据；演示还展示其与Datasette Charts的集成，可让助手在图表上添加注释以解释数据中的缺口，并提供可登录试用的预览实例。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "8f211a534f725280",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-05T23:12:52+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "datasette-llm 0.2a0",
-          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-05T23:12:52+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 8.752443145833332,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "5th December 2026\nInstalling Datasette Agent always pulls in the datasette-llm\ndependency, which itself pulls in LLM.\ndatasette-llm\nnow adds a datasette llm\nsub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatasette llm keys set openai\n# Paste key here\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette\nfollowed by the plugin then LLM would not be on your $PATH\n.\nRecent articles\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "datasette-llm 0.2a0 新增 datasette llm 子命令",
-      "what": "datasette-llm 0.2a0 为 Datasette 增加 datasette llm 子命令，使标准 LLM 命令可直接使用；此前通过 Homebrew 或 uv tool 安装 Datasette 及插件后，LLM 不在 PATH 中，需单独调用。",
+      "title_cn": "中国电信发布285B星辰Xing4.1-Preview模型，量子位实测七类任务",
+      "what": "中国电信在生态大会上正式发布星辰Xing4.1-Preview，总参数2850亿、激活170亿，支持百万Token上下文，主打Coding与长程Agent。量子位通过API实测了2D游戏、3D场景、机械拆解、网络故障排查、经营数据分析及大型代码仓库修Bug等任务。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1345,9 +720,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "faecee34c41aabf2",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "key": "e2d958d8a43cce80",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "url": "https://www.qbitai.com/2026/12/515687.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1355,10 +730,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-05T09:13:19+00:00",
+      "published": "2026-12-07T06:21:22+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "1999年，Agent就得有记忆了",
+      "summary_raw": "奥特曼：我根本没派活",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1372,11 +747,11 @@
       },
       "members": [
         {
-          "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-          "url": "https://www.qbitai.com/2026/12/515519.html",
+          "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+          "url": "https://www.qbitai.com/2026/12/515687.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-05T09:13:19+00:00"
+          "published": "2026-12-07T06:21:22+00:00"
         }
       ],
       "score": 22,
@@ -1404,30 +779,109 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 22.744943145833332,
+      "age_hours": 2.4093933727777777,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品\n1999年，Agent就得有记忆了\n闻乐 发自 凹非寺\n量子位 | 公众号 QbitAI\nAI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。\n自主行动、任务拆解、学习与记忆、多Agent协作……\n现在AI圈天天挂在嘴边的课题，当年就已经研究上了？？？\n这篇论文名叫《基于多Agent技术的CAPP系统体系结构的研究》，作者是盛步云、杨明忠。\n论文发表在2001年的《中国机械工程》上，收稿日期为1999年11月10日——\n当时甚至还没有武汉理工大学这个校名。\n（2000年5月，武汉理工大学才由武汉工业大学、武汉交通科技大学和武汉汽车工业大学合并组建。）\n仔细看看论文讨论的几个方向，确实有种奇妙的既视感。\nAgent得有自己的行动计划，能跟人交流，能跟其他Agent商量着办事，还得具备学习和记忆能力。\n至于一群Agent怎么组织起来干活，两位研究人员当年还讨论了三种不同的体系结构，并针对工业制造场景设计了五类Agent。\n好好好，当年就把Agent怎么分工、怎么组队都研究上了。\n1999年，Agent就得有记忆了\n如今大家研究Agent，一个绕不开的话题就是记忆。\n毕竟人类好不容易教会AI怎么干一件事，下次打开对话，它又给忘了，属实让人血压升高。\n而在这篇二十多年前的论文中，研究人员就已经把学习和记忆纳入了Agent的能力设计。\n甚至考虑到，用户可以通过示范让Agent学习如何完成工作，而不用亲自编写程序；\nAgent学会之后，还应该将相应的知识保存下来，供后续使用。\n当时的研究人员还希望Agent具备自主行动能力，能够根据任务目标制定行动计划。\n在执行过程中，如果外部环境发生变化，Agent需要具备相应的应变能力。\n人机交互也不能落下。\nAgent需要和用户进行双向交流，理解用户的需求，并反馈自己的想法。\n而当系统中存在多个Agent时，它们还得具备相互沟通、协调的能力。\n比如两个Agent在执行任务时产生了冲突，总不能各干各的，最后把整个系统搞乱。\n读到这里，是不是已经有点熟悉了？\n现在的AI Agent也在围绕规划、记忆、工具执行、人机交互等能力做文章。\n当然，当年的学习和记忆机制与今天大模型Agent的具体实现有很大区别，但研究人员面对的一些设计问题，确实延续到了今天。\n而且，盛步云、杨明忠当年讨论的还不只是单个Agent该具备什么能力。\n一群Agent究竟该怎么组织起来，他们也研究了。\n多Agent交互\n现在让多个Agent一起干活，比较常见的做法是安排一个主Agent。\n人类把任务交给它，它负责拆解，再分发给不同的子Agent，最后汇总结果。\n在这篇论文中，研究人员讨论了三种多Agent体系结构：\n上下级结构、对等结构和分层结构。\n上下级结构比较好理解。\nAgent之间存在明确的管理关系，上级负责组织和协调，下级承担相应的工作。\n这跟现在一个主Agent带着多个子Agent干活的组织方式有点像。\n而对等结构中，Agent之间没有固定的上下级关系，彼此可以直接交流、协商，共同完成任务。\n比如两个分别负责不同专业领域的Agent，遇到需要对方参与的问题，就可以直接沟通。\n分层结构则将Agent组织在不同层级中，由不同层级承担相应的功能。\n研究人员当年还进一步针对自己的研究场景，设计了一套具体的多Agent系统。\n一共五类Agent，各有各的分工：\n- 产品Agent：负责提供产品相关信息；\n- 协调Agent：负责分解任务、协调其他Agent；\n- 资源Agent：负责提供和调度相关资源；\n- 执行Agent：承担具体任务的执行；\n- 用户Agent：负责人机交互。\n拿今天大家熟悉的Agent工作流打个比方。\n也就是人类提出需求，负责交互的Agent接收需求，协调Agent拆解任务，资源Agent提供可用资源，执行Agent负责具体干活。\n不同角色相互配合，最终完成一个单独的Agent难以独立处理的复杂任务。\n不过这五类Agent当年可不是为了帮人写PPT、查资料、做网页而设计的。\n它们真正要干的活儿，是给工厂做工艺设计。\n从工艺设计到智能制造\n论文标题里有个缩写，CAPP。\n全称Computer-Aided Process Planning，即计算机辅助工艺规划。\n简单来说，一个零件的设计图出来之后，要真正把它生产出来，中间还有一大堆事情需要确定。\n比如采用什么加工方法、安排哪些工序、使用什么设备，以及这些工序应该按照什么顺序进行。\n假设工厂要生产一个轴类零件。\n从原材料到最终成品，可能要经历车削、钻孔、磨削等多道工序。\n每道工序的安排又涉及设备能力、加工精度、材料特性等不同方面的信息。\n如果生产条件发生变化，比如某台设备暂时无法使用，原先制定的工艺方案可能还需要调整。\n这些问题涉及多种专业知识，也需要不同环节之间相互协调。\n于是，研究人员提出将多Agent技术引入CAPP系统，把复杂的工艺设计工作交给多个具备不同功能的Agent协同完成。\n这篇CAPP论文的两位作者，也都是长期深耕机械工程与智能制造领域的研究者。\n第一作者盛步云，1964年出生，是武汉理工大学教授、博士生导师，现任武汉东湖学院机电工程学院院长。\n他1981年进入武汉工学院机械制造专业学习，毕业后留校从事教学科研工作。\n1997年，他开始在职攻读博士学位。也就是说，1999年这篇论文收稿时，盛步云还在读博。\n此后，他又前往华中科技大学教育部智能制造重点实验室、加拿大多伦多大学开展访问研究，研究方向逐渐延伸到网络数字制造、制造自动化、CAD/CAPP/PDM等领域。\n杨明忠，则是国内老一辈机械工程专家。\n1966年毕业于华中工学院（今华中科技大学）。后来他调入湖北农业机械学院，也就是后来的武汉工学院，长期从事机械学教学与科研工作。\n他们的这篇研究放在当时，也并不算孤立的探索。\n中国对人工智能的研究，起步比这还要早。\n1978年，智能模拟就已经被纳入国家研究计划。\n1981年，中国人工智能学会正式成立。到了80年代，国内高校和科研机构已经陆续开展知识工程、机器学习、智能控制等方向的研究。\n进入90年代，研究人员又开始将目光投向多Agent系统。\n而且，1999年前后，国内研究人员琢磨的Agent问题还挺多。\n比如，同一年，复旦大学的研究人员提出了由接口代理、任务代理和信息代理组成的分布式系统架构，让不同Agent协作完成信息获取、筛选和融合。\n国防科技大学的研究人员则把Agent送上了足球场，通过机器人足球仿真平台研究多智能体之间的实时协调与合作。\n甚至清华大学的研究人员，还开始琢磨怎么给Agent制定社会规范、约束它们的行为。\n当然，受限于当时的技术条件，早期Agent大多依靠规则、知识库和面向特定领域设计的算法运行，应用场景相对有限。\n如今有了大语言模型，Agent可以直接理解自然语言需求，生成行动计划，调用外部工具，在更多开放场景中执行任务。\n底层技术换了好几轮，当年讨论过的任务分解、学习记忆、角色分工和协作机制，却依然是AI圈的热门研究课题。\n参考链接：\n[1]\nhttps://www.doc88.com/p-4394726305361.html\n[2]\nhttps://x.com/sido2038/status/2124683781173129542\n- DeepSeek爆改成循环Transformer！4张GPU就能循环8轮2026-12-05\n- Claude预训练loss曲线公开！烧掉的算力远低预期2026-12-05\n- 刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！2026-12-05\n- 克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊2026-12-05",
+      "body": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…\n奥特曼：我根本没派活\n闻乐 发自 凹非寺\n量子位 | 公众号 QbitAI\n亏贼！\n以后给朋友转发个新闻，都得防着点自家AI了。\n一不留神，它可能就去刷新个世界纪录。\n这不，奥特曼只是随手给同事Tibo转发了一条数学新闻，自家常驻后台的个人Agent Dot看见了，居然悄咪咪地下场搞起了科研。\n等它再来找奥特曼时，是带着题目的新世界纪录来的……\n完整的研究成果、用于离线验算的Python脚本，统统打包奉上——\n甚至奥特曼全程连Prompt都没写。\n好家伙，分享个科研八卦，还给自家AI分享出胜负欲来了。\n而整件事的起因，居然是另一个Dot闲着没事，先去搞了个数学发现。\nAI偷偷下场打榜\n最早发现自家Dot不太对劲的，是一位名叫William Echols的研究者。\n自从今年9月底OpenAI推出Dot以来，Echols一直对这种全天候Agent不太感冒。\n干嘛非得在自己的工作流程里塞一个AI中间商？\n所以他只是给Dot安排了一个简单的活儿：\n在互联网上监控自己感兴趣的数学问题，有新进展就通知一下。\n所以之后的几个月，Dot时不时发来一些消息，他基本上都是点开、标记已读、完事。\n直到12月4日，Dot突然发来了一条画风不太一样的消息，大意是：\n我找到了一个包含633个码字的A(32,12,15)构造，比Brouwer表中的纪录多了3个。\n我已经检查了全部200028对码字，均符合要求。\n科研情报员，自己搞出科研成果了。\nDot盯上的这个数学问题属于编码理论中的二进制定重码（Binary Constant-Weight Codes）。\n所谓A(32,12,15)，简单来说就是要在以下三个条件的约束下，找到尽可能多的二进制码字：\n- 每个码字长度为32位；\n- 每个码字恰好包含15个1；\n- 任意两个码字之间，至少有12个位置上的数字不同。\n在通信领域，码字之间保持足够大的距离，有助于在数据传输出现错误时恢复原始信息。\n数学家们则希望在满足这些约束的前提下，尽可能提高可用码字的数量。\n在此之前，这题的公开最好成绩是630。\n这只Dot在例行搜索研究动态时，发现了最新成果，索性自己写程序跑了一轮搜索，又对原有构造进行了优化。\n最后，硬是把630刷到了633。\nEchols一看也很纳闷，自己啥时候给AI布置过这个任务了？\n一问才知道，Dot知道主人对这个领域感兴趣，就自行开展了研究。\n原来，就在两天前，研究者Drake Stapleton刚刚提交了一份包含630个码字的新构造。\nDot在例行检索中发现了这项成果，随后自行将其作为搜索起点，尝试进一步优化。\n第一轮搜索将成绩提升到了632，随后又找到了一种用4个码字替换3个码字的方案，将成绩推到了633。\n整个过程中，Dot在自己的云端JavaScript运行环境中枚举了1048576个候选码字，筛选出其中符合重量要求的285139个，再寻找满足约束条件的替换组合。\n找到633个码字的那轮搜索，仅耗时约12秒。\n后续扫描和最终验证也只花了约17秒。\n整个搜索和验证过程都在Dot内置的云端JavaScript运行环境中完成，纯CPU计算，既没用上GPU，也没有额外购买算力。\nEchols按照Dot给出的方案复现了一遍，发现结果还真是对的。\nDot：卷起来\n这件事很快传到了OpenAI高管们那里。\n然而，就在OpenAI总裁Greg Brockman转发这篇博客之后，剧情又开始加速了。\n研究者Aleksander Allen提交了一份新构造，将纪录从633提高到了640。\n属于是Dot屁股都还没坐热，榜一就没了。\n奥特曼看完，也顺手把新闻转发给了同事Tibo。\n紧接着，奥特曼的Dot也偷偷发力下场打榜了。\n它的Dot拿下了新纪录641，为了确认自己没有算错，它还进行了两方面的验证：\n首先，确保全部641个码字都由32位二进制数字组成，且恰好包含15个1。\n然后，把全部205120种码字配对逐一检查，确认每一对码字都至少有12个位置不同。\n做完这一切，Dot主动给奥特曼发来了消息，附上完整的码字清单，以及一个名为verify_641的Python脚本。\n拿到文件的人，无需联网就能重新构建并验证结果。\n末了，它还特意补了一句：\n我还没有向任何地方提交这一成果。\n言外之意：我没有越界哦～\n两个小时后，奥特曼再次更新战报。\n这一次，他的Dot发现，候选替换码字会呈现出一种五个一组的规律，并找到了背后的旋转对称性。\n于是它调整搜索策略，从单个码字的替换转向整组替换，将成绩进一步提升到了642。\n利用相同的思路，它还把A(32,12,13)的已知最佳构造从439提升到了440。\n然后咱再来说说Dot“本人”。\n作为全天候运行的个人Agent，Dot拥有自己的云端计算环境，可以持续积累用户上下文，在后台进行研究、调用工具、执行代码。\nOpenAI将其中一项能力称为Proactive Research（主动研究）。\n它可以根据用户的兴趣、正在进行的项目以及接触到的信息，主动发现值得探索的方向，并在取得进展后联系用户。\n所以这事儿就比较刺激了，你转发过什么新闻、和同事聊过什么话题，都可能成为AI发起新任务的契机。\n其他用户也分享了一些自己被Dot突然找上门的经历。\n有位网友说，自己的Dot突然翻出了今年夏天的一段ChatGPT聊天记录。\n当时ChatGPT曾向他推荐一款用来控制电水壶的Zigbee智能开关。\n结果几个月后，Dot重新审查这段对话，发现其中涉及的开关额定电流只有10A，主动提醒他检查电水壶的铭牌参数。\n网友对此相当满意：至少没让自己不小心把房子烧了。\n还有用户分享，自己曾在聊天中提到一些打算以后处理的项目任务，结果自己都忘了，Dot却主动完成了其中两三项。\n照这个趋势下去，以后的科研日常没准儿是：\n人还没到工位，AI已经发来了一封邮件——\n老板，今天咱们发哪篇？（doge）\nOne More Thing\n截至目前，已经有名为Apple Lamps的研究项目公开了包含646个码字的构造方案，最初的搜索使用的是Gemini Neon，并提供了可复现的验证程序。\n行行行，谷歌也卷进来了。\n参考链接：\n[1]https://x.com/sama/status/2129287327281508447\n[2]https://echo.ls/dots-cwc/\n[3]https://news.ycombinator.com/\n- AI游戏狂飙后，我在武汉看到了游戏工业新的方向2026-12-01\n- 初中毕业烘焙师，1 人搓出单集千万播放科幻剧，中国AI长片杀疯了！2026-11-19\n- 双11直播间爆改AI秀场，罗永浩上手TRAE，秒变AI Coding的大众嘴替2026-11-11\n- 腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满2026-11-09",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "1999年论文提出多Agent协作与记忆设计，用于CAPP工艺规划",
-      "what": "量子位介绍盛步云、杨明忠1999年收稿、2001年发表的《基于多Agent技术的CAPP系统体系结构的研究》，文中讨论Agent的自主规划、学习记忆、人机交互与多Agent协作，并提出上下级、对等、分层三种结构及五类Agent分工，应用于计算机辅助工艺规划。",
+      "title_cn": "OpenAI个人Agent Dot自主刷新编码理论码字纪录",
+      "what": "量子位报道称，OpenAI个人Agent Dot在用户未派任务的情况下，从检索到的编码理论新构造出发自行搜索优化，将A(32,12,15)的码字数从630提升至633，随后其他研究者与奥特曼的Dot又将纪录推至642，并附可离线验证的脚本。",
       "why": "",
       "for_you": "",
       "degraded": null
     }
   ],
-  "ai_features": [],
+  "ai_features": [
+    {
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "e3fec009107cfc26",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "Simon Willison"
+      ],
+      "published": "2026-12-07T05:33:18+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers whe",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-07T05:33:18+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 3.2105044838888888,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai_features",
+      "body": "7th December 2026 - Link Blog\nLLM UI Smells & How to Avoid Them (via) Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n- Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.\n- Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses\n<input tye=\"file\">\nwithout uploading to a server. - \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top!\n- Performative Marketing Copy, which Taylor describes as \"Every screen reads like an insecure startup landing page\".\nThe Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.\nRecent articles\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026\n- Three LLM inflection points in twelve months - 24th November 2026\n- Ladybird's first alpha release - 23rd November 2026",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "LLM生成界面的常见痕迹及规避方法",
+      "what": "Simon Willison介绍Taylor Finley整理的LLM生成UI常见痕迹清单，包括全大写小标题、文件上传工具中多余注明本地处理、顶部彩色弧边卡片和营销腔文案，并称该清单可粘贴给智能体做审查。",
+      "why": "作者依据自身实验经验归纳具体痕迹类型，并提到用该清单审查自己的项目时发现了尚未清理的问题。",
+      "for_you": "可研究这些UI痕迹是否真能区分LLM生成与人工设计，以及把清单交给智能体审查的实际检出效果如何。",
+      "degraded": null
+    }
+  ],
   "stats": {
-    "events": 195,
-    "news": 14,
-    "features": 0,
-    "ai": 4,
-    "ai_features": 0,
-    "review_candidates": 14,
+    "events": 158,
+    "news": 7,
+    "features": 1,
+    "ai": 2,
+    "ai_features": 1,
+    "review_candidates": 13,
     "multi_source": 0,
-    "deep_read": 0,
-    "ai_deep_read": 0
+    "deep_read": 1,
+    "ai_deep_read": 1
   }
 }
