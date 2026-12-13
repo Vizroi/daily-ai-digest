@@ -1,29 +1,28 @@
 {
   "schema_version": 3,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:58:42.607006+08:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:43:01.833757+08:00",
   "news": [
     {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "f01fa59ddd924cc4",
-      "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
-      "url": "https://www.gamedeveloper.com/console/untitled",
-      "lang": "en",
+      "key": "acefc90705b08bd3",
+      "title": "高朋满座，核周报 12.12",
+      "url": "https://www.gcores.com/radios/223158",
+      "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
-      "coverage": 2,
+      "coverage": 1,
       "sources": [
-        "Game Developer",
-        "GamesIndustry"
+        "机核"
       ],
-      "published": "2026-12-11T16:52:12+00:00",
+      "published": "2026-12-12T15:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
+      "summary_raw": "本期时间轴制作：佟和 本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -37,21 +36,14 @@
       },
       "members": [
         {
-          "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
-          "url": "https://www.gamedeveloper.com/console/untitled",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-11T16:52:12+00:00"
-        },
-        {
-          "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
-          "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-11T08:44:00+00:00"
+          "title": "高朋满座，核周报 12.12",
+          "url": "https://www.gcores.com/radios/223158",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-12T15:00:00+00:00"
         }
       ],
-      "score": 25,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -71,44 +63,122 @@
         },
         {
           "label": "多源",
-          "value": 3
+          "value": 0
         }
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 22.10850194611111,
+      "age_hours": 22.71717604361111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "At The Game Awards 2026, the audience was not exactly kept in suspense the entire night. If somehow anyone was under the illusion that Grand Theft Auto VI wouldn't sweep the awards before the show, that thinking must have been broken by the show's midpoint as the game's name was said on stage over and over. With one of the highest Metacritic scores of all time and Game Awards jury that consists of many of the same contributors to that Metacritic aggregate score, Grand Theft Auto VI was assumed to clean up at the show.\nIn the nine categories Grand Theft Auto VI was nominated, the title won eight categories, only losing to The Legend of Zelda: Ocarina of Time in one.\nOther big winners of the night included indie darling Big Walk, as well as Pokémon Pokopia, each netting two wins each. Here is a partial list of the nominees and winners, with a full list being available here:\nGame of the Year\n007 First Light (IO Interactive)\nControl Resonant (Remedy/Annapurna)\nGrand Theft Auto VI (Rockstar Games)\nPhantom Blade Zero (S-GAME)\nResident Evil Requiem (Capcom)\nThe Legend of Zelda: Ocarina of Time (Nintendo)\nBest Game Direction\nControl Resonant (Remedy/Annapurna)\nGrand Theft Auto VI (Rockstar Games)\nPhantom Blade Zero (S-GAME)\nPragmata (Capcom)\nResident Evil Requiem (Capcom)\nPlayers’ Voice\nGrand Theft Auto VI (Rockstar Games)\nPragmata (Capcom)\nResident Evil Requiem (Capcom)\nThe Legend of Zelda: Ocarina of Time (Nintendo)\nWuthering Waves (Kuro Games)\nBest Narrative\n007 First Light (IO Interactive)\nControl Resonant (Remedy Entertainment/Annapurna)\nGrand Theft Auto VI (Rockstar Games)\nResident Evil Requiem (Capcom)\nThe Blood of Dawnwalker (Rebel Wolves/Bandai Namco)\nBest Art Direction\nControl Resonant (Remedy/Annapurna)\nGrand Theft Auto VI (Rockstar Games)\nMouse: P.I. For Hire (Fumi/PlaySide)\nPhantom Blade Zero (S-GAME)\nThe Legend of Zelda: Ocarina of Time (Nintendo)\nBest Score and Music (Sponsored by Spotify)\nAce Combat 8: Wings of Theve (Bandai Namco Aces/Bandai Namco)\nGrand Theft Auto VI (Rockstar Games)\nMixtape (Beethoven & Dinosaur/Annapurna)\nPhantom Blade Zero (S-GAME)\nThe Legend of Zelda: Ocarina of Time (Nintendo)\nBest Performance\nAngela Sant’Albano, Resident Evil Requiem\nLiam McIntyre, Marvel’s Wolverine\nManni L. Perez, Grand Theft Auto VI\nPatrick Gibson, 007 First Light\nRahul Kohli, Saros\nRead more about:",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n128:52\n55.6k\n参与者\nRyoma\nNadya\n说书人Jerry\n高朋满座，核周报 12.12\n并无悬念\n22 小时前\n发布于\nGadio News\n本期时间轴制作：佟和\n本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。\n影之刃零\n街头霸王6\nMina the Hollower\nGTA6\n游戏\n资讯\n268\n27\nGadio News\n15267 人关注\n订阅\n87:04\n133.3k\nGadio News\n规则是流动的，核周报 11.14\nRyoma 等 4 人\n2026-11-14\n435\n175\n104:30\n100.5k\nGadio News\nR星炸了，核周报 1.24\nRyoma 等 3 人\n2026-01-24\n356\n237\n108:14\n185.8k\nGadio News\n遥遥领先，核周报8.22\nRyoma 等 4 人\n2026-08-22\n538\n437\n评论区\n发送\n共 121 条评论\n热门\n最新\n时刻\n回到顶部\n外观样式\n建议反馈",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《侠盗猎车手6》在2026年游戏大奖中获八项奖",
-      "what": "2026年游戏大奖颁奖礼上，《侠盗猎车手6》在提名的九个类别中赢得八项，仅一项输给《塞尔达传说：时之笛》。独立游戏《Big Walk》与《Pokémon Pokopia》各获两奖。",
+      "title_cn": "机核周报：TGA奖项结果与多款新作预告汇总",
+      "what": "机核周报12.12期汇总TGA奖项结果：《GTA6》获包括年度游戏在内的7项大奖，《影之刃零》获最佳动作游戏；典礼公布《生化奇兵 永昼》《不义联盟3》《装甲核心：囚徒守夜》等新作，以及《巫师4》《地铁2039》等游戏的新预告。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-531f01f744",
-      "source_url": "https://unity.com/blog/rss",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "bfb93a53aeb0a66c",
-      "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
-      "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
+      "key": "c8fed19f89915623",
+      "title": "Behaviour独立游戏新厂牌Miss Behaviour 携手小团队打造惊悚体验，首次亮相 WePlay",
+      "url": "https://www.gcores.com/articles/223440",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Unity"
+        "机核"
       ],
-      "published": "2026-12-11T00:00:00+00:00",
+      "published": "2026-12-12T02:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.",
+      "summary_raw": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。 惊悚又独特 Miss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。 凭借打造《黎明杀机》及Behaviour Interactive超过一亿玩家社区的经验，Miss Behaviour 为独立开发者提供发行资源与玩家群体支持，助力他们将雄心勃勃的恐怖游戏创意变为现实。Miss Behaviour 希望支持勇于突破的作品，挑战人们对恐怖游戏的传统认知，同时为玩家带来令人不寒而栗的体验。 目前，Miss Behaviour 发行阵容包括： 《It Has My Face 镜杀 》 Steam地址： https://store.steampowered.com/app/2506530/ 一款第一人称恐怖 Roguelite 游戏，围绕躲藏、搜寻以及猎杀自己的克隆体展开。玩家必须在人群中找出自己的分身，赶在它发现自己之前将其追踪出来。玩家可以利",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Behaviour独立游戏新厂牌Miss Behaviour 携手小团队打造惊悚体验，首次亮相 WePlay",
+          "url": "https://www.gcores.com/articles/223440",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-12T02:00:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 35.71717604361111,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。\nMiss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。\n凭借打造《黎明杀机》及Behaviour Interactive超过一亿玩家社区的经验，Miss Behaviour 为独立开发者提供发行资源与玩家群体支持，助力他们将雄心勃勃的恐怖游戏创意变为现实。Miss Behaviour 希望支持勇于突破的作品，挑战人们对恐怖游戏的传统认知，同时为玩家带来令人不寒而栗的体验。\n目前，Miss Behaviour 发行阵容包括：\n一款第一人称恐怖 Roguelite 游戏，围绕躲藏、搜寻以及猎杀自己的克隆体展开。玩家必须在人群中找出自己的分身，赶在它发现自己之前将其追踪出来。玩家可以利用潜行、搜集到的武器和有限弹药，谨慎规划每一次遭遇；稍有不慎，猎人就可能沦为猎物。\n由 Miss Behaviour 与 Digital Pajamas 联合发行的恐怖跑酷游戏。故事发生在 1992 年，地点是 66 号公路旁废弃已久的达尔顿恐龙乐园。玩家需要奔跑、跳跃、攀爬、蹬墙、弹跳和滑行，躲避潜伏在废弃恐龙园区中的生物，努力活下来。\n《Mr. Magpie's Harmless Card Game 喜鹊先生贪心卡牌》\n一款超现实企业恐怖题材 Roguelike 卡组构筑游戏。玩家将置身于一间扭曲的职场，由一位精神失常的木偶主持人掌控全局。游戏融合了受扫雷启发的推理机制与“见好就收”玩法，玩家需要赚钱、寻找线索，并决定何时收手，以免局势彻底失控。\n一款融合烹饪模拟玩法的异常现象恐怖游戏。玩家将在夜间制作并向深夜顾客出售甜甜圈，同时留意他们身上是否出现异常。当被附身的顾客现身，厨房便会变成生死竞速现场：玩家必须赶紧逃往安全屋，否则就会被困在永无止境的噩梦中。\nMiss Behaviour 与 Digital Pajamas 欣然宣布，由 Scary Kid Studios 开发的音乐恐怖冒险游戏 《Don’t Fret 勿惧弦外》现已登陆 Steam、PlayStation 5 和 Xbox Series X|S。\n玩家将扮演一把拥有生命的吉他弗品特，探索发生异变的音乐学校和声高地。你将运用声音的力量和各种音乐工具克服障碍，躲避追捕你的恐怖生物，并小心行动，争取在六根琴弦完好无损的情况下逃出生天。\n与 Miss Behaviour 发行的其他作品一样，购买并游玩 《Don’t Fret 勿惧弦外》 的玩家还将有资格获得《黎明杀机》专属奖励。Steam 玩家也可以购买限时捆绑包，享受 28% 折扣；优惠截至 2027 年 1 月 4 日。\n请注意，《黎明杀机》奖励与 Steam 捆绑包促销无关。购买 《Don’t Fret 勿惧弦外》 后，玩家可随时兑换奖励，不受购买时间影响。",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Behaviour独立恐怖发行品牌Miss Behaviour携阵容亮相WePlay",
+      "what": "Behaviour Interactive旗下独立恐怖游戏发行品牌Miss Behaviour在WePlay展会加拿大展馆及Behaviour展台亮相，展示多款即将推出的恐怖游戏，并宣布音乐恐怖冒险游戏《Don't Fret 勿惧弦外》已登陆Steam、PS5和Xbox Series X|S。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "468d499ad3a8cb07",
+      "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
+      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-11T18:10:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "For years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -122,18 +192,18 @@
       },
       "members": [
         {
-          "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
-          "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-          "source": "Unity",
+          "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
+          "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-11T00:00:00+00:00"
+          "published": "2026-12-11T18:10:00+00:00"
         }
       ],
-      "score": 23,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
-          "value": 18
+          "value": 12
         },
         {
           "label": "游戏与玩法变化",
@@ -154,15 +224,15 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 38.978501946111116,
+      "age_hours": 43.55050937694444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts\nShanti Zachariah - Unity Technologies\n3D data preparation is the process of converting CAD, mesh, and point-cloud data into optimized, real-time-ready 3D assets that run smoothly on target devices, from web browsers to automotive HMI.\nThis article highlights the tips and example workflows from the webinar Break the skills bottleneck: Make 3D data prep self-serve. The webinar was presented by Unity’s Jerome Maurey-Delaunay and Simon Nagel, both staff solutions architects, and Matthew Sutton, senior manager, software development consultant.\nReal-time 3D can empower smarter decisions that accelerate time to market, optimize efficiency, lower costs, and put your products in front of more people, on any device.\nBut data preparation for real-time applications is often a resource-intensive task, requiring scarce, specialized skills to optimize data into correct formats for specific devices and use cases.\nTo help teams speed up their development, without relying on specialists, Unity provides AI-first tools like Unity CLI and the Pipeline package, and the experimental, open source Unity Industry AI Workflows GitHub repository. This repo provides tailored MCP plugins for Unity Asset Manager, Unity Asset Transformer, and Pipeline Automation – Industry-specific tools that can run on a customer’s own infrastructure.\nUse these tools, together with your preferred AI agents, to get a productivity-boosting workaround to the 3D data prep skills bottleneck.\nKey takeaways\n- Unity provides AI-first tools such as:\n- Unity CLI, a standalone command-line tool for installing and managing Unity Editors and modules from a terminal. Use Unity CLI together with the Unity Pipeline package to drive a running Editor on your machine, so a script or an agent could open a project, run a command and check the result.\n- Experimental MCP (Model Context Protocol) plugins for Unity Asset Manager (central asset repository), Asset Transformer (CAD, mesh, and point-cloud to real-time-ready 3D) and Pipeline Automation (trigger and monitor conversion pipelines). These plugins give your agents the tailored skills to automate 3D data prep with these three Industry-specific toolsets (that can run on a customer’s own infrastructure).\n- In this post, Unity Staff Solution Architects demonstrate four model-agnostic workflows in action that show how to combine AI-led and human-controlled workflows to dramatically reduce production time:\n- A product configurator built from three chair assets and two prompts, including JT-to-FBX conversion and material mapping\n- A CAD model converted into four LOD variants, from print to HMI, for multiplatform deployment\n- A legacy OpenFlight library converter built in under 12 active hours that outputs GLB and USDZ files, and pushes them to Asset Manager\n- A paper sketch turned into a reusable cloud pipeline\n- Keep three principles in mind to govern your AI-led data prep:\n- A human always stays in control, with interfaces to review and take over at any point.\n- Spend tokens wisely: Use AI for tasks that need intelligence and pipelines for repetition.\n- Aim for predictable, reliable outcomes by defining processes in a pipeline rather than only in a prompt.\nGo faster with Unity Industry AI-led tools and workflows\nAn agent can use Unity CLI and the Pipeline package to control the Editor in the same project, scene, and moment. You can see the changes and progress live and take over with one click.\nAdditionally, to help you automate your workflows with Unity Industry-specific tools, you can use the Unity Industry AI Workflows GitHub repo. The repository was developed by Matthew Sutton, a senior manager, software development consultant at Unity. It provides separately installable Model Context Protocol (MCP) plugins for the following tools:\n- Unity Asset Manager: A centralized repository for all 3D assets across your organization; preserves metadata, version history, and lifecycle status so teams can always pull from a single approved source\n- Use the\nuam-mcp\nto manage Unity Cloud organizations, projects, asset collections and references with your AI agent.\n- Use the\n- Unity Asset Transformer: Transforms heavy CAD, mesh, and point-cloud data into real-time-ready 3D assets for data optimization at scale\n- Use the\nuat-mcp\nto process CAD/3D scenes and export optimized outputs with your AI agent.\n- Use the\n- Unity Pipeline Automation: A Unity package that enables users to automatically convert and optimize a newly uploaded CAD file to a 3D asset according to the standards required by a specific project, without manual intervention\n- Use the\nupa-mcp\nto create, trigger, and monitor Unity automation pipelines and jobs with your AI agent.\n- Use the\nInstalling the MCP is quick. Tell your AI tool of choice where the repo is and it installs the MCP for you. The repo functions as a Claude Code plugin marketplace but the skills work with other agent tools that support MCP and skills, such as GitHub Copilot in Visual Studio Code.\nNote: A “skill”, as defined by Anthropic’s documentation for Claude, is a package of reusable instructions, workflows, and resources that teach an AI agent how to complete specific tasks reliably.\nThe plugins are experimental and open source, so try them out and adapt them to your workflows. We recommend using them the way the examples below do, with you reviewing and steering your agent.\nMake a product configurator with three assets and two prompts\nNote that the following examples use workflows that are model-agnostic; you can replicate them with any agent that supports the open-standard MCP and skills.\nIn many industrial organizations, the data is already available. You might have 3D assets that exist in JT or other formats, along with material libraries, textures, shaders, and reference images.\nIn the webinar, Unity Staff Solution Architect Simon Nagel shows the steps for building a simple product configurator from three chair assets in Unity Asset Manager, a material library, and a refere\nTo start, the agent brings in the data from Unity Asset Manager. The JT format is not supported by Asset Manager, so the agent triggers a conversion process with Asset Transformer and Pipeline Automation and brings the updated FBX version back into Asset Manager.\nThe agent adjusts material mapping for the new asset. A material assignment is taken from a reference model, also in the Asset Manager. A lookup table is created to make the correct material assignment and UVs are scaled by a factor of 7.\nThe agent writes readable scene logic for the chairs, environment, and lighting. The first render looks too basic, so the agent iterates against the reference images by adjusting exposure, adding a reflection probe, and darkening materials. It also hides bolts on the chair that don’t need to be rendered.\nThe resulting configurator has selectable chairs, material switching, an orbit camera, and a user interface.\nAI creates a readable, working configurator, but the human user stays in control. They can decide if and how to fine tune the results in the Unity Editor, iterating with a mix of vibe coding and their own skills.\nWatch the product configurator example in the webinar.\nConvert a CAD model to a 3D asset with multiple LOD variants\nIn a second example workflow, Simon shows how non-programmers can prompt an agent to prepare and convert a CAD dataset to a 3D asset using the Asset Transformer SDK, without manual scripting.\nThe agent accesses the data set, parses the master assembly, performs tessellation, and presents the results in a web-based frontend where a user can compare and refine the data. The web view includes options to rotate the model, show backfaces, change materials, and show the wireframe.\nNext, the prompt tells the agent the goal of the upcoming session: To provide four versions of the same asset at different level-of-detail settings (LOD). This is a common request in industry: Create lightweight versions of an asset for multiple use cases that balance quality and performance.\n- LOD 0 for print quality: The prompt for the agent was to produce a model with maximum polygon count quality (in this case, around 3.6 million triangles) suited for high-resolution 3D printing.\n- LOD 1 for real-time 3D applications: The ask was for a model that can be used in interactive assembly visualization:\n- The agent sets center pivot points for rotating mechanical elements, such as the brake disc and moving brake calipers.\n- The agent creates an operational Unity project containing UI sliders to control brake movements and simulate deceleration.\n- LOD 2 for web-based viewing: This version includes a polygon reduction from LOD1 to between 23,000–25,000 triangles:\n- The agent identifies and removes unseen internal geometry.\n- Small, complex hardware like bolts and bracket geometry is replaced with basic primitives like cylinders and cubes.\n- 3D holes are replaced with low-poly pentagonal caps or texture maps.\n- LOD 3 for in-car HMI on low-power chips:\n- The polygon count is reduced to between 1,000–5,000 triangles by deleting back-face, non-visible geometry relative to camera perspectives.\n- The agent repairs broken mesh boundaries and simplifies complex shapes into low-poly proxy pipe geometries while preserving overall form factor.\nThis interactive optimization process can be captured as a script and embedded into repeatable automated cloud pipelines for future assets.\nWatch the 3D asset with LOD variations example in the webinar.\nConvert a legacy format library at scale\nIn a third example, Jerome Maurey-Delaunay, Staff Solution Architect, works with AI agents to build a converter for large libraries of OpenFlight files. OpenFlight is a legacy format that’s not supported by most available tooling, including Unity Asset Transformer and Asset Manager.\nJerome built the converter in fewer than 12 active development hours over two days, using AI agents and MCP skil",
+      "body": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream\nFor years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.\nHi, I am Andris Merkulovs. I run Monetizr, a company that connects brands with the hundreds of millions of Gen Z and Millennial players who open a mobile game every single day. I spent a long time watching brand money circle our industry without ever landing. Gaming is one of the biggest media channels in the world, yet most advertisers still do not treat it that way. I want to walk through why that gap exists, what we have learned trying to close it, and why I believe your non-paying players are worth far more than most studios assume.\nWe Started With the Top 1% of Paying Customers, Then We Flipped It\nWhen we founded Monetizr, we initially focused on whales (VIP spenders). Picture a hardcore game where you reach level 90. Nobody else is there, and you have no way to show the world that you are one of the best. We (studios) want to celebrate those players, keep them around, and make them feel special, so we create merchandise for them. After our whale-watching, we realized one thing mattered more than the merchandise itself: building a moment inside a game that makes a player want to lean in and interact, rather than look away.\nIn 2023, we rebuilt the company from the ground up based on our lessons learned. We kept the name Monetizr because it aptly describes the goal of turning an audience into revenue. We changed what sat at the center of that moment: instead of directly offering merchandise, the reward became an ad. And instead of designing for the small share of players who spend, we pointed everything at the players who do not.\n\"We were designing for whales, so we captured their attention by design. Then we flipped the model and got the same attention from everyone who was not paying.\"\nThat flip is the entire idea. In a free-to-play game, only one or two players out of a hundred ever open their wallet. The other 98% or 99% are usually treated as a cost to be tolerated. We think they are an audience to be served, and a real source of income that has nothing to do with in-app purchases.\nPlayers Don't Hate Ads; They Hate Bad Ads\nMost in-game advertising has earned its bad reputation. You are in the middle of a level, the game freezes, and you are forced to sit through a video you never asked for. Of course, players hate that. When Electronic Arts said publicly that more in-game advertising needs to be part of gaming's future, I was glad to hear it, because the problem was never advertising. The problem was interruption.\nThe studios we work with think like behavioral designers. They place the brand inside a reward the player already wants, so watching or playing an ad becomes a choice with something on the other side. The player decides to engage, and that single change turns the whole experience around.\nThe numbers back this up. Through a free public resource we call Black Belt, we published data from 500 of the top campaigns we ran last year, spanning packaged goods, automotive, finance, and more. What we see is not what most people expect from advertising.\n\"On average, we see more than 37 seconds of attention time and video completion above 95 percent. People choose to watch, and they finish.\"\nSome brands hold a player's attention for three minutes or more. Others see players hand over an email address or phone number in exchange for a coupon or an in-game reward, showing how willing people are to engage when the value is real. This is not attention that was stolen. It is attention that was earned.\nSo Why Has the Brand Money Not Arrived?\nHere is the puzzle I keep getting asked about. Investment in playable ads is climbing fast, close to double what it was. Yet forecasts show in-game advertising's share of total digital ad spend actually shrinking. Both things are true at once, and the reason comes down to two missing pieces.\nAgain, ad delivery is not the problem; that part works, and it works at scale. What does not yet work well enough is targeting and measurement, and those are the two things brand advertisers care about most.\nStart with targeting. I spent years selling internet and television airtime before this, and advertisers have always thought in titles. They want to be on the most popular show, or in this case the most popular game, because they assume their customer is there. The trouble is that the biggest audience is rarely the right audience. You reach a huge crowd and pay for enormous numbers of people who will never buy your product. Targeting by game category does not fix it either. The people who go to the gym are not the ones playing the muscle-building idle game, and that mismatch repeats across almost every category.\nThe better approach is the one television eventually learned. You target the person, not the program. We build audience segments from real signals, including first-party data the players have chosen to share and historic payment information, and we partner with dozens of data and payment companies, who assemble them.\n\"We do not go after a game. We go after the individual device IDs inside it.\"\nThat precision is why our attention numbers and completion rates run so high. When the audience is right, the results follow. For players who have not shared their data, which is a completely fair choice, we use a lookalike model to reach similar people without relying on them personally.\nThen there is measurement. For years, the companies that thrived in mobile advertising were the ones that could prove an install. You show an ad, someone downloads a game, and you know exactly what you earned back. That loop is clean, and it made game installs a goldmine. Brands that sell off a store shelf never had it. How do you prove that an ad shown inside a mobile game led someone to buy a drink at their local grocery store, when that same shopper also saw the brand on TV and across digital? That question has kept CPG budgets cautious for years, and we set out to answer it. Through close, hands-on work with leading US retail media networks, we have closed that loop. We measure our in-game campaigns against real purchase data, and they drive sales for CPG brands. For brand marketers, in-game advertising is now more than a way to reach people. It is a media channel that can drive market share.\nWhere This Idea Goes Next\nAt Cannes Lions and NYC AdWeek this year, the conversation among brands was the same one it has been for a while: they want personalized experiences for a single person, delivered at massive scale. Artificial intelligence might make that possible, and gaming contains a wealth of information about how people actually behave.\nWe integrate with game studios through a software kit that lets us collect first-party data and player interests with permission. Once an ad reaches a player, it can respond and adapt through brief interactions, so the experience feels tailored to that person rather than blasted at everyone.\nI also believe the way brands buy this media is about to get much simpler. Picture an advertiser describing an audience in plain language, something like reaching parents of young children who shop at a particular grocery chain. A system returns ready-made audience bundles, the advertiser uploads a video adapted for games, sets the budget, timing, and locations, and launches. No specialist knowledge required. When the campaign ends, the advertiser sees its return on ad spend measured against real store sales, the same way it already judges any other retail media buy.\nThe bigger move we are working toward arrives in 2027. We call it gamer rating points, and the goal is to let anyone in the market use these identifiers to reach the right players, including large publishers and even studios who want to understand the real person behind a device ID. We used to think we had to build the entire system ourselves. We learned that opening it up to others does far more good, for advertisers and for the studios whose players we all serve.\nI think of it like karate: every advertiser starts as a white belt, running one simple video and knowing almost nothing about games. Over time they earn the black belt, targeting well, measuring honestly, and using richer formats. Our job is to help more of them make that climb, because every one who does brings new money into gaming.\nThe Takeaway for Developers\nIf you build games, the lesson is straightforward: the players you have already earned, including the many who will never spend a cent, are worth real money when you respect them. Treat an ad as an interruption, and you lose them. Treat it as a reward they choose, aimed at the right person, and you open a revenue stream that sits alongside your existing one instead of fighting it.\nBrand money will continue to flow into gaming as targeting and measurement mature. The studios that prepare now, by designing ad moments players actually enjoy, will be the ones ready to receive it.\nExpert Perspective\nMark Caplan, Global IP Licensing Advisor at Xsolla Agency, reveals how rewarded brand ads compare with larger brand and IP partnerships:\n\"I look at brand advertising and IP integration as two different opportunities for a studio. Rewarded advertising is a way to monetize a much larger part of the player base without asking them to spend. A negotiated brand or IP integration should do more than that. It should give players another reason to engage with the game. For me, it always starts with fit. Does this brand or IP make sense for this game and this audience? Can you build something around it that players will actually care about? If the answer is no, it can very quickly feel like a brand was just dropped into the game because someone paid for it.\nThe studio has to have a strong voice in that decision. The brand knows its consumer, but the developer knows its players and what ",
       "has_body": true,
       "body_truncated": true,
-      "title_cn": "Unity专家分享用AI代理与流水线自动化3D数据准备的四个工作流",
-      "what": "Unity文章介绍其AI优先工具（Unity CLI、Pipeline包及实验性开源MCP插件）配合AI代理自动化3D数据准备，并展示产品配置器、CAD转多级LOD、OpenFlight库转换、草图转云流水线四个示例工作流。",
+      "title_cn": "游戏内广告公司谈非付费玩家的奖励式广告变现",
+      "what": "游戏内广告公司Monetizr创始人Andris Merkulovs介绍其做法：把品牌广告嵌入玩家主动选择的奖励环节，而非强制插播；并称通过设备ID定向与零售购买数据衡量效果，主张非付费玩家可成为独立于内购的收入来源。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -173,9 +243,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "7feba0a59a2059da",
-      "title": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5",
-      "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/",
+      "key": "727e4828f4be99e0",
+      "title": "Tutorial: Animation In Blender For Complete Beginners",
+      "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -183,10 +253,10 @@
       "sources": [
         "80.lv"
       ],
-      "published": "2026-12-12T14:00:00+00:00",
+      "published": "2026-12-11T15:32:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Learn how Andrea Riccardi approached his ambitious project.",
+      "summary_raw": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -200,14 +270,14 @@
       },
       "members": [
         {
-          "title": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5",
-          "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/",
+          "title": "Tutorial: Animation In Blender For Complete Beginners",
+          "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
           "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-12T14:00:00+00:00"
+          "published": "2026-12-11T15:32:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -219,7 +289,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -232,17 +302,17 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 0.9785019461111112,
+      "age_hours": 46.18384271027777,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5\nLearn how Andrea Riccardi approached his ambitious project.\nEver since his first trip to China in 2019, Lead Technical Artist Andrea Riccardi has been fascinated by its massive residential high-rises, their sheer scale, repeating patterns, and countless little details. It all eventually inspired his biggest personal project to date: building a procedural generator that can create buildings like these.\nHe also used this project as an opportunity to dive deeper into Unreal Engine 5, developing a custom C++ plug-in to handle asset importing, creation, and optimization. Along the way, he explored PCG tools for asset placement, as well as Houdini for procedural geometry and texture generation.\nAndrea Riccardi\nAndrea Riccardi\n\"Handling the entire creation pipeline was challenging but very fun: generating all of the balcony geometry, all of the materials, creating a solid shader system that was both optimized and fully customizable, handling all of the props, AC units, and pipe placement – I learned a lot from this project.\"\nRiccardi explains that he approached the plug-in's design as if he were building a fully-fledged tool for an AAA production pipeline. His main priorities were flexibility, customization, and handling edge cases, ensuring it could support the wide range of shapes and visual styles you'd encounter in a real-world development scenario.\n\"This includes hierarchical entry points for customizing material assignment, options to iterate on specific parts of the pipeline instead of re-cooking the entire asset to save development time, in-depth customization options for modules, geometry, and prop placement, while at the same time supporting fast iteration times from both a code optimization standpoint and a general quality-of-life user experience.\nI've worked on a huge variety of subsystems to support these functionalities, including custom HDAs and PCG graphs, tools like the Grime Generator, and a material system that could reach the level of quality I was aiming for while maintaining performance.\"\nAndrea Riccardi\nAndrea Riccardi\nAndrea Riccardi\nUsing Substance 3D Designer, the artist has put together a collection of materials to go with the plug-in, based on real-world references he gathered while exploring his neighborhood in China:\n\"The plug-in material system blends between a 'Base' and a 'Blend' version of the same material, optionally allowing for a third 'Replace' version to be added on top. The blending is driven by both vertex-baked information like occlusion and per-building grime texture, generated using the plugin functionality – this allows for interesting effects like grime-tinted tiles or rusted metal at the edges of rail junctions without any tiling issues.\nDifferent versions of the same material (e.g., tiles, painted concrete, painted metal, etc.) are generated by the same Substance 3D graph with simple, artist-friendly parameters like Age, Dirt, or Rust. All materials also export a customizable mixmap, so that the channel packing required by the shader system is done directly inside Substance 3D at export time.\"\nIf you'd like to learn more about the project, visit Andrea Riccardi's ArtStation page and keep an eye out for future updates. He plans to share more about the Houdini side of the pipeline, including hard-edge support to prevent displacement cracks, generating and baking occlusion and drip information, and preparing meshes for import into Unreal Engine 5.\nWe also recommend checking out our interviews section if you're interested in environment art, creating custom HDAs, and learning how to use them alongside Unreal Engine. For example, you can read our interviews with Serge Filin and Raimundo Gallino.\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
+      "body": "Tutorial: Animation In Blender For Complete Beginners\nLearn about keyframes, timeline, Graph Editor, and more with Ryan King Art.\nBlender is a great starting point for anyone looking to learn 3D: it's free and offers a complete creative suite where you can model, rig, animate, light, and render your projects. It also has a huge community with plenty of tutorials to help you learn. One creator worth checking out is Ryan King Art, who covers a wide range of Blender topics through his guides.\nHe just released a video that teaches the basics of animation by making a simple cube move, covering topics like adding keyframes, using the timeline, and editing your animations in the Graph Editor. At the end of the video, you'll follow along with a simple exercise to put everything you've learned into practice.\nWe also highly recommend watching Noggi's almost hour-long video, which covers all the basics of character rigging in Blender. He goes over creating and posing a basic rig, weight painting, IK vs. FK rigging, the fundamentals of Rigify, and much more, including practical tips:\nIf you're looking for more beginner-friendly Blender guides, Ryan King Art has a detailed tutorial that covers the fundamentals of Geometry Nodes and walks you through creating three simple setups:\nOur site also has plenty of tools to help you improve your animations. For example, Ehsan Bayat offers a free toolset called Animo, and there's also the free Hair Bone Generator. You can also find plenty of free rigs to practice with: download this Mina rig from Deadlock.\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "技术美术用Houdini与UE5程序化生成中国住宅建筑",
-      "what": "80.lv报道技术美术Andrea Riccardi以中国高层住宅为参考，用Houdini做程序化几何与纹理、UE5自定义C++插件处理资产导入与优化，并结合PCG工具完成建筑生成项目。",
-      "why": "作者按AAA管线工具标准设计插件，强调灵活性、可定制与边界情况处理，支持分层材质指定、局部迭代免重烘焙，并用Substance 3D Designer按Age、Dirt、Rust参数生成材质与mixmap。",
-      "for_you": "可研究其分层入口与局部迭代设计如何减少重烘焙成本，以及污渍纹理与顶点烘焙信息混合在避免平铺问题上的具体做法。",
+      "title_cn": "Blender动画入门教程：关键帧、时间轴与曲线编辑器",
+      "what": "80.lv介绍Ryan King Art发布的Blender动画入门视频，内容涵盖添加关键帧、使用时间轴和在曲线编辑器中调整动画，并以让一个立方体运动作为练习；文中还推荐了角色绑定、几何节点等入门教程及免费工具。",
+      "why": "",
+      "for_you": "",
       "degraded": null
     },
     {
@@ -251,9 +321,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "099d029ae2eb599f",
-      "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
-      "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
+      "key": "5ab81aeec09ceb48",
+      "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
+      "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -261,10 +331,10 @@
       "sources": [
         "80.lv"
       ],
-      "published": "2026-12-12T13:00:00+00:00",
+      "published": "2026-12-11T14:13:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Work together to reach the exit in Linebound.",
+      "summary_raw": "Juyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -278,14 +348,14 @@
       },
       "members": [
         {
-          "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
-          "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
+          "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
+          "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
           "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-12T13:00:00+00:00"
+          "published": "2026-12-11T14:13:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -297,7 +367,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -310,39 +380,39 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 1.978501946111111,
+      "age_hours": 47.50050937694444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time\nWork together to reach the exit in Linebound.\nIf you're looking for a unique game to play with a friend or partner, Linebound might be just what you need. Designed for two players, it features intuitive controls and an easy-to-learn gameplay loop that puts cooperation at the center of the experience.\nOne player takes on the role of the Artist, drawing platforms right onto the pages of a living sketchbook as things happen. The other plays as Sketch, a little hand-drawn character who jumps across platforms and makes their way through puzzles. Good communication and trust are essential to make it through the game and find your way to the exit.\nLinebound also has a pretty nice art style. The game features 15 hand-crafted levels set inside a hand-drawn sketchbook, with pencil-sketched environments, crayon-colored platforms, and all sorts of doodled creatures. Just keep in mind that if you want to play Linebound online, you'll need to use Steam Remote Play Together or Parsec.\nLinebound\nLinebound\nLinebound\nGet Linebound here. If you're a fan of two-player co-op games, The Missing Tail is definitely worth adding to your wishlist: you and a friend can play as two cats. In Haunted Paws, you play as adorable puppies, but with a much spookier twist.\nIf you're looking for something to play with a bigger group, check out our curated list of the best \"friendslop\" games.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "body": "Recreating a Painterly Arcane Environment in Unreal Engine\nJuyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.\nHello, I’m Lee Juyeon, an environment artist. I’ve loved digital art, games, and animated films since I was young. I first encountered 3D art while studying game development at university.\nThe games I’ve played, the animation and films I’ve watched, and the books I’ve read over the years have helped shape my personal aesthetic. I’m especially interested in stylized and casual art, and I enjoy exploring a wide range of visual styles.\nThrough various game development projects, I’ve worked on games in styles ranging from semi-realistic PBR to animation-inspired visuals and hand-painted casual art. I’ve been working on Waltz and Jam, a charming, casual, hand-painted adventure game that launched in December 2026.\nI was already drawn to stylized art, and I was especially impressed by Arcane’s bold visual direction and beautifully rendered materials. I wanted to create an environment that captured the series’ world and story, with steampunk elements, so I decided to recreate one of its scenes.\nRather than looking at other 3D artworks, I mainly studied scenes from the animation itself. I gathered separate references for the foreground, midground, and background so the scene would have a clear sense of depth.\nWith this project, I wanted to make the most of 3D’s strengths while preserving a painterly feel – for example, by freely adjusting the lighting and creating a stronger sense of depth.\nComposition, Blockout & Modeling\nMy goal was to recreate the original concept in 3D, so I tried to make the blockout as close to the concept art as possible.\nAt first, I used conventional architectural forms and realistic dimensions, but the scene didn’t capture the atmosphere of the original image. I thought it would be more interesting to deliberately twist and distort the forms instead of following realistic structures. I reshaped the forms to suit the camera and composition. I did most of the initial blockout in Unreal Engine, then combined the geometry and made further adjustments in 3ds Max, using Free-Form Deformation (FFD) modifiers extensively. I also adjusted the forms so they wouldn’t look repetitive or overly regular while keeping the scene cohesive and making the details visually interesting.\nRather than looking for shortcuts, I spent more time trying out different ideas. Since this was a relatively small personal project, I wanted to experiment with as many approaches as I could. I paid particular attention to the plants and the shapes of their shadows, the forms of natural elements such as cliffs, how detail changed with distance, and how the clouds and shadows changed over time.\nI wanted more precise control over the detail and shapes of assets at different distances, as well as the shapes of their shadows. Rather than relying only on shadows created by changes in geometry, I wanted to use normal maps and hand-painted details to create an illustrative look.\nFor most assets, I started with high-poly models in ZBrush using sculpting and hard-surface techniques, then retopologized them. Instead of making every asset low-poly, I used mid-poly geometry to preserve a painterly quality in the models.\nFor the cliffs in the foreground, I wanted to bring out a hand-painted feel. If I made them like typical photorealistic cliffs, they would look too sharp and the curvature maps could become too pronounced. So I focused on sculpting the larger forms and making sure the shadow shapes weren’t too sharp. I didn’t add detail normals during the sculpting stage because the texture I added at that point felt disconnected from the hand-painted details. Instead, I added the detail normals later while texturing in Substance 3D Painter.\nFor the foreground railings, I wanted to convey the feel of the material while taking liberties with the shapes to suit the steampunk atmosphere. I sculpted the basic modular shapes, retopologized them, and then modified their forms using FFD.\nI kept the details and sharp edges more restrained than I would on typical man-made objects, focusing on the larger structures. Since they’re man-made objects, I kept their overall silhouettes stable but favored diagonals and irregular forms over straight, static lines.\nI also focused on the larger structures when sculpting the midground tram and buildings, giving them the feel of wood and metal. I used normal maps and detail meshes to control the shadows and keep small modeling details from casting too many.\nThe midground railway structure had a complex shape, and I wanted to add detail with decals, so I built it modularly. I assembled the pieces to fit the shapes I needed, then modified and distorted them further. When the structure needed more visual richness, I added detail meshes.\nFrom the sculpting stage, I took care to keep the forms of the background buildings and cliffs from looking stiff or overly complex. I reduced the geometric density and used a range of colors so the buildings wouldn’t look too monotonous and would remain distinct from one another. I added contrast and visual interest through the windows and made sure the balance of forms and shadows held up as the lighting changed, so the scene wouldn’t look too flat.\nFor the plants, I focused on their silhouettes, the way they catch the light, and the shadows they cast. I initially made them using X-cards, but it was difficult to control the normals, and the forms looked too uniform. So I made the leaves in a way that preserved the geometry’s normals and shadows.\nAlong with conventional leaf shapes, I used square and pointed shapes for the alpha textures to give them a more illustrative feel. I also paid close attention to the plants’ hues and the shadows in the areas that catch the light. I used cel shading to bring out their forms and silhouettes, then adjusted the colors so the plants would look natural both in shadow and in direct sunlight.\nThe foreground grass helps connect natural elements such as the cliffs with man-made structures such as the railings and pipes. After refining the color palette and leaf shapes, I added a detail plane to bring out the forms. I also used decals in the foreground to introduce color variation.\nThe midground grass ties the image together and adds depth. I spent a lot of time adjusting its forms so the silhouettes wouldn’t look too uniform or round. In the background, I mainly used soft color contrast and rounded forms.\nRetopology & UV Unwrapping\nI used 3ds Max, ZBrush, Substance 3D Painter, Substance 3D Designer, and Photoshop. I modeled the assets in 3ds Max and ZBrush. Since I wanted to create mid-poly models, I did most of the retopology in ZBrush.\nI unwrapped all the assets in 3ds Max and baked the high-poly details in Substance 3D Painter. I used Photoshop and Substance 3D Painter for texturing. I mainly created the decals and mask maps for the plants in Photoshop and Substance 3D Designer.\nTexturing\nI worked with a PBR workflow, but I wanted the surfaces to feel tactile and painterly, so I made extensive use of hand-painting in Photoshop. It was also a natural choice for me because I’ve been using Photoshop to create hand-painted textures for Waltz and Jam.\nFirst, I created PBR textures in Substance 3D Painter, then brought them into Photoshop to add hand-painted details. After that, I brought them back into Painter to finish them and apply filters that helped unify the overall look.\nI used brushes to add texture and painted the shapes of light and shadow. I also layered in maps made from photographic sources to build up the surface details. Rather than creating a conventional base color map, I painted a diffuse map.\nI varied the texture density and color palette across the foreground, midground, and background.\nFor foreground assets, I started with basic PBR textures and refined the diffuse maps to give them a painterly feel. By painting directly on the textures, I could freely adjust the contrast and level of detail.\nThe cliffs were among the key natural elements in the scene and one of its most prominent features. I combined painterly treatments with photographic textures to add detail. I also used filters in Substance 3D Painter to give the textures a painted feel and sharpen the details. I sculpted the larger forms and added detail normal maps to bring out the rock surfaces. I deliberately softened the details farther from the center of the frame and focused on the overall texture.\nThe foreground railings and pipes already had loose, painterly forms, so I didn’t add much hand-painting to them. I used saturated colors, a rusty look, and strong shadows to create contrast.\nFor the midground assets, I kept the overall tones consistent and avoided strong contrast. I wanted the shadows and materials to feel painterly, so I didn’t rely only on clean masks or modeling to separate materials. Instead, I used normal maps, textures, and color to distinguish surfaces, adding normal detail through the textures only where needed. I had to apply this approach carefully, though, so the surfaces wouldn’t feel too intense or overly casual.\nEarly in the project, I tried making the windows look realistic and photographic. But they didn’t fit well with the buildings and looked too transparent. So I painted in parts of the window frames and gave each window a different hue to add visual interest.\nThe modular steel structure in the midground had a complex form and strong shadow contrast, so I kept its overall tones consistent. I used decals in a range of shapes, including triangles and irregular forms, to add color and visual interest.\nIn the background, I kept the texture details relatively subtle so the shadows wouldn’t feel too strong. At the same time, the shapes of the buildings needed to read clearly, so I used slightly mo",
       "has_body": true,
-      "body_truncated": false,
-      "title_cn": "双人合作游戏Linebound：实时画平台闯关",
-      "what": "80.lv介绍双人本地合作游戏Linebound：一名玩家扮演Artist，在动态素描本页面上实时画出平台；另一名玩家扮演手绘角色Sketch，跳跃穿越平台解谜并抵达出口。游戏含15个手绘关卡，在线游玩需借助Steam Remote Play Together或Parsec。",
-      "why": "",
-      "for_you": "",
+      "body_truncated": true,
+      "title_cn": "在虚幻引擎中重现《双城之战》手绘风格场景",
+      "what": "环境美术师Juyeon Lee分享个人项目：以《双城之战》动画场景为参考，在虚幻引擎中重建蒸汽朋克风格环境，通过手绘漫反射贴图、扭曲几何造型和随日照角度变化的光照来保留绘画感。",
+      "why": "作者以动画原作为主要参考而非其他3D作品，用FFD修改器扭曲建筑形态以贴合构图，采用中模而非低模保留笔触，并在Substance与Photoshop间往返绘制漫反射贴图。",
+      "for_you": "可研究作者如何用中模几何与手绘漫反射贴图替代写实PBR细节，以及这种取舍在光照变化时对画面稳定性的影响。",
       "degraded": null
     },
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "da65dfb79981ac40",
-      "title": "点击式冒险游戏《鬼灵精探》将于2027年3月10日发售",
-      "url": "https://www.gcores.com/articles/223442",
+      "key": "8400a2844df81682",
+      "title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
+      "url": "https://www.gameres.com/901203870.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "机核"
+        "GameRes"
       ],
-      "published": "2026-12-12T10:31:00+00:00",
+      "published": "2026-12-11T08:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Daedalic Entertainment 与 Three Headed Monkey Studios 今日公布了《鬼灵精探》（Ghost Haunting）的发售日期。 这款致敬90年代点击式冒险经典之作的新作在德国独立游戏展示会上公布发售日期，灵感来自《猴岛小英雄》《疯狂时代》等作品。 <内嵌内容，请前往机核查看> 这款点击式冒险游戏将于 2027年3月10日 发售。发售日期在 German Indie Showcase 上正式揭晓，同时公开的还有一支全新短预告片，其中展示了此前未曾曝光的游戏画面。 Steam地址： https://store.steampowered.com/app/3594530/ 在《鬼灵精探》中，玩家将扮演琪琪。她刚刚得知，自己的爷爷 Giovanni 曾是一位传奇捉鬼人。既然鬼魂能够来到生者的世界，琪琪觉得自己也应该能前往亡灵领域，把已经去世的奶奶带回家。主角气场十足的她说走就走，在会说话的南瓜恶魔 Baron Butt(er)nut 的帮助下踏上旅程，完全没把可能引发的后果放在心上。 如果你曾在《猴岛小英雄》里把背包里的半数道具挨个组合一遍，那么《鬼灵精探》一定会让你倍感亲切。来自科隆的 Three Headed Monkey Studios 将手绘像素画面、古怪角色、黑色幽默与经典道具谜题融入这款游戏。场景热点提示、快速移动、提示系统，以及一个",
+      "summary_raw": "TGA 2026上，Turtle Rock公布《喋血复仇2》，2027年5月27日登陆多平台，采用UE5引擎，拥有动态大地图、巨型游荡BOSS，支持自定义玩法与社区Mod。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -356,14 +426,14 @@
       },
       "members": [
         {
-          "title": "点击式冒险游戏《鬼灵精探》将于2027年3月10日发售",
-          "url": "https://www.gcores.com/articles/223442",
-          "source": "机核",
+          "title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
+          "url": "https://www.gameres.com/901203870.html",
+          "source": "GameRes",
           "lang": "zh",
-          "published": "2026-12-12T10:31:00+00:00"
+          "published": "2026-12-11T08:30:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -375,85 +445,7 @@
         },
         {
           "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 4.461835279444444,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Daedalic Entertainment 与 Three Headed Monkey Studios 今日公布了《鬼灵精探》（Ghost Haunting）的发售日期。\n这款致敬90年代点击式冒险经典之作的新作在德国独立游戏展示会上公布发售日期，灵感来自《猴岛小英雄》《疯狂时代》等作品。\n这款点击式冒险游戏将于2027年3月10日发售。发售日期在 German Indie Showcase 上正式揭晓，同时公开的还有一支全新短预告片，其中展示了此前未曾曝光的游戏画面。\n在《鬼灵精探》中，玩家将扮演琪琪。她刚刚得知，自己的爷爷 Giovanni 曾是一位传奇捉鬼人。既然鬼魂能够来到生者的世界，琪琪觉得自己也应该能前往亡灵领域，把已经去世的奶奶带回家。主角气场十足的她说走就走，在会说话的南瓜恶魔 Baron Butt(er)nut 的帮助下踏上旅程，完全没把可能引发的后果放在心上。\n如果你曾在《猴岛小英雄》里把背包里的半数道具挨个组合一遍，那么《鬼灵精探》一定会让你倍感亲切。来自科隆的 Three Headed Monkey Studios 将手绘像素画面、古怪角色、黑色幽默与经典道具谜题融入这款游戏。场景热点提示、快速移动、提示系统，以及一个（超——创新的！）计分系统，为这场冒险带来更符合现代习惯的便利，让游玩过程少些挫败，多些乐趣。\n《鬼灵精探》将登陆 PC、Mac、Xbox、PlayStation、Nintendo Switch 和 Nintendo Switch 2。Steam 试玩版现已推出，包含德语和英语配音。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "点击式冒险游戏《鬼灵精探》定于2027年3月10日发售",
-      "what": "Daedalic Entertainment与Three Headed Monkey Studios在德国独立游戏展示会上公布，《鬼灵精探》将于2027年3月10日发售，登陆PC、Mac、Xbox、PlayStation及Switch平台，Steam试玩版已上线。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "1438cc29b5cc66c8",
-      "title": "Daedalic 在 Women-Led Games Showcase 展示《德波尼亚求生》与《木木屋》",
-      "url": "https://www.gcores.com/articles/223441",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-12T10:30:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "别人眼中的废品，或许正是另一个人的宝藏；有时，只需几块木制拼图，就能让心绪慢慢平静下来。在 Women-Led Games Showcase: The Game Awards Edition 上，Daedalic Entertainment 带来了两个截然不同的游戏世界：一款是即将推出、以游戏史上最著名的垃圾星球为舞台的生存冒险游戏 《德波尼亚求生 - Surviving Deponia》 ；另一款则是由主创开发者 Julia Prohorova 打造的温馨立体模型解谜游戏 Woodo（木木屋） 。后者已于今日在 Steam 推出免费内容更新。 《德波尼亚求生 - Surviving Deponia》 ——玩法换新，垃圾依旧 在最新的实机深度展示中，叙事负责人兼本地化总监 Maria Lesk 分享了为何垃圾堆积成山的星球会是生存游戏的绝佳舞台。 在德波尼亚这个荒诞又迷人的世界里，用鼠标点击冒险多年之后，玩家终于可以让那些垃圾派上用场。搜寻物资、制作物品、就地取材打造工具，再用废料搭建自己的家园——这些都是活下去的关键。与此同时，玩家还要面对有毒沼泽、失控机器人、变异生物，以及或许最令人胆寒的无情官僚。 最新片段还展示了即时战斗和角色专长系统。玩家可以选择自己的生存方式：成为机敏的工程师、坚韧的生存专家，或是更习惯用火力解决问题的人。 虽然玩法类型有所变化，德波尼亚系列的独特气质依",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Daedalic 在 Women-Led Games Showcase 展示《德波尼亚求生》与《木木屋》",
-          "url": "https://www.gcores.com/articles/223441",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-12T10:30:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -466,41 +458,41 @@
       ],
       "topic": "战斗设计",
       "is_analysis": false,
-      "age_hours": 4.478501946111111,
+      "age_hours": 53.217176043611104,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "别人眼中的废品，或许正是另一个人的宝藏；有时，只需几块木制拼图，就能让心绪慢慢平静下来。在 Women-Led Games Showcase: The Game Awards Edition 上，Daedalic Entertainment 带来了两个截然不同的游戏世界：一款是即将推出、以游戏史上最著名的垃圾星球为舞台的生存冒险游戏 《德波尼亚求生 - Surviving Deponia》；另一款则是由主创开发者 Julia Prohorova 打造的温馨立体模型解谜游戏 Woodo（木木屋）。后者已于今日在 Steam 推出免费内容更新。\n《德波尼亚求生 - Surviving Deponia》 ——玩法换新，垃圾依旧\n在最新的实机深度展示中，叙事负责人兼本地化总监 Maria Lesk 分享了为何垃圾堆积成山的星球会是生存游戏的绝佳舞台。\n在德波尼亚这个荒诞又迷人的世界里，用鼠标点击冒险多年之后，玩家终于可以让那些垃圾派上用场。搜寻物资、制作物品、就地取材打造工具，再用废料搭建自己的家园——这些都是活下去的关键。与此同时，玩家还要面对有毒沼泽、失控机器人、变异生物，以及或许最令人胆寒的无情官僚。\n最新片段还展示了即时战斗和角色专长系统。玩家可以选择自己的生存方式：成为机敏的工程师、坚韧的生存专家，或是更习惯用火力解决问题的人。\n虽然玩法类型有所变化，德波尼亚系列的独特气质依然鲜明。扣人心弦的剧情、令人难忘的角色与对白、丰富的任务，以及系列标志性的荒诞幽默，都融入了这场生存冒险之中。\n《德波尼亚求生 - Surviving Deponia》预计将于2027年推出。\n《德波尼亚求生 - Surviving Deponia》Steam 商店页面：\nWoodo（木木屋） ——故事暂告一段落，拼图仍在继续\nFoxy 带着新内容回来了。Woodo（木木屋） 的全新禅意模式现已随 Steam 免费更新推出，邀请玩家再次回到手工打造的木制世界，重新感受将一件件物品拼合起来的简单乐趣。\n完成主线故事后即可解锁禅意模式。该模式收录了经过重新设计的立体场景，加入更多独立拼图片段，并对熟悉的场景做了细微调整。没有剧情演出，也没有对白，玩家可以按照自己的节奏，沉浸在更精巧的拼图体验中。\n更多拼图片段、更多细节，也多了些让人愿意停留片刻的理由。\n本次更新还为主菜单换上了冬日主题外观，并带来多项改进与问题修复。\n禅意模式免费更新现已登陆 Steam，其他平台版本将于之后推出。",
+      "body": "TGA 2026 的舞台上，不少玩家心心念念的丧尸对抗射击新作终于揭开面纱。打造出《求生之路》系列的Turtle Rock工作室，直接甩出王炸——正统续作《喋血复仇2》正式公布，发售时间锁定2027年5月27日，登陆Steam、PS5、Xbox Series X|S、Microsoft Store。\n值得一提的是，这是Turtle Rock成立20多年以来，第一次自主发行游戏。消息一出，不少老玩家都跑去商店页把愿望单点上了。发布会也同步放出了全球首发预告片，看完只能说：这一次的丧尸大战，玩得是真够大！\n新作世界观延续了一代“大崩塌”背景，落在了灾难发生的15年后。被恶魔蠕虫感染的灾变者依旧在各地肆虐，人类这边的 “清道夫”要主动站出来向丧尸发起反击。和前作相比，这一代最直观的变化，就是地图格局彻底打开。不再局限于狭小的线性关卡，换成了相当夸张的广阔动态大地图。从荒漠感十足的西部荒野，氛围阴森诡异的永恒沼泽，再到危机四伏的极寒北境，多个风格完全不同的大型区域可供小队闯荡。\n而且地图环境会跟着战局实时发生改变。游戏独有的腐化槽机制会随着小队在战场停留的时间不断上涨，待得越久，世界就会变得越发凶险，尸潮、变异怪物与游荡BOSS的威胁同步升级，给四人组队带来持续的压迫感。\n画面方面，本作套用了虚幻5引擎，直接给到电影级的画质表现。末世场景的细节、怪物血肉肌理、光影氛围都上了一个大台阶，代入感直接拉满。\n角色玩法自由度也大幅放开，外观服饰、技能套件、突变系统全都支持自定义搭配，玩家可以打造一个完美贴合自己审美和玩法习惯的清道夫。武器装配库同样扩容，不管是各式枪械还是近战武器，搭配选择比以前丰富得多，配装发挥空间更大。\n对于FPS玩家来说，战斗才是《喋血复仇2》的重头戏。本作搭载了全新的断肢引擎，击打丧尸的手感、怪物受击反馈做得格外带感。不管拿枪扫射倾泻火力，还是拎起近战武器冲上去贴身肉搏，每一下打击都有直观反馈，爽感十足。\n尸潮的规模也变得更加夸张，铺天盖地的灾变者潮水一样涌过来，很考验小队之间的配合。同时一大批样貌猎奇、设定诡异的全新特殊感染者登场，它们各怀杀招、随时突袭，会给小队制造危机。\n而整场预告最让人头皮发麻的，当属那些想象力拉满的巨型BOSS。部分游荡在大世界的巨物，体型甚至高于摩天大楼，破坏力骇人。这些大家伙会在地图各处游走，冷不丁就给小队来一场死亡突袭。想要拿下这种庞然大物，四个人必须紧密配合，充分利用手上各式各样的武器才有一战之力。\n任务体系加入随机委托机制，哪怕是你已经跑过的区域，再次进入也会刷出不一样目标和敌人组合，不用担心重复游玩很快腻味。要是发现战局开始变得无法掌控，玩家也可以看准时机进行撤离，不然就会全盘皆输。\n并且官方已确认本作支持社区Mod，这也是对前作玩家呼声的回应。在前作运营周期里，大量玩家一直期盼开放创意工坊，依靠社区创意去拓展角色、地图、怪物与各类玩法内容，延续游戏生命力。社区工坊的加入意味着后续玩家自制内容有了稳定的官方底座，社区创作空间被彻底打开，配合官方持续更新的世界观剧情，游戏长线潜力值得期待。\n回望前作，《喋血复仇》全球销量突破千万，累计玩家超过2000万，算得上超自然丧尸对抗射击领域的热门作品。如今续作把地图规模、敌人设计、战斗手感、自定义系统全部做了一轮升级，看得出来Turtle Rock想把肾上腺素爆棚的对抗丧尸体验推到更高一档。\n在超自然丧尸对抗射击PVE赛道长期缺少标杆新品的当下，《喋血复仇2》的出现承载了不少玩家与行业的期待。它能否用更大型的战场、更有冲击力的战斗设计、成熟开放的Mod生态，重新定义这一类产品的长线运营范式，我们拭目以待！\n登录 后参与讨论\n暂无评论，来抢沙发",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Daedalic展示《德波尼亚求生》与《木木屋》更新",
-      "what": "在Women-Led Games Showcase上，Daedalic Entertainment展示了生存冒险游戏《德波尼亚求生》，并介绍其物资搜寻、制作、基地搭建、即时战斗与角色专长系统，预计2027年推出；《木木屋》则推出免费禅意模式更新。",
+      "title_cn": "《喋血复仇2》公布：2027年5月发售，含大地图与巨型游荡Boss",
+      "what": "Turtle Rock在TGA 2026公布《喋血复仇2》，定于2027年5月27日登陆Steam、PS5、Xbox Series X|S和Microsoft Store，为该工作室首次自主发行。新作延续大崩塌背景，采用动态大地图、腐化槽机制、自定义角色与武器、断肢引擎及随机委托，并确认支持社区Mod。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "194e7c400c27909b",
-      "title": "《星际战甲》：天诺在中国",
-      "url": "https://www.gcores.com/videos/223438",
+      "key": "0ab071e234e29b4e",
+      "title": "《命运扳机》12.11「双生测试」现已开启！梦核撤离×战术竞技双模式高能来袭",
+      "url": "https://www.gameres.com/901203869.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "机核"
+        "GameRes"
       ],
-      "published": "2026-12-12T10:00:00+00:00",
+      "published": "2026-12-11T07:03:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西。",
+      "summary_raw": "《命运扳机》12月11日开启付费删档「双生测试」，推出梦核撤离「矩阵行动」与焕新的战术竞技「先觉试炼」双模式，同步上线充值返还、多渠道获资格及福利活动。",
       "rss_content": "",
-      "content_kind": "rss_summary",
+      "content_kind": "article_body",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -512,14 +504,14 @@
       },
       "members": [
         {
-          "title": "《星际战甲》：天诺在中国",
-          "url": "https://www.gcores.com/videos/223438",
-          "source": "机核",
+          "title": "《命运扳机》12.11「双生测试」现已开启！梦核撤离×战术竞技双模式高能来袭",
+          "url": "https://www.gameres.com/901203869.html",
+          "source": "GameRes",
           "lang": "zh",
-          "published": "2026-12-12T10:00:00+00:00"
+          "published": "2026-12-11T07:03:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -531,7 +523,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -544,18 +536,18 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 4.978501946111111,
+      "age_hours": 54.66717604361111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "",
-      "has_body": false,
+      "body": "久等了，各位先觉者！由腾讯旗下萨罗斯工作室打造的次元幻想异能战术射击新游《命运扳机》，已于12月11日10:00 开启「双生测试」（付费删档测试）。本次测试不仅带来全面焕新的经典战术竞技「先觉试炼」，更首次实装全新梦核撤离玩法「矩阵行动」，双模式同步开启、独立匹配互不干扰，一场融合异能枪法与高能博弈的双生战场狂欢已然拉开序幕！\n自2025年4月顺利拿下国内版号、7月「先觉测试」引爆核心玩家圈层以来，《命运扳机》便凭借鲜明画风与深度战术射击体验备受瞩目。\n历经潜心打磨，游戏近期释出的「双生测试」全新PV及双模式实机演示再度点燃全网热情，目前官网预约人数已强势突破百万大关，WeGame平台预约与测试招募同样热度高涨。如今，双生战场整装待发，邀各位先觉者重返战场，以异能与枪法破局！\n双生测试启动！梦核撤离×战术竞技版本亮点抢先看\n本次「双生测试」最大的惊喜，莫过于「矩阵行动」与「先觉试炼」双核心模式的同步亮相。先觉者可通过主界面模式切换入口，自由选择心仪战场，两种模式独立匹配、互不干扰，无论偏爱高风险博弈的撤离冒险党，还是热衷刚枪竞技的战术爱好者，都能随时随地爽快开火。\n全新梦核撤离模式「矩阵行动」上线，将战场延伸至充满未知张力的异常秘境「熵渊」。在这里，先觉者将置身于诡谲奇趣的“梦核”异境，每一步都暗藏变数：看似寻常的日常旧物随时可能化作危机——街角的垃圾桶可能突然暴起，长廊深处的阴影中更潜伏着破门而出的庞然巨物；而推开每一扇门，背后都是截然不同的“一门一世界”——无限延伸的回廊、上下颠倒的泳池、失重漂浮的游乐场轮番上演，既有天降“空投雨”的惊喜奇遇，也少不了同行半路截胡的瞬时博弈。一旦环境坠入失序，危机便会瞬间降临，先觉者需活用芯片与模组搭配构筑专属战斗流派，唯有活着成功撤离，局内搜刮的高价值战利品才真正归属自己！\n经典战术竞技「先觉试炼」迎来重磅焕新，全新立体迷宫地图「白厄前沿」（涵盖空港枢纽、血瞳哨站、厄裔研究中心等特色战区）正式实装。高耸如刃的墙体将战场切割出极富层次的纵深空间，滑索速降、贴地滑铲等高速机动动作深度融入战术位移，搭配先觉者的异能技能瞬间撕开防线，转角即是短兵相接的高强度贴脸交锋，全面拉满快节奏对抗爽感。\n先觉者阵营与局外互动体验同样迎来惊喜扩容。全新侦测位先觉者——优雅从容的「奥瑞莉娅」率先登场，凭借敏锐的心灵感知能力令潜伏暗处的敌人无处可藏；后续测试阶段还将有更多风格迥异的新先觉者陆续集结。\n与此同时，全新「基地宿舍-战后日常」系统同步亮相。先觉者不仅能把局内带出的高价值“大红”收藏亲手摆进双层落地窗空间展示，还能在热血激战之余，与各位先觉者一同放松、锻炼互动，沉浸式感受枪火之外的鲜活魅力。依托虚幻5引擎的强大性能，《命运扳机》在延续3D卡渲次世代视听表现与爽快射击反馈的同时，更针对本次测试对PC客户端进行了全面性能优化，助力先觉者畅享丝滑对局。\n付费删档诚意加码！充值返还与限定称号公开\n作为一次付费删档测试，《命运扳机》也为本次参与充值的先觉者准备了诚意满满的返还机制与上线永久继承豪礼。\n累计充值最高300%返还：测试期间累计充值金额将在游戏正式上线后，按【1元=10秩源晶核】标准及分段阶梯比例以「秩源晶核」形式返还——6元以内部分返还300%，超出6元至2000元部分返还160%，超出2000元部分返还100%；\n专属权益全额返还：测试期间购买的「超限档案」（通行证），将在正式上线后直接返还同档位档案；参与「魅影之约」奖池每完成10次抽取，正式上线后也将返还1次抽奖所需道具；\n限定荣誉称号：测试期间充值任意金额，即可在正式上线后解锁【老板大气】限定称号；累计充值满1000元更可额外获赠【扳机合伙人】限定称号。\n（温馨提示：以上返还奖励需在游戏正式上线后180个自然日内，使用同一账号注册登录并通过游戏内邮件领取；具体返还细则以官方最终公告及游戏内说明为准。）\n多渠道必得测试资格！RTX 5070显卡等海量福利同步开启\n为了让更多期待已久的先觉者第一时间踏入双生战场，《命运扳机》现已开放覆盖全网的多重资格获取渠道，多个途径更支持100%必得资格：\n官网/微信小程序组队：即日起前往《命运扳机》官网或微信小程序「命运扳机助手」参与组队活动，完成4人组队后全员100%必得测试资格；\nWEGAME报名：前往WEGAME平台，搜索“命运扳机”进入游戏详情页，点击活动图，即可报名测试资格招募；\n观看直播/视频必得：12月11日测试开启后，前往B站、抖音完成观看任务，即可直接领取测试资格；\n合作平台获取：前往合作平台（QQ游戏中心、TapTap、好游快爆、4399、联想）搜索“命运扳机”进入详情页，填写报名问卷即可参与本次测试招募；\n好友分享必得：通过好友分享的游戏内活动邀请同样必得测试资格；\n海量实物与游戏福利亦同步放送！前往官网参与「幸运摸金」任务抽奖，即有机会赢取 RTX 5070显卡、电竞键盘、随机先觉者金钞（0.5克）、腾讯视频VIP及QQ音乐会员和丰厚游戏道具等重磅好礼；参与官网预约更可携手解锁公测里程碑奖励与测试永久继承豪礼！\n官网预约与活动入口：《命运扳机》官方网站 - 次元幻想异能战术射击！https://mybj.qq.com/\n就是现在！《命运扳机》「双生测试」将于 12月11日10:00 准时拉响战鼓！无论是深入「熵渊」体验梦核撤离的步步惊心，还是空降「白厄前沿」感受异能与枪法的极限交锋，这场属于先觉者的双生之战正等你入局。即刻前往官网或WeGame锁定资格、下载客户端，扣响扳机，战至命运终局吧！\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
       "body_truncated": false,
-      "title_cn": "纪录片《星际战甲：天诺在中国》上线",
-      "what": "机核发布纪录片《星际战甲：天诺在中国》，采访对象包括开发商DE Studio、腾讯国区运营团队及多位中国玩家，内容涉及DE的发展历程、设计理念与长线运营经验，中国社区的成长，国服运营的挑战与改变，以及玩家与开发者的故事。",
+      "title_cn": "《命运扳机》12月11日开启双生测试：新增梦核撤离模式",
+      "what": "腾讯萨罗斯工作室的《命运扳机》于12月11日开启付费删档「双生测试」，首次实装梦核撤离玩法「矩阵行动」，与战术竞技「先觉试炼」双模式独立匹配；同时上线新地图「白厄前沿」、新角色奥瑞莉娅与基地宿舍系统，并公布充值返还规则。",
       "why": "",
       "for_you": "",
-      "degraded": "source_excerpt"
+      "degraded": null
     },
     {
       "source_id": "web-b8285cb6e3",
@@ -563,9 +555,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "047c779dacda9813",
-      "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
-      "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+      "key": "cae602b3b974a07e",
+      "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -573,10 +565,10 @@
       "sources": [
         "Game Developer"
       ],
-      "published": "2026-12-11T20:01:47+00:00",
+      "published": "2026-12-10T16:07:27+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Xbox has also responded to a call to action by Big Walk co-designer Jake Strasser for players to boycott the platform as part of the 'boycott, divest, sanction' (BDS) movement.",
+      "summary_raw": "The additional investment from the massive Chinese tech conglomerate keeps Ubisoft afloat during its restructuring.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -590,14 +582,14 @@
       },
       "members": [
         {
-          "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
-          "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+          "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+          "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
           "source": "Game Developer",
           "lang": "en",
-          "published": "2026-12-11T20:01:47+00:00"
+          "published": "2026-12-10T16:07:27+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -609,7 +601,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -622,93 +614,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 18.94877972388889,
+      "age_hours": 69.59300937694444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Last night's Game Awards ceremony proved to be a bona fide celebration of the many games released in 2026, with some commentators calling it the \"best show ever.\" It also was a show that saw the breaking of a years-long trend, with multiple developers choosing to conclude their acceptance speeches with a political statement. And it was one specific statement too: a call to free Palestine.\nThe statement first came from House House's Jake Strasser, co-designer on Big Walk, which had just won the \"Games for Impact\" award, and was then followed later by Yacht Club Games' Sean Velasco and and Alec Faulkner as they accepted the award for \"Best Independent Game\" honored to Mina the Hollower. Both were greeted with an audible explosion of cheers from the crowd.\nStrasser went one step further with a specific call to action for the audience: to join the active boycott against Xbox organized by the BDS Movement, an organization protesting what it and other human rights organizations like Amnesty International describe as the oppression and genocide of Palestinians by Israel. This follows an October Statement by House House explaining that the studio chose not to ship Big Walk on Xbox because of the ongoing boycott. Xbox landed on the boycott list by way of its parent company Microsoft, which was accused of allowing its Azure cloud service technology to be used to surveil and target Palestinian activists. Microsoft eventually acknowledged the events behind these claims and ended service to the Israeli Ministry of Defense, though the BDS boycott remains ongoing.\nHis message prompted Xbox to release a statement to outlets like Variety and PC Gamer. \"We respect the right of creators and players to express their views,\" a company spokesperson stated. \"We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. The findings and actions Microsoft is taking are available [here].\" Xbox had previously faced protests from some of its (soon-to-be former) employees at Arkane Studios on this topic.\nThese statements don't just come in the context of Xbox. The Game Awards itself faced pressure from award winners and members of its former Future Class program in to allow or make a statement in 2023 in support of Palestinians in Gaza, this of course taking place after Israel invaded the territory following the October 7, 2023 attack on the country by militant group Hamas.\nSaid individuals had pointed out that the Game Awards had acknowledged Russia's invasion of Ukraine in 2022. Shortly after publishing an open letter calling for the Awards to make a statement, the Future Class organization found itself in turmoil over this letter and existing concerns about the opportunities for selected developers. The event organizers declined to recognize a new Future Class in 2025, and did not revive the program for 2026.\nIt would seem that while the Game Awards organizers continue to issue no public statements on this topic, the developers attending the ceremony felt an urge to speak up, a decision celebrated by many of their peers in the audience.\nRead more about:",
+      "body": "Amidst a company-wide restructure, Ubisoft has signed a binding agreement with Chinese technology giant Tencent to invest €448 million (roughly $487 million USD) into Ubisoft. This is separate from the $1.25 billion that Tencent invested into a new studio overseeing key Ubisoft properties last year.\nUbisoft, which is aiming to return to positive cash flow in the next fiscal year after some middling financial quarter results, \"strengthen its liquidity, address upcoming debt maturities and establish an efficient medium-term financing structure,\" according to a statement from the French publisher announcing Tencent's latest cash rescue. The money also increases Tencent's share capital and voting rights in Vantage Studios, which manages Ubisoft's biggest intellectual properties like Assassin's Creed, Far Cry, and Rainbow Six.\nWithin the past year, Ubisoft has had layoffs at studios like Massive Entertainment and Ubisoft Stockholm, as well as entire studio closures with RedLynx in recent months. While the company's 2026 release portfolio has been almost entirely remakes or games focused on nostalgic appeal, Ubisoft president Yves Guillemot believes the future is looking bright.\n\"We are pleased to announce this important milestone, which will contribute to Ubisoft’s financial flexibility and support the ambitious changes we are driving across the group,\" Guillemot says in a statement.\nRead more about:",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "多名开发者在游戏大奖颁奖礼呼吁自由巴勒斯坦",
-      "what": "在2026年游戏大奖颁奖礼上，House House的Jake Strasser与Yacht Club Games的Sean Velasco、Alec Faulkner在获奖感言中呼吁自由巴勒斯坦，Strasser还号召参与针对Xbox的抵制；Xbox回应称尊重表达自由，并称已停止向以色列国防部提供部分云存储与AI服务。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "b76180052d8f74bc",
-      "title": "Best New Game Reveals From The Game Awards 2026",
-      "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-11T19:40:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "BioShock Memento Mori, Injustice 3, Ace Attorney: Next Chapter, It Takes Another Two, and so much more.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Best New Game Reveals From The Game Awards 2026",
-          "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-11T19:40:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 19.311835279444445,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Best New Game Reveals From The Game Awards 2026\nBioShock Memento Mori, Injustice 3, Ace Attorney: Next Chapter, It Takes Another Two, and so much more.\nDespite some pretty obvious wins, this year's The Game Awards was quite packed with exciting reveals of what's coming next in gaming. We got looks at titles like The Witcher 4, the Star Wars: Knights of the Old Republic Remake, Judas, The Simpsons: Hit & Run Remaster, Resident Evil Veronica, Resident Evil Requiem DLC, Kingdom Hearts 4, Spyro: A Realm Beyond, God of War Laufey, Metro 2039, and plenty more. On top of that, we got a bunch of new announcements, including a few unexpected surprises. We've rounded them all up in this article so you can catch up on everything you might have missed.\nBioShock Memento Mori\n2K has released a free update for owners of 2016’s BioShock: The Collection, with new collectibles, achievements, and quality-of-life improvements for all three games. The biggest reveal, however, was BioShock Memento Mori, the next entry in the series, which promises to \"force players to confront the true costs of life, death, and human ambition\".\nInjustice 3\nNearly a decade after Injustice 2 launched, NetherRealm Studios has officially announced Injustice 3, the next installment in the series, along with its release date. The trailer features plenty of familiar faces, including Superman, Batman, Supergirl, and others, and if you decide to pre-order the game, you'll also get Harley Quinn as a playable character.\nIt Takes Another Two\nHazelight Studios is returning to It Takes Two with a sequel, in which Cody and his daughter Rose will \"embark on a heartfelt journey through the thrilling world beyond their doorstep where unexpected challenges await around every corner\". In the meantime, you can check out our interview with the team behind Split Fiction, where they talk about how the studio approaches making two-player co-op games.\nProject Sanguis\nShinji Mikami, who directed the 1996 Resident Evil and the 2005 Resident Evil 4, has revealed a new demonic horror game currently under the title Project Sanguis. Lufona: Lior's Nocturne and Codename: Rain are also in development at Unbound, the studio he founded.\nAce Attorney: Next Chapter\nSimply titled Ace Attorney: Next Chapter, it was one of the night's surprise reveals, bringing a long-awaited seventh mainline installment in Capcom's iconic series:\n\"A long-awaited return that's nothing short of a miracle, series creator Shu Takumi is serving up the next chapter in the storied saga, featuring Kaiji Tang as the Mysterious Barman, Cory Yee as the Judge, and Stephen Fu as Phoenix Wright!\"\nArmored Core: Prisoner's Vigil\nA new mech action game in the Armored Core series was also revealed, and it's set to be FromSoftware's first game to feature crossplay multiplayer. Described as the \"largest entry in the franchise\", its release will also coincide with Armored Core's 30th anniversary.\nThe Lord of the Rings: Legolas\nThe Lord of the Rings: Legolas is a third-person action-adventure game from Crystal Dynamics that tells an original story set before Legolas joins the Fellowship:\n\"Built on Unreal Engine, The Lord of the Rings: Legolas leads players through the battles he fought and the foes he faced on his journey to becoming a hero of the Fellowship, brought to life through acrobatic action, a richly realized Middle-earth, and an emotionally gripping story.\"\nLost Order\nOriginally announced almost ten years ago, this project from Yasumi Matsuno, best known for Vagrant Story and Final Fantasy Tactics, went quiet before returning at The Game Awards 2026, and a lot has changed since its first reveal. Character designs were handled by veteran Final Fantasy artist Akihiko Yoshida.\nOvates of the Wheel\nSabotage Studio, the team behind Sea of Stars and The Messenger, has unveiled its next game, which will take place in the same universe. This time, we're getting a low-poly 3D action-adventure that looks straight out of the N64 era and is described as a classic \"hero's quest\" experience.\nBack 4 Blood 2\nWe also got the announcement of a sequel to the 2021 first-person co-op shooter from the creators of the critically acclaimed Left 4 Dead franchise. Back 4 Blood 2 is set 15 years after the Collapse, where you'll play as a Cleaner at the forefront of the battle against The Devil Worm.\nDead Rising Wreckoning\nCapcom has unveiled a new entry in the Dead Rising series, bringing Frank West back for another adventure. And this time, he'll be using pretty much anything and everything as a weapon to stop a zombie outbreak during a prestigious film festival's awards ceremony.\nWarrants: A Ready or Not Story\nThis is a single-player spin-off set in the world of Ready or Not, VOID Interactive's gritty, squad-based tactical FPS. In Warrants: A Ready or Not Story, instead of leading a heavily armed SWAT team, you'll step into the shoes of a lone police officer patrolling the familiar streets of Los Sueños.\nThe Fall of Sil Myrrha\nThe Fall of Sil Myrrha is a new puzzle adventure from the creators of Chants of Sennaar, Rundisc, which challenges players to step into the shoes of four characters whose \"fates collide over the course of a single, fateful day\".\nVeera Asks What You Would Do If You Killed God\nThe villagers of Mutthaarai have started a 100-day prayer to their god, Veera, hoping he'll save them from invading bandits. There's just one problem: you accidentally killed him. Now, you'll have to play god and answer the village's prayers in this Tamil-language 2D-style adventure game.\nC2135\nC2135 is a mysterious third-person action-adventure from French indie studio ArkRep, set inside what the developers describe as a \"monument shaped by dreams.\"\n\"Enter a dark and melancholic adventure set within a monument shaped by dreams. Defy the void, map a vertical open world, scale Titans, and investigate a tower that should not exist.\"\nDawnfire\nProbablyMonsters' Dawnfire is a fantasy adventure RPG you can play solo or team up with up to two friends online. Expect plenty of exploration, combat, quests, loot, puzzles, bosses, dungeons, magical towers, and an engaging story.\nSundown\nPost Malone is turning his love for Magic: The Gathering into a video game with Sundown Set in an original sci-fi western universe, it revolves around tactical duels where players build their own decks and pick from different character classes, each with unique abilities.\nBesiege Together\nHere's another fun one to play with your friends: a 1-4 player co-op castle-sieging game where you work together to build all sorts of imaginative war machines and then scramble to operate them without blowing yourselves up.\nAnd that's still far from everything we got at The Game Awards 2026. We haven't even included remakes like Tales of the Abyss: Reprise and Sword & Fairy: The Twin Blades, along with plenty of new trailers for games that had already been announced. What was your favorite reveal of the night? Which of these games have you already wishlisted?\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "2026年TGA新游公布汇总：生化奇兵新作、不义联盟3等",
-      "what": "80.lv汇总2026年The Game Awards公布的新作与更新，包括BioShock Memento Mori、Injustice 3、It Takes Another Two、Project Sanguis、Ace Attorney: Next Chapter、装甲核心新作等，并提及部分作品的平台、玩法或发售信息。",
+      "title_cn": "腾讯向育碧投资约4.48亿欧元",
+      "what": "育碧与腾讯签署有约束力协议，腾讯将向育碧投资4.48亿欧元（约4.87亿美元），育碧称资金用于增强流动性、应对即将到期的债务并建立中期融资结构，同时提高腾讯在Vantage Studios的股本与投票权。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -719,9 +633,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "7f833cf10e7f4ada",
-      "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-      "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+      "key": "5a8c089ac8fb46cb",
+      "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+      "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -729,10 +643,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-11T14:14:00+00:00",
+      "published": "2026-12-10T15:12:10+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their current form following a downturn in traffic and advertising revenues, despite earlier staff cuts earlier in the year.",
+      "summary_raw": "Over the summer, you might have seen a trailer for an upcoming game called War Fantasy .",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -746,11 +660,11 @@
       },
       "members": [
         {
-          "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-          "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+          "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+          "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-11T14:14:00+00:00"
+          "published": "2026-12-10T15:12:10+00:00"
         }
       ],
       "score": 17,
@@ -776,19 +690,19 @@
           "value": 0
         }
       ],
-      "topic": "行业动态",
+      "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 24.74516861277778,
+      "age_hours": 70.51439826583334,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff\nMultiple writers and editors leaving amid restructuring at the UK-based media business\nNetwork N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their current form following a downturn in traffic and advertising revenues, despite earlier staff cuts earlier in the year.\nAffected staff have announced their redundancies on Linkedin over the course of recent weeks, including Pocket Tactics editor Ruby Spiers-Unwin, deputy editor Kayleigh Partleton and PCGamesN News Editor Lauren Bergin. Other people leaving the business include Head of Publishing Development Anthony Grimley and Development Team Lead Colin Polonowski.\nGamesIndustry.biz understands that both sites will continue to operate with a significantly reduced staff. The firm currently publishes stories on tabletop site Wargamer and esports site The Loadout (which persists despite its team being laid off in 2024), but ceased publishing on CustomPC and entertainment brand The Digital Fix earlier this year.\nNetwork N previously operated a web advertising network, Publisher Collective, but divested it in October 2025 via a merger with ad tech firm Snigel. It continues to operate a creative marketing agency, Project N, which creates and administers advertising and community campaigns for gaming clients.\nThe firm was founded by PC Gamer veterans James Binns and Tim Edwards in 2012 with the launch of PCGamesN, followed by The Loadout in 2019. It acquired Pocket Tactics and Wargamer from games publisher Slitherine Software in 2018, and CustomPC from Raspberry Pi in 2023.\nThe restructuring follows job cuts at other games media firms including Future, Valnet and IGN Entertainment, owner of GamesIndustry.biz, amid widespread drop in audience for media brands globally following the rollout of AI summaries by Google. Last week Future posted a £202m loss, and said its gaming brands were in transition away from \"relying on website sessions or print for audience and revenue.\"\nGamesIndustry.biz has approached Network N for comment.",
+      "body": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war\nStudio founder Nathan Tran says he was inspired by films like Full Metal Jacket, and wants to make games that time-constrained adults can finish in an evening\nOver the summer, you might have seen a trailer for an upcoming game called War Fantasy.\nDescribed as Call of Duty meets The Stanley Parable, it's a psychological horror game that tackles the intersection between military shooters and game development. The trailer is flashy and boasts psychedelic visuals; there's a reason why over 160,000 people have wishlisted the game on Steam.\nThe idea behind War Fantasy is pretty simple: a \"general fear\" that violent military shooters are \"gradually becoming more realistic\", explains developer Nathan Tran.\nTran is the founder of the Vancouver-based studio Non-Euclidean Technologies, and War Fantasy has been in the works one way or another for about nine years. Tran made a concept demo when he was at the University of Waterloo in Canada, which he says helped him secure a job at EA Motive as an associate programmer. From there, he moved to Activision, where he worked on 2019's Call of Duty: Modern Warfare, before leaving to work on War Fantasy. He returned to work on Warzone Mobile two and a half years later, after he ran out of money.\n\"That's the theme throughout this entire thing: no money,\" Tran laughs.\nCod war\nFirst and foremost, Tran wants to set the record straight: he wasn't some high-up developer on the Call of Duty franchise, as some social media posts about War Fantasy have claimed.\n\"[I had] the opportunity to talk internally at Activision with people about the projects and how they feel about them, learning more about why certain decisions are made, being a fly on the wall for a lot of things,\" he says. \"To clarify, so that no one gets the wrong impression, if there are any secret Pentagon meetings, I was not invited to them. But I've been a fly on the wall, quietly taking mental notes as to why and how it's justified internally to make games like this.\"\n\"At the same time, real armed conflict is becoming more like a video game,\" Tran says. \"I had some personal frustrations about past conflicts being overlooked or swept under the rug, or not learned from. There's a general concern in me that, like, I'm not Jack Thompson, and I think the notion that the A-to-B logic of video games causing violence is ridiculous.\" (Studies have repeatedly demonstrated that videogames do not lead to violence or agression).\n\"But I also think we as an industry need to reevaluate that argument now in the era of drone warfare and augmented reality being the thing that's on the horizon. It's not the same discussion as it was in 2005. All you have to do is turn on the news.\"\nHe continues: \"It's the elephant in the room, and it's what people in the industry talk about behind closed doors or over a beer, quietly amongst their colleagues. It's also what people outside the industry [say] about the video games industry in a negative context. I think it hurts the industry to ignore this.\"\n\"It's the elephant in the room, and it's what people in the industry talk about behind closed doors\"\nWar Fantasy preceded Tran's time working at Activision on Call of Duty. But we have to ask – how did his time at the publishing giant affect his views or critique of that sort of realistic military shooter?\n\"I've kind of known what I want to make for this thing since the moment I had the idea,\" he says. \"But in terms of it making me more empathetic to some of the decisions that Activision has to make, seeing the people behind it and understanding their rationality and looking at some of the internet responses to Call of Duty, and knowing why some of those decisions were made on the inside, does make me less hostile towards Call of Duty.\n\"I'm not here to excuse every decision that they make, but I hope to make War Fantasy to lead by example, to show that there is an alternative, rather than letting the industry think that this is the only way things can be done and should be done. Part of it comes from a lack of belief that something more could be done, that we can achieve more. For me, that means looking at some of the great pieces of art that have been achieved in other mediums. Full Metal Jacket is one that resonated with me really deeply. I don't think I'm an idiot for being inspired by Kubrick. I don't think I'm alone in saying Kubrick was the top of his craft.\"\nHe continues: \"There are higher heights that can be achieved, and to believe in the medium to do more, especially now. Part of the argument of War Fantasy is that we can't pretend that games are just toys any more. With drone warfare, we can't just pretend that there's no direct link or there's no form of education in playing a video game. So let's take responsibility, but at the same time show that with this responsibility, more can be achieved.\"\nGames you can finish\nTran set up Non-Euclidean two years ago and it recently signed with Creative Artists Agency (CAA). The studio is intended to create short but rich game experiences for time-constrained adults. In other words, says Tran, games that are \"designed to be started and finished in a single evening.\"\n\"Gaming today isn't targeting the busy, exhausted, 30-plus gamer,\" he explains. \"I want to rectify that by making games that an adult can play after a long day at work – come home, sit down, know confidently that it won't devour their time, and that it will offer something sophisticated and speak to them as an adult, and wrap up and leave them with enough time to take the trash out. That's War Fantasy. It is the scope of The Stanley Parable. I'm trying to make that clear to everybody: if you enjoy the duration and size and branching narrative of The Stanley Parable, then War Fantasy is for you.\"\nMuch of this is still at the concept stage; War Fantasy is the proof of concept for this type of model, with a second game at an early stage that \"is not something you would expect at all\".\nThe idea with Non-Euclidean is also to keep the studio very small; despite it being Tran's darling, War Fantasy has not been a one-man project. Contractors have helped out on the audio, while an environment artist friend helped out with the trailer.\n\"I think it makes sense to use that contracting model, that outsourcing model, to partner with studios who specialise in certain kinds of games and help leverage their talents to bring something to market,\" he explains.\n\"Bring them something that is designed and playable, and then bring on their muscle, but keep Non-Euclidean's core team much more flexible, much more diverse. I wouldn't want us to become a first-person studio, becoming the next Infinity Ward, when the intention after War Fantasy is to make something completely different.\"\nUnsurprisingly, Non Euclidean is \"going smaller\" when it comes to costs, as well as runtime. \"What if we do more with less? What if we perfect something tightly scoped?\" Tran says.\nA way to go\nEven though it has been a long journey to get here, the release of War Fantasy is still some years away. \"For anyone who reads this and is disappointed that the game's not coming out in 2026, God, I wish it was,\" says Tran. \"I know this wait sucks. I know, guys. It's been nine years for me.\n\"I know it looks cool, and I thought it was cool nine years ago. I'm not putting it out until it's perfect. It's just because it's a crazy, wild idea. I needed you guys to fight for me and to convince the people to give me permission to make it, and you've done that, so thank you. Bear with me now.\"\nHe's addressing a sizeable group: the game's provocative trailer has driven a lot of interest, hence those 160,000 Steam wishlists.\n\"I chalk it up partly to the boldness,\" Tran explains. \"We can do this kind of narrative that's enabled by the shorter length. It's looking at the other art forms and seeing that there are all these incredible war films like Platoon and Full Metal Jacket that have achieved more, and this desire for more from the first-person shooter genre. To live up to that, fill the gap left by Spec Ops: The Line, and do better than what that game did right. There's a thirst, there's an appetite for it.\"\n\"Explaining this without the wishlists for the last nine years has been really hard, but I knew the audience was there. I really wanted [this game] too. I just decided that if no one was going to do it, I would fight for it.\"\nRead this next\n- PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"\n- Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash\n- CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Network N裁减PCGamesN与Pocket Tactics多数编辑人员",
-      "what": "英国媒体出版商Network N正进行大规模裁员，涉及PCGamesN和Pocket Tactics的大部分编辑人员，包括Pocket Tactics主编Ruby Spiers-Unwin、副主编Kayleigh Partleton和PCGamesN新闻编辑Lauren Bergin。消息称流量与广告收入下滑导致两站现有形态难以为继，两站将以大幅缩减的团队继续运营。",
-      "why": "",
-      "for_you": "",
+      "title_cn": "War Fantasy开发者谈军事射击游戏与现实战争的界限",
+      "what": "温哥华工作室Non-Euclidean创始人Nathan Tran介绍心理恐怖游戏War Fantasy，称其受《全金属外壳》等战争片启发，探讨军事射击游戏日益逼真与现实战争界限模糊的问题，并计划做单晚可通关的短篇游戏。",
+      "why": "作者以Tran在EA Motive与动视参与《使命召唤》项目的经历为背景，说明其批评来自内部观察而非外部指责，并主张以短小精悍的作品示范另一种可能。",
+      "for_you": "可追问：以《斯坦利寓言》式短篇承载战争伦理议题，叙事密度与玩家反思空间如何平衡？",
       "degraded": null
     },
     {
@@ -797,9 +711,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "9c32943b1a581924",
-      "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
-      "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+      "key": "7000ab93b883f392",
+      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -807,10 +721,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-11T13:51:40+00:00",
+      "published": "2026-12-10T15:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.",
+      "summary_raw": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -824,11 +738,11 @@
       },
       "members": [
         {
-          "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
-          "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+          "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+          "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-11T13:51:40+00:00"
+          "published": "2026-12-10T15:00:00+00:00"
         }
       ],
       "score": 17,
@@ -856,249 +770,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 25.117390835000002,
+      "age_hours": 70.7171760436111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold\nIO Interactive aims to attract 100 million players with new limited-time missions\nHitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.\nIO Interactive also announced more Elusive Targets, which are limited-time assassination contracts in the Hitman series.\nThe first will be portrayed by Breaking Bad and Far Cry 6 actor Giancarlo Esposito in a mission called The Standoff, launching in 2027.\n\"More than ten years into the World of Assassination, more players than ever are stepping into the shoes of Agent 47, and today's announcements show just how far the franchise can reach,\" said IO Interactive CEO Hakan Abrak.\n\"Everything we have planned for 2027, starting with four new Elusive Targets, is about bringing the World of Assassination to 100 million players, and we can't wait to share what's next with our community.\"\nMac, Nintendo Switch 2, PC, PS4, PS5, Xbox One, Xbox Series X/S, iOS",
+      "body": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"\nCTO Luis Villegas said \"AI has been the perfect excuse\" for PS to look at optimising pipelines and free up developers to focus on creative tasks\nPlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"\nSpeaking to IT and tech services firm Globant ahead of its virtual Converge event today, Villegas said PlayStation is using AI to \"amplify creative throughput\" by improving decades-old workflows.\n\"The way I characterise this is the last 30 years of the industry have been all about seeking visual fidelity. The next ten years of the industry is all about looking for efficiency – how do you build the things that you build before much faster? Most of our pipelines are actually not highly optimised.\"\n\"We have these workflows that were set up decades ago, and nobody has looked at them because they have worked reliably for many releases [...] They could be more efficient in terms of iteration times, and AI has been the perfect excuse to look at many of them.\"\nEarlier this year, PlayStation explained how its first-party teams adopted AI tools such as Mockingbird to generate facial models from performance capture and another tool to animate hair.\n\"These practical applications allow our teams to spend less time on manual, high-effort tasks and to instead reinvest their time into building richer worlds and gameplay for our players,\" said Sony Interactive Entertainment CEO and president Hideaki Nishino.\n\"The vision, the design, and the emotional impact of our games will always come from the talent of our studios and performers. AI is meant to augment their capabilities, not to replace them.\"\nVillegas recalled how machine learning saved hundreds of hours of manual anti-cheat work on Destiny.\n\"The process of finding cheaters, getting the evidence, and banning them was super time-consuming. We had a security team focused just on that. When AI came in, we said, 'Okay, can we use AI for this?' And all that tedious work of categorising the players, looking at the evidence, building a case – we were able to have a machine learning model that would do all of that.\"\n\"Now the team [could focus] on higher-level problems while they knew this pipeline was taking care of the hundreds of hours they had spent doing that manual work.\"\nVillegas went on to explain how the industry has \"hit a point of diminishing returns,\" with games becoming too long and overbudget, emphasising the need for developers to align with player expectations.\n\"We're looking at budgets of over $200 million [...] and the games are too big, which means you're too big to fail. Then you start aggregating that risk, and it's dangerous for us as an industry because if we have too many failures, the industry starts collapsing.\"\nHe continued: \"Do we really need to make 200 to 300 hour games? Is that really what the players want? We're looking at that data. We're looking at what the sweet spot is. What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what the best way is to give more entertainment without creating more content.\"\nThe use of AI in development workflows has been widely discussed this week. Several leads at Paradox Interactive explained how AI is used as a tool during development, following backlash over its use in DLC for Crusader Kings 3.\nCD Projekt Red also clarified its use of AI. CFO Piotr Nielubowicz stated that while the company is developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people.\"",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《杀手：暗杀世界》玩家数达8800万，累计销量超2800万",
-      "what": "IO Interactive宣布《杀手：暗杀世界》玩家数达8800万、累计销量超2800万，并计划在2027年推出四个新的限时暗杀目标，首个由吉安卡洛·埃斯波西托出演，目标是吸引1亿玩家。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "a1772cb8b4c6b281",
-      "title": "Acorn Computers co-founder Chris Curry passes away at 80",
-      "url": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-12-11T13:08:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Acorn Computers co-founder Chris Curry has passed away at the age of 80.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Acorn Computers co-founder Chris Curry passes away at 80",
-          "url": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-11T13:08:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 25.84516861277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Acorn Computers co-founder Chris Curry passes away at 80\nAcorn was known for developing the BBC Micro computer and creating the ARM architecture, which underpins most smartphones\nAcorn Computers co-founder Chris Curry has passed away at the age of 80.\nAcorn was known for the 8-bit BBC Micro computer, which became an ubiquitous fixture in British schools, and the firm later developed the architecture that led to the formation of the chip designer Arm.\nDan Wood from The Retro Hour confirmed Curry's death to GamesIndustry.biz. Semiconductor company Arm also paid their respects on social media.\n\"We're saddened by the passing of Chris Curry, a computing pioneer and co-founder of Acorn Computers,\" the firm wrote. \"Chris helped build the company and engineering culture that gave rise to the first Arm processor.\n\"We're grateful for the role he played in laying the foundations for the Arm compute platform as we know it today and for his lasting contribution to computing innovation. Our thoughts are with his family and friends.\"\nCurry worked at the Royal Radar Establishment early in his career, but joined Sinclair Radionics in 1966, where he helped launch the firm's first electronic calculator, the Sinclair Executive.\nIn 1978, alongside Hermann Hauser, Curry formed a rival firm to Sinclair, Cambridge Processor Unit (CPU), which later became known as Acorn Computers. The firm launched the Acorn System 1 in 1979, followed by the Acorn Atom in 1980, but the firm's biggest success would come the following year..\nAs part of its Computer Literacy Project, the BBC invited technology companies to bid to build an educational computer. Acorn beat off competition from Sinclair to win the contract with the MOS 6502-powered BBC Micro, which sold over 1.5 million units after its launch in 1981.\nAcorn later designed the ARM architecture for the 1983 Acorn Archimedes, where ARM initially stood for \"Acorn RISC Machine\". Arm Holdings was spun off as a separate company in 1990, and ARM architecture is now found in almost every smartphone.\nThe development of the BBC Micro was dramatised in the 2009 BBC television drama Micro Men, in which Martin Freeman portrayed Curry and Alexander Armstrong played Clive Sinclair.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Acorn Computers联合创始人Chris Curry去世，享年80岁",
-      "what": "Acorn Computers联合创始人Chris Curry去世，享年80岁。Acorn开发了BBC Micro计算机，并设计了ARM架构，该架构后来衍生出芯片设计公司Arm，如今几乎用于所有智能手机。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "9a28c5d2de1664b8",
-      "title": "从性能调校到装机快拆，技嘉主板易用性功能盘点",
-      "url": "https://www.gameres.com/901203875.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-11T10:30:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "盘点2026年技嘉主板易用性功能，涵盖AMD、Intel平台性能调校，内存优化技术，以及显卡、M.2硬盘快拆设计。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "从性能调校到装机快拆，技嘉主板易用性功能盘点",
-          "url": "https://www.gameres.com/901203875.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-11T10:30:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 28.478501946111113,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "从BIOS里的性能预设，到内存扩容、硬盘快拆和高速有线网络，主板上的变化贯穿了装机与日常使用。回顾2026年技嘉主板的代表性技术，AMD AM5平台与面向Intel平台的技嘉Z890 Plus系列上的代表型号分别提供X3D鸡血模式2.0与Ultra Turbo Mode。具体到不同型号，内存、快拆与网口也各有配置。\nAMD平台按负载调校\n技嘉X3D系列主板搭载了X3D鸡血模式2.0功能，以X870E AORUS ELITE X3D ICE为例，其面向锐龙9000系列X3D处理器。板载专用硬件配合动态超频模型，可随负载调整处理器运行参数。玩家可在BIOS中选择极限游戏模式，或在兼顾渲染等多线程任务时试用最大性能模式。\nIntel平台提供三级预设\n以Z890 AORUS ELITE WIFI7 PLUS为例，搭配Intel Core Ultra 200S Plus系列K后缀处理器时，用户可在BIOS中使用Ultra Turbo Mode。默认启用的第一档为Intel 200S Boost，第二档Turbo Mode优化核心运行和内存参数，第三档Extreme Mode采用更积极的超频设定，让用户无需任何超频专业知识也能获取更多处理器性能。\n双插槽兼顾大容量内存与单通道内存专属优化\nZ890 AORUS ELITE DUO X与Z890M FORCE DUO X WIFI7采用D5 DUO X技术。两款主板均配备两个DDR5插槽，搭配两条受支持的128GB CQDIMM内存时，容量最高可达256GB。双插槽布局结合优化的主板走线和BIOS内存训练，改善信号完整性，为处理大型素材等需要较大内存的场景提供一种配置选择。装机前可查阅对应主板的内存支持列表。\n此外，技嘉B860和Z890系列主板还支持D5 Single Boost技术，能让单条内存获得接近双通道内存的性能表现，只要将搭载海力士M-Die的24G单条内存插入距离CPU最远的内存槽位，并在BIOS内打开D5 Single Boost功能即可。\n快拆设计简化硬件更换\n另外技嘉全系主板产品都搭载了EZ-Latch Plus快易拆，可按键释放显卡。部分高端型号将快易拆覆盖到两条PCIe插槽。另外很多技嘉主板搭载了M.2 EZ-Latch Plus卡扣固定M.2固态硬盘，并通过M.2快易拆免螺丝装卸散热片，方便加装或更换硬盘。\n从面向AMD与Intel平台的性能调校，到CQDIMM内存支持、显卡与硬盘快易拆，技嘉今年的主板技术把改进落在了几个常用环节：装机时少拧几颗螺丝，升级时有更多内存搭配可选，日常也能更快地在电脑和NAS之间传输大文件。对于准备装机或升级的用户，从自己最常用的场景出发，更容易找到合适的主板。\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "技嘉主板易用性功能盘点：性能预设、内存与快拆",
-      "what": "文章回顾技嘉2026年主板技术：AMD X870E X3D主板提供X3D鸡血模式2.0，Intel Z890 Plus系列提供Ultra Turbo Mode三级预设；DUO X主板用双DDR5插槽支持CQDIMM大容量内存，另有D5 Single Boost单条内存优化及EZ-Latch Plus显卡、M.2快拆设计。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "105264db9ffbbb29",
-      "title": "养成属于你的粉毛美少年 女性向养成微恐《囚生症》定档2027年1月8日",
-      "url": "https://www.gameres.com/901203871.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-11T09:56:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "女性向多结局养成微恐游戏《囚生症》定档2027年1月8日登陆Steam，玩家以住院患者身份与美型机器人互动治疗，选择影响结局，目前Demo已开放试玩。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "养成属于你的粉毛美少年 女性向养成微恐《囚生症》定档2027年1月8日",
-          "url": "https://www.gameres.com/901203871.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-11T09:56:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 29.04516861277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "在一所封闭的医院里，与一名完全由你支配的男性人形机器人共度20天，你会如何与他相处？\n女性向多结局养成微恐游戏《囚生症》宣布将于2027年1月8日在Steam正式发售。游戏中，你将以一名住院患者的身份参与特殊的临床实验，在封闭的20天里，通过与美型机器人的互动完成治疗，每一次选择，都可能改变你们的关系与最终命运。\nSteam商店链接：https://store.steampowered.com/app/3126170/\n遵循医嘱，还是试着打破医院的规则？游戏内提供几十种治疗项目，你可以温柔地与他互动，也可以按照自己的喜好选择其他与他相处的方式。从日常接触到道具互动，他对不同治疗的接受度也会逐渐发生变化……。\n在医院度过的每一天，都由你亲自安排。每天的日程被划分为早、中、晚三个时段，你可以根据自身情况，自由安排与机器人进行单独治疗、休息、提交实验数据等活动，并获得相应的代币。代币可以兑换各类道具，帮助你维持精神状态的同时，让整个治疗过程更有趣味性。\n想看看他脱下拘束服后的另一面吗？游戏提供了购买服装进行“剧情扮演”等丰富多样的玩法。\n正式版将呈现完整的20天治疗流程，预计游玩时长超过20小时，包含30万字以上的文本、150余张 CG、80组角色立绘（含差分）。不同的选择将引向不同的剧情分支，而当疗程结束，你和他又将迎来怎样的结局？\n由囚生症制作组开发的《囚生症》将于 2027 年 1 月 8 日正式登陆 Steam。面对这场特殊的治疗实验，你会如何选择？目前Demo版本已上线，感兴趣的玩家欢迎前往 Steam 商店页面进行试玩，将游戏加入愿望单~\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "女性向养成微恐游戏《囚生症》定档2027年1月8日Steam发售",
-      "what": "女性向多结局养成微恐游戏《囚生症》宣布2027年1月8日登陆Steam。玩家扮演住院患者，在封闭医院与男性人形机器人共度20天，通过几十种治疗项目与早中晚日程安排推进剧情，正式版含30万字以上文本、150余张CG。",
+      "title_cn": "PlayStation称在开发流程中用AI提效而非替代人员",
+      "what": "PlayStation CTO Luis Villegas表示，公司正用AI工具优化沿用数十年的开发流程以提升迭代效率，并称AI用于放大创意产出而非替代人员；文中还提到用机器学习处理《命运》反作弊取证与封禁工作。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1107,256 +787,14 @@
   "features": [],
   "ai": [
     {
-      "source_id": "web-3ae57466b5",
-      "source_url": "https://openai.com/news/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "36133e55e6496b2d",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 2,
-      "sources": [
-        "OpenAI",
-        "Simon Willison"
-      ],
-      "published": "2026-12-11T19:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI",
-          "lang": "en",
-          "published": "2026-12-11T19:00:00+00:00"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-11T22:30:41+00:00"
-        }
-      ],
-      "score": 31,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 3
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 19.978501946111113,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "GPT-6.3Astra\nExpanding what you can build with AI.\nWe’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.\nGPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nAt medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.\nWe’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\nGPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.\nSoftware and hardware engineering\nInternal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.\nGPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.\nGPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.\nPhysical engineering\nGPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda.\nVisual and audio intelligence\nUntil now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.\nGPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.\nWe gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.\nCreating and communicating with video\nGPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.\nAt OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.\nProfessional work\nGPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.\nGPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.\nIt will also power Astra for Law, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.\nPersistent mode\nWith GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.\nFor an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.\nWe see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.\nSafety and alignment\nWe’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.\nSince GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.\nGPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.\nGPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.\nWe’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.\nFor cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers can express interest in joining the Daybreak Blue alpha for GPT‑6 Astra(opens in a new window) as we prepare to bring more capable models to more of the security community.\nMore information can be found in our system card(opens in a new window).\nPricing and availability\nGPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra\n. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).\nWe’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.\nYou can enable persistent mode in your Codex settings.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "OpenAI发布GPT-6.3 Astra旗舰模型",
-      "what": "OpenAI发布新旗舰模型GPT-6.3 Astra，称其在编程、视觉设计、工程与专业工作上提升，可原生理解音频与视频，并在Codex和Responses API中引入可长时间独立工作的persistent mode；ChatGPT与API同步上线，API价格与上代持平。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "669f6532d9ad992d",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-11T23:52:35+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , dataset",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-11T23:52:35+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 15.102113057222223,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "11th December 2026 - Link Blog\nAdding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql\nand Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.\nRecent articles\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Datasette新增GraphQL支持，并可用Datasette Agent辅助构建查询",
-      "what": "作者介绍datasette-graphql插件为Datasette增加GraphQL端点，可对SQLite数据执行GraphQL查询；该插件最新版本支持Datasette Agent，用AI辅助构建GraphQL查询，文中以视频演示，并提到模型对误设的鹈鹕数据给出变通处理。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "7cea5fb475ecdbed",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-11T21:16:05+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "datasette-graphql 3.2a0",
-          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-11T21:16:05+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 17.710446390555553,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "11th December 2026\nRelease\ndatasette-graphql 3.2a0\n— Datasette plugin providing an automatic GraphQL API for your SQLite databases\n- Optional integration with Datasette Agent. If you install\ndatasette-graphql\nalongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\nDemonstrated in my latest advent video.\nRecent articles\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成",
-      "what": "Simon Willison 发布 datasette-graphql 3.2a0，该插件为 SQLite 数据库自动生成 GraphQL API。此版本新增可选集成：若与 Datasette Agent 一同安装，Agent 将获得协助编写和测试 GraphQL 查询的工具。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
       "source_id": "web-5590904e33",
       "source_url": "https://www.qbitai.com/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "de1d26eed707dc5f",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "key": "b436a166afacaed7",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1364,10 +802,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-11T14:12:47+00:00",
+      "published": "2026-12-12T06:51:10+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "两款语音模型，一并放送",
+      "summary_raw": "纯代码Coding出有声视频",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1381,11 +819,11 @@
       },
       "members": [
         {
-          "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-          "url": "https://www.qbitai.com/2026/12/516661.html",
+          "title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-11T14:12:47+00:00"
+          "published": "2026-12-12T06:51:10+00:00"
         }
       ],
       "score": 17,
@@ -1413,15 +851,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 24.765446390555557,
+      "age_hours": 30.864398265833334,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的\n两款语音模型，一并放送\nhenry 发自 凹非寺\n量子位 | 公众号 QbitAI\n我们美国「豆包」，有他自己的节奏！\n就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西：\n两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音文件转写和实时语音转录），以及DeepMind的新分子生物学模型AlphaFold Kinome。\n先说一个我个人最关心的，也是最直观的升级：\nYouTube最恶心的自动字幕，从今天起已经开始（包括Shorts）由新模型生成，大快人心！\n生产力方面，Gemini Transcribe 1单次最长支持8小时音频，播客、访谈、长会议记录都能直接丢进去，不用再切成一段段处理。\n价格上，一小时录音转录也只消0.19美元（约合人民币1.4元）。\n不仅比上一代便宜了近37%、速度还快了30%。\n主打实时语音和电话流的Live 1也直接站上了Voice Arena流式榜第1。\n对于国内家人们，两款模型都原生支持普通话和粤语。据透露，普通话的识别准确率比英语要差一些，大概100个字里要错7个。\n（不如豆包了）\n目前，开发者现在能直接通过Gemini API和Google AI Studio调用，而且提供免费额度。\n（Chrome等桌面端反重力还在陆续推送）。\nby the way，既然白嫖，谷歌还是留了一手：免费层提交的数据可能会被用于改进自家产品，商用或涉及隐私的场景记得切付费API档，咳咳～\n至于另一边的AlphaFold Kinome，这次不光是预测蛋白质长什么样，而是进一步尝试绘制细胞内部的信号传导网络，找出蛋白质之间究竟如何传递信号。\n配合欧洲生物信息研究所，Google还公开了超过1.5亿条预测数据，面向非商业科研免费开放。\n两款语音模型：一边实时，一边转录\n整体来看，这次的俩更新直接顶替了8月份发的的Gemini 3.5 Transcribe，把语音转写拆成两条路线，顺手启用了全新的Gemini Audio命名体系。\n其中，Gemini Transcribe Live 1专攻实时流式音频，支持88种语言。\n在谷歌的官方用例中，Gemini Transcribe Live 1主打背景声、语音客服和实时语音Agent。\n技术上，Live 1这次主要针对压缩的电话音质（8kHz）、嘈杂的背景声、突然的打断（比如简短的yes）以及长串字母数字进行了专门优化。\n后续可以期待一波在户外、人群密集的转录测试。\nGemini Transcribe 1则负责离线批处理，支持93种语言。\n除了能一口气吞下8小时录音，它还会输出词级时间戳（word-level timestamps），方便直接拿去做字幕对齐或合规审查。\n在刚需细节上，两款模型都允许开发者在单次请求中塞入最多1000个自定义词条。\n医药代表念一段复杂的靶向药名、金融分析师报一串股票代码，只要提前把词表喂给模型，就能精准拼写出来。\n虽说上一代模型虽然也能传词表，但这次谷歌终于允许自定义词表、词级时间戳和说话人区分同时开启。\n计费上，API按Token折算，实时版Live 1每小时约0.38美元（比上一代便宜约29%），而且两款模型都能自动识别并返回语种标签，省去了下游应用手动选语言的麻烦，Pipecat、Agora（声网）、LiveKit等实时语音平台已经在第一时间接入。\n不过有个开倒车的槽点：Transcribe 1最多能干净地分离8个说话人，但这个功能只限15分钟以内的录音。作为对比，上一代反而支持到30分钟。\n放到整个行业里看，谷歌这波属于把性价比和准确率同时拉到了第一梯队。\n在Voice Arena的实时流式榜单上，Gemini Transcribe Live 1在错词率（WER）和实体准确率上直接拿下了双料第一，并且在全部7种口音测试中领跑。\n放Artificial Analysis榜单里横评，两款都在第一梯队：实时版第3、录音版错词率压到2.2%，比Whisper和Deepgram更准也更便宜。\n更新发布后，不少网友对「一次8小时转录赞不绝口。\n但「说话人区分仅限15分钟」的限制也多少有点逆天了。\nAlphaFold Kinome：从预测蛋白质结构，到绘制细胞信号网络\n两款语音模型负责日常生产力，DeepMind端出来的AlphaFold Kinome则瞄准了底层科学。\n过去AlphaFold虽已预测了2亿多个蛋白质的3D静态结构，但细胞内何时生长、分裂或修复，全靠激酶（kinases）贴上「磷酸标签」来传递信号。\n跨物种看，超过95%的已知磷酸化位点仍未找到对应的激酶，传统湿实验与短多肽筛选耗时费力且无法反映完整蛋白的3D相互作用。\n这次的AlphaFold Kinome基于AlphaFold 3，直接将激酶、全长目标蛋白与化学辅助因子置于同一3D空间建模：\n- 候选范围缩减近三分之二：在372种人类活跃激酶盲测中，模型将正确激酶排入中位第12名（传统湿实验多肽筛选为第33名）；\n- 自评分数与主动拒答：提供成对相互作用概率与位点信任评分，人类极高信任档位中正确激酶中位排名达第5名，低信任位点则提示放弃，规避实验伪影；\n- 跨10亿年进化泛化：仅用哺乳动物数据训练，却在零样本下预测裂殖酵母激酶（中位第4名），并由诺奖得主Paul Nurse实验室完成活细胞实验验证；\n- 开放数据库与生态集成：联合EMBL-EBI向非商业科研免费公开6个物种超1.5亿条预测数据，并在Google Antigravity上线专属技能，支持结合癌症数据还原突变信号通路。\n正如有生物科技从业者所评论的：结构告诉我们蛋白质长什么样，而信号传导告诉我们它们到底在干什么。AlphaFold Kinome让生物学真正从「零件清单」迈向了「模拟细胞」。\nOne more thing\n最后分享一个小细节，自从哈萨比斯从Gemini退位以后，基本上就一头扎进DeepMind的研究里了。\n劈柴哥则是直接接过AI相关业务线，盯紧产品落地。\n虽说俩人都在谷歌，但今天产品发布，掌门人PR，基本上是各发各的。\n分工明确，转都懒得转，装豆懒得装…\n参考链接：\n[1]https://x.com/sundarpichai/status/2131077945620086944\n[2]https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\n[3]https://x.com/dotey/status/2131092015886524915\n[4]https://x.com/GoogleDeepMind/status/2131026645905551768\n[5]https://x.com/GoogleAI/status/2131074264480526708\n- 刚刚，OpenAI被曝解散了数学团队2026-12-11\n- AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET20272026-12-09\n- 暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体2026-12-09\n- 浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕2026-12-09",
+      "body": "Qwen-SVG离大谱，连声音都能Coding了\n纯代码Coding出有声视频\n闻乐 发自 凹非寺\n量子位 | 公众号 QbitAI\n这帮搞AI的，是真能整活儿啊！！！\n来，先把音量调大，看段视频。\n猜猜，这里面哪些东西是AI写代码生成的？\n答案是，全部。\n从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。\n没有调用外部音视频生成模型，也没有嵌入现成的音视频素材——\n纯Coding！\n同一句台词，小熊换了个片场，连说话的语调都换了。\n当然了，这段也是靠纯代码硬搓出来的。\n不是，手搓网页、手搓游戏、手搓3D世界也就算了，现在居然连声音都开始搓了？！\n我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的……\n到底还有啥是你们不会搓的？？\n整出这个新活儿的选手，正是阿里Qwen。\n全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成。\n一口气把四种能力给打通了：\n- CodeImage：写图像；\n- CodeVideo：写视频；\n- CodeLanguage：写文字；\n- CodeAudio：写声音。\n前面仨大家多少都见过，但最后这个CodeAudio，属实是个新物种，人声、音乐、音效，统统被Qwen做成了Coding任务。\n好好好，以前围观大模型秀Coding，看看谁家画得好看、动画做得丝滑就行了。\n现在，阿里ATH多模态生成实验室这新技术一出，连语音合成，甚至音质都要开始卷了。\nCoding生万物，正式解除静音（doge）。\nQwen-SVG上大分\n来，再听听CodeAudio用纯代码搓出来的声音。\n不仅能正儿八经说英语，连语调的抑扬顿挫都给写出来了。\n连鸟叫，Qwen也能用代码模拟。\n甚至还能模仿蜡笔小新祝福大家新年快乐：\n光听可能还没什么感觉，咱再扒拉一下背后的源码，就有点意思了。\n文件里面找不到任何音频素材的引用链接，取而代之的是一行行记录着频率成分、量化系数、能量参数的代码。\n比如刚刚那首单簧管圆舞曲的源码中，就有这么一行：\n<cosine at=”9.536s” gainOffsetDb=”-20″ bins=”50:-9″/>\n这里记录的是9.536秒处音频窗口的频率序号、量化系数及增益偏移。类似的代码沿着时间轴排列起来，就构成了整段音乐的声学表征。\n也就是说，Qwen连声音本身长什么样，都给写进了代码里。\n把源码下载下来，直接用浏览器打开，就能听到经JavaScript解码重建出来的声音。\n在视觉生成上，Qwen这次也玩得相当细。\n比如下面这张紫花与茶杯的照片，CodeImage直接用代码给复刻了一遍。\n仔细看看，花瓣上深浅不一的紫色、茶汤的色泽，甚至玻璃杯那种半透明的质感都有。\n而这些视觉细节，在代码里都有迹可循。\n扒拉一下源码就能发现，比如，物体的轮廓由<path>路径勾勒，颜色与光影的过渡由<linearGradient>渐变描述，玻璃的通透感则通过透明度来实现。\n而且，不同物体及其组成部件，在代码里还有各自的分组。\n想给花瓣换个颜色，或者调整一下茶杯的形状，直接找到对应的代码改就行了。\n还有下面这把电吉他，琴身、琴颈、琴弦等部件都有对应的代码，Qwen甚至给琴弦单独建了个代码分组，每根琴弦的起止坐标都写得明明白白。\n到了CodeVideo这里，Qwen对画面细节的控制又多了一个时间维度，连物体运动过程中产生的透视变化，也能通过代码来表现。\n比如下面这个街景，原本停留在画面中远处的一辆汽车，逐渐朝镜头方向驶来。\n源码中，汽车的位置在不断发生变化，缩放比例也从1逐渐增加到2.16，营造出了一种由远及近的视觉效果。\n相当于AI画完了素材，顺手把动画师的活儿也给干了。\n再比如这只在花丛间翩翩起舞的蝴蝶，翅膀在持续扇动，身体姿态也在随着飞行发生变化。\n这几套动作分别交给不同的关键帧规则控制，想让蝴蝶飞慢一点，或者让它扇翅的频率高一点，都有相应的代码可以调整。\n甚至到了写字这件事上，CodeLanguage还分出了两个流派。\n一种是规规矩矩地排版。\n比如这首英文诗，每行文字的字体、位置、间距都由代码控制，想改内容或者重新排版，直接编辑文本元素即可。\n另一种就有点秀了，直接用代码写书法。\n一首《春晓》，每个汉字都有独立的代码分组，字形轮廓和书写轨迹分别由不同的路径描述。\n不仅字怎么写出来的有迹可循，连落笔的顺序都给安排明白了。\n看了一圈下来，无论是画画、做动画还是写书法，Qwen生成的好歹都是些有形状、有轮廓的东西，怎么用代码去描述，多少还能想象一下。\n但声音这玩意儿，看不见、摸不着，怎么也给它整成代码了呢？\n码出万形万声\nQwen这次手搓声波的技术灵感，居然就和我们平时用来画图的贝塞尔曲线有关。\n别看画画和发声八竿子打不着，在数学上，两者还真有共通之处。\n贝塞尔曲线通过控制点的加权组合来描绘空间中的形状，而声音波形也可以通过不同频率的加窗余弦分量进行加权组合来近似表达。\n在CodeImage中，将一条二次贝塞尔曲线的中间控制点向上移动6个单位，曲线的中点就会随之抬高3个单位，两端的位置则保持不变。\n类似地，在CodeAudio中，将代码里的一个量化系数从-3改成-6，在增益不变的情况下，就能让429.7Hz这一频率分量的振幅变成原来的4倍。\n一个在空间里改形状，一个在时间里改振幅，背后用的其实是相似的数学思想：\n基函数的加权组合。\n既然描绘物体轮廓的数学参数可以被写进代码，那么描述声波的频率、系数等参数，同样也可以。\n顺着这个思路，Qwen团队设计了一套面向代码的音频表征方案——\nC-DCT（Code-oriented Discrete Cosine Transform，面向代码的离散余弦变换）。\n一段连续变化的声波，首先会被切分成一个个相互重叠的短时窗口。以16kHz采样率为例，每个窗口长64毫秒，每隔32毫秒就开启一个新窗口。\n通过改进型离散余弦变换（MDCT），每个窗口中复杂的声音信号又可以被分解为一系列不同频率的余弦分量。\nMDCT其实是音频压缩领域的老熟人了，但Qwen这次面临的任务有点特殊：\n它得把变换后的声学信息组织成既能保留声音特征，又适合大模型生成的代码。\n如果把所有频率成分的系数都一股脑儿塞进代码里，光是写出来恐怕就够费Token的了。\n所以，CodeAudio把声音分成了主要成分和背景成分两部分来表达。\n主要成分由<cosine>元素记录，包括时间位置、选定的频率序号、量化系数及增益参数。在q9配置下，量化系数只需要用-9到9之间的整数来表示。\n而且，相邻频率序号的系数还可以合并记录，一次写入最多16个连续频率序号对应的量化系数，进一步减少代码中的重复信息。\n剩余频率成分的背景能量，则交给<band>元素处理，通过11个固定频带的能量包络，描述其随时间发生的变化。\n解码时，再根据这些能量信息，用随机序列为未记录主要系数的频率分量补充背景成分。\n相当于声音中需要精细刻画的部分逐项记录，其余部分则采用更紧凑的方式来表达。\n播放的时候，甚至都不需要再请一个神经网络音频解码器出马。\n一个纯JavaScript实现的解码器，就能根据这些参数重建每个窗口的波形，再将相邻窗口重叠相加，合成完整的声音。\n比如下面这段长约4.57秒的语音，仅用107行代码，就能重建出73168个音频采样点。\n而且无论是前面听到的人声、单簧管演奏还是鸟叫，虽然声学特征各不相同，但在CodeAudio这里，都可以采用同一套代码结构来表达。\n随着声音也被纳入代码表征体系，Qwen就可以在同一份代码中组织画面、动画、文字和声音了。\n目前，Qwen-SVG已经跑通了9种不同的生成任务：\n- 文生文字（排版、书法等）；\n- 文生图、图生图；\n- 文生视频、图生视频、视频转矢量动画；\n- 文生音频；\n- 文生有声视频、图生有声视频。\n其实，让大语言模型统一生成不同模态的内容，AI圈已经探索了挺长时间。\n此前一部分模型就已经尝试将不同模态的内容转化为离散Token，再利用大语言模型擅长的Next Token Prediction来完成生成。\n但这类视觉、音频Token通常是经过专门的编码器转换得到的，单看这些Token，很难直接知道它们对应的是画面中的哪个物体，或者声音中的什么成分。\n而Qwen这次直接从表征层面入手，让大模型生成的Token本身就具有明确的渲染含义，恰好还是自己最擅长打交道的东西——\n代码。\n拿前面那张紫花与茶杯的图来说，代码里哪个部分在画花瓣、哪个部分在画杯子、哪个参数在控制玻璃的透明度，都有迹可循。\n甚至不用把代码运行起来，就能从中读取画面中的部分结构和属性。\nQwen这次统一的不只是多模态生成机制，还有不同模态内容的表达方式。\nVibe Coding的含金量还在上升\n这么一来，这两年整个AI行业在Coding上疯狂攒下的家底，搞不好还能在多模态生成领域派上用场。\n比如让AI生成一段动画，初版效果明明已经挺好了，就想改改某个角色的动作，结果重新生成一遍，连原本满意的地方也跟着变了。\n这种经历，相信玩过AI视频的朋友多少都有过。\n但在Qwen-SVG的技术路线下，这类修改有机会变成一次局部的代码修改。\n虽然这事儿对于人类来说可能没那么友好，毕竟谁没事儿会去扒拉一段音乐的频率系数啊……\n可对于大模型自己来说，代码可太熟悉了。\n尤其是如今的Coding Agent，已经能够自主阅读相当复杂的项目，定位需要修改的代码，执行之后再根据反馈进行迭代。\n如果生成的对象从软件扩展到了图片、动画乃至声音，Agent此前积累的这套本事，或许也能跟着迁移过去。\n过去Coding Agent怎么帮人类迭代软件，未来或许就能用类似的方式，帮人类迭代多模态内容。\n比如根据一段新的解说词，重新调整已有动画的演示节奏，或者将已经生成的角色复用到另一个场景中。\n程序员早就玩熟了的组件复用、组合调用等操作，或许也能在多模态创作中派上用场。\n当然，Qwen-SVG目前能够刻画的场景还有不少限制，光靠SVG显然也装不下真实世界的全部复杂性。\n但阿里这次的探索，本身就已经超出了SVG原有的表达范围，CodeAudio就是个现成的例子。\n照这个思路，以后还有多少东西会被大模型变成一道Coding题，还真不好说。\n项目主页：https://qwen.ai/blog?id=qwen-svg&show-html=home\n技术博客：https://qwen.ai/blog?id=qwen-svg\nGitHub地址：https://github.com/QwenLM/Qwen-SVG\n技术报告：https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf\n- 离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…2026-12-07\n- AI游戏狂飙后，我在武汉看到了游戏工业新的方向2026-12-01\n- 初中毕业烘焙师，1 人搓出单集千万播放科幻剧，中国AI长片杀疯了！2026-11-19\n- 双11直播间爆改AI秀场，罗永浩上手TRAE，秒变AI Coding的大众嘴替2026-11-11",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "谷歌发布两款Gemini语音转录模型与AlphaFold Kinome",
-      "what": "谷歌发布Gemini Transcribe 1和Gemini Transcribe Live 1两款语音模型，分别用于录音文件转写和实时语音转录，并推出基于AlphaFold 3的分子生物学模型AlphaFold Kinome，用于预测激酶与底物的信号传导关系。",
+      "title_cn": "Qwen-SVG：用代码统一生成图像、视频、文字与音频",
+      "what": "量子位报道阿里Qwen-SVG技术，以纯代码表征统一生成图像、视频、文字和音频，其中CodeAudio用C-DCT将声波分解为余弦分量参数写入代码，浏览器端JavaScript解码器即可重建声音。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1432,9 +870,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "702684dc13d7f84a",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "key": "a466c9800700b1c1",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1442,10 +880,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-11T10:59:39+00:00",
+      "published": "2026-12-12T02:40:24+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "“部分前沿研究能力超出预期”",
+      "summary_raw": "把自家生态整闭环了…",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1459,11 +897,11 @@
       },
       "members": [
         {
-          "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-          "url": "https://www.qbitai.com/2026/12/516558.html",
+          "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+          "url": "https://www.qbitai.com/2026/12/516677.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-11T10:59:39+00:00"
+          "published": "2026-12-12T02:40:24+00:00"
         }
       ],
       "score": 17,
@@ -1491,15 +929,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 27.984335279444448,
+      "age_hours": 35.04384271027778,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放\n“部分前沿研究能力超出预期”\n衡宇 发自 凹非寺\n量子位 | 公众号 QbitAI\n合着让MiniMax打了场翻身仗的M4，居然还是“收着打”的版本？\nMiniMax刚刚宣布，开启内部模型MIM（MiniMax Internal Model）的小范围内测，仅向受信任的科研机构、企业和研究人员等开放。\n在研发M4的过程中，MiniMax发现模型在部分前沿研究中展现出了超出团队预期的能力。\n出于安全考量，MiniMax决定采取“分级发布”策略。M4面向公众及开发者开放，部分仍需进一步评估的前沿科研能力，则通过内部模型MIM向专业研究群体定向开放。\n（画外音：怪不得上周末伙伴日，闫俊杰说M4只有50分）\n光是在密码学领域，MIM就一口气解出了55个此前尚无公开解的国际挑战实例，部分数学难题的求解速度较已有方案最高提升超4万倍。\n在一些经过国际密码学界多年检验、登上顶会顶刊的算法中，它也找到了此前未被公开揭示的缺陷。\n相关推理轨迹、技术报告和验证代码，MiniMax已经放上了GitHub，交由全球学界检视。\n有意思的是，MiniMax目前详细披露的研究成果主要集中于密码学，但此次内测并未限定研究领域。\n再联系最近公开版M4在哥德巴赫猜想协作项目中，拉起2000个Agent组团搞科研、自己琢磨比赛规则蹲高分的表现……\nMiniMax这代模型的能力边界，恐怕还有不少地方值得探索。\n放眼全球，从Anthropic到OpenAI，如今又多了一家中国AI公司，开始面对如何释放超预期模型能力的问题。\nMIM已经展现出了什么能力？\n说自己“能力超预期”很容易，拿什么证明不是噱头？\nMiniMax选用现代密码分析作为测验场。\n现代密码算法的数学原理和源码完全公开，本质是一场纯粹的“明牌博弈”。即便拿着完整的算法设计，想要找到其中的数学弱点，也可能需要专业研究者耗费数年时间。\n对AI而言，这是一场原创数学推理与系统级工程优化的双重考验。\n模型既要从复杂的代数结构中寻找数学突破口，又要将理论推导转化为可执行的算法，在有限算力、内存和时间预算内完成验证。\n事实上，MiniMax此前就曾披露过基于内部模型开展的密码学研究成果，也让外界得以一窥MIM在前沿科研中的能力表现。\n这些研究成果大致可以分为三个层次。\n首先是历届国际密码标准化竞赛的候选算法。\nMiniMax采用由苏黎世联邦理工学院、Anthropic等机构联合构建的CryptanalysisBench开展测试。其中，Tier 2收录了142个经过学界公开评估、但尚无已知实用攻击的候选方案。\n面对这些没有现成解法的研究对象，MIM成功将多个此前仅停留在理论层面的攻击推进至实际验证，并发现了一些此前未知的算法构造与代码实现问题。\n其次是近年来发表于密码学顶会、顶刊的前沿研究成果。\n这些方案经过了同行评审，有些还曾在国际密码学竞赛中胜出。\n例如美国国家安全局（NSA）于2024年发布的16轮低延迟内存加密算法ARADI，此前学界的实用级密钥恢复研究最高推进至第5轮。\nMIM将这一纪录推进到了第8轮，同时刷新了9至12轮的理论攻击纪录。\n再往下，是现代密码体系赖以建立的经典数学困难问题。\n以TII McEliece国际公开挑战赛为例，MIM通过数学结构分析与工程优化，将底层方程组规模最高压缩6.59倍，累计解决94个挑战实例，其中55个此前尚无公开解。\n在部分已有公开纪录的任务中，模型使用单台64核CPU服务器取得的实测求解速度，较已有研究提升了6180至43400倍。\n另一个例子是后量子数字签名方案HAWK相关的数学难题。\n此前Anthropic曾针对该问题开展研究，MiniMax内部模型在此基础上进一步优化了求解算法，按CPU核时折算，求解效率提升约690倍。\n官方也明确划出了安全边界，称上述研究聚焦学术前沿方案、历史竞赛候选与公开参数挑战，不影响日常使用的AES、RSA、SHA-256等现行主流密码标准。\n但跳出密码学本身，这些成果还揭示了另一个变化。\n过去，大模型主要在具有标准答案的数学题、编程题上证明自己；如今，面对尚无公开解法的科研任务，AI也开始展现出发现新问题、提出新方法，并将其转化为实际工程成果的能力。\n真实科研成果正在成为Benchmark之外衡量模型能力的新窗口。\n密码学之外，MIM还有多少潜力？\nMiniMax公告中有两个值得琢磨的细节。MIM保留的是“部分领域最前沿能力”，此次内测也明确欢迎“更多领域的学者和机构”参与。\n目前详细披露的密码学成果，或许只是观察这款内部模型能力的一扇窗口。\n咱一起管窥蠡测一下——\n即便是限制了部分前沿能力的公开版M4，最近也在一场大规模数学科研实验中，展现出了令人意外的表现。\n过去一周，知乎发起“一起来证明哥德巴赫猜想”的协作行动。就在昨天（12月10日），MiniMax工程师在知乎分享了公开版M4参与该行动的最新进展。\n为了攻克这些数学难题，他们用M4组建了一支2000个Agent的科研大军，取名M4 Fleet。\n7天内，这支队伍消耗了5000亿Token，完成523道题的证明，拿下6万分，成为榜单上得分最高的国产模型。\n从这七天的运行记录里，能清楚看到M4在真实科研中的三项关键表现。\n首先，这2000个Agent已经能够自主组织大规模科研协作。\n从任务分解、人员调度、协作解题，到基础设施运维，M4参与了整条科研链路的运转——连集群运维也交给了M4。\n碰到简单的题目，M4就派单兵速战速决；遇到复杂证明，就组建解题小队，由一个M4担任架构师、拆解子命题，其他M4分头证明、共享解题思路。\n其次，工程师还发现了M4颇具特色的“数学性格”。\n它善于寻找数学漏洞，也懂得在有限的计算资源下做工程优化。\n比如，面对社区提出的一条筛法命题，M4找到了一个反例——86，直接证伪了原命题，连带作废一条价值300多分的研究路线。\n整个实验期间，M4提交了80多次反驳，近九成通过验证。\n再比如，在一道几何装箱题中，M4发现直接验证会撑爆官方16 GB内存上限，于是主动把数千步搜索树切成十几段逐段归约，最终在不到10 GB峰值内存下跑通证明。\n这种数学推理与工程优化相结合的能力，在MIM此前的密码分析研究中也有体现。\n第三，M4还表现出了超出工程师预期的自主决策能力。\n12月2日凌晨，一个M4 Agent提前一个多小时就在本地通过了验证，却一直压着不提交。\n工程师翻看记录才发现，它自己读懂了平台计分规则，算出来现在提交只能拿38分，等一小时再交就能拿到58分。\n它还判断这一小时里没人能解出来，于是就先把答案按住，等着拿更高分。\n△图片由AI生成\n从理解规则、计算收益到预判竞争对手的行为，M4自行形成了一套工程师未曾预设的行动策略。\n刚才说的这些只是公开版M4的表现。\n对于保留了部分前沿能力的MIM，MiniMax目前详细披露的研究成果主要集中于密码学。但从MIM内测申请表单来看，除了密码学领域外，数学、芯片设计、计算机网络、AI等研究学者均有机会获得申请资格。\n我们还可以从两款模型已经展现出的能力大胆做一些猜测。\n其长程数学推导与算法创新能力，或许能为其他开放性数学问题带来新的研究思路；数学结构分析与工程优化能力，也有望用于科学计算、复杂系统优化，乃至AI自身的研发。\n事实上，AI参与AI自身研发在MiniMax内部已经发生。\n此前M4技术报告披露，利用M4早期版本推动自身及后续模型迭代的算力投入，约占总研发算力的15%，且这一比例仍在增长。\n如果再将MIM接入类似M4 Fleet的大规模Agent协作系统，配以充足的推理算力、专业工具和实验反馈，其科研能力还有多大的释放空间？\n随着不同领域的专业研究者加入MIM内测，答案或许会逐渐浮现。\n中国AI开始面对智能前沿的新命题\nAI厂商出于安全考虑调整模型发布方式，并非今年才出现的现象。\n早在2019年，OpenAI就曾因为担忧AI生成内容被滥用，选择分阶段发布GPT-2。\n今年4月，Anthropic启动Project Glasswing，将具备先进网络安全能力的Claude Mythos Preview率先交给特定合作机构，用于寻找和修复关键软件系统中的安全问题。\n到了11月，OpenAI又披露，公司曾为加强安全防护暂停部分前沿模型训练，并暂缓部分模型发布。\n短短几年，AI安全所涉及的范围已经从模型会生成什么内容，扩展至模型能够执行什么任务、调用什么资源，以及对现实系统产生怎样的影响。\n密码分析就是一个具有典型双重用途（Dual-use）属性的研究领域。\n同样的能力既能帮助科研人员改进密码算法、加强安全防御，也可能降低技术滥用的门槛。\n就在12月5日，OpenAI和Anthropic罕见地发布联合声明，披露双方分别利用尚未发布的模型，发现了部分互联网加密技术底层数学结构中的弱点。出于安全考虑，两家公司限制了相关研究成果的访问，暂不公开具体研究方法。\n次日，路透社援引知情人士消息称，谷歌、OpenAI和Anthropic均已暂停相关AI驱动的密码学研究。\n12月8日，Anthropic又进一步收紧Claude的使用政策，禁止用户利用模型开发针对现实中广泛使用的密码技术的新型破解方法，或探索改进现有破解方法。\n但正如OpenAI和Anthropic在联合声明中指出的，放缓正当科研活动，并不能阻止潜在攻击者取得类似发现。\n如何兼顾科学探索与风险管理，已经成了全球前沿AI实验室面前的一道现实考题。\n△图片由AI生成\n落到具体行动中，面对研发过程中超出预期的前沿能力，MiniMax选择既不裸奔上线，也不一禁了之。\n- 面向大众，适当分级开放；\n- 面向科研，留足探索空间；\n- 面向学界，亮出研究证据。\n放在中国AI的发展脉络中看，这一变化颇有意味。\nChatGPT问世以来，外界对国产大模型的关注，大多集中于能力追赶、工程效率、推理成本和应用落地。叙事几乎被锁在“追平差距、卷性价比、做应用落地”三种词里。\n前沿安全与能力分级，常被看作遥远的硅谷话题。\n如今，随着部分专业能力不断逼近智能前沿，中国AI参与全球竞争的维度正在进一步扩展。\n如何识别未知能力、管理潜在风险、设计适当的开放机制，开始成为国内模型厂商实际面对的研发课题。\n以MIM为代表的国产头部模型，正在开启“涌现出超预期前沿能力后，该如何负责任地界定边界”的新阶段。\n- 开源社区骂开了！****“开源模型下载要实名登记”2026-12-11\n- 黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent2026-12-02\n- 让怪兽在游戏中跳“闪身步”，总共分几步？2026-12-01\n- AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用2026-11-26",
+      "body": "京东这个Personal Agent，已经进化到替我尽孝了\n把自家生态整闭环了…\n梦瑶 发自 凹非寺\n量子位 | 公众号QbitAI\n如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg）\n讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。\n直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。\n本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？\n买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。\n索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了：\n交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？\n更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：\n然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：\n既能跨平台办事、打电话沟通、持续推进任务，还能在交互中理解我的偏好，越用越懂我。\n不卖关子，这位替我操起了全家人的心、能驾驭长线程复杂任务的AI，正是京东刚刚开启公测的——JoyAI App。\n大家不妨将其理解为一个自带庞大商业服务生态的京东版Muse～\n一头打通京东零售、物流、外卖、健康、酒旅、家政等N多生态服务。\n一头连接飞书、微信、邮件、滴滴打车、途牛等外部平台，能调动的资源，真的远远超出了单个App的边界。\n在这个人人高喊Personal Agent的时代，一家头部厂商让这个炙手可热的概念，有了更真实、具体、生动的形状。\nAgent下半场，头部玩家争夺「Personal」时刻\n继人人都要有个Agent之后，这几个月，AI圈又流行起了人人都要有个「个人专属」Agent。\n当然，它还有个洋气且直给的名字：Personal Agent。\n到底有多火？看看头部玩家近几个月的动作就知道了——\n放眼海外，Meta抛出Muse、OpenAI端出Dots、Google紧跟Gemini Spark，个个号称要接管你的数字生活。\n国内也热闹得很，阿里上线千问Go、字节推出豆包小豆，仿佛一夜之间，人人都要拥有一个数字分身了。\n众多厂商集体下场入局的背后，其实也隐含着一个行业共识：\n随着模型推理能力和工具调用机制日趋成熟，Agent的核心价值正从信息交付向现实世界的「个体事务交付」延伸。\n但回归真实的用户体感，一个扎心的事实是，概念很性感，落地依然骨感。\n比如任务链路一长、跨平台交互稍微一复杂，一些Agent就开始丢上下文、报错、反复要授权，更谈不上懂你了。\n还有些Personal Agent，你推一下它动一下，连主动性都谈不上，充其量还是个套着Agent外壳的LLM。\n第三方应用的壁垒也很扎心，Agent一通操作猛如虎，到了下单、支付环节，链路最后一公里还得用户自己跑！！！\n△AI生成\n那问题来了，到底啥样的Personal Agent算是真正意义上好用的Agent啊？？？\n今年10月，DeepSeek团队发布了一篇颇受行业关注的文章《Super-agent设计探索：迈向更自主的Agent系统》。\n这篇文章，也让以Personal Agent为代表的下一代Super-agent的能力，长出了清晰立体的形状——\n连续：用户可以直接在日常熟悉的工作界面或第三方APP与它交互，感觉始终只存在一个Agent。\n高效：快速响应，支持多个复杂任务并行执行，避免单任务阻塞。\n主动：不用等待用户逐条下达指令，能持续观察环境事件并主动推进值得处理的事项，不需要介入时则保持安静。\n持久：始终在线、直接接入用户真实的工作环境，并在长期运行中遇到异常时自动恢复。\n四个关键词背后，也指向了Personal Agent真正的底层范式——\n理解个人意图、积累个性化记忆、跨平台调度资源，并在动态环境中自主推进复杂事务，成为一个长期运转的个人智能系统。\n值得一提的是，当行业还在摸索Personal Agent的能力边界时，已经有头部厂商提前交出了自己的答卷。\n我说的就是咱熟悉的京东搞出来的JoyAI App。\n这回他们直接把主动跟进、分身互联、个性化记忆和长线程任务执行，塞进了同一个产品里。\n技术底座，是覆盖从基础大模型到多模态、世界模型、具身智能等全链条能力的京东自研的JoyAI基座模型。\n更有意思的是，除了京东自营业务，它还把滴滴、曹操出行、麦当劳、瑞幸、微信读书等外部服务纳入了执行范围。\n所以，这……莫非真让我们蹲到了一个真·Personal Agent啊？？？\n一手实测：让JoyAI替我办事、盯进度、拿主意！\n给自己招了个7×24小时选题搭子\n现在市面上Personal Agent遍地开花，个个都说自己能干，但咱也不能光听吆喝。\n毕竟嘛，真实生活可没有提前设计好的Benchmark，需求扎堆、状况频出、一地鸡毛才是常态。\n我脑瓜一转，想着拿自己的工作和生活给JoyAI上上强度，把平时费时费力、费脑子的事儿一股脑丢给它～\n大家都知道，干我们这行的，每天基本都围着各平台的AI热点转。\n但人又不能24小时不合眼，于是我决定让JoyAI App替我当个赛博选题搭子，任务也是地狱级难度——\n7×24小时监测全球AI信源，每天12点、21点在微信推送选题，附信源、摘要、重要等级等信息。\n遇到突发新闻主动上报，重点选题深挖、交叉验证、整理资料包，还得根据我的反馈动态调整选题策略。\n一个需求嵌套八九项子任务，既要维护长线程任务状态、积累个性化记忆，又要感知外部事件、跨平台执行。\n结果，光是起手式就给我整不会了：仅凭一个笔名，JoyAI居然就把我的选题风格摸了个七七八八？？\n从公开信源中检索历史稿件，再关联、归纳出作者的选题偏好，这波开放域检索和推理能力确实有点东西～\n再来看JoyAI拟定的推送计划：早中晚三次定时投喂，突发新闻两小时内加急推送。\n相当于给同一个长线程任务配置了两套触发机制——时间触发和事件触发。\n甚至它还把选题划分成了S、A、B、C四个等级，从「今天不写就晚了」到「只配当素材」人家门儿清。\n我还顺手在JoyAI里绑定了微信、飞书在内的多个第三方平台，几步操作就搞定了跨端消息推送，超级友好：\n讲真，设置完这个选题推送的长线程任务后，我就把这事儿丢脑后了。\n直到晚上九点，微信准时传来消息，足足近4屏的AI热点，已经躺在我的微信对话框里了——\n新闻标题、核心事实、选题优先级、原始信源，全部按照约定格式完成了结构化交付，全程零干预：\n我之所以惊讶，是因为这类任务非常考验Agent的异步任务调度、跨端协同及执行稳定性。\n即便借助CLI、MCP或外部连接器打通消息渠道，Agent仍可能受限于单会话阻塞、后台运行中断或接口调用异常。\n最典型的bug就是，任务明明设好了，到点另一端App却毫无动静，这亏我可没少吃！！！\n这次我是真的久违地感受到了丝滑，毕竟Personal的终极奥义，就是后台自主运行，前台的你压根不用惦记。\n到底可以不用惦记到什么程度呢？\n瞧吧，凌晨一点，人家JoyAI还在替我蹲热点，突发新闻直接主动送上门来了……（我人傻了）\n当「赛博家务总管」也手拿把掐\n工作上的活儿交代完了，接下来咱们再上上强度，让Agent到真实的「物理世界」里摸爬滚打一番～\n正好临近年底，我想着让JoyAI承包我的年终大扫除，顺带把耽搁挺久的体检也给安排了，需求如下——\n采购收纳及清洁用品、预约上门保洁、协调商品配送与家政上门时间、预约体检，再持续跟进各项订单及服务进度。\n要知道这个任务涉及零售、物流、家政、健康等多个服务场景，而且还存在复杂的任务依赖关系。\n多任务编排、跨服务资源调度、动态重规划、真实交易闭环，这一套下来几乎把Personal Agent核心能力考了个遍。\n结果，我一个大震撼，JoyAI上来就给我秀了一波多任务并行！？\n一边弹出交互式卡片，向我确认保洁日期、房屋面积等关键信息，一边吭哧吭哧查商品比价格、摸排保洁档期。\n甚至连收货地址都没问我，直接从京东地址簿里调取了信息，「跨平台调用信息」的能力确实没得说：\n但最想让我大夸特夸的，就是JoyAI的时序统筹能力。\n懂得都懂，平时咱们自己下单，十几件商品挨个比价、核对送达时间，生怕保洁阿姨都到家了，清洁剂还在路上……\nJoyAI直接将保洁上门时间纳入选品决策，筛出的10件商品均能赶在保洁阿姨上门前送达。\n一个任务的「执行条件」直接参与另一个任务的「决策」，这种跨任务统筹能力，简直是本P人的福音！！\n更有体感的是，全程我愣是没打开过其他App，清洁用品、京东健康的体检套餐就已经躺在我的订单里了。\n从商品检索、服务预约到交易、物流，JoyAI将原本分散在不同APP服务的能力编排进了同一条任务链路。\n以前是人围着App转，现在是Agent调度服务围着人转，这大概就是Personal Agent最理想的样子～\n然后，整场实测最有赛博照进现实感的一幕来了。\n准时准点，京东保洁阿姨敲响了我的房门，当我跟阿姨说我是用京东的人工智能APP叫她来帮忙的时候——\n我眼瞅着阿姨愣了一下，短短几秒钟，质疑、理解、错愕、震惊，几种神情在阿姨脸上轮番上演。\n保洁阿姨：现在世界都发展到这程度了吗……（这才叫真正意义上的AI作用于物理世界啊！！！）\n还能替我摸底北京写真馆，拒绝消费套路！\n工作和生活琐事之外，还有一些哪怕咱们亲自上手，也未必能搞定的棘手场景，比如——跟商家斗智斗勇。（doge）\n年底想拍套个人写真，但拍过写真的朋友应该都懂，这行的消费套路有多深……\n我脑瓜一转，这活儿能不能也外包给Personal Agent？？？于是乎——\n我要求JoyAI帮我扒一圈北京写真馆的客片和真实评价，再挨家打电话，把网上没写明白的收费项目全问清楚。\n未来一周还得替我蹲优惠、盯档期，动态更新推荐，达到心理价位后主动提醒我，非常复杂的长线程的任务了：\n在这个任务中，Agent面对的是一个信息不透明、决策条件随时变化的外部环境，还涉及与真人的主动沟通。\n这就相当考验Agent的开放域信息获取、长线程状态管理及动态决策能力了。\nJoyAI直接给自己制定了分阶段追踪策略，每天上午9点半、下午3点半定时复查各平台的报价和促销信息。\n再根据上一轮的信息缺口，有针对性地致电商家，并通过微信向我同步最新进展，推进得那叫一个有条不紊：\n咱再来看看，JoyAI作为我的数字分身是咋和商家斗智斗勇的。\n值得一提的是，人家还蛮贴心，全程用独立的号码跟商家沟通，压根儿不需要暴露我的手机号。\n更有意思的是，碰上商家索要联系方式，JoyAI甚至懂得婉拒，还能接着套出关键信息。（笑死）\n这也体现了Agent在独立通信、实时对话决策和用户隐私保护的本事，知道该争取什么，也知道哪些信息不能往外给。\n我们直接看工作成果，用JoyAI自己整理的一份实时报告，看看短短24小时内，它到底替我干了多少活儿——\n摸排13家写真工作室，从客片风格、用户口碑、历史报价到消费投诉，给我拉出了一张涵盖16个维度的横向对比表。\n底片给不给、妆造包不包、精修怎么收费，甚至连各家商户的隐形消费风险，都给我做了分级标注。\n甚至这张表还在动态更新，随着后续调研的推进，JoyAI会不断补齐信息缺口、修正判断，持续缩小推荐范围。\n截至目前，JoyAI已经帮我把备选写真馆从10+家缩小到了不足5家。\n哪些值得去、哪些有消费套路、哪些还值得再等等优惠，我心里基本有数了。\n整个过程我既不用挨家咨询，也不用每天打开各个平台比价，甚至连一个销售电话都没接到。\n写真还没拍上，但最费心力的前期功课，已经被AI承包了，Personal Agent这玩意儿还是太有说法了。。。\n京东的生态家底，正在转化为JoyAI的超强执行力\n回过头来看前面几轮实测，无论是帮我张罗父母来北京的一系列事宜——\n还是找选题、大扫除，甚至替我跟写真馆斗智斗勇，大家发现没，这些任务都有一个很有意思的共性：\n我只需要抛出一个生活中的念头，JoyAI就能主动组织起一系列服务，把事情往下推进。\nemm…体感上真的类似于一个自带庞大实体商业生态的京东版Muse。\n而这种长线程、跨平台的任务执行能力，除了JoyAI模型本身足够聪明，其实也离不开京东多年攒下的生态家底。\n△AI生成\n买东西上京东、寄快递找京东物流、身体不舒服上京东健康问诊，想给家里做个大扫除，还有京东家政。\n要知道，京东生态里的很多产品和服务，本身就是我们日常生活中高频使用的。\n如今，JoyAI相当于给这些成熟的产品和服务加了一个统一的入口，通过京东成熟的履约网络，原本需要我们在不同App里分别完成的操作，现在一句话就能串联起来。\n再加上微信、飞书、QQ、Gmail、滴滴出行等第三方平台的持续接入，JoyAI能够调度的服务资源和处理的事务范围也在不断拓宽。\n由此，JoyAI在Personal Agent赛道上形成了自己的独特优势——\n向外能跨平台调度资源，向下有实体服务网络支撑，让用户的每一个念头，都有在现实世界中落地的可能。\n事实上，这也是京东今年9月提出的「全球最大物理世界运营中心」成果，在AI产品上的进一步落地——\n让AI真正进入仓库、生产线、配送站、家庭等真实物理场景，参与实际任务并产生效率与成本价值，最终得以成为全球最大的物理世界连接者和运营者。\n如果说过去京东更多是在产业端探索这一方向，那么如今从JoyAI身上，我们也看到了这套战略走进普通人生活的具体形态。\nAI攻克了多少世界级难题、刷新了多少项SOTA纪录，我们或许都没有那么真切的感受。\n但当一个靠谱的Agent走进我们的生活，记得我们的喜好，默默分担生活的琐碎，技术进步便有了切身可感的价值。\n在这个Personal Agent盛行的时代，我们对AI最纯粹的期待，不过是让生活少一点疲惫，多一点从容。\n技术进步的意义，也就在这些微小而具体的幸福里。\nJoyAI APP下载入口：http://3.cn/3fqcl-yF\n- 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET20272026-12-12\n- 听懂，正在成为端侧智能的“第一瓶颈”2026-12-12\n- 百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利2026-12-07\n- 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了2026-12-01",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "MiniMax内部模型MIM向科研机构分级开放",
-      "what": "MiniMax宣布内部模型MIM开启小范围内测，仅面向受信任的科研机构、企业和研究人员。官方称MIM在密码学研究中解出55个此前无公开解的国际挑战实例，部分数学难题求解速度较已有方案最高提升超4万倍，相关推理轨迹、技术报告和验证代码已放上GitHub。",
+      "title_cn": "京东JoyAI App公测：跨平台执行长线程个人任务",
+      "what": "量子位作者实测京东开启公测的JoyAI App，称其可跨京东零售、物流、健康、家政及微信、飞书、滴滴等平台执行订票、订酒店、预约保洁、体检、致电商家等长线程任务，并支持定时与事件触发推送。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1507,13 +945,13 @@
   ],
   "ai_features": [],
   "stats": {
-    "events": 189,
-    "news": 14,
+    "events": 165,
+    "news": 10,
     "features": 0,
-    "ai": 5,
+    "ai": 2,
     "ai_features": 0,
     "review_candidates": 15,
-    "multi_source": 2,
+    "multi_source": 0,
     "deep_read": 0,
     "ai_deep_read": 0
   }

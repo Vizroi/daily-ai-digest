@@ -4,161 +4,105 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 14 条，策划精选 0 篇，AI 快讯 5 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 10 条，策划精选 0 篇，AI 快讯 2 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 12 Dec 2026 22:58:42 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:43:01 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>《侠盗猎车手6》在2026年游戏大奖中获八项奖</title>
-  <link>https://www.gamedeveloper.com/console/untitled</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-00436b4117d4f240a1a868e7</guid>
-  <pubDate>Fri, 11 Dec 2026 16:52:12 +0000</pubDate>
+  <title>机核周报：TGA奖项结果与多款新作预告汇总</title>
+  <link>https://www.gcores.com/radios/223158</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6eb8003996fbf21535a6d690</guid>
+  <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Grand Theft Auto VI dominates the 2026 Game Awards</small></p><p>2026年游戏大奖颁奖礼上，《侠盗猎车手6》在提名的九个类别中赢得八项，仅一项输给《塞尔达传说：时之笛》。独立游戏《Big Walk》与《Pokémon Pokopia》各获两奖。</p><p><small>来源：<a href="https://www.gamedeveloper.com/console/untitled">Game Developer</a> · <a href="https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty">GamesIndustry</a></small></p><p><small>原文发布：2026-12-12 00:52（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核周报12.12期汇总TGA奖项结果：《GTA6》获包括年度游戏在内的7项大奖，《影之刃零》获最佳动作游戏；典礼公布《生化奇兵 永昼》《不义联盟3》《装甲核心：囚徒守夜》等新作，以及《巫师4》《地铁2039》等游戏的新预告。</p><p><small>来源：<a href="https://www.gcores.com/radios/223158">机核</a></small></p><p><small>原文发布：2026-12-12 23:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity专家分享用AI代理与流水线自动化3D数据准备的四个工作流</title>
-  <link>https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0f3d01a54d600bb8653d012c</guid>
-  <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  <title>Behaviour独立恐怖发行品牌Miss Behaviour携阵容亮相WePlay</title>
+  <link>https://www.gcores.com/articles/223440</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0f48a3be637c4c100cf9db51</guid>
+  <pubDate>Sat, 12 Dec 2026 02:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts</small></p><p>Unity文章介绍其AI优先工具（Unity CLI、Pipeline包及实验性开源MCP插件）配合AI代理自动化3D数据准备，并展示产品配置器、CAD转多级LOD、OpenFlight库转换、草图转云流水线四个示例工作流。</p><p><small>来源：<a href="https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines">Unity</a></small></p><p><small>原文发布：2026-12-11 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Behaviour Interactive旗下独立恐怖游戏发行品牌Miss Behaviour在WePlay展会加拿大展馆及Behaviour展台亮相，展示多款即将推出的恐怖游戏，并宣布音乐恐怖冒险游戏《Don&#x27;t Fret 勿惧弦外》已登陆Steam、PS5和Xbox Series X|S。</p><p><small>来源：<a href="https://www.gcores.com/articles/223440">机核</a></small></p><p><small>原文发布：2026-12-12 10:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>技术美术用Houdini与UE5程序化生成中国住宅建筑</title>
-  <link>https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a2b2e4e27a95249a706f6b6b</guid>
-  <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+  <title>游戏内广告公司谈非付费玩家的奖励式广告变现</title>
+  <link>https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9209b8c326cf5fa605f2c489</guid>
+  <pubDate>Fri, 11 Dec 2026 18:10:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Recreating Chinese Residential Architecture With Houdini &amp; Unreal Engine 5</small></p><p>80.lv报道技术美术Andrea Riccardi以中国高层住宅为参考，用Houdini做程序化几何与纹理、UE5自定义C++插件处理资产导入与优化，并结合PCG工具完成建筑生成项目。</p><p><strong>背景与变化</strong><br>作者按AAA管线工具标准设计插件，强调灵活性、可定制与边界情况处理，支持分层材质指定、局部迭代免重烘焙，并用Substance 3D Designer按Age、Dirt、Rust参数生成材质与mixmap。</p><p><strong>策划视角</strong><br>可研究其分层入口与局部迭代设计如何减少重烘焙成本，以及污渍纹理与顶点烘焙信息混合在避免平铺问题上的具体做法。</p><p><small>来源：<a href="https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/">80.lv</a></small></p><p><small>原文发布：2026-12-12 22:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：You&#x27;re Missing Money: Non-Paying Players Can Still Be a Revenue Stream</small></p><p>游戏内广告公司Monetizr创始人Andris Merkulovs介绍其做法：把品牌广告嵌入玩家主动选择的奖励环节，而非强制插播；并称通过设备ID定向与零售购买数据衡量效果，主张非付费玩家可成为独立于内购的收入来源。</p><p><small>来源：<a href="https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/">80.lv</a></small></p><p><small>原文发布：2026-12-12 02:10（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>双人合作游戏Linebound：实时画平台闯关</title>
-  <link>https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1c6928d9c61e87bfc460caf4</guid>
-  <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+  <title>Blender动画入门教程：关键帧、时间轴与曲线编辑器</title>
+  <link>https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-95a954413471d7244ee864be</guid>
+  <pubDate>Fri, 11 Dec 2026 15:32:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Local Co-Op Game Challenges You To Draw Platforms In Real-Time</small></p><p>80.lv介绍双人本地合作游戏Linebound：一名玩家扮演Artist，在动态素描本页面上实时画出平台；另一名玩家扮演手绘角色Sketch，跳跃穿越平台解谜并抵达出口。游戏含15个手绘关卡，在线游玩需借助Steam Remote Play Together或Parsec。</p><p><small>来源：<a href="https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/">80.lv</a></small></p><p><small>原文发布：2026-12-12 21:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Tutorial: Animation In Blender For Complete Beginners</small></p><p>80.lv介绍Ryan King Art发布的Blender动画入门视频，内容涵盖添加关键帧、使用时间轴和在曲线编辑器中调整动画，并以让一个立方体运动作为练习；文中还推荐了角色绑定、几何节点等入门教程及免费工具。</p><p><small>来源：<a href="https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/">80.lv</a></small></p><p><small>原文发布：2026-12-11 23:32（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>点击式冒险游戏《鬼灵精探》定于2027年3月10日发售</title>
-  <link>https://www.gcores.com/articles/223442</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-92c4dd543952cbb17d085850</guid>
-  <pubDate>Sat, 12 Dec 2026 10:31:00 +0000</pubDate>
+  <title>在虚幻引擎中重现《双城之战》手绘风格场景</title>
+  <link>https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-91f8a968f5c4f49037d7ce52</guid>
+  <pubDate>Fri, 11 Dec 2026 14:13:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Daedalic Entertainment与Three Headed Monkey Studios在德国独立游戏展示会上公布，《鬼灵精探》将于2027年3月10日发售，登陆PC、Mac、Xbox、PlayStation及Switch平台，Steam试玩版已上线。</p><p><small>来源：<a href="https://www.gcores.com/articles/223442">机核</a></small></p><p><small>原文发布：2026-12-12 18:31（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Recreating a Painterly Arcane Environment in Unreal Engine</small></p><p>环境美术师Juyeon Lee分享个人项目：以《双城之战》动画场景为参考，在虚幻引擎中重建蒸汽朋克风格环境，通过手绘漫反射贴图、扭曲几何造型和随日照角度变化的光照来保留绘画感。</p><p><strong>背景与变化</strong><br>作者以动画原作为主要参考而非其他3D作品，用FFD修改器扭曲建筑形态以贴合构图，采用中模而非低模保留笔触，并在Substance与Photoshop间往返绘制漫反射贴图。</p><p><strong>策划视角</strong><br>可研究作者如何用中模几何与手绘漫反射贴图替代写实PBR细节，以及这种取舍在光照变化时对画面稳定性的影响。</p><p><small>来源：<a href="https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/">80.lv</a></small></p><p><small>原文发布：2026-12-11 22:13（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Daedalic展示《德波尼亚求生》与《木木屋》更新</title>
-  <link>https://www.gcores.com/articles/223441</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d382b25b3a14fe31230df5ff</guid>
-  <pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
+  <title>《喋血复仇2》公布：2027年5月发售，含大地图与巨型游荡Boss</title>
+  <link>https://www.gameres.com/901203870.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-82e33ab17218ac0a8179f32f</guid>
+  <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>在Women-Led Games Showcase上，Daedalic Entertainment展示了生存冒险游戏《德波尼亚求生》，并介绍其物资搜寻、制作、基地搭建、即时战斗与角色专长系统，预计2027年推出；《木木屋》则推出免费禅意模式更新。</p><p><small>来源：<a href="https://www.gcores.com/articles/223441">机核</a></small></p><p><small>原文发布：2026-12-12 18:30（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Turtle Rock在TGA 2026公布《喋血复仇2》，定于2027年5月27日登陆Steam、PS5、Xbox Series X|S和Microsoft Store，为该工作室首次自主发行。新作延续大崩塌背景，采用动态大地图、腐化槽机制、自定义角色与武器、断肢引擎及随机委托，并确认支持社区Mod。</p><p><small>来源：<a href="https://www.gameres.com/901203870.html">GameRes</a></small></p><p><small>原文发布：2026-12-11 16:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>纪录片《星际战甲：天诺在中国》上线</title>
-  <link>https://www.gcores.com/videos/223438</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-09b0c155999ac65936604fcb</guid>
-  <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+  <title>《命运扳机》12月11日开启双生测试：新增梦核撤离模式</title>
+  <link>https://www.gameres.com/901203869.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-668c327dd918ee84d6d5a9e0</guid>
+  <pubDate>Fri, 11 Dec 2026 07:03:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核发布纪录片《星际战甲：天诺在中国》，采访对象包括开发商DE Studio、腾讯国区运营团队及多位中国玩家，内容涉及DE的发展历程、设计理念与长线运营经验，中国社区的成长，国服运营的挑战与改变，以及玩家与开发者的故事。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/videos/223438">机核</a></small></p><p><small>原文发布：2026-12-12 18:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>腾讯萨罗斯工作室的《命运扳机》于12月11日开启付费删档「双生测试」，首次实装梦核撤离玩法「矩阵行动」，与战术竞技「先觉试炼」双模式独立匹配；同时上线新地图「白厄前沿」、新角色奥瑞莉娅与基地宿舍系统，并公布充值返还规则。</p><p><small>来源：<a href="https://www.gameres.com/901203869.html">GameRes</a></small></p><p><small>原文发布：2026-12-11 15:03（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>多名开发者在游戏大奖颁奖礼呼吁自由巴勒斯坦</title>
-  <link>https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-946ad98bc5e7dc31414d3e1e</guid>
-  <pubDate>Fri, 11 Dec 2026 20:01:47 +0000</pubDate>
+  <title>腾讯向育碧投资约4.48亿欧元</title>
+  <link>https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c69d8e4411e152249b534a8d</guid>
+  <pubDate>Thu, 10 Dec 2026 16:07:27 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Multiple devs call for free Palestine at Game Awards, bucking years-long trend</small></p><p>在2026年游戏大奖颁奖礼上，House House的Jake Strasser与Yacht Club Games的Sean Velasco、Alec Faulkner在获奖感言中呼吁自由巴勒斯坦，Strasser还号召参与针对Xbox的抵制；Xbox回应称尊重表达自由，并称已停止向以色列国防部提供部分云存储与AI服务。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend">Game Developer</a></small></p><p><small>原文发布：2026-12-12 04:01（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Tencent injects Ubisoft with a near-$500 million shot in the arm</small></p><p>育碧与腾讯签署有约束力协议，腾讯将向育碧投资4.48亿欧元（约4.87亿美元），育碧称资金用于增强流动性、应对即将到期的债务并建立中期融资结构，同时提高腾讯在Vantage Studios的股本与投票权。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million">Game Developer</a></small></p><p><small>原文发布：2026-12-11 00:07（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>2026年TGA新游公布汇总：生化奇兵新作、不义联盟3等</title>
-  <link>https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-810f2f0352795fd1e0c9dfae</guid>
-  <pubDate>Fri, 11 Dec 2026 19:40:00 +0000</pubDate>
+  <title>War Fantasy开发者谈军事射击游戏与现实战争的界限</title>
+  <link>https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-279a5dae1470427ac105e165</guid>
+  <pubDate>Thu, 10 Dec 2026 15:12:10 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Best New Game Reveals From The Game Awards 2026</small></p><p>80.lv汇总2026年The Game Awards公布的新作与更新，包括BioShock Memento Mori、Injustice 3、It Takes Another Two、Project Sanguis、Ace Attorney: Next Chapter、装甲核心新作等，并提及部分作品的平台、玩法或发售信息。</p><p><small>来源：<a href="https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/">80.lv</a></small></p><p><small>原文发布：2026-12-12 03:40（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：&quot;We can&#x27;t pretend that games are just toys any more&quot; – War Fantasy explores the diminishing line between military shooters and real-life war</small></p><p>温哥华工作室Non-Euclidean创始人Nathan Tran介绍心理恐怖游戏War Fantasy，称其受《全金属外壳》等战争片启发，探讨军事射击游戏日益逼真与现实战争界限模糊的问题，并计划做单晚可通关的短篇游戏。</p><p><strong>背景与变化</strong><br>作者以Tran在EA Motive与动视参与《使命召唤》项目的经历为背景，说明其批评来自内部观察而非外部指责，并主张以短小精悍的作品示范另一种可能。</p><p><strong>策划视角</strong><br>可追问：以《斯坦利寓言》式短篇承载战争伦理议题，叙事密度与玩家反思空间如何平衡？</p><p><small>来源：<a href="https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war">GamesIndustry</a></small></p><p><small>原文发布：2026-12-10 23:12（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Network N裁减PCGamesN与Pocket Tactics多数编辑人员</title>
-  <link>https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-25acd48f27aa2b4533968ea1</guid>
-  <pubDate>Fri, 11 Dec 2026 14:14:00 +0000</pubDate>
+  <title>PlayStation称在开发流程中用AI提效而非替代人员</title>
+  <link>https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-39f5af7e2d2be95d108a3efb</guid>
+  <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff</small></p><p>英国媒体出版商Network N正进行大规模裁员，涉及PCGamesN和Pocket Tactics的大部分编辑人员，包括Pocket Tactics主编Ruby Spiers-Unwin、副主编Kayleigh Partleton和PCGamesN新闻编辑Lauren Bergin。消息称流量与广告收入下滑导致两站现有形态难以为继，两站将以大幅缩减的团队继续运营。</p><p><small>来源：<a href="https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff">GamesIndustry</a></small></p><p><small>原文发布：2026-12-11 22:14（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：PlayStation using AI tools in development workflow to improve efficiency, &quot;not as a tool to replace people&quot;</small></p><p>PlayStation CTO Luis Villegas表示，公司正用AI工具优化沿用数十年的开发流程以提升迭代效率，并称AI用于放大创意产出而非替代人员；文中还提到用机器学习处理《命运》反作弊取证与封禁工作。</p><p><small>来源：<a href="https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people">GamesIndustry</a></small></p><p><small>原文发布：2026-12-10 23:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《杀手：暗杀世界》玩家数达8800万，累计销量超2800万</title>
-  <link>https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-39ac8660be77cae1664d88ec</guid>
-  <pubDate>Fri, 11 Dec 2026 13:51:40 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold</small></p><p>IO Interactive宣布《杀手：暗杀世界》玩家数达8800万、累计销量超2800万，并计划在2027年推出四个新的限时暗杀目标，首个由吉安卡洛·埃斯波西托出演，目标是吸引1亿玩家。</p><p><small>来源：<a href="https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold">GamesIndustry</a></small></p><p><small>原文发布：2026-12-11 21:51（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>Acorn Computers联合创始人Chris Curry去世，享年80岁</title>
-  <link>https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-89868ae2744a9c59a8d874a7</guid>
-  <pubDate>Fri, 11 Dec 2026 13:08:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Acorn Computers co-founder Chris Curry passes away at 80</small></p><p>Acorn Computers联合创始人Chris Curry去世，享年80岁。Acorn开发了BBC Micro计算机，并设计了ARM架构，该架构后来衍生出芯片设计公司Arm，如今几乎用于所有智能手机。</p><p><small>来源：<a href="https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80">GamesIndustry</a></small></p><p><small>原文发布：2026-12-11 21:08（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>技嘉主板易用性功能盘点：性能预设、内存与快拆</title>
-  <link>https://www.gameres.com/901203875.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1c45b82d89ae560964d97eb0</guid>
-  <pubDate>Fri, 11 Dec 2026 10:30:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>文章回顾技嘉2026年主板技术：AMD X870E X3D主板提供X3D鸡血模式2.0，Intel Z890 Plus系列提供Ultra Turbo Mode三级预设；DUO X主板用双DDR5插槽支持CQDIMM大容量内存，另有D5 Single Boost单条内存优化及EZ-Latch Plus显卡、M.2快拆设计。</p><p><small>来源：<a href="https://www.gameres.com/901203875.html">GameRes</a></small></p><p><small>原文发布：2026-12-11 18:30（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>女性向养成微恐游戏《囚生症》定档2027年1月8日Steam发售</title>
-  <link>https://www.gameres.com/901203871.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3b776a43f213b2de1c2d9f4f</guid>
-  <pubDate>Fri, 11 Dec 2026 09:56:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>女性向多结局养成微恐游戏《囚生症》宣布2027年1月8日登陆Steam。玩家扮演住院患者，在封闭医院与男性人形机器人共度20天，通过几十种治疗项目与早中晚日程安排推进剧情，正式版含30万字以上文本、150余张CG。</p><p><small>来源：<a href="https://www.gameres.com/901203871.html">GameRes</a></small></p><p><small>原文发布：2026-12-11 17:56（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>OpenAI发布GPT-6.3 Astra旗舰模型</title>
-  <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-cf307a947d5a39abd5da1679</guid>
-  <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+  <title>Qwen-SVG：用代码统一生成图像、视频、文字与音频</title>
+  <link>https://www.qbitai.com/2026/12/516721.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0f814b39422d318c9c027a61</guid>
+  <pubDate>Sat, 12 Dec 2026 06:51:10 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Introducing GPT‑6.3 Astra</small></p><p>OpenAI发布新旗舰模型GPT-6.3 Astra，称其在编程、视觉设计、工程与专业工作上提升，可原生理解音频与视频，并在Codex和Responses API中引入可长时间独立工作的persistent mode；ChatGPT与API同步上线，API价格与上代持平。</p><p><small>来源：<a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI</a> · <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Simon Willison</a></small></p><p><small>原文发布：2026-12-12 03:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位报道阿里Qwen-SVG技术，以纯代码表征统一生成图像、视频、文字和音频，其中CodeAudio用C-DCT将声波分解为余弦分量参数写入代码，浏览器端JavaScript解码器即可重建声音。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/516721.html">量子位</a></small></p><p><small>原文发布：2026-12-12 14:51（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Datasette新增GraphQL支持，并可用Datasette Agent辅助构建查询</title>
-  <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-56daf5cd577b14fda56f5109</guid>
-  <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
+  <title>京东JoyAI App公测：跨平台执行长线程个人任务</title>
+  <link>https://www.qbitai.com/2026/12/516677.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b9e7a76f5232d3927763420f</guid>
+  <pubDate>Sat, 12 Dec 2026 02:40:24 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</small></p><p>作者介绍datasette-graphql插件为Datasette增加GraphQL端点，可对SQLite数据执行GraphQL查询；该插件最新版本支持Datasette Agent，用AI辅助构建GraphQL查询，文中以视频演示，并提到模型对误设的鹈鹕数据给出变通处理。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">Simon Willison</a></small></p><p><small>原文发布：2026-12-12 07:52（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成</title>
-  <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-98b02136e58702d03af6c1a5</guid>
-  <pubDate>Fri, 11 Dec 2026 21:16:05 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：datasette-graphql 3.2a0</small></p><p>Simon Willison 发布 datasette-graphql 3.2a0，该插件为 SQLite 数据库自动生成 GraphQL API。此版本新增可选集成：若与 Datasette Agent 一同安装，Agent 将获得协助编写和测试 GraphQL 查询的工具。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">Simon Willison</a></small></p><p><small>原文发布：2026-12-12 05:16（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>谷歌发布两款Gemini语音转录模型与AlphaFold Kinome</title>
-  <link>https://www.qbitai.com/2026/12/516661.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a8463a7656fb81e664ff13b6</guid>
-  <pubDate>Fri, 11 Dec 2026 14:12:47 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>谷歌发布Gemini Transcribe 1和Gemini Transcribe Live 1两款语音模型，分别用于录音文件转写和实时语音转录，并推出基于AlphaFold 3的分子生物学模型AlphaFold Kinome，用于预测激酶与底物的信号传导关系。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/516661.html">量子位</a></small></p><p><small>原文发布：2026-12-11 22:12（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>MiniMax内部模型MIM向科研机构分级开放</title>
-  <link>https://www.qbitai.com/2026/12/516558.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-bd9d740d2d63030726ae65ba</guid>
-  <pubDate>Fri, 11 Dec 2026 10:59:39 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>MiniMax宣布内部模型MIM开启小范围内测，仅面向受信任的科研机构、企业和研究人员。官方称MIM在密码学研究中解出55个此前无公开解的国际挑战实例，部分数学难题求解速度较已有方案最高提升超4万倍，相关推理轨迹、技术报告和验证代码已放上GitHub。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/516558.html">量子位</a></small></p><p><small>原文发布：2026-12-11 18:59（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位作者实测京东开启公测的JoyAI App，称其可跨京东零售、物流、健康、家政及微信、飞书、滴滴等平台执行订票、订酒店、预约保洁、体检、致电商家等长线程任务，并支持定时与事件触发推送。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/516677.html">量子位</a></small></p><p><small>原文发布：2026-12-12 10:40（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>
