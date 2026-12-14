@@ -1,28 +1,28 @@
 {
   "schema_version": 3,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T21:43:01.833757+08:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:40:49.180125+08:00",
   "news": [
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "acefc90705b08bd3",
-      "title": "高朋满座，核周报 12.12",
-      "url": "https://www.gcores.com/radios/223158",
+      "key": "0b0ce376bef3f6cf",
+      "title": "Unity Ads 线上分享: 告别盲目试错，拆解游戏出海素材创意与规模化增长方法论",
+      "url": "https://www.gameres.com/901203892.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "机核"
+        "GameRes"
       ],
-      "published": "2026-12-12T15:00:00+00:00",
+      "published": "2026-12-14T08:41:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "本期时间轴制作：佟和 本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。",
+      "summary_raw": "Unity U:LIVE第二期线上直播围绕游戏出海买量的创意策略、测试机制、AI提效等议题，分享从素材创意到规模化增长的方法论，助力游戏开发者全球市场增长。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -36,11 +36,565 @@
       },
       "members": [
         {
-          "title": "高朋满座，核周报 12.12",
-          "url": "https://www.gcores.com/radios/223158",
+          "title": "Unity Ads 线上分享: 告别盲目试错，拆解游戏出海素材创意与规模化增长方法论",
+          "url": "https://www.gameres.com/901203892.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-12-14T08:41:00+00:00"
+        }
+      ],
+      "score": 34,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "系统设计",
+      "is_analysis": true,
+      "age_hours": 5.996994479166666,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "news",
+      "body": "2026 年 12 月 2 日， Unity U:LIVE 第二期线上直播课程顺利收官。本次活动以“创意制胜：从素材策略到规模化增长”为主题，围绕游戏出海买量中的创意策略、测试机制及 AI 提效等核心议题展开深度探讨，帮助游戏开发团队在竞争日益激烈的全球市场中用优质的广告素材实现稳健增长。\n随着 AI 逐步渗透到买量与素材制作全流程，广告素材已成为决定用户获取效率与长线留存的关键杠杆。直播课程期间，来自 Unity 的广告业务专家与 AppsFlyer 的特邀嘉宾结合平台机制与一线实战数据，系统分享了从单条创意打磨到规模化迭代的完整方法论。\n打好前端创意基本功，聚焦用户意图与多元化形式\nUnity 广告业务中国区高级客户经理 Sia Liu 在分享中指出，Vector 模型负责从底层匹配更合适的人群，但决定用户是否点击、下载和留存的，依然是创意本身。\n团队在规划素材时应从三方面着手：一是通过具备持续新玩法与转化节点的长素材过滤高意向玩家，避免靠简单循环拼凑时长；二是在同一推广系列中并行测试差异化的创意概念，先拓宽受众圈层再做单变量微调；三是打破单一形式依赖，同步混测视频、纯试玩（Playable）及“视频+试玩结束卡”组合，并配齐横竖屏规格以适配不同偏好的用户与版位。同时，在借助 AI 工具补齐制作短板的过程中，仍需回归玩家视角，守住游戏“好玩”的基本底线。\n建立科学的测试与淘汰机制，推动素材从冷启动走向规模化\n针对如何将优质素材转化为持续增长，Unity 广告业务中国区大客户团队负责人 Sindy Weng 系统梳理了从基础规则、数据识别到放量迭代的实操建议。\n她强调，团队在测试前应明确上新目标、尽量同步首发创意并复用高分组件，同时理顺内容与年龄分级审核规则及信号灯状态。\n在日常复盘中，结合约 10,000 次展示的学习期参考、ROAS 与留存等后端指标以及逐秒洞察报告识别高潜力创意，避免因短期波动过早淘汰素材。\n针对扩量阶段，Sindy 分享了两种方案，一是针对现有广告系列，开发者可根据业务需求选择在现有主力系列中高频小步上新。二是针对素材测试广告系列，为新素材提供相对公平的起量环境，也可按需引入现有表现较好的素材借助历史数据带动学习。\n打通全链路数据与 AI 智能拆解，破解素材管理瓶颈\n面对素材产能提升后随之而来的数据分散、主观评估与素材衰退难察觉等痛点，AppsFlyer 大中华区高级客户成功经理 Lisa Ma 分享了数据与 AI 驱动的素材管理路径。\n她在直播中介绍到，通过打通多渠道素材投放表现与后端商业数据，团队可在统一面板中实现从前端展示、点击到后端留存、LTV 与整体 ROI 的全链路追踪；在此基础上，结合 AppsFlyer素材优化与素材管理能力，借助 AI 对画面元素、情绪基调及玩家动机进行自动化语义与视觉拆解，并在投放前进行效果评估与变体生成。\nLisa 还分享了 AppsFlyer 推出的《2026 移动 App 广告素材现状报告》中，两项值得团队在规划资源时重点留意的实战参考：一是头部广告主仍在持续加大素材测试量级，预算相对有限的中小团队更需要借助 AI 工具提升数据分析与迭代效率，避免在素材覆盖面上被进一步拉开差距；二是视频与静态图片的胜出规律和迭代节奏并不相同，建议将其作为两套独立体系管理：视频头部效应明显，适合集中资源做深度迭代，静态图片更适合保持适度分散，持续开展多方向尝试。\n回顾整场直播，从创意构思、投放测试到跨平台效果评估，为出海游戏团队提供了一套兼具实操性与前瞻性的增长参考。未来，Unity 也将持续通过系列交流活动与技术解决方案，助力中国游戏开发者在全球市场实现高质量、可持续的业务增长。\n关于 Unity\nUnity (纽约证券交易所:U) 是全球领先的创作者工具平台，赋能创作者进行实时游戏、广应用和体验的跨平台开发和增长，支持平台包括手机、PC、游戏主机和空间计算。如需了解更多信息，请访问 Unity.com。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Unity Ads线上分享：游戏出海素材创意与规模化增长方法",
+      "what": "Unity U:LIVE第二期线上直播于2026年12月2日举行，Unity与AppsFlyer嘉宾围绕游戏出海买量的创意策略、测试淘汰机制、AI提效及跨渠道素材数据管理分享方法。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "d4d55354ec8169cb",
+      "title": "欢迎来到新联邦：《鸣潮》4.0版本前瞻小记",
+      "url": "https://www.gcores.com/articles/223476",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "机核"
+      ],
+      "published": "2026-12-14T07:39:58+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "《鸣潮》马上就要迎来4.0版本了。 想想第一次在广州玩到《鸣潮》内测版本的时候， 我还真没想到自己会在这个世界里待上这么久。从今州到黑海岸，再从拉古那一路走到七丘，这两年多里，我不仅跟着漂泊者去了不少地方，也见证了《鸣潮》斩获一个又一个奖项，被越来越多的玩家所熟知。 这么说来，我也算是一路看着这款游戏成长起来的——突然有了股老父亲般的“登味儿”，实在是有点儿不好意思。 仔细一算，光是过去这一年，我就在《鸣潮》中经历了好几场跌宕起伏的冒险：从初次踏入拉海洛，以新生的身份走进星炬学院，到后来与爱弥斯重逢，与伙伴们一同面对阿列夫一带来的危机。等到拉海洛的故事告一段落，我又回到了熟悉的瑝珑，与穗穗一同踏上寻找秧秧的旅途。 不知不觉间，漂泊者的足迹已经从星炬学院一路延伸到了玄方地界。而随着4.0版本“永明的烬焰”即将开启，身为漂泊者的我也将迎来下一个目的地——新联邦。 就在前些天，受库洛游戏的邀请，我再次来到了广州，参加《鸣潮：永明的烬焰》的线下试玩会。不过，受限于当时的试玩时间，我对新联邦的了解还只是个皮毛。在12月11日晚播出的4.0版本前瞻通讯中，库洛进一步介绍了这片土地，以及新篇章中等待着漂泊者的种种冒险。其中既有我在试玩时已经体验过、并且颇为喜欢的内容，也有一些当时还没来得及接触的新东西。 每年到了新篇章开启的时候，我都挺好奇库洛又会拿出些什么新东西来。而看完这次前瞻，我已经开始琢",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "欢迎来到新联邦：《鸣潮》4.0版本前瞻小记",
+          "url": "https://www.gcores.com/articles/223476",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-12T15:00:00+00:00"
+          "published": "2026-12-14T07:39:58+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 7.0142167013888885,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "想想第一次在广州玩到《鸣潮》内测版本的时候， 我还真没想到自己会在这个世界里待上这么久。从今州到黑海岸，再从拉古那一路走到七丘，这两年多里，我不仅跟着漂泊者去了不少地方，也见证了《鸣潮》斩获一个又一个奖项，被越来越多的玩家所熟知。\n这么说来，我也算是一路看着这款游戏成长起来的——突然有了股老父亲般的“登味儿”，实在是有点儿不好意思。\n仔细一算，光是过去这一年，我就在《鸣潮》中经历了好几场跌宕起伏的冒险：从初次踏入拉海洛，以新生的身份走进星炬学院，到后来与爱弥斯重逢，与伙伴们一同面对阿列夫一带来的危机。等到拉海洛的故事告一段落，我又回到了熟悉的瑝珑，与穗穗一同踏上寻找秧秧的旅途。\n不知不觉间，漂泊者的足迹已经从星炬学院一路延伸到了玄方地界。而随着4.0版本“永明的烬焰”即将开启，身为漂泊者的我也将迎来下一个目的地——新联邦。\n就在前些天，受库洛游戏的邀请，我再次来到了广州，参加《鸣潮：永明的烬焰》的线下试玩会。不过，受限于当时的试玩时间，我对新联邦的了解还只是个皮毛。在12月11日晚播出的4.0版本前瞻通讯中，库洛进一步介绍了这片土地，以及新篇章中等待着漂泊者的种种冒险。其中既有我在试玩时已经体验过、并且颇为喜欢的内容，也有一些当时还没来得及接触的新东西。\n每年到了新篇章开启的时候，我都挺好奇库洛又会拿出些什么新东西来。而看完这次前瞻，我已经开始琢磨，等到了新联邦，自己究竟该先去玩些什么了。\n说回来，在真正踏上游戏中的这片未知土地之前，线下试玩会倒是让我在现实中先体验了一把“新联邦之旅”。\n这次线下试玩会选在了一处本身就有着浓厚美式风情的场地，制作组则在原有的建筑与街景上融入了不少《鸣潮》的元素。街道旁停放着几辆颇有年代感的老式汽车，四周悬挂着新版本角色的大幅立绘。会场里还有一台能够将自己的照片直接打印成新联邦当地报纸《柯林奇日报》头版的装置，拿回家还能装裱起来。\n当然，既然来到了这么一座美式小镇，又怎么能少得了酒吧和烤肉呢？调酒师会为大家现场制作以不同游戏角色为主题的特饮，不远处还有不限量供应的烤肉。现场来自天南地北的内容创作者们也显得格外兴奋，三五成群地聚在一起，时不时就能听到他们的笑声。\n倘若不是会场深处还摆着等待大家试玩的电脑，我恐怕都快忘了自己是来参加一场游戏试玩会的了。\n说实在的，这次会场的设计还真挺对我胃口。相比于那些熟悉的游戏角色，街头的广告招牌、当地的报纸，乃至办理入境手续时盖在船票上的那枚印章……这些小玩意儿倒是真让我有了一种来新联邦旅游的错觉。\n如果说拉海洛给我留下最深印象的是那片白雪皑皑的土地，那么初次踏入布法罗山脉时，扑面而来的则是一股浓浓的美国西部风情——裸露的岩壁、随处可见的仙人掌，以及经过长年风化而形成的峡谷与沟壑。这些在西部电影中经常能够见到的景观，对于玩惯了《鸣潮》此前几个版本的我来说，倒还是挺新鲜的。\n而在广袤的西部荒野之中，漂泊者还能见到昔日城市的废墟。那些早已荒废的现代化建筑，与周围的自然景观形成了鲜明的反差。水面之下则有一座被巨大气泡包裹的繁华都市“旧伊甸”。荒漠、城市废墟、水下都市，几种截然不同的景观出现在同一片土地上，新联邦的美术风格比我最初想象的要丰富许多。\n这些废墟背后究竟藏着怎样的过去？生活在这片土地上的人们又有着怎样的故事？想必随着新联邦篇章的推进，漂泊者会逐渐找到这些问题的答案。\n除了这些等待发掘的历史谜团，布法罗山脉本身的自然环境也有一个让我眼前一亮的设计——全新的“异象天气”。\n布法罗山脉会在枯水季、丰水季与暴雨季之间流转。除了天气上的区别，不同季节的水位、生态环境乃至部分探索玩法也会随之改变。飓风、雷云与漩涡眼等自然奇观，也有着各自对应的探索玩法。在大世界任务“在雨季到来前”中，漂泊者还将跟随露希尔调查大盐湖泉，让当地的雨季如期到来。\n在试玩会上，我就亲眼看到了原本裸露在外的河床逐渐被上涨的河水所覆盖。明明是同一个地方，换了个季节，却又呈现出了一副不同的模样。考虑到这次《鸣潮》还首次开放了可以自由探索的水下区域，那些曾经在陆地上见过的景观被河水淹没之后，想必又会藏着不少值得探索的新鲜玩意儿吧。\n每次《鸣潮》开放新地图的时候，我都会放着主线不做，自己先在大世界里逛上一圈。而这次的布法罗山脉恐怕还得让我多转上个几圈。毕竟只见识过一个季节的布法罗山脉，又怎么能算是领略过这片土地的全貌呢？\n除了异象天气带来的环境变化，这次4.0还有另一项让我格外期待的新内容——可穿戴式机甲“隧铠”。\n早在此前公布的实机演示中，漂泊者穿着机甲在山脉间高速飞行，甚至潜入水中的画面就已经吸引了我的注意力。毕竟，能够在熟悉的世界里以这样一种全新的方式四处探索，本身就是一件挺新鲜的事情。不过真到了自己上手的时候，最先让我觉得有意思的反倒是隧铠的战斗能力。\n在三位共鸣者之间来回切换进行战斗，是《鸣潮》战斗系统的核心设计之一。尤其是在使用自己比较熟悉的阵容时，什么时候释放技能，什么时候切换角色，这些操作对玩家而言几乎都已经形成了肌肉记忆。隧铠的加入，则为这种原本相对稳定的“三角关系”带来了一些新的变数。\n3.0版本的科考摩托，就是库洛尝试将移动载具与角色战斗相结合的一个很好的例子。在接近敌人时，漂泊者可以先利用摩托发动攻击，再以此作为起手招式，衔接后续的一系列技能。不过，科考摩托在战斗中更多还是作为角色连段中的一环而存在，这次的隧铠则有着不同的定位。\n实际体验下来，它给我的感觉更像是队伍中的“第四名角色”。\n首先，隧铠拥有一套独立的战斗体系。除了普通攻击之外，它还有自己的技能和大招，漂泊者也可以在战斗过程中主动变身。在实际试玩时，我就经常会在原本熟悉的输出循环中，试着将某位共鸣者的攻击环节交给隧铠来完成，再切换至其他共鸣者，利用角色的变奏技能继续展开攻势。\n其次，隧铠并不是只有一种攻击方式——它拥有“探索模式”和“爆裂模式”两套战斗模组。在探索模式下，隧铠可以使用火炮和飞弹进行远程射击，部分技能还可以锁定敌人；切换至爆裂模式后，则会改用大剑进行近身攻击，并释放该模式专属的大招。\n上手之后，我发现这两种攻击方式之间的衔接非常流畅：先在飞行状态下对敌人进行一轮射击，紧接着利用冲刺贴近目标，顺势进行大范围斩击。由于隧铠能够在空中保持悬浮状态，面对一些原本不太方便应对的浮空敌人，漂泊者也可以直接操纵隧铠飞到与其相近的高度展开攻击。甚至在高速冲刺的过程中，漂泊者也能随时发动攻势，移动与攻击之间几乎没有什么割裂感。\n除此之外，隧铠还加入了协战机制。当玩家切换至其他共鸣者时，隧铠会自动进入协战状态，根据战斗情况释放特定技能，为队伍提供支援。这也让它不再只是一个需要玩家主动变身才能使用的独立战斗单位，而是能够在不同角色之间切换时，继续参与整套战斗流程。\n玩着玩着，我不禁开始琢磨起来：原本应该切换角色的地方，是不是可以先变身继续输出？而在利用隧铠打出一套连段之后，接下来又该让谁出场？明明还是自己熟悉的那几名共鸣者，玩起来却又有了不少新的花样。至于隧铠究竟能和哪些角色形成有趣的搭配，就留到正式版本上线之后再慢慢研究吧。\n不过，抛开配队不谈，单是操纵一台机甲这件事本身就挺好玩的。而且，隧铠还有一套属于自己的养成与改装系统。玩家可以通过提升属性等级和技能等级来强化机甲，也能对头部、上身、下身、推进器和武器等不同部位进行更换，甚至可以根据自己的喜好调整颜色和涂装。对于那些已经拥有不少共鸣者的玩家而言，琢磨着该给隧铠搭配一套什么样的外观，想来也是件挺有意思的事情。\n如果说科考摩托是《鸣潮》将探索载具与角色战斗相结合的一次尝试，那么隧铠无疑在这个基础上又往前迈了一步。它不再只是战斗连段中的一个环节，而是拥有了完整的战斗模组，甚至能够影响到原本由三名共鸣者组成的输出循环。\n比如在设计一场Boss战时，既然玩家已经具备了相当自由的空中作战能力，那么战斗的空间是不是也可以不再局限于地面？又或者通过一些特殊的敌人设计，让玩家在高速飞行与快节奏的战斗中找到更多的乐趣？\n这次前瞻中公布的“铠影跃升”与“战域交锋”，便是围绕隧铠展开的两项战斗挑战。从玩法的角度来看，隧铠的加入也能为制作组提供更多的设计思路。我已经有些迫不及待地想看看，库洛在今后还会利用机甲的这些能力，玩出些什么“新花样”来。\n比起战斗，我其实更喜欢穿着隧铠在大世界里四处闲逛。穿上这套机甲之后，原本熟悉的移动方式也有了不小的改变。除了常规的飞行与悬浮之外，隧铠还能够在空中完成俯冲、冲刺、翻滚等动作。当然，机甲本身也有独立的“耐力条”，加速飞行和爬升时会有所消耗，并不能毫无限制地使用这些能力。\n这次的布法罗山脉有着不少陡峭的山体。换作以前，在探索这样的地方时，我可能会习惯性地寻找一条比较容易攀爬的路线，但有了隧铠之后，很多时候直接飞过去就行了。\n不过，隧铠最让我觉得好玩的地方，倒不只是它让赶路变得更加方便。在布法罗山脉四处探索的时候，我发现自己会格外留意那些山体之间的缝隙，以及岩壁上大大小小的洞口。其实我完全可以飞到更高的地方，轻轻松松地越过眼前的山头。但操纵着隧铠在山脉之间穿梭，时不时来上一次急转弯，再找个地方“钻洞”，远比沿着一条直线飞到目的地好玩。\n要知道，对于开放世界游戏来说，移动能力越强，玩家就越容易无视地形本身。尤其是在拥有了飞行能力之后，原本需要花些心思才能穿越的峡谷、攀上的山峰，很可能就变成了从脚下一掠而过的风景。制作组显然在搭建地形时就已经考虑到了这一点。除了适合高速穿越的狭窄通道之外，地图中还有不少能够发挥机甲跳跃与悬浮能力的地形。即便没有明确的路线指引，每当看到这样的地形，也会让人忍不住想去试一试。\n有意思的是，在试玩的时候我就在想，既然隧铠的飞行玩起来这么过瘾，库洛会不会专门设计一些飞行竞速的关卡？没想到这次前瞻通讯中还真公布了专门为隧铠设计的跑酷赛道。看来等到正式版本上线之后，我又得在这些地方多刷上几圈了。\n除了在天上飞之外，隧铠还能够直接潜入水中。隧铠可以在水下生成一个空泡，让共鸣者在其中自由行动。前瞻通讯中，制作组还介绍了一个名为“海水寂静如心”的大世界任务，漂泊者可以借此进一步了解新联邦水下世界的景观、生态以及相关的探索玩法。不过试玩时，我并没有在水底逗留太久，具体还有哪些值得探索的内容，就等正式版本上线之后再慢慢研究了。\n说起来，这种在大世界里不急着赶路、单纯享受移动本身的乐趣，让我想起了3.0版本时骑着摩托在拉海洛闲逛的日子。那时候，我就喜欢一边听着歌，一边沿着高速公路兜风。有时候明明可以直接传送到目的地，却还是愿意花上那么几分钟，沿着公路骑上一段。\n这次穿上隧铠之后，我又找到了些类似的乐趣，只不过这回连公路都不需要了。\n当然，每当踏上一片陌生的土地，除了领略当地的风土人情，结识一些新的朋友也是漂泊者旅途中不可或缺的一部分。\n这次4.0版本率先登场的两位共鸣者，便是安娜与露希尔。\n先来说说“吸血鬼”安娜。她是一名热熔属性共鸣者，使用音感仪，可以在长枪与镰刀两种武器形态之间切换。按照前瞻通讯中的介绍，安娜可以适配“震谐”与“恒谐”两种模态的阵容，并且在触发“恒谐”响应时对敌人造成无视防御的伤害。\n至于角色设计，“吸血鬼”+“御姐”这两种元素算是完全正中了我的“好球区”。作为浮士德拍卖行的老板，有着“旧伊甸女王”之称的安娜，举手投足间都透着几分贵族气质。而在战斗演出中，无论是巨大的血月，还是随攻击动作一同绽放的玫瑰，都进一步烘托出了角色身上的哥特风情。\n而另一位新角色露希尔，则与安娜有着截然不同的气质。她的属性是衍射，头顶一对猫耳，既是一名淘金客，也是个心怀理想的正义骑士，身边还有一只名叫莫比的小沧龙作为搭档。\n不过，最让我没想到的是，她居然还是个钓鱼佬。在战斗时，露希尔还会用到自己的钓竿，并在积攒能量后骑乘莫比进行空中作战，为队友提供治疗与伤害增益。\n我个人特别喜欢露希尔进行蓄力射击时的演出。伴随着画面上下出现的黑边，她举枪瞄准敌人的样子，简直就像美国西部电影中两名枪手在荒凉小镇里对峙、一触即发的经典场景——这种被称为“Quick Draw Duel”（快速拔枪对决）的桥段，往往会通过枪手之间漫长的对峙，以及眼神、手部动作等细节的特写来营造紧张感，最终在拔枪射击的一瞬间将气氛推向高潮。\n这股子 Wild West 的味儿也太对了。要我说，库洛能不能再放飞一点儿，干脆跟《荒野大镖客》联动一下吧。\n当然，新联邦也不只有新面孔。对于已经玩了两年多的老玩家来说，这里还有一位熟悉的老朋友——卡卡罗。\n从《鸣潮》开服到现在，相信不少玩家都对这位来自新联邦的佣兵团首领有着颇深的印象。而随着漂泊者终于踏上了他的故乡，我们也有机会去进一步了解这位老朋友的过去。在4.0版本的奇谭任务“风沙散于荒野”中，漂泊者将与卡卡罗一同展开一段旅程，并在这个过程中逐渐揭开他的往事。完成任务之后，玩家还可以获得一把四星长刃“旧齿”。\n值得一提的是，随着新联邦篇章的开启，制作组还将会在之后继续推出新的奇谭任务。除此以外，在这次前瞻通讯所介绍的另一项大世界任务“废墟下的喧嚣”中，漂泊者还将与莉莉一同寻找昔日战友的墓碑，了解那段有关共鸣者战争的历史。\n这么看来，来到新联邦之后，除了结识新的朋友之外，漂泊者们恐怕还得花上不少时间，去听听这些老朋友的旧事了。\n不过，4.0版本值得关注的内容，并不只有新联邦的故事和新角色。\n对于一路玩过来的老玩家而言，新篇章的开启自然是件值得高兴的事情。但如今的《鸣潮》毕竟已经积累了两年多的主线故事，那些刚刚对这款游戏产生兴趣的玩家，恐怕还真得琢磨一下该从哪儿开始玩。\n为此，库洛也在新版本中做了不少优化，想要进一步降低新玩家的入坑门槛。除了能够让漂泊者提前前往新联邦的剧情直通车之外，制作组还进一步完善了“漂泊行迹”与角色教学功能，让玩家能够更方便地查找任务、确认探索进度，以及学习不同共鸣者之间的配合方式。\n新联邦各地还加入了一项名为“方块对决·命运博弈”的骰子玩法。漂泊者可以寻找不同的对手，与他们展开较量，并获得星声、异相声骸、隧铠涂装等奖励。另外，此前《鸣潮》与《赛博朋克：边缘行者》的联动卡池，也将在这个版本中迎来最后一次限时返场。数来数去，4.0版本还真有不少值得期待的东西。\n至于现在入坑到底还算不算晚，我倒是觉得每次大版本的上线都是一个不错的契机。毕竟，无论是刚刚入坑的玩家，还是像我这样已经玩了两年多的老玩家，新联邦都是一片陌生的土地。至于那里究竟还有些什么新鲜事儿，就等着漂泊者们自己去发现了。\n说起来，去年参加3.0版本线下活动时，我带回了一份星炬学院的入学通知书。这次从广州回来，我又带回了一顶牛仔帽。再过上几年，没准儿还真能攒下一堆漂泊者在索拉里斯各地旅行的纪念品呢。",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《鸣潮》4.0版本前瞻：新联邦地图、隧铠机甲与新角色",
+      "what": "机核作者参加《鸣潮》4.0版本“永明的烬焰”线下试玩并整理前瞻通讯内容，介绍新联邦布法罗山脉的异象天气与水下区域、可穿戴机甲“隧铠”的战斗和探索能力，以及新角色安娜、露希尔与卡卡罗相关任务。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "796e90c62331bf68",
+      "title": "《控制：共振》现已推出试玩Demo",
+      "url": "https://www.gcores.com/articles/223475",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "机核"
+      ],
+      "published": "2026-12-14T01:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "《控制：共振》现已推出试玩Demo。在这款由 Remedy Entertainment 开发、广受好评的动作角色扮演游戏中，玩家可以体验游戏的开篇章节，感受战斗系统的魅力，还能在撤离区的专属区域自由构建构筑。据悉试玩版提供两种难度供玩家选择： 剧情模式： 降低战斗难度，让你能更轻松地体验剧情。 普通模式： 游戏默认难度，敌人更强，战斗也更具挑战性。 完成第一个主线任务「醒来」后，还会解锁两个额外任务： 训练场： 位于撤离区的一处特殊区域。在这里，你可以尝试不同的构筑，与各种敌人交手，还能提前体验一些原本要到游戏后期才能解锁的超自然能力。 「深入天坑」剧情任务： 通过这项任务，你可以提前感受游戏中其他精彩任务的魅力。这里既有引人入胜的剧情，也有激烈战斗，还有令人惊叹、扭曲现实的视觉效果。 「深入天坑」一直深受玩家喜爱，因此我们决定将它加入试玩版，让新玩家也有机会体验。 完成第一个主线任务「醒来」后，玩家的存档进度将保留，并可在正式版中继续使用。入手正式版后，玩家可以接着试玩版的进度继续游戏。不过，训练场和「深入天坑」剧情任务中的进度不会继承至正式版。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "《控制：共振》现已推出试玩Demo",
+          "url": "https://www.gcores.com/articles/223475",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-14T01:00:00+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "战斗设计",
+      "is_analysis": false,
+      "age_hours": 13.6803278125,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n《控制：共振》现已推出试玩Demo\n体验游戏开篇剧情，运用各种能力，还能解锁一段额外的剧情任务\nYT17\n13 小时前\n发布于\n资讯\n《控制：共振》现已推出试玩Demo。在这款由 Remedy Entertainment 开发、广受好评的动作角色扮演游戏中，玩家可以体验游戏的开篇章节，感受战斗系统的魅力，还能在撤离区的专属区域自由构建构筑。据悉试玩版提供两种难度供玩家选择：\n剧情模式：\n降低战斗难度，让你能更轻松地体验剧情。\n普通模式：\n游戏默认难度，敌人更强，战斗也更具挑战性。\n完成第一个主线任务「醒来」后，还会解锁两个额外任务：\n训练场：\n位于撤离区的一处特殊区域。在这里，你可以尝试不同的构筑，与各种敌人交手，还能提前体验一些原本要到游戏后期才能解锁的超自然能力。\n「深入天坑」剧情任务：\n通过这项任务，你可以提前感受游戏中其他精彩任务的魅力。这里既有引人入胜的剧情，也有激烈战斗，还有令人惊叹、扭曲现实的视觉效果。 「深入天坑」一直深受玩家喜爱，因此我们决定将它加入试玩版，让新玩家也有机会体验。\n完成第一个主线任务「醒来」后，玩家的存档进度将保留，并可在正式版中继续使用。入手正式版后，玩家可以接着试玩版的进度继续游戏。不过，训练场和「深入天坑」剧情任务中的进度不会继承至正式版。\n控制：共振\n游戏\n11\n1\n最热资讯\n文章精选\n对于《影之刃零》相当遗憾\n资讯\n《生化危机：安魂曲》荣获年度最佳，《影之刃零》1%票差惜败金摇杆\nYT17\n2026-11-12\n56\n83\n出乎意料\n资讯\n最后冲刺:《刺客信条：影》首发支持Steam Deck游玩\nYT17\n2025-03-17\n17\n28\n感兴趣的玩家不要错过了\n资讯\n特别好评武侠游戏：《天命奇御二》Xbox版现已发售\nYT17\n2024-10-24\n18\n16\n评论区\n发送\n共 12 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《控制：共振》推出试玩Demo，含开篇剧情与额外任务",
+      "what": "Remedy Entertainment开发的《控制：共振》现已推出试玩Demo，玩家可体验开篇章节、战斗系统与撤离区构筑，并选择剧情或普通难度；完成首个主线任务「醒来」后可解锁训练场和「深入天坑」剧情任务，主线存档可继承至正式版。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "95f960b761d659a8",
+      "title": "在线派对游戏《你画我猜》现已推出“漫画模式”更新",
+      "url": "https://www.gcores.com/articles/223480",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "机核"
+      ],
+      "published": "2026-12-14T00:45:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "在线派对游戏《你画我猜》现已推出“漫画模式”更新更新。据悉，漫画模式是一种支持 2-16 位玩家的全新游戏模式。玩家将和朋友们轮番执笔，共创属于自己的漫画，最后在漫画展会上售卖它们。默认设置下，玩家只能看到漫画标题和当前画格的前两幅画格，所以要发动聪明的小脑瓜和最佳绘画实力才能让故事精彩继续。 开发团队表示，希望这个模式能提供充足的空间让大家可以自由地探索尝试，玩出想要的感觉：无论是时间更充裕的绘画轮次，还是更长的漫画（更多分格），甚至可以同时显示所有已画完的分格，让创作过程能够更具连贯性。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "在线派对游戏《你画我猜》现已推出“漫画模式”更新",
+          "url": "https://www.gcores.com/articles/223480",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-14T00:45:00+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 13.9303278125,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n在线派对游戏《你画我猜》现已推出“漫画模式”更新\n好耶\nYT17\n13 小时前\n发布于\n资讯\n在线派对游戏《你画我猜》现已推出“漫画模式”更新更新。据悉，漫画模式是一种支持 2-16 位玩家的全新游戏模式。玩家将和朋友们轮番执笔，共创属于自己的漫画，最后在漫画展会上售卖它们。默认设置下，玩家只能看到漫画标题和当前画格的前两幅画格，所以要发动聪明的小脑瓜和最佳绘画实力才能让故事精彩继续。\n开发团队表示，希望这个模式能提供充足的空间让大家可以自由地探索尝试，玩出想要的感觉：无论是时间更充裕的绘画轮次，还是更长的漫画（更多分格），甚至可以同时显示所有已画完的分格，让创作过程能够更具连贯性。\n游戏\n你画我猜\n5\n0\n最热资讯\n文章精选\nGadio Spec\n《永生》·下篇：那等待主人归来的狗，在永恒的臂弯中死了 | 博尔赫斯 迷宫与顿悟 Vol.2.5\nLazzykin... 等 2 人\n1 小时前\n22\n3\n今天，正式踏入白银城！\n有感而发\n在《白银之城》里，除了当侦探，我竟然还能当个“日子人”？\n雪豆\n1 小时前\n15\n3\n44:19\n会员专享\n卸载QQ之后，录音笔VOL.846\n柏亚舟 等 3 人\n5 小时前\n69\n39\n评论区\n发送\n共 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《你画我猜》推出“漫画模式”更新",
+      "what": "在线派对游戏《你画我猜》上线“漫画模式”，支持2至16位玩家轮流执笔共创漫画，并在漫画展会上售卖。默认设置下玩家只能看到漫画标题和当前画格的前两幅画格。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "92e3ddb5335b0d75",
+      "title": "八位堂杯·街霸同盟赛圆满收官，格斗游戏的光芒属于每一份热爱",
+      "url": "https://www.gameres.com/901203885.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 2,
+      "sources": [
+        "GameRes",
+        "机核"
+      ],
+      "published": "2026-12-14T03:32:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "八位堂杯·街霸同盟赛年度总决赛12月12日于深圳收官，赛事横跨八个月，设多元赛制与线下嘉年华，低门槛覆盖各类格斗爱好者，彰显全民热爱内核。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "八位堂杯·街霸同盟赛圆满收官，格斗游戏的光芒属于每一份热爱",
+          "url": "https://www.gameres.com/901203885.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-12-14T03:32:00+00:00"
+        },
+        {
+          "title": "格斗迷的年末狂欢，八位堂杯年度总决赛观赛小记",
+          "url": "https://www.gcores.com/articles/223486",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-14T03:00:00+00:00"
+        }
+      ],
+      "score": 25,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 3
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 11.146994479166667,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "「八位堂杯·街霸同盟赛 年度总决赛」于12月12日在深圳南山风华大剧院火热开赛。当最后一声“KO”响彻深圳南山区风华大剧院，经过几个小时的激烈对战，赛事圆满收官。更专业，更有趣！从4月3日的揭幕战到12月12日总决赛决战，这场横跨八个月的格斗盛宴，终于在岁末交出了完美的答卷。\n当日下午，总决赛流程丰富、看点密集，多位嘉宾、参赛选手，以及众多格斗游戏爱好者齐聚一堂，共同见证了这场年终对决的每一个高光时刻。深圳市委宣传部、深圳市文化广电旅游体育局、南山区委宣传部、南山区文化广电旅游体育局、招商产园、深圳市游戏产业协会等单位相关负责人到场支持。\n开场仪式上，八位堂党支部书记&首席设计师李伟凌致辞时表示：八位堂杯让格斗竞技更有温度，打破职业赛场的隔阂，容纳每一份热爱，多一份轻松的乐趣。也恭喜获得Evo Japan2027参赛支持的选手，期待他们在国际舞台展现中国格斗新生代的力量！\n个人赛环节，奈欧和dible分别赢得「高校赛总决赛」和「大众赛总决赛」冠军，获得由八位堂(8BitDo)赞助提供的「Evo Japan 2027」参赛支持。\n组队赛环节，Ray哥、尚在天国、楚天明、阿法欺等知名up主跨圈作战，联手呈现精彩的格斗嘉年华！组队赛最终由队长村肉率领队员Ray哥、小徐、超级气球赢得年度总决赛冠军，加冕最强战队荣誉！\n颁奖典礼结束后，主办方还特别设置了冠军选手与现场观众的互动环节。几位冠军选手走下舞台，与热情的粉丝们合影签名，将赛场上的高光时刻延续到了场下。现场互动气氛热烈，粉丝们纷纷拿出自己珍藏的街霸周边和手柄请选手签名。至此，这场年度格斗盛宴画上了圆满的句号。\n首届八位堂杯·街霸同盟赛由国际知名游戏外设厂商“八位堂”主办、深圳市南山区文化广电旅游体育局指导、菠动拳承办。本次大赛获得了南海意库、深圳市游戏产业协会、风华大剧院、广东（深圳）游戏出海服务中心、GTW钢头娃、3DMGAME、机核网、游民星空、游戏动力和杉果等合作伙伴的大力支持，共同为格斗游戏爱好者打造了一场专业、纯粹又充满热情的年度盛会。\n八个月，一场关于热爱的长跑\n如果说一场赛事的长度可以用时间来丈量，那么八位堂杯给出的答案是八个月。自4月3日揭幕战打响，赛事先后覆盖高校赛、大众赛与KOL选秀，从校园到社区，从职业选手到民间草根，不设年龄、性别与段位门槛。数千名选手报名参与，让每一个怀揣格斗梦的玩家，都拥有了站上舞台的机会，真正做到“更专业，更有趣”。\n这份“低门槛、高包容”的定位，恰恰回应了格斗电竞长久以来的痛点：热情从不稀缺，稀缺的是可持续参与的入口。八位堂杯用八个月的赛程证明，格斗游戏从来不只是少数高手的专属，它属于每一个愿意按下按键的人。\n更妙的是全新的4v4线下组队赛制，队伍构成——职业选手、UP主、大学生、民间高手混编组队。当职业选手的严谨遇上民间高手的野路子，当校园新秀碰上老牌达人，身份的壁垒被打破，擂台上碰撞出的火花，远比赛果本身更耐人寻味。\n不止于赛，一场沉浸式的格斗嘉年华\n自由对战区里，被玩家称为“毕业级Hitbox”的天刃星Pro开放体验——这款旗舰级街机控制器，曾助力小宝拿下CPTWW天下斗士赛中国大陆赛区总冠军，竞技性能早已得到实战验证。\n赛后的签名互动环节，让粉丝得以与偶像近距离接触；春丽、嘉米、韩蛛俐、不知火舞等经典角色的Coser巡游，入场专属定制礼盒、场间随机掉落的新款外设，让每一位到场玩家都满载而归。台上是对抗，台下是狂欢，共同汇成这个冬日最炽热的格斗记忆。\n从硬件厂商到赛事主办，角色升级\n对八位堂而言，这场赛事的意义远超一次品牌营销。作为国际知名的游戏外设厂商，八位堂此番从硬件提供者转身成为赛事主办方与运营者，完成了一次关键的角色升级。\n这份升级的背后，是对格斗游戏生态的深度投入。当外设品牌开始深度介入赛事，“品牌方—选手—赛事—内容”的完整闭环得以形成。格斗电竞的构建，不再只是游戏厂商或第三方赛事公司的专利；一个更开放、更可持续的生态，正推动着这项运动从“小众竞技”走向“全民狂欢”。\n八个月的长跑画上句点，但热爱没有终点。【奈欧】、【Dible】和【村肉】的登顶固然值得喝彩，但八位堂杯·街霸同盟赛的真正意义，远不止于一个冠军的诞生——它让更多人看见，格斗游戏的光芒，属于每一个愿意为热爱按下按键的普通人。\n热爱不息，下一场对决，我们来年再见。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "八位堂杯街霸同盟赛收官：高校、大众与组队赛制",
+      "what": "八位堂杯·街霸同盟赛年度总决赛于12月12日在深圳举行，奈欧、dible分获高校赛与大众赛冠军，村肉率队夺得4v4组队赛冠军；赛事自4月3日揭幕，覆盖高校、大众与KOL选秀。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "6e5a047394abb016",
+      "title": "Explore Post-Apocalyptic America in This Soulslike FPS from Half-Life 2's Art Director",
+      "url": "https://80.lv/articles/explore-post-apocalyptic-america-in-this-soulslike-fps-from-half-life-2-s-art-director/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-14T12:37:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Guns of Eschaton introduces new ways to play a shooter.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Explore Post-Apocalyptic America in This Soulslike FPS from Half-Life 2's Art Director",
+          "url": "https://80.lv/articles/explore-post-apocalyptic-america-in-this-soulslike-fps-from-half-life-2-s-art-director/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-14T12:37:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 2.063661145833333,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Explore Post-Apocalyptic America in This Soulslike FPS from Half-Life 2's Art Director\nGuns of Eschaton introduces new ways to play a shooter.\nIf you like Half-Life 2, Dishonored, Prey, Fallout 4, or Wolfenstein: The New Order, check out this newly released soulslike FPS set in a world designed by Viktor Antonov, the art director behind Half-Life 2 and Dishonored. Guns of Eschaton from Eschatology Entertainment and 4Divinity aunched on December 8, 2026, and has received a warm reception on Steam.\nPlayers assume the role of a fragile human in the wasteland shaped by dust, broken history, and occult horror, as they try to find their way home. Armed with a Colt and driven by a killer's instincts, the player embarks on a journey through a haunted version of the American South, filled with ruined towns, mysterious roads, strange machines, and monsters. The game's factions draw inspiration from real-world mythologies, reimagined in a world shaped by the apocalypse.\nGuns of Eschaton is not a fast-paced shooter. Instead, it values strategy and requires players to weigh every move. The game promises a different kind of shooter that challenges familiar FPS instincts. The arsenal includes over 20 weapons inspired by 19th-century guns. If players don't learn how to handle them, some weapons may kill them faster than their enemies. You also need to use the right ammunition against the right monster.\nPlayers must study their enemies, find their weaknesses, and plan their moves carefully. They can use different ammunition types, parries, dashes, and occult abilities to survive, adapting their tactics to each encounter. Guns of Eschaton supports both solo play and two-player co-op.\nWishlist on Steam and subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《Guns of Eschaton》发售：魂系第一人称射击游戏",
+      "what": "Eschatology Entertainment与4Divinity开发的魂系第一人称射击游戏《Guns of Eschaton》于2026年12月8日发售，世界由《半条命2》美术总监Viktor Antonov设计，玩家在末世美国南部求生，支持单人及双人合作。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "50f4cfb7f5a54d4f",
+      "title": "Hollow Knight: Silksong Tops 250K Steam Players After Sea of Sorrow Launches",
+      "url": "https://80.lv/articles/hollow-knight-silksong-tops-250k-steam-players-after-sea-of-sorrow-launches/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-14T12:30:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Hollow Knight: Silksong’s free expansion takes Hornet to Pharloom’s forgotten sea, and you can start exploring midway through Act 2.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Hollow Knight: Silksong Tops 250K Steam Players After Sea of Sorrow Launches",
+          "url": "https://80.lv/articles/hollow-knight-silksong-tops-250k-steam-players-after-sea-of-sorrow-launches/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-14T12:30:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 2.1803278125,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Hollow Knight: Silksong Tops 250K Steam Players After Sea of Sorrow Launches\nHollow Knight: Silksong’s free expansion takes Hornet to Pharloom’s forgotten sea, and you can start exploring midway through Act 2.\nHollow Knight: Silksong reached 253,276 concurrent players on Steam on December 11, when Team Cherry released Sea of Sorrow, the game’s first major expansion. The surge put Silksong back among Steam’s 10 most-played games more than a year after its debut, according to PC Gamer.\nThis is roughly 43% of Silksong's highest Steam player count ever, which was 587,150 players. This happened on September 6, 2025, two days after release.\nIn Sea of Sorrow, Hornet will explore caves and islands, searching for treasures and encountering sea bugs and raiders while gaining new abilities and a new crest. The music for the expansion was composed by Christopher Larkin.\n\"A new crest, new tools, new quests, new friends, new foes, and new secrets - all these and more await those brave enough to plunge into the salt-stricken ocean! And, of course, your adventures will once again be accompanied by a beautiful, melancholy score by Christopher Larkin.\"\nTo access Sea of Sorrow, please update your game to receive it for free. The entry point is located halfway through Act 2. For those who have progressed further in their game, there will be a new wish on Bellhart's wishwall to lead you to the expansion.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《空洞骑士：丝之歌》免费扩展上线，Steam同时在线超25万",
+      "what": "Team Cherry于12月11日推出《空洞骑士：丝之歌》首个大型免费扩展“Sea of Sorrow”，Steam同时在线玩家达253,276人，约为该作历史峰值587,150人的43%。扩展包含新区域、能力、纹章与任务，入口位于第二幕中段。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-15489e2ed4",
+      "source_url": "https://www.gamesindustry.biz/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "b85accde1191f901",
+      "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+      "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GamesIndustry"
+      ],
+      "published": "2026-12-14T11:38:40+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "UPDATE : Esports organisation Fnatic has been bought out of administration by a consortium of investors including previous backer Boostrap Europe and its original founder Sam Mathews, along with established esports investors Karl Flores and Dave Harris.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+          "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+          "source": "GamesIndustry",
+          "lang": "en",
+          "published": "2026-12-14T11:38:40+00:00"
         }
       ],
       "score": 22,
@@ -68,405 +622,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 22.71717604361111,
+      "age_hours": 3.035883368055556,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\nGPASS会员\n收藏\n历史\n消息\n128:52\n55.6k\n参与者\nRyoma\nNadya\n说书人Jerry\n高朋满座，核周报 12.12\n并无悬念\n22 小时前\n发布于\nGadio News\n本期时间轴制作：佟和\n本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。\n影之刃零\n街头霸王6\nMina the Hollower\nGTA6\n游戏\n资讯\n268\n27\nGadio News\n15267 人关注\n订阅\n87:04\n133.3k\nGadio News\n规则是流动的，核周报 11.14\nRyoma 等 4 人\n2026-11-14\n435\n175\n104:30\n100.5k\nGadio News\nR星炸了，核周报 1.24\nRyoma 等 3 人\n2026-01-24\n356\n237\n108:14\n185.8k\nGadio News\n遥遥领先，核周报8.22\nRyoma 等 4 人\n2026-08-22\n538\n437\n评论区\n发送\n共 121 条评论\n热门\n最新\n时刻\n回到顶部\n外观样式\n建议反馈",
+      "body": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors\nUPDATE: Previous lender Bootstrap Europe leads consortium including company founder; firm acknowledges \"significant impact\" on crowdfunders and previous investors\nUPDATE: Esports organisation Fnatic has been bought out of administration by a consortium of investors including previous backer Boostrap Europe and its original founder Sam Mathews, along with established esports investors Karl Flores and Dave Harris.\nThe company described it as a \"pre-pack deal\", which refers to a firm lining up new buyers before it enters administration. This means that the business can continue to operate as a going concern, while wiping out debts owed to unsecured creditors of the original firm. This is thought to include those who backed the firm in a 2020 crowdfunding round, which raised £1.7m on investment platform CrowdCube.\nThe company said that it and its new owners \"recognise the significant impact the administration may have on former shareholders and crowdfunding investors, many of whom backed the organisation for years,\" but that the deal \"enables the continuation of Fnatic’s rosters and its support for players past and future, and is driven by core staff who have made Fnatic what it is today.\"\nAs part of the change, Mathews will be replaced as CEO by Anna Baumann, who has previously held leadership roles at other esports firms including ReKTGlobal and Rogue. Jakob Lund Kristensen, co-founder of Dutch esports firms Astralis and Blast, has also joined as Chief Commercial Officer, while Fnatic Co-founder Patrik Sättermon remains as Chief Gaming Officer.\n\"It's no secret that we, along with others in the industry, have faced huge financial and operational struggles in recent years, despite global esports viewership continuing to rise,\" said Mathews in a press release. \"This acquisition brings a new lease of life and the opportunity to turn that around, with a focused, dedicated team ready to enter what we believe is the beginning of a new era for esports.\"\n“Fnatic has a remarkable competitive legacy and an extraordinary global community,\" said Baumann. \"Our ambition is to build a sustainable, resilient, and high-performance organisation that sets the benchmark for the next cycle of esports.”\nORIGINAL STORY: London-based esports organation Fnatic has entered administration.\nAs The Esports Advocate reports, venture debt lender Bootstrap Europe filed court notices in London on December 9 to appoint administrators for Fnatic, its parent company Sannpa Limited, and Deathbrush Ltd.\nA secured lender like Bootstrap Europe can initiate administration out of court and without notice to the company under UK law.\nEsports Advocate noted that as of December 13, \"Companies House still listed all three companies as active, with no notice of an administrator’s appointment, and The Gazette carried no insolvency notice for them.\"\nIt is unclear whether administrators have formally assumed control, whether Fnatic's leadership supports the process, or if a potential buyer has been identified. Fnatic's 2025 accounts deadline at Companies House is December 30.\nIn recent years, Fnatic has experienced declining revenue, continued losses, and increased borrowing.\nEsports Advocate noted that in 2024, revenue dropped 18.6% to £14.5 million, with a £3.9 million loss, on top of a £5.4 million loss in 2023. Partnership income fell 30% after two key partners unexpectedly left.\nBy the end of 2024, Sannpa had £46.6 million in accumulated losses, £2.2 million in cash, and £1.7 million in net assets.\nLoans carried high interest rates of 10% and 11.5% at the end of 2024, following repayment of a 20% loan. After year-end, $4.5 million in convertible loan notes were issued.\nFnatic also explored a potential sale in 2025, targeting a valuation of approximately £100 million. However, the sale did not occur.\nThe organisation was founded in 2004 by Sam Mathews and Anne Mathews. Fnatic raised $7 million in funding in 2017, followed by an additional $19 million in 2019 when it appointed new leadership.\nFnatic raised another $10 million in 2020 – during which it offered fans the chance to raise money for the company via Crowdcube – then $17 million in 2021, with plans to open an office in Japan.",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "机核周报：TGA奖项结果与多款新作预告汇总",
-      "what": "机核周报12.12期汇总TGA奖项结果：《GTA6》获包括年度游戏在内的7项大奖，《影之刃零》获最佳动作游戏；典礼公布《生化奇兵 永昼》《不义联盟3》《装甲核心：囚徒守夜》等新作，以及《巫师4》《地铁2039》等游戏的新预告。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "c8fed19f89915623",
-      "title": "Behaviour独立游戏新厂牌Miss Behaviour 携手小团队打造惊悚体验，首次亮相 WePlay",
-      "url": "https://www.gcores.com/articles/223440",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-12T02:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。 惊悚又独特 Miss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。 凭借打造《黎明杀机》及Behaviour Interactive超过一亿玩家社区的经验，Miss Behaviour 为独立开发者提供发行资源与玩家群体支持，助力他们将雄心勃勃的恐怖游戏创意变为现实。Miss Behaviour 希望支持勇于突破的作品，挑战人们对恐怖游戏的传统认知，同时为玩家带来令人不寒而栗的体验。 目前，Miss Behaviour 发行阵容包括： 《It Has My Face 镜杀 》 Steam地址： https://store.steampowered.com/app/2506530/ 一款第一人称恐怖 Roguelite 游戏，围绕躲藏、搜寻以及猎杀自己的克隆体展开。玩家必须在人群中找出自己的分身，赶在它发现自己之前将其追踪出来。玩家可以利",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Behaviour独立游戏新厂牌Miss Behaviour 携手小团队打造惊悚体验，首次亮相 WePlay",
-          "url": "https://www.gcores.com/articles/223440",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-12T02:00:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 35.71717604361111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Miss Behaviour 团队与《黎明杀机》《七日杀》和《暗黑地牢》一同参展WePlay。活动已于 11 月 21 日至 22 日举行。Miss Behaviour 作为 Behaviour Interactive 的独立游戏发行品牌，在加拿大展馆及 Behaviour 展台亮相，展示了一系列即将推出的恐怖游戏。\nMiss Behaviour 在《黎明杀机》十周年直播活动中首次公布，是 Behaviour Interactive 旗下专注于独立恐怖游戏的发行品牌，致力于发掘并扶持新一代优秀恐怖游戏。\n凭借打造《黎明杀机》及Behaviour Interactive超过一亿玩家社区的经验，Miss Behaviour 为独立开发者提供发行资源与玩家群体支持，助力他们将雄心勃勃的恐怖游戏创意变为现实。Miss Behaviour 希望支持勇于突破的作品，挑战人们对恐怖游戏的传统认知，同时为玩家带来令人不寒而栗的体验。\n目前，Miss Behaviour 发行阵容包括：\n一款第一人称恐怖 Roguelite 游戏，围绕躲藏、搜寻以及猎杀自己的克隆体展开。玩家必须在人群中找出自己的分身，赶在它发现自己之前将其追踪出来。玩家可以利用潜行、搜集到的武器和有限弹药，谨慎规划每一次遭遇；稍有不慎，猎人就可能沦为猎物。\n由 Miss Behaviour 与 Digital Pajamas 联合发行的恐怖跑酷游戏。故事发生在 1992 年，地点是 66 号公路旁废弃已久的达尔顿恐龙乐园。玩家需要奔跑、跳跃、攀爬、蹬墙、弹跳和滑行，躲避潜伏在废弃恐龙园区中的生物，努力活下来。\n《Mr. Magpie's Harmless Card Game 喜鹊先生贪心卡牌》\n一款超现实企业恐怖题材 Roguelike 卡组构筑游戏。玩家将置身于一间扭曲的职场，由一位精神失常的木偶主持人掌控全局。游戏融合了受扫雷启发的推理机制与“见好就收”玩法，玩家需要赚钱、寻找线索，并决定何时收手，以免局势彻底失控。\n一款融合烹饪模拟玩法的异常现象恐怖游戏。玩家将在夜间制作并向深夜顾客出售甜甜圈，同时留意他们身上是否出现异常。当被附身的顾客现身，厨房便会变成生死竞速现场：玩家必须赶紧逃往安全屋，否则就会被困在永无止境的噩梦中。\nMiss Behaviour 与 Digital Pajamas 欣然宣布，由 Scary Kid Studios 开发的音乐恐怖冒险游戏 《Don’t Fret 勿惧弦外》现已登陆 Steam、PlayStation 5 和 Xbox Series X|S。\n玩家将扮演一把拥有生命的吉他弗品特，探索发生异变的音乐学校和声高地。你将运用声音的力量和各种音乐工具克服障碍，躲避追捕你的恐怖生物，并小心行动，争取在六根琴弦完好无损的情况下逃出生天。\n与 Miss Behaviour 发行的其他作品一样，购买并游玩 《Don’t Fret 勿惧弦外》 的玩家还将有资格获得《黎明杀机》专属奖励。Steam 玩家也可以购买限时捆绑包，享受 28% 折扣；优惠截至 2027 年 1 月 4 日。\n请注意，《黎明杀机》奖励与 Steam 捆绑包促销无关。购买 《Don’t Fret 勿惧弦外》 后，玩家可随时兑换奖励，不受购买时间影响。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Behaviour独立恐怖发行品牌Miss Behaviour携阵容亮相WePlay",
-      "what": "Behaviour Interactive旗下独立恐怖游戏发行品牌Miss Behaviour在WePlay展会加拿大展馆及Behaviour展台亮相，展示多款即将推出的恐怖游戏，并宣布音乐恐怖冒险游戏《Don't Fret 勿惧弦外》已登陆Steam、PS5和Xbox Series X|S。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "468d499ad3a8cb07",
-      "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
-      "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-11T18:10:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "For years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
-          "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-11T18:10:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 43.55050937694444,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream\nFor years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.\nHi, I am Andris Merkulovs. I run Monetizr, a company that connects brands with the hundreds of millions of Gen Z and Millennial players who open a mobile game every single day. I spent a long time watching brand money circle our industry without ever landing. Gaming is one of the biggest media channels in the world, yet most advertisers still do not treat it that way. I want to walk through why that gap exists, what we have learned trying to close it, and why I believe your non-paying players are worth far more than most studios assume.\nWe Started With the Top 1% of Paying Customers, Then We Flipped It\nWhen we founded Monetizr, we initially focused on whales (VIP spenders). Picture a hardcore game where you reach level 90. Nobody else is there, and you have no way to show the world that you are one of the best. We (studios) want to celebrate those players, keep them around, and make them feel special, so we create merchandise for them. After our whale-watching, we realized one thing mattered more than the merchandise itself: building a moment inside a game that makes a player want to lean in and interact, rather than look away.\nIn 2023, we rebuilt the company from the ground up based on our lessons learned. We kept the name Monetizr because it aptly describes the goal of turning an audience into revenue. We changed what sat at the center of that moment: instead of directly offering merchandise, the reward became an ad. And instead of designing for the small share of players who spend, we pointed everything at the players who do not.\n\"We were designing for whales, so we captured their attention by design. Then we flipped the model and got the same attention from everyone who was not paying.\"\nThat flip is the entire idea. In a free-to-play game, only one or two players out of a hundred ever open their wallet. The other 98% or 99% are usually treated as a cost to be tolerated. We think they are an audience to be served, and a real source of income that has nothing to do with in-app purchases.\nPlayers Don't Hate Ads; They Hate Bad Ads\nMost in-game advertising has earned its bad reputation. You are in the middle of a level, the game freezes, and you are forced to sit through a video you never asked for. Of course, players hate that. When Electronic Arts said publicly that more in-game advertising needs to be part of gaming's future, I was glad to hear it, because the problem was never advertising. The problem was interruption.\nThe studios we work with think like behavioral designers. They place the brand inside a reward the player already wants, so watching or playing an ad becomes a choice with something on the other side. The player decides to engage, and that single change turns the whole experience around.\nThe numbers back this up. Through a free public resource we call Black Belt, we published data from 500 of the top campaigns we ran last year, spanning packaged goods, automotive, finance, and more. What we see is not what most people expect from advertising.\n\"On average, we see more than 37 seconds of attention time and video completion above 95 percent. People choose to watch, and they finish.\"\nSome brands hold a player's attention for three minutes or more. Others see players hand over an email address or phone number in exchange for a coupon or an in-game reward, showing how willing people are to engage when the value is real. This is not attention that was stolen. It is attention that was earned.\nSo Why Has the Brand Money Not Arrived?\nHere is the puzzle I keep getting asked about. Investment in playable ads is climbing fast, close to double what it was. Yet forecasts show in-game advertising's share of total digital ad spend actually shrinking. Both things are true at once, and the reason comes down to two missing pieces.\nAgain, ad delivery is not the problem; that part works, and it works at scale. What does not yet work well enough is targeting and measurement, and those are the two things brand advertisers care about most.\nStart with targeting. I spent years selling internet and television airtime before this, and advertisers have always thought in titles. They want to be on the most popular show, or in this case the most popular game, because they assume their customer is there. The trouble is that the biggest audience is rarely the right audience. You reach a huge crowd and pay for enormous numbers of people who will never buy your product. Targeting by game category does not fix it either. The people who go to the gym are not the ones playing the muscle-building idle game, and that mismatch repeats across almost every category.\nThe better approach is the one television eventually learned. You target the person, not the program. We build audience segments from real signals, including first-party data the players have chosen to share and historic payment information, and we partner with dozens of data and payment companies, who assemble them.\n\"We do not go after a game. We go after the individual device IDs inside it.\"\nThat precision is why our attention numbers and completion rates run so high. When the audience is right, the results follow. For players who have not shared their data, which is a completely fair choice, we use a lookalike model to reach similar people without relying on them personally.\nThen there is measurement. For years, the companies that thrived in mobile advertising were the ones that could prove an install. You show an ad, someone downloads a game, and you know exactly what you earned back. That loop is clean, and it made game installs a goldmine. Brands that sell off a store shelf never had it. How do you prove that an ad shown inside a mobile game led someone to buy a drink at their local grocery store, when that same shopper also saw the brand on TV and across digital? That question has kept CPG budgets cautious for years, and we set out to answer it. Through close, hands-on work with leading US retail media networks, we have closed that loop. We measure our in-game campaigns against real purchase data, and they drive sales for CPG brands. For brand marketers, in-game advertising is now more than a way to reach people. It is a media channel that can drive market share.\nWhere This Idea Goes Next\nAt Cannes Lions and NYC AdWeek this year, the conversation among brands was the same one it has been for a while: they want personalized experiences for a single person, delivered at massive scale. Artificial intelligence might make that possible, and gaming contains a wealth of information about how people actually behave.\nWe integrate with game studios through a software kit that lets us collect first-party data and player interests with permission. Once an ad reaches a player, it can respond and adapt through brief interactions, so the experience feels tailored to that person rather than blasted at everyone.\nI also believe the way brands buy this media is about to get much simpler. Picture an advertiser describing an audience in plain language, something like reaching parents of young children who shop at a particular grocery chain. A system returns ready-made audience bundles, the advertiser uploads a video adapted for games, sets the budget, timing, and locations, and launches. No specialist knowledge required. When the campaign ends, the advertiser sees its return on ad spend measured against real store sales, the same way it already judges any other retail media buy.\nThe bigger move we are working toward arrives in 2027. We call it gamer rating points, and the goal is to let anyone in the market use these identifiers to reach the right players, including large publishers and even studios who want to understand the real person behind a device ID. We used to think we had to build the entire system ourselves. We learned that opening it up to others does far more good, for advertisers and for the studios whose players we all serve.\nI think of it like karate: every advertiser starts as a white belt, running one simple video and knowing almost nothing about games. Over time they earn the black belt, targeting well, measuring honestly, and using richer formats. Our job is to help more of them make that climb, because every one who does brings new money into gaming.\nThe Takeaway for Developers\nIf you build games, the lesson is straightforward: the players you have already earned, including the many who will never spend a cent, are worth real money when you respect them. Treat an ad as an interruption, and you lose them. Treat it as a reward they choose, aimed at the right person, and you open a revenue stream that sits alongside your existing one instead of fighting it.\nBrand money will continue to flow into gaming as targeting and measurement mature. The studios that prepare now, by designing ad moments players actually enjoy, will be the ones ready to receive it.\nExpert Perspective\nMark Caplan, Global IP Licensing Advisor at Xsolla Agency, reveals how rewarded brand ads compare with larger brand and IP partnerships:\n\"I look at brand advertising and IP integration as two different opportunities for a studio. Rewarded advertising is a way to monetize a much larger part of the player base without asking them to spend. A negotiated brand or IP integration should do more than that. It should give players another reason to engage with the game. For me, it always starts with fit. Does this brand or IP make sense for this game and this audience? Can you build something around it that players will actually care about? If the answer is no, it can very quickly feel like a brand was just dropped into the game because someone paid for it.\nThe studio has to have a strong voice in that decision. The brand knows its consumer, but the developer knows its players and what ",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "游戏内广告公司谈非付费玩家的奖励式广告变现",
-      "what": "游戏内广告公司Monetizr创始人Andris Merkulovs介绍其做法：把品牌广告嵌入玩家主动选择的奖励环节，而非强制插播；并称通过设备ID定向与零售购买数据衡量效果，主张非付费玩家可成为独立于内购的收入来源。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "727e4828f4be99e0",
-      "title": "Tutorial: Animation In Blender For Complete Beginners",
-      "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-11T15:32:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Tutorial: Animation In Blender For Complete Beginners",
-          "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-11T15:32:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 46.18384271027777,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Tutorial: Animation In Blender For Complete Beginners\nLearn about keyframes, timeline, Graph Editor, and more with Ryan King Art.\nBlender is a great starting point for anyone looking to learn 3D: it's free and offers a complete creative suite where you can model, rig, animate, light, and render your projects. It also has a huge community with plenty of tutorials to help you learn. One creator worth checking out is Ryan King Art, who covers a wide range of Blender topics through his guides.\nHe just released a video that teaches the basics of animation by making a simple cube move, covering topics like adding keyframes, using the timeline, and editing your animations in the Graph Editor. At the end of the video, you'll follow along with a simple exercise to put everything you've learned into practice.\nWe also highly recommend watching Noggi's almost hour-long video, which covers all the basics of character rigging in Blender. He goes over creating and posing a basic rig, weight painting, IK vs. FK rigging, the fundamentals of Rigify, and much more, including practical tips:\nIf you're looking for more beginner-friendly Blender guides, Ryan King Art has a detailed tutorial that covers the fundamentals of Geometry Nodes and walks you through creating three simple setups:\nOur site also has plenty of tools to help you improve your animations. For example, Ehsan Bayat offers a free toolset called Animo, and there's also the free Hair Bone Generator. You can also find plenty of free rigs to practice with: download this Mina rig from Deadlock.\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Blender动画入门教程：关键帧、时间轴与曲线编辑器",
-      "what": "80.lv介绍Ryan King Art发布的Blender动画入门视频，内容涵盖添加关键帧、使用时间轴和在曲线编辑器中调整动画，并以让一个立方体运动作为练习；文中还推荐了角色绑定、几何节点等入门教程及免费工具。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "5ab81aeec09ceb48",
-      "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
-      "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-11T14:13:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Juyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
-          "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-11T14:13:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 47.50050937694444,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Recreating a Painterly Arcane Environment in Unreal Engine\nJuyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.\nHello, I’m Lee Juyeon, an environment artist. I’ve loved digital art, games, and animated films since I was young. I first encountered 3D art while studying game development at university.\nThe games I’ve played, the animation and films I’ve watched, and the books I’ve read over the years have helped shape my personal aesthetic. I’m especially interested in stylized and casual art, and I enjoy exploring a wide range of visual styles.\nThrough various game development projects, I’ve worked on games in styles ranging from semi-realistic PBR to animation-inspired visuals and hand-painted casual art. I’ve been working on Waltz and Jam, a charming, casual, hand-painted adventure game that launched in December 2026.\nI was already drawn to stylized art, and I was especially impressed by Arcane’s bold visual direction and beautifully rendered materials. I wanted to create an environment that captured the series’ world and story, with steampunk elements, so I decided to recreate one of its scenes.\nRather than looking at other 3D artworks, I mainly studied scenes from the animation itself. I gathered separate references for the foreground, midground, and background so the scene would have a clear sense of depth.\nWith this project, I wanted to make the most of 3D’s strengths while preserving a painterly feel – for example, by freely adjusting the lighting and creating a stronger sense of depth.\nComposition, Blockout & Modeling\nMy goal was to recreate the original concept in 3D, so I tried to make the blockout as close to the concept art as possible.\nAt first, I used conventional architectural forms and realistic dimensions, but the scene didn’t capture the atmosphere of the original image. I thought it would be more interesting to deliberately twist and distort the forms instead of following realistic structures. I reshaped the forms to suit the camera and composition. I did most of the initial blockout in Unreal Engine, then combined the geometry and made further adjustments in 3ds Max, using Free-Form Deformation (FFD) modifiers extensively. I also adjusted the forms so they wouldn’t look repetitive or overly regular while keeping the scene cohesive and making the details visually interesting.\nRather than looking for shortcuts, I spent more time trying out different ideas. Since this was a relatively small personal project, I wanted to experiment with as many approaches as I could. I paid particular attention to the plants and the shapes of their shadows, the forms of natural elements such as cliffs, how detail changed with distance, and how the clouds and shadows changed over time.\nI wanted more precise control over the detail and shapes of assets at different distances, as well as the shapes of their shadows. Rather than relying only on shadows created by changes in geometry, I wanted to use normal maps and hand-painted details to create an illustrative look.\nFor most assets, I started with high-poly models in ZBrush using sculpting and hard-surface techniques, then retopologized them. Instead of making every asset low-poly, I used mid-poly geometry to preserve a painterly quality in the models.\nFor the cliffs in the foreground, I wanted to bring out a hand-painted feel. If I made them like typical photorealistic cliffs, they would look too sharp and the curvature maps could become too pronounced. So I focused on sculpting the larger forms and making sure the shadow shapes weren’t too sharp. I didn’t add detail normals during the sculpting stage because the texture I added at that point felt disconnected from the hand-painted details. Instead, I added the detail normals later while texturing in Substance 3D Painter.\nFor the foreground railings, I wanted to convey the feel of the material while taking liberties with the shapes to suit the steampunk atmosphere. I sculpted the basic modular shapes, retopologized them, and then modified their forms using FFD.\nI kept the details and sharp edges more restrained than I would on typical man-made objects, focusing on the larger structures. Since they’re man-made objects, I kept their overall silhouettes stable but favored diagonals and irregular forms over straight, static lines.\nI also focused on the larger structures when sculpting the midground tram and buildings, giving them the feel of wood and metal. I used normal maps and detail meshes to control the shadows and keep small modeling details from casting too many.\nThe midground railway structure had a complex shape, and I wanted to add detail with decals, so I built it modularly. I assembled the pieces to fit the shapes I needed, then modified and distorted them further. When the structure needed more visual richness, I added detail meshes.\nFrom the sculpting stage, I took care to keep the forms of the background buildings and cliffs from looking stiff or overly complex. I reduced the geometric density and used a range of colors so the buildings wouldn’t look too monotonous and would remain distinct from one another. I added contrast and visual interest through the windows and made sure the balance of forms and shadows held up as the lighting changed, so the scene wouldn’t look too flat.\nFor the plants, I focused on their silhouettes, the way they catch the light, and the shadows they cast. I initially made them using X-cards, but it was difficult to control the normals, and the forms looked too uniform. So I made the leaves in a way that preserved the geometry’s normals and shadows.\nAlong with conventional leaf shapes, I used square and pointed shapes for the alpha textures to give them a more illustrative feel. I also paid close attention to the plants’ hues and the shadows in the areas that catch the light. I used cel shading to bring out their forms and silhouettes, then adjusted the colors so the plants would look natural both in shadow and in direct sunlight.\nThe foreground grass helps connect natural elements such as the cliffs with man-made structures such as the railings and pipes. After refining the color palette and leaf shapes, I added a detail plane to bring out the forms. I also used decals in the foreground to introduce color variation.\nThe midground grass ties the image together and adds depth. I spent a lot of time adjusting its forms so the silhouettes wouldn’t look too uniform or round. In the background, I mainly used soft color contrast and rounded forms.\nRetopology & UV Unwrapping\nI used 3ds Max, ZBrush, Substance 3D Painter, Substance 3D Designer, and Photoshop. I modeled the assets in 3ds Max and ZBrush. Since I wanted to create mid-poly models, I did most of the retopology in ZBrush.\nI unwrapped all the assets in 3ds Max and baked the high-poly details in Substance 3D Painter. I used Photoshop and Substance 3D Painter for texturing. I mainly created the decals and mask maps for the plants in Photoshop and Substance 3D Designer.\nTexturing\nI worked with a PBR workflow, but I wanted the surfaces to feel tactile and painterly, so I made extensive use of hand-painting in Photoshop. It was also a natural choice for me because I’ve been using Photoshop to create hand-painted textures for Waltz and Jam.\nFirst, I created PBR textures in Substance 3D Painter, then brought them into Photoshop to add hand-painted details. After that, I brought them back into Painter to finish them and apply filters that helped unify the overall look.\nI used brushes to add texture and painted the shapes of light and shadow. I also layered in maps made from photographic sources to build up the surface details. Rather than creating a conventional base color map, I painted a diffuse map.\nI varied the texture density and color palette across the foreground, midground, and background.\nFor foreground assets, I started with basic PBR textures and refined the diffuse maps to give them a painterly feel. By painting directly on the textures, I could freely adjust the contrast and level of detail.\nThe cliffs were among the key natural elements in the scene and one of its most prominent features. I combined painterly treatments with photographic textures to add detail. I also used filters in Substance 3D Painter to give the textures a painted feel and sharpen the details. I sculpted the larger forms and added detail normal maps to bring out the rock surfaces. I deliberately softened the details farther from the center of the frame and focused on the overall texture.\nThe foreground railings and pipes already had loose, painterly forms, so I didn’t add much hand-painting to them. I used saturated colors, a rusty look, and strong shadows to create contrast.\nFor the midground assets, I kept the overall tones consistent and avoided strong contrast. I wanted the shadows and materials to feel painterly, so I didn’t rely only on clean masks or modeling to separate materials. Instead, I used normal maps, textures, and color to distinguish surfaces, adding normal detail through the textures only where needed. I had to apply this approach carefully, though, so the surfaces wouldn’t feel too intense or overly casual.\nEarly in the project, I tried making the windows look realistic and photographic. But they didn’t fit well with the buildings and looked too transparent. So I painted in parts of the window frames and gave each window a different hue to add visual interest.\nThe modular steel structure in the midground had a complex form and strong shadow contrast, so I kept its overall tones consistent. I used decals in a range of shapes, including triangles and irregular forms, to add color and visual interest.\nIn the background, I kept the texture details relatively subtle so the shadows wouldn’t feel too strong. At the same time, the shapes of the buildings needed to read clearly, so I used slightly mo",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "在虚幻引擎中重现《双城之战》手绘风格场景",
-      "what": "环境美术师Juyeon Lee分享个人项目：以《双城之战》动画场景为参考，在虚幻引擎中重建蒸汽朋克风格环境，通过手绘漫反射贴图、扭曲几何造型和随日照角度变化的光照来保留绘画感。",
-      "why": "作者以动画原作为主要参考而非其他3D作品，用FFD修改器扭曲建筑形态以贴合构图，采用中模而非低模保留笔触，并在Substance与Photoshop间往返绘制漫反射贴图。",
-      "for_you": "可研究作者如何用中模几何与手绘漫反射贴图替代写实PBR细节，以及这种取舍在光照变化时对画面稳定性的影响。",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "8400a2844df81682",
-      "title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
-      "url": "https://www.gameres.com/901203870.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-11T08:30:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "TGA 2026上，Turtle Rock公布《喋血复仇2》，2027年5月27日登陆多平台，采用UE5引擎，拥有动态大地图、巨型游荡BOSS，支持自定义玩法与社区Mod。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！",
-          "url": "https://www.gameres.com/901203870.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-11T08:30:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": false,
-      "age_hours": 53.217176043611104,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "TGA 2026 的舞台上，不少玩家心心念念的丧尸对抗射击新作终于揭开面纱。打造出《求生之路》系列的Turtle Rock工作室，直接甩出王炸——正统续作《喋血复仇2》正式公布，发售时间锁定2027年5月27日，登陆Steam、PS5、Xbox Series X|S、Microsoft Store。\n值得一提的是，这是Turtle Rock成立20多年以来，第一次自主发行游戏。消息一出，不少老玩家都跑去商店页把愿望单点上了。发布会也同步放出了全球首发预告片，看完只能说：这一次的丧尸大战，玩得是真够大！\n新作世界观延续了一代“大崩塌”背景，落在了灾难发生的15年后。被恶魔蠕虫感染的灾变者依旧在各地肆虐，人类这边的 “清道夫”要主动站出来向丧尸发起反击。和前作相比，这一代最直观的变化，就是地图格局彻底打开。不再局限于狭小的线性关卡，换成了相当夸张的广阔动态大地图。从荒漠感十足的西部荒野，氛围阴森诡异的永恒沼泽，再到危机四伏的极寒北境，多个风格完全不同的大型区域可供小队闯荡。\n而且地图环境会跟着战局实时发生改变。游戏独有的腐化槽机制会随着小队在战场停留的时间不断上涨，待得越久，世界就会变得越发凶险，尸潮、变异怪物与游荡BOSS的威胁同步升级，给四人组队带来持续的压迫感。\n画面方面，本作套用了虚幻5引擎，直接给到电影级的画质表现。末世场景的细节、怪物血肉肌理、光影氛围都上了一个大台阶，代入感直接拉满。\n角色玩法自由度也大幅放开，外观服饰、技能套件、突变系统全都支持自定义搭配，玩家可以打造一个完美贴合自己审美和玩法习惯的清道夫。武器装配库同样扩容，不管是各式枪械还是近战武器，搭配选择比以前丰富得多，配装发挥空间更大。\n对于FPS玩家来说，战斗才是《喋血复仇2》的重头戏。本作搭载了全新的断肢引擎，击打丧尸的手感、怪物受击反馈做得格外带感。不管拿枪扫射倾泻火力，还是拎起近战武器冲上去贴身肉搏，每一下打击都有直观反馈，爽感十足。\n尸潮的规模也变得更加夸张，铺天盖地的灾变者潮水一样涌过来，很考验小队之间的配合。同时一大批样貌猎奇、设定诡异的全新特殊感染者登场，它们各怀杀招、随时突袭，会给小队制造危机。\n而整场预告最让人头皮发麻的，当属那些想象力拉满的巨型BOSS。部分游荡在大世界的巨物，体型甚至高于摩天大楼，破坏力骇人。这些大家伙会在地图各处游走，冷不丁就给小队来一场死亡突袭。想要拿下这种庞然大物，四个人必须紧密配合，充分利用手上各式各样的武器才有一战之力。\n任务体系加入随机委托机制，哪怕是你已经跑过的区域，再次进入也会刷出不一样目标和敌人组合，不用担心重复游玩很快腻味。要是发现战局开始变得无法掌控，玩家也可以看准时机进行撤离，不然就会全盘皆输。\n并且官方已确认本作支持社区Mod，这也是对前作玩家呼声的回应。在前作运营周期里，大量玩家一直期盼开放创意工坊，依靠社区创意去拓展角色、地图、怪物与各类玩法内容，延续游戏生命力。社区工坊的加入意味着后续玩家自制内容有了稳定的官方底座，社区创作空间被彻底打开，配合官方持续更新的世界观剧情，游戏长线潜力值得期待。\n回望前作，《喋血复仇》全球销量突破千万，累计玩家超过2000万，算得上超自然丧尸对抗射击领域的热门作品。如今续作把地图规模、敌人设计、战斗手感、自定义系统全部做了一轮升级，看得出来Turtle Rock想把肾上腺素爆棚的对抗丧尸体验推到更高一档。\n在超自然丧尸对抗射击PVE赛道长期缺少标杆新品的当下，《喋血复仇2》的出现承载了不少玩家与行业的期待。它能否用更大型的战场、更有冲击力的战斗设计、成熟开放的Mod生态，重新定义这一类产品的长线运营范式，我们拭目以待！\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《喋血复仇2》公布：2027年5月发售，含大地图与巨型游荡Boss",
-      "what": "Turtle Rock在TGA 2026公布《喋血复仇2》，定于2027年5月27日登陆Steam、PS5、Xbox Series X|S和Microsoft Store，为该工作室首次自主发行。新作延续大崩塌背景，采用动态大地图、腐化槽机制、自定义角色与武器、断肢引擎及随机委托，并确认支持社区Mod。",
+      "title_cn": "Fnatic通过预打包交易脱离破产管理，原投资人牵头收购",
+      "what": "电竞俱乐部Fnatic在进入破产管理后，由前贷款方Bootstrap Europe牵头、创始人Sam Mathews等参与的财团以预打包交易收购，公司继续运营，但原公司无担保债务被清除，可能涉及2020年Crowdcube众筹投资者。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -477,9 +641,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "0ab071e234e29b4e",
-      "title": "《命运扳机》12.11「双生测试」现已开启！梦核撤离×战术竞技双模式高能来袭",
-      "url": "https://www.gameres.com/901203869.html",
+      "key": "9fdffdd84c5b1547",
+      "title": "BOE（京东方）携手腾竞体育成为2027 VCT CN官方合作伙伴 ADS Pro原生千帧技术获赛事唯一认证首选",
+      "url": "https://www.gameres.com/901203895.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -487,10 +651,10 @@
       "sources": [
         "GameRes"
       ],
-      "published": "2026-12-11T07:03:00+00:00",
+      "published": "2026-12-14T09:35:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "《命运扳机》12月11日开启付费删档「双生测试」，推出梦核撤离「矩阵行动」与焕新的战术竞技「先觉试炼」双模式，同步上线充值返还、多渠道获资格及福利活动。",
+      "summary_raw": "BOE（京东方）携手腾竞体育成为2027 VCT CN官方及指定显示技术合作伙伴，其ADS Pro原生千帧技术为赛事唯一认证显示方案，推动电竞显示升级与产业高端发展。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -504,14 +668,14 @@
       },
       "members": [
         {
-          "title": "《命运扳机》12.11「双生测试」现已开启！梦核撤离×战术竞技双模式高能来袭",
-          "url": "https://www.gameres.com/901203869.html",
+          "title": "BOE（京东方）携手腾竞体育成为2027 VCT CN官方合作伙伴 ADS Pro原生千帧技术获赛事唯一认证首选",
+          "url": "https://www.gameres.com/901203895.html",
           "source": "GameRes",
           "lang": "zh",
-          "published": "2026-12-11T07:03:00+00:00"
+          "published": "2026-12-14T09:35:00+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -523,7 +687,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -536,93 +700,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 54.66717604361111,
+      "age_hours": 5.096994479166667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "久等了，各位先觉者！由腾讯旗下萨罗斯工作室打造的次元幻想异能战术射击新游《命运扳机》，已于12月11日10:00 开启「双生测试」（付费删档测试）。本次测试不仅带来全面焕新的经典战术竞技「先觉试炼」，更首次实装全新梦核撤离玩法「矩阵行动」，双模式同步开启、独立匹配互不干扰，一场融合异能枪法与高能博弈的双生战场狂欢已然拉开序幕！\n自2025年4月顺利拿下国内版号、7月「先觉测试」引爆核心玩家圈层以来，《命运扳机》便凭借鲜明画风与深度战术射击体验备受瞩目。\n历经潜心打磨，游戏近期释出的「双生测试」全新PV及双模式实机演示再度点燃全网热情，目前官网预约人数已强势突破百万大关，WeGame平台预约与测试招募同样热度高涨。如今，双生战场整装待发，邀各位先觉者重返战场，以异能与枪法破局！\n双生测试启动！梦核撤离×战术竞技版本亮点抢先看\n本次「双生测试」最大的惊喜，莫过于「矩阵行动」与「先觉试炼」双核心模式的同步亮相。先觉者可通过主界面模式切换入口，自由选择心仪战场，两种模式独立匹配、互不干扰，无论偏爱高风险博弈的撤离冒险党，还是热衷刚枪竞技的战术爱好者，都能随时随地爽快开火。\n全新梦核撤离模式「矩阵行动」上线，将战场延伸至充满未知张力的异常秘境「熵渊」。在这里，先觉者将置身于诡谲奇趣的“梦核”异境，每一步都暗藏变数：看似寻常的日常旧物随时可能化作危机——街角的垃圾桶可能突然暴起，长廊深处的阴影中更潜伏着破门而出的庞然巨物；而推开每一扇门，背后都是截然不同的“一门一世界”——无限延伸的回廊、上下颠倒的泳池、失重漂浮的游乐场轮番上演，既有天降“空投雨”的惊喜奇遇，也少不了同行半路截胡的瞬时博弈。一旦环境坠入失序，危机便会瞬间降临，先觉者需活用芯片与模组搭配构筑专属战斗流派，唯有活着成功撤离，局内搜刮的高价值战利品才真正归属自己！\n经典战术竞技「先觉试炼」迎来重磅焕新，全新立体迷宫地图「白厄前沿」（涵盖空港枢纽、血瞳哨站、厄裔研究中心等特色战区）正式实装。高耸如刃的墙体将战场切割出极富层次的纵深空间，滑索速降、贴地滑铲等高速机动动作深度融入战术位移，搭配先觉者的异能技能瞬间撕开防线，转角即是短兵相接的高强度贴脸交锋，全面拉满快节奏对抗爽感。\n先觉者阵营与局外互动体验同样迎来惊喜扩容。全新侦测位先觉者——优雅从容的「奥瑞莉娅」率先登场，凭借敏锐的心灵感知能力令潜伏暗处的敌人无处可藏；后续测试阶段还将有更多风格迥异的新先觉者陆续集结。\n与此同时，全新「基地宿舍-战后日常」系统同步亮相。先觉者不仅能把局内带出的高价值“大红”收藏亲手摆进双层落地窗空间展示，还能在热血激战之余，与各位先觉者一同放松、锻炼互动，沉浸式感受枪火之外的鲜活魅力。依托虚幻5引擎的强大性能，《命运扳机》在延续3D卡渲次世代视听表现与爽快射击反馈的同时，更针对本次测试对PC客户端进行了全面性能优化，助力先觉者畅享丝滑对局。\n付费删档诚意加码！充值返还与限定称号公开\n作为一次付费删档测试，《命运扳机》也为本次参与充值的先觉者准备了诚意满满的返还机制与上线永久继承豪礼。\n累计充值最高300%返还：测试期间累计充值金额将在游戏正式上线后，按【1元=10秩源晶核】标准及分段阶梯比例以「秩源晶核」形式返还——6元以内部分返还300%，超出6元至2000元部分返还160%，超出2000元部分返还100%；\n专属权益全额返还：测试期间购买的「超限档案」（通行证），将在正式上线后直接返还同档位档案；参与「魅影之约」奖池每完成10次抽取，正式上线后也将返还1次抽奖所需道具；\n限定荣誉称号：测试期间充值任意金额，即可在正式上线后解锁【老板大气】限定称号；累计充值满1000元更可额外获赠【扳机合伙人】限定称号。\n（温馨提示：以上返还奖励需在游戏正式上线后180个自然日内，使用同一账号注册登录并通过游戏内邮件领取；具体返还细则以官方最终公告及游戏内说明为准。）\n多渠道必得测试资格！RTX 5070显卡等海量福利同步开启\n为了让更多期待已久的先觉者第一时间踏入双生战场，《命运扳机》现已开放覆盖全网的多重资格获取渠道，多个途径更支持100%必得资格：\n官网/微信小程序组队：即日起前往《命运扳机》官网或微信小程序「命运扳机助手」参与组队活动，完成4人组队后全员100%必得测试资格；\nWEGAME报名：前往WEGAME平台，搜索“命运扳机”进入游戏详情页，点击活动图，即可报名测试资格招募；\n观看直播/视频必得：12月11日测试开启后，前往B站、抖音完成观看任务，即可直接领取测试资格；\n合作平台获取：前往合作平台（QQ游戏中心、TapTap、好游快爆、4399、联想）搜索“命运扳机”进入详情页，填写报名问卷即可参与本次测试招募；\n好友分享必得：通过好友分享的游戏内活动邀请同样必得测试资格；\n海量实物与游戏福利亦同步放送！前往官网参与「幸运摸金」任务抽奖，即有机会赢取 RTX 5070显卡、电竞键盘、随机先觉者金钞（0.5克）、腾讯视频VIP及QQ音乐会员和丰厚游戏道具等重磅好礼；参与官网预约更可携手解锁公测里程碑奖励与测试永久继承豪礼！\n官网预约与活动入口：《命运扳机》官方网站 - 次元幻想异能战术射击！https://mybj.qq.com/\n就是现在！《命运扳机》「双生测试」将于 12月11日10:00 准时拉响战鼓！无论是深入「熵渊」体验梦核撤离的步步惊心，还是空降「白厄前沿」感受异能与枪法的极限交锋，这场属于先觉者的双生之战正等你入局。即刻前往官网或WeGame锁定资格、下载客户端，扣响扳机，战至命运终局吧！\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "body": "12月11日，2026无畏契约冠军巡回赛CN联赛（VCT CN）收官站——无畏契约源能国际邀请赛在厦门举办。活动期间，BOE（京东方）正式宣布，携手腾竞体育成为2027无畏契约冠军巡回赛CN联赛（VCT CN）官方合作伙伴及指定显示技术合作伙伴。BOE（京东方）融合ADS Pro显示技术与SUPER Oxide氧化物技术的原生1000Hz显示技术方案，成为本赛季唯一通过赛事测试并获官方认证的显示技术方案；搭载该方案的原生1000Hz显示器（爱攻AGP257FT），是赛事唯一过测认证显示器，也将作为2027赛季正式比赛与职业战队训练的唯一指定用机，自2027年1月VCT CN启点赛杭州站起正式全面投入使用。\n此次与VCT CN的合作不仅是赛事显示技术参数的全面升级，更是高端电竞显示全新代际标准的确立。BOE（京东方）正以核心技术为牵引，推动基于ADS技术的高端电竞显示成为主导方向，引领FPS高端电竞全面迈入原生千帧时代，进一步夯实在专业电竞显示领域的引领地位。\nBOE（京东方）高级副总裁、首席品牌官司达表示，电竞已经成为全球数字体育与文化内容的重要组成部分，无畏契约赛事的高强度快节奏对抗，对显示能力提出了极致要求。BOE（京东方）以ADS Pro原生千帧技术确保显示设备在赛事中的稳定性、一致性与可验证性，将技术实力转化为选手与玩家可感知的体验标准，持续推动电竞显示体验升级。\n腾竞体育商业化负责人王蓁表示，非常欢迎BOE（京东方）加入并成为2027 无畏契约冠军巡回赛 CN 联赛官方及指定显示技术合作伙伴！相信BOE（京东方）的加入将为VCT CN联赛及整个电竞生态带来更多的前沿技术价值与创新活力。对CN联赛来说，显示设备的稳定性和确定性极大程度地保障了竞技的确定性。与BOE（京东方）的合作，促成VCT CN成为全球首个把千帧做成赛事级标准的联赛，让赛场与生态两端都更有想象空间。\n技术升维 六大维度打造高端赛事级显示能力\nBOE（京东方）依托ADS Pro显示技术与SUPER Oxide氧化物技术的协同创新，在电竞技术领域持续升级，推出ADS Pro原生千帧技术，从六大维度升级，为用户带来极致的电竞体验。\n在超广视角方面，BOE（京东方）ADS Pro显示技术可达178°超广视角，极限侧视场景下画面边缘仍保持清晰，解决了传统TN面板侧视泛白、信息获取受限的问题。\n在动态清晰方面，原生高清画面搭配BLMB插黑技术，显著提升动态画面清晰度，减少运动模糊。\n在残像消除方面，BOE（京东方）0.2ms灰阶响应与原生帧间深度协同，有效消除高速转身等场景下的画面拖影，动态表现更扎实。\n在极速响应方面，ADS Pro原生千帧技术物理硬件级原生驱动，保障画面高速更新，带来更及时的视觉反馈。\n在低功耗方面，BOE（京东方）SUPER Oxide氧化物技术兼顾高刷新率与低功耗表现，保障长时间竞技场景下的稳定运行。\n在健康护眼方面，搭载BOE（京东方）全球首发的全新一代圆偏光技术，结合低频闪、低蓝光特性，打造接近自然光的护眼体验，适配职业选手高强度训练与比赛需求。相比于单纯追求峰值参数的显示方案，BOE（京东方）ADS Pro原生千帧技术不仅保证了每一帧画面的完整与一致，更兼顾了长期稳定性，让高性能显示贯穿整个电竞赛事周期。\n代际升维：以官方认证确立新标准，全面主导专业电竞方向\n面对FPS电竞赛事日益严苛的多维显示要求，传统面板的物理局限已成为天花板。BOE（京东方）ADS Pro原生千帧技术凭借超广视角、动态清晰、残像消除、极速响应、低功耗、健康护眼等综合能力实现技术引领，正加速成为高端专业电竞屏的首选。\n作为赛事唯一通过严苛验证的技术方案，BOE（京东方）ADS Pro原生千帧技术靠的不是算法补帧，而是底层硬件级的原生驱动。此外，BOE（京东方）ADS Pro原生千帧技术在长期使用稳定性与寿命上更具优势，能有效规避烧屏、亮度衰减等运维风险。这种高度适配职业级高频使用的硬核素质，为赛事提供了最稳定、可预期的支撑，确立赛事级显示的标杆地位。\n生态升维：推动产业链协同，引领电竞产业高端化发展\n今年5月20日，BOE（京东方）携手冠捷、AMD、京东等产业生态伙伴，全球首发原生千帧FHD护眼电竞显示器，推动创新技术从实验室走向消费终端。在技术代际跨越的基础上，BOE（京东方）不仅是核心技术的提供者，更是产业链协同的枢纽。BOE（京东方）联动算力、整机、渠道等上下游伙伴，共同推动ADS Pro原生千帧技术从研发创新走向赛事验证、终端落地与市场普及，带动电竞显示产业从单一参数竞争，向体验升级与标准共建的高阶阶段迈进。\n截至2026年9月，“Best of Esports电竞高阶联盟”成员已扩展至34家，持续汇聚显示、终端、算力及电竞等多领域资源，构建起全链路协同的产业生态。BOE（京东方）正以此为基，带动生态伙伴共赢，引领整体电竞产业走向高端化。\n面向未来，BOE（京东方）将持续推动原生千帧等前沿技术在电竞场景的普及，携手生态伙伴优化赛事与玩家体验，拓展产业新空间，让“电竞好屏认准BOE”从行业共识走向更多玩家的真实体验，全面助力电竞产业高质量发展。\n登录 后参与讨论\n暂无评论，来抢沙发",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《命运扳机》12月11日开启双生测试：新增梦核撤离模式",
-      "what": "腾讯萨罗斯工作室的《命运扳机》于12月11日开启付费删档「双生测试」，首次实装梦核撤离玩法「矩阵行动」，与战术竞技「先觉试炼」双模式独立匹配；同时上线新地图「白厄前沿」、新角色奥瑞莉娅与基地宿舍系统，并公布充值返还规则。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "cae602b3b974a07e",
-      "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
-      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-10T16:07:27+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "The additional investment from the massive Chinese tech conglomerate keeps Ubisoft afloat during its restructuring.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
-          "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-10T16:07:27+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 69.59300937694444,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Amidst a company-wide restructure, Ubisoft has signed a binding agreement with Chinese technology giant Tencent to invest €448 million (roughly $487 million USD) into Ubisoft. This is separate from the $1.25 billion that Tencent invested into a new studio overseeing key Ubisoft properties last year.\nUbisoft, which is aiming to return to positive cash flow in the next fiscal year after some middling financial quarter results, \"strengthen its liquidity, address upcoming debt maturities and establish an efficient medium-term financing structure,\" according to a statement from the French publisher announcing Tencent's latest cash rescue. The money also increases Tencent's share capital and voting rights in Vantage Studios, which manages Ubisoft's biggest intellectual properties like Assassin's Creed, Far Cry, and Rainbow Six.\nWithin the past year, Ubisoft has had layoffs at studios like Massive Entertainment and Ubisoft Stockholm, as well as entire studio closures with RedLynx in recent months. While the company's 2026 release portfolio has been almost entirely remakes or games focused on nostalgic appeal, Ubisoft president Yves Guillemot believes the future is looking bright.\n\"We are pleased to announce this important milestone, which will contribute to Ubisoft’s financial flexibility and support the ambitious changes we are driving across the group,\" Guillemot says in a statement.\nRead more about:",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "腾讯向育碧投资约4.48亿欧元",
-      "what": "育碧与腾讯签署有约束力协议，腾讯将向育碧投资4.48亿欧元（约4.87亿美元），育碧称资金用于增强流动性、应对即将到期的债务并建立中期融资结构，同时提高腾讯在Vantage Studios的股本与投票权。",
+      "title_cn": "京东方成为2027 VCT CN官方显示技术合作伙伴",
+      "what": "京东方宣布与腾竞体育合作，成为2027无畏契约冠军巡回赛CN联赛官方及指定显示技术合作伙伴。其ADS Pro原生1000Hz显示方案通过赛事测试并获认证，搭载该方案的显示器将作为2027赛季比赛与战队训练指定用机。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -633,9 +719,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "5a8c089ac8fb46cb",
-      "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
-      "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+      "key": "1f1e2bdc23465dd0",
+      "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -643,10 +729,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-10T15:12:10+00:00",
+      "published": "2026-12-14T09:13:50+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Over the summer, you might have seen a trailer for an upcoming game called War Fantasy .",
+      "summary_raw": "Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -660,14 +746,14 @@
       },
       "members": [
         {
-          "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
-          "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+          "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+          "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-10T15:12:10+00:00"
+          "published": "2026-12-14T09:13:50+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -679,7 +765,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -692,99 +778,100 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 70.51439826583334,
+      "age_hours": 5.449772256944444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war\nStudio founder Nathan Tran says he was inspired by films like Full Metal Jacket, and wants to make games that time-constrained adults can finish in an evening\nOver the summer, you might have seen a trailer for an upcoming game called War Fantasy.\nDescribed as Call of Duty meets The Stanley Parable, it's a psychological horror game that tackles the intersection between military shooters and game development. The trailer is flashy and boasts psychedelic visuals; there's a reason why over 160,000 people have wishlisted the game on Steam.\nThe idea behind War Fantasy is pretty simple: a \"general fear\" that violent military shooters are \"gradually becoming more realistic\", explains developer Nathan Tran.\nTran is the founder of the Vancouver-based studio Non-Euclidean Technologies, and War Fantasy has been in the works one way or another for about nine years. Tran made a concept demo when he was at the University of Waterloo in Canada, which he says helped him secure a job at EA Motive as an associate programmer. From there, he moved to Activision, where he worked on 2019's Call of Duty: Modern Warfare, before leaving to work on War Fantasy. He returned to work on Warzone Mobile two and a half years later, after he ran out of money.\n\"That's the theme throughout this entire thing: no money,\" Tran laughs.\nCod war\nFirst and foremost, Tran wants to set the record straight: he wasn't some high-up developer on the Call of Duty franchise, as some social media posts about War Fantasy have claimed.\n\"[I had] the opportunity to talk internally at Activision with people about the projects and how they feel about them, learning more about why certain decisions are made, being a fly on the wall for a lot of things,\" he says. \"To clarify, so that no one gets the wrong impression, if there are any secret Pentagon meetings, I was not invited to them. But I've been a fly on the wall, quietly taking mental notes as to why and how it's justified internally to make games like this.\"\n\"At the same time, real armed conflict is becoming more like a video game,\" Tran says. \"I had some personal frustrations about past conflicts being overlooked or swept under the rug, or not learned from. There's a general concern in me that, like, I'm not Jack Thompson, and I think the notion that the A-to-B logic of video games causing violence is ridiculous.\" (Studies have repeatedly demonstrated that videogames do not lead to violence or agression).\n\"But I also think we as an industry need to reevaluate that argument now in the era of drone warfare and augmented reality being the thing that's on the horizon. It's not the same discussion as it was in 2005. All you have to do is turn on the news.\"\nHe continues: \"It's the elephant in the room, and it's what people in the industry talk about behind closed doors or over a beer, quietly amongst their colleagues. It's also what people outside the industry [say] about the video games industry in a negative context. I think it hurts the industry to ignore this.\"\n\"It's the elephant in the room, and it's what people in the industry talk about behind closed doors\"\nWar Fantasy preceded Tran's time working at Activision on Call of Duty. But we have to ask – how did his time at the publishing giant affect his views or critique of that sort of realistic military shooter?\n\"I've kind of known what I want to make for this thing since the moment I had the idea,\" he says. \"But in terms of it making me more empathetic to some of the decisions that Activision has to make, seeing the people behind it and understanding their rationality and looking at some of the internet responses to Call of Duty, and knowing why some of those decisions were made on the inside, does make me less hostile towards Call of Duty.\n\"I'm not here to excuse every decision that they make, but I hope to make War Fantasy to lead by example, to show that there is an alternative, rather than letting the industry think that this is the only way things can be done and should be done. Part of it comes from a lack of belief that something more could be done, that we can achieve more. For me, that means looking at some of the great pieces of art that have been achieved in other mediums. Full Metal Jacket is one that resonated with me really deeply. I don't think I'm an idiot for being inspired by Kubrick. I don't think I'm alone in saying Kubrick was the top of his craft.\"\nHe continues: \"There are higher heights that can be achieved, and to believe in the medium to do more, especially now. Part of the argument of War Fantasy is that we can't pretend that games are just toys any more. With drone warfare, we can't just pretend that there's no direct link or there's no form of education in playing a video game. So let's take responsibility, but at the same time show that with this responsibility, more can be achieved.\"\nGames you can finish\nTran set up Non-Euclidean two years ago and it recently signed with Creative Artists Agency (CAA). The studio is intended to create short but rich game experiences for time-constrained adults. In other words, says Tran, games that are \"designed to be started and finished in a single evening.\"\n\"Gaming today isn't targeting the busy, exhausted, 30-plus gamer,\" he explains. \"I want to rectify that by making games that an adult can play after a long day at work – come home, sit down, know confidently that it won't devour their time, and that it will offer something sophisticated and speak to them as an adult, and wrap up and leave them with enough time to take the trash out. That's War Fantasy. It is the scope of The Stanley Parable. I'm trying to make that clear to everybody: if you enjoy the duration and size and branching narrative of The Stanley Parable, then War Fantasy is for you.\"\nMuch of this is still at the concept stage; War Fantasy is the proof of concept for this type of model, with a second game at an early stage that \"is not something you would expect at all\".\nThe idea with Non-Euclidean is also to keep the studio very small; despite it being Tran's darling, War Fantasy has not been a one-man project. Contractors have helped out on the audio, while an environment artist friend helped out with the trailer.\n\"I think it makes sense to use that contracting model, that outsourcing model, to partner with studios who specialise in certain kinds of games and help leverage their talents to bring something to market,\" he explains.\n\"Bring them something that is designed and playable, and then bring on their muscle, but keep Non-Euclidean's core team much more flexible, much more diverse. I wouldn't want us to become a first-person studio, becoming the next Infinity Ward, when the intention after War Fantasy is to make something completely different.\"\nUnsurprisingly, Non Euclidean is \"going smaller\" when it comes to costs, as well as runtime. \"What if we do more with less? What if we perfect something tightly scoped?\" Tran says.\nA way to go\nEven though it has been a long journey to get here, the release of War Fantasy is still some years away. \"For anyone who reads this and is disappointed that the game's not coming out in 2026, God, I wish it was,\" says Tran. \"I know this wait sucks. I know, guys. It's been nine years for me.\n\"I know it looks cool, and I thought it was cool nine years ago. I'm not putting it out until it's perfect. It's just because it's a crazy, wild idea. I needed you guys to fight for me and to convince the people to give me permission to make it, and you've done that, so thank you. Bear with me now.\"\nHe's addressing a sizeable group: the game's provocative trailer has driven a lot of interest, hence those 160,000 Steam wishlists.\n\"I chalk it up partly to the boldness,\" Tran explains. \"We can do this kind of narrative that's enabled by the shorter length. It's looking at the other art forms and seeing that there are all these incredible war films like Platoon and Full Metal Jacket that have achieved more, and this desire for more from the first-person shooter genre. To live up to that, fill the gap left by Spec Ops: The Line, and do better than what that game did right. There's a thirst, there's an appetite for it.\"\n\"Explaining this without the wishlists for the last nine years has been really hard, but I knew the audience was there. I really wanted [this game] too. I just decided that if no one was going to do it, I would fight for it.\"\nRead this next\n- PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"\n- Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash\n- CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+      "body": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed\nBreach occurred on December 5, passwords and payment information not affected\nFenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names.\nAs detailed in a blog post, a third party accessed Fenris' login service on December 5 and collected players' account information.\nPasswords and payment information were not compromised, and Fenris has stated there is no evidence that characters, assets or ISK have been accessed. In some cases, full names and dates of birth were exposed, primarily affecting accounts created before June 2019.\n\"Whoever has this data can, in many cases, see which characters belong to the same account and, in some cases, who the real person behind them is,\" the developer said. \"If you keep your characters separate from each other or from your real-world identity, assume those links are now known.\"\nFenris became aware of the breach on December 9 and has since \"closed the vulnerability and replaced the credentials across its systems\" and has \"added further protections to the affected services and blocked the accounts and network addresses involved.\"\nIn response, the developer has notified the Icelandic Data Protection Authority and has started \"a full review of [its] systems to identify and fix any potential vulnerabilities.\"\nAffected users have been advised to turn on two-factor authentication and to change their passwords if they've used the same password for EVE on other platforms.\nIn October, Discord, Capcom, and Warhorse Studios also experienced data breaches. Up to one million email addresses were exposed on Discord, over 11.7 million Capcom ID accounts were compromised, and Warhorse's company systems and data were affected.\nEarlier this month, Fenris announced plans to reduce its workforce in Reykjavik, with similar reductions proposed for its London studio.\n\"These decisions affect people we care about, and we don't take that lightly,\" the developer said. \"We're grateful for everything our colleagues have built, committed to supporting those affected, and confident that the team staying can deliver what's ahead.\"\nMac, PC",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "War Fantasy开发者谈军事射击游戏与现实战争的界限",
-      "what": "温哥华工作室Non-Euclidean创始人Nathan Tran介绍心理恐怖游戏War Fantasy，称其受《全金属外壳》等战争片启发，探讨军事射击游戏日益逼真与现实战争界限模糊的问题，并计划做单晚可通关的短篇游戏。",
-      "why": "作者以Tran在EA Motive与动视参与《使命召唤》项目的经历为背景，说明其批评来自内部观察而非外部指责，并主张以短小精悍的作品示范另一种可能。",
-      "for_you": "可追问：以《斯坦利寓言》式短篇承载战争伦理议题，叙事密度与玩家反思空间如何平衡？",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "7000ab93b883f392",
-      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GamesIndustry"
-      ],
-      "published": "2026-12-10T15:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-          "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-10T15:00:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 70.7171760436111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"\nCTO Luis Villegas said \"AI has been the perfect excuse\" for PS to look at optimising pipelines and free up developers to focus on creative tasks\nPlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"\nSpeaking to IT and tech services firm Globant ahead of its virtual Converge event today, Villegas said PlayStation is using AI to \"amplify creative throughput\" by improving decades-old workflows.\n\"The way I characterise this is the last 30 years of the industry have been all about seeking visual fidelity. The next ten years of the industry is all about looking for efficiency – how do you build the things that you build before much faster? Most of our pipelines are actually not highly optimised.\"\n\"We have these workflows that were set up decades ago, and nobody has looked at them because they have worked reliably for many releases [...] They could be more efficient in terms of iteration times, and AI has been the perfect excuse to look at many of them.\"\nEarlier this year, PlayStation explained how its first-party teams adopted AI tools such as Mockingbird to generate facial models from performance capture and another tool to animate hair.\n\"These practical applications allow our teams to spend less time on manual, high-effort tasks and to instead reinvest their time into building richer worlds and gameplay for our players,\" said Sony Interactive Entertainment CEO and president Hideaki Nishino.\n\"The vision, the design, and the emotional impact of our games will always come from the talent of our studios and performers. AI is meant to augment their capabilities, not to replace them.\"\nVillegas recalled how machine learning saved hundreds of hours of manual anti-cheat work on Destiny.\n\"The process of finding cheaters, getting the evidence, and banning them was super time-consuming. We had a security team focused just on that. When AI came in, we said, 'Okay, can we use AI for this?' And all that tedious work of categorising the players, looking at the evidence, building a case – we were able to have a machine learning model that would do all of that.\"\n\"Now the team [could focus] on higher-level problems while they knew this pipeline was taking care of the hundreds of hours they had spent doing that manual work.\"\nVillegas went on to explain how the industry has \"hit a point of diminishing returns,\" with games becoming too long and overbudget, emphasising the need for developers to align with player expectations.\n\"We're looking at budgets of over $200 million [...] and the games are too big, which means you're too big to fail. Then you start aggregating that risk, and it's dangerous for us as an industry because if we have too many failures, the industry starts collapsing.\"\nHe continued: \"Do we really need to make 200 to 300 hour games? Is that really what the players want? We're looking at that data. We're looking at what the sweet spot is. What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what the best way is to give more entertainment without creating more content.\"\nThe use of AI in development workflows has been widely discussed this week. Several leads at Paradox Interactive explained how AI is used as a tool during development, following backlash over its use in DLC for Crusader Kings 3.\nCD Projekt Red also clarified its use of AI. CFO Piotr Nielubowicz stated that while the company is developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people.\"",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "PlayStation称在开发流程中用AI提效而非替代人员",
-      "what": "PlayStation CTO Luis Villegas表示，公司正用AI工具优化沿用数十年的开发流程以提升迭代效率，并称AI用于放大创意产出而非替代人员；文中还提到用机器学习处理《命运》反作弊取证与封禁工作。",
+      "title_cn": "EVE Online 发生数据泄露，玩家邮箱与角色名外泄",
+      "what": "Fenris Creations 披露，第三方于12月5日访问其登录服务，导致 EVE Online 与 EVE Vanguard 玩家的邮箱、用户名和角色名泄露；部分2019年6月前创建的账号还暴露了真实姓名和出生日期。密码与支付信息未受影响，公司称无证据显示角色、资产或 ISK 被访问。",
       "why": "",
       "for_you": "",
       "degraded": null
     }
   ],
-  "features": [],
+  "features": [
+    {
+      "source_id": "web-a8c0ed683c",
+      "source_url": "https://www.gameres.com/list/25",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "20661d9998d3731a",
+      "title": "数值策划挂在嘴边的15个词，到底在说什么？",
+      "url": "https://www.gameres.com/901203876.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes 策划"
+      ],
+      "published": "2026-12-14T01:05:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "梳理数值策划常用的专业术语，涵盖数值规划、期望、锚点、鲁棒性等概念的定义与应用，帮助从业者入门理解数值策划工作。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "design",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "数值策划挂在嘴边的15个词，到底在说什么？",
+          "url": "https://www.gameres.com/901203876.html",
+          "source": "GameRes 策划",
+          "lang": "zh",
+          "published": "2026-12-14T01:05:00+00:00"
+        }
+      ],
+      "score": 34,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "系统设计",
+      "is_analysis": true,
+      "age_hours": 13.596994479166666,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "features",
+      "body": "首发 网易游戏学堂 公众号\n过往几篇我们深度了解了数值策划的工作内容和底层思考逻辑，也知道了优秀的数值策划，要有把“爽感”翻译成数字的能力。\n但真到了工作文档里，这种“翻译”是有一套专门词汇的——给一次掉落定“期望”，给玩家的价值判断立“锚点”，给系统留“鲁棒性”……\n这套词汇，国内练得格外扎实：数值策划是公认最核心的策划岗，很多团队由主策甚至制作人亲自兼任；到了国外，反而没有这个专职岗位，数值平衡被视作每个策划都该有的基本功。\n今天，学堂菌就给你一本数值策划最常用的“小词典”，让你入门不迷茫！\n01✦ 数值规划 Numerical Planning\n首先我们来看看游戏里的数值规划，具体是做什么样的工作。游戏数值的分类，统括来说可以分为下面4种：\n基础数值\n支撑游戏系统、玩法运转运行的数字设定或数学设计，其在设计上相比其他的数值最为简单，主要是服务于游戏基础系统或游戏玩法系统。\n游戏场景的载入时间显示、关卡通关限时设计等等，都是基础数值的内容。\n养成数值\n支撑游戏养成系统运转并确保玩家持续的养成追求和养成满足感的数学设计，设计优秀的养成数值，往往成长主次分明、阶段目标清晰，能有效勾连战斗数值和经济数值，搭建正向正反馈的游戏体验。\n装备的强化设计、宠物的等阶设计等等，都是养成数值的内容。\n战斗数值\n支撑游戏战斗系统运转并确保其动态平衡的数学设计，其设计直接影响到战斗系统是否能正常运转、是否搭建了优秀的游戏体验。\n战斗公式、技能效果数字设定等等，都是战斗数值的内容。\n经济数值\n支撑游戏经济系统，涵盖产出、积累、交易以及消耗四个环节的数学设计，其设计对于搭建健康完善的游戏生态有非常直接的作用，同时也关系着游戏运营能否盈利。\n运营活动设计、日常活动产出设计、采用的经济系统类型、商业化设计等等，都是经济数值的内容。\n通常基础数值是由相关系统的策划负责，而养成、战斗、经济数值则会交由数值策划专人包揽，其中经济数值部分更是制作人和主策会重点亲自抓的内容。\n之所以产生这几块工作内容的划分，主要是因为，国内的游戏大多是F2P模式下的网络游戏，养成和战斗是游戏中负责验证玩家能力和投入的系统，经济数值决定了系统资源的产出和消耗，而这3块构成了游戏的双层数值循环结构：核心玩法体验的循环以及经济系统的循环，数值设计的好坏，直接影响游戏和体验、全盘商业化和营收的效果，所以指派专人专职更利于宏观设计理念的贯彻落地和统一执行到位。\n02✦ 期望 Expectation\n期望指人们对某样东西的提前勾画出的一种标准，达到了这个标准就是达到了期望。\n数值策划常常提到的“期望”，指的是数值策划对于游戏性的把握，同系统案不同的是，数值期望是整个数值案的核心。它指向数值策划工作的目的，即是回答“为了什么设计目标而进行这项数值设计”，是为了让玩家获得某种游戏体验，还是为了给与玩家某种压力从而引导他的后续行为等等。\n而期望值，又称为数学期望或均值（Mean），是概率论和统计学里面的一个基本概念，是试验中每次可能结果的概率乘以其结果的总和，是最基本的数学特征之一。它反映随机变量平均取值的大小。需要注意的是，期望值并不一定等同于常识中的“期望”，期望值也许与每一个结果都不相等。\n期望值的计算公式是：期望值=Σ（可能结果×其可能性）\n其中，Σ号表示求和，可能结果就是可能发生的事件，而其可能性则表示每个可能结果发生的概率。\n举个栗子\n假设一个人从一叠100元的票中抽取一张，他有20%的机会赢取三倍奖金（300元），80%的机会抽中普通的100元票。\n我们可以用期望值的计算公式来得出期望值：\n期望值=(300×0.2)＋(100×0.8)=60+80=140\n因此，该人抽取票的期望值为140元。\n而从策划设计的角度，将上面抽票的行为定义为对玩家的一次奖励，那么系统每一次的奖励投放则是140元，如果我们认为这个投放价值过大，“期望”降低投放价值，那么可以反推概率的设计规则，例如5%的机会赢取三倍奖金（300元），15%的机会赢取两倍奖金（200元），80%的机会抽中普通的100元票。\n那么调整规则后期望值=(300×0.05)+(200×0.15)+(100×0.8)=15+30+80=125元\n玩家对游戏内容，和数值设定（属性的强弱，以及概率抽取的几率）有自己的一个设想（期望），达到这个设想程度玩家就会对游戏内容感到基本满意。低于这个程度（低于预期），玩家就会可能产生负面情绪；高于这个程度时（超出预期），就会给玩家带来惊喜等正面情绪。\n最终，策划是通过操控不同的概率调整系统产出的期望值，来达到设计的期望目的，并构建出玩家的心流体验，实现玩家的预期管理。\n03✦ 锚点 Anchor Point\n在计算机科学和互联网领域，锚点通常是指在 HTML 中使用的超链接，可以让用户快速导航到页面的不同部分。在航海中，锚点是指用于标记海图上的点，方便船只在安全地点停泊。在心理学中，锚点是指一种关键阶段或特定经验，人们可以借助它们来解决问题或产生情感反应。\n在数值设计中，设定锚点就是对玩家大众的基础游戏体验进行一次数值量化，玩家的直觉锚点也决定了玩家对各个他们以前见过的玩法系统的心理预期。\n锚定效应（Anchoring Effect）指个体在进行决策时，会过度偏重先前取得的信息（锚点），即使这个信息与这项决定无关。锚定效应可以理解为一种认知偏差，就是在不知不觉中，思维像被拴在某处一样难以摆脱。\n玩家的体验同样如此：他们习惯以过往接触过的产品为参照，对成长节奏、产出概率、价格水平等关键数值预先形成心理阈值，设计一旦明显偏离，即使本身更合理，也容易被判定为不合理。\n我们可以利用锚定效应，来建立玩家在游戏里的价值观，比如率先确立一套清晰的价值参照，玩家便会在后续的消耗中沿用这套参照自行换算，从而自然地认同其价值。\n04✦ 离散Discrete\n玩家的体验是建立在对离散的数值认知上，而策划是通过公式计算获得的连续数值来规划游戏体验的变化方向，并最终选取离散的数值实装到游戏中。\n玩家实际接触到的，始终是一个个离散的数值点，容易据此形成“难度在匀速爬升”的直觉印象；而把这些点拉通、从宏观层面连成曲线来看，多数成长曲线其实呈现“分段线性+加速递增”的特征，并在某个阶段出现明显的分水岭。\n之所以这样设计，通常是为了把玩家划分为不同群体：前段面向大众玩家，曲线相对平缓，既能提供平滑的养成体验，也让后进者便于追赶；后段的玩家已成长为活跃核心，升级不再是其主要追求，因此可以在可接受范围内逐步拉高每一级的成长成本，既为养成线保留一个长期目标，也会让低等级玩家低估自己与头部之间的实际差距。\n05✦ 鲁棒性Robustness\n鲁棒性，英文为Robustness（承受故障和干扰的能力），指一个计算机系统在执行过程中处理错误，以及算法在遭遇输入、运算等异常时继续正常运行的能力。\n数值设计里的鲁棒性，指一个良好的系统和数值模型需要有较高的容错率和可扩展性，很多设计的内容和规则在游戏上线后都会超过我们的预期，所以在属性成长等投放时要注意保持系统的鲁棒性，一旦出现一些意料之外的发展，可以及时方便地做出调整，比如从多个维度实现投放方便回收的进行。\n比如，在设计防具时，可以多设计几个防具类型，例如板甲，皮甲，布衣等，因为板甲防御值最高，一开始玩家都会全部倾向于获得板甲，但是防具有另外一个重量属性，负重高的情况下玩家的精力值会更快的消耗，同时板甲的售价也比较高，而游戏获得金币是需要耗费时间的，那么从上面几个维度上都可以设置手段去控制板甲泛滥的问题。\n具有鲁棒性的系统和模型，可以给玩家更多的选择，同时也会提供更丰富更有层次的游戏体验。\n同时策划还必须掌握玩家的心理，要达到一个目的可以有很多种类似的做法，但不同的做法给玩家带来的感觉是截然不同的。比如提高玩家升级速度，通过设置活动增加经验投放比减少玩家升级所需经验就能让玩家开心很多。\n当然，过于追求鲁棒性会导致系统和模型变得更复杂，也因而会增加玩家的理解成本和上手门槛，推高后续的维护成本。因此，追求鲁棒性是一个持续摸索和迭代的过程，同时也需要策划不停的去总结好的设计。\n06✦ 能力量化Quantitative Design\n能力量化，指为游戏中主要的作战单位属性具象化为能力属性的过程。游戏与现实世界有一个颇为相似的设定，就是游戏中角色也像现实中的人物一样会不断成长。人物成长的过程就是能力提高的过程，而游戏角色成长的过程则是属性提高的过程。在游戏中，属性数值的提高代表了能力的提高，角色就会越来越强，这也是游戏吸引人的一个重要因素。\n能力量化的本质是构建游戏的角色养成体系，主要由构建成长、切分成长和细化成长三部分组成 ——\n构建成长是为游戏设定成长标杆，以此标杆来确定游戏中所有属性的增长节奏，最终获得游戏所有属性的具体数值。\n切分成长是给所有的养成线分配一定的数值比例，数值比例不同也会使玩家对于不同养成线的追求程度不同。提升养成线的频率则形成了游戏的成长节奏。\n细化成长是针对每一个养成线进行细化设计，不同养成渠道可提升的次数不同，养成渠道之间的每一次提升所带来的属性加成也不同，从而导致养成渠道的属性成长走势不同。这一步就是细化所有的养成渠道，完成游戏的养成体系。\n07✦ 收益/深度/难度Award / Depth/ Complexity\n这3个词最终都是指向不同的数据。因此在为游戏系统建立数学模型时，要很清楚区分数据分别是服务于哪个概念。\n例如，游戏成长主要是游戏中角色属性的成长，游戏角色会通过多种养成途径来提高角色的属性，而这些养成途径则需要差异化的区分它们的养成收益、养成深度、养成难度和养成表现。\n养成收益就是养成所带来的实质性属性收益。比如，角色体系可以带来500点攻击属性，装备体系可以带来1000点攻击属性，那么这两者就会有追求优先级的体验差异。\n养成深度就是养成次数的数量区间。比如，角色升级可以是100级，而装备有10套，这两种不同的数量级则会产生养成快慢的差异。\n养成难度就是不同养成内容的提升难度。提升不同成长模块所需要消耗的资源数量，以及资源获得的难易度，都可以作为养成难度的具体形式。比如角色升级需要经验即可，参与游戏所有的玩法都可以获得，而装备则需要通过一些有难度的玩法才可以获得，养成难度的不同往往对应了收益的不同，也极大的增强了游戏的体验。\n养成表现就是养成所带来的自身或其他玩家在视觉上的差异。比如玩家在使用不同的装备时会有不同的角色形象，装备强化到一定等级后会有粒子特效等。养成表现是游戏中炫耀的一种方式，也是对玩家不同养成阶段的一种奖励形式。\n收益、深度和难度分属3个不同的维度，在国外有个描述叫”Elegance & Engagement“，直译过来就是既优雅又吸引，既有深度又不会过于复杂，应该就是这三者都到了一个恰好的程度。\n08✦ 边际效应Marginal Benefit\n边际效益是经济学中的一个概念。可简单理解为，一样东西当你拥有得越来越多的时候，那最后一个对你的价值就越来越小。\n因为边际效应的存在，单位资源投入对收益增加的效用是不断递减的，换句话，就是虽然其收益总量是递增的，但是其二阶导数为负，使得其增长速度不断变慢，最终会出现投入增加与产出增加相等的点（下图的P点），并在后续增加的投入小于的增加的产出。\n玩家作为一名消费者，在游戏里面的行为都是追逐利益最大化的，边际效益可以帮助消费者判断是否继续购买某一商品或服务，当边际效用小于边际成本时，消费者可能会考虑停止购买和投入。\n09✦ 平衡性Balance\n游戏不平衡是导致玩家流失的重要原因之一。而至于不平衡的原因，不同人都有各自的理解。\n从数值设计的角度，一般会将原因拆分为：战斗数值中战斗的不平衡，以及经济数值中消耗收益比的不平衡这两个方面。\n其中，战斗的不平衡主要受到战斗框架和职业差异两个因素的影响；而经济数值中的消耗收益比的不平衡，则指向战斗数值的养成难度上的不平衡。战斗框架的平衡性，一般也称为战力平衡。而战斗框架又包括战斗流程（上层平衡）和公式定义（底层平衡）两部分。设计战斗平衡，通常会先解决底层平衡的问题，再来解决上层平衡的问题。\n公式定义是围绕属性而展开的工作。属性计算公式构建了各属性之间的联系，汇总为属性的数值，然后伤害计算公式是利用不同属性来进行伤害收益计算。所以，底层平衡问题其实就是各属性之间平衡关系的设定问题。在处理不同属性之间的平衡关系时，通常会定义一个中间价值量作为平衡的评估。也就是在一个标准的前提下，为所有的属性设定价值，比如每点攻击等于多少生命，从而确定属性与属性之间的价值比例，最终获得基础的数值比例，并完成底层平衡的设计。\n在处理上层平衡时，一般是通过战斗模拟，也就是战斗测试去评估并发现问题。战斗流程会受到多种因素影响，理论平衡并不等于实际平衡。\n而职业平衡这块，根据游戏类型和题材的不同，职业设定也会各不相同，所以首先要先确定游戏的职业定位。比如，职业间是存在克制关系（比如五行相克），还是像《魔兽世界》那样存在铁三角的合作关系等等。在明确了职业定位后，才能确定平衡性的方向，例如从价值平衡和作用平衡两个维度去进行分析和解题。\n10✦ 经济模式Economy Mode\n经济模式是经济主体运行中带有总体性的特征总结。现实世界的经济模式常常按照生产力和生产关系的标志进行划分，而游戏世界的经济模式往往以流通媒介（货币和资源）的流通状况进行划分。\n不同的经济模式，决定了游戏内的货币和资源的产出投放数值设计时的方法。根据不同货币和资源的流通状况，游戏世界的经济模式主要分为封闭经济、市场经济和计划经济这三种。\n封闭经济\n如果游戏内没有直接的货币和资源流通，也就是玩家之间不能通过直接交易的方式交换资源，游戏的流通行为仅局限于玩家与系统（比如玩家从系统商店购买资源），那这种经济模式被称为封闭经济。\n处理这种经济模型下的问题，就可以只考虑微观经济层面。大部分的手游MMO产品都是属于封闭经济。\n封闭经济的优点是模式简单，容错性高，但缺点就是交互性差，社会性不足，更侧重个人体验。\n市场经济\n如果游戏中开放了资源之间的自由流通，也就是玩家可以通过任意形式进行资源和货币交换，官方没有任何干预行为，则这种允许自由交易的经济模式被成为市场经济。\n处于这种模式下，既要从宏观层面考虑自由流通对游戏世界经济体系产生的影响（比如通胀和通缩等现象），又要从微观层面考虑自由流通对玩家个体的影响。\n市场经济对于游戏而言是一把双刃剑，一旦出现致命性经济缺陷并且游戏设计没有考虑后手的话，对游戏的伤害将是致命的。当前市场经济模式下的游戏，都会存在RMT（现实金钱交易）问题，会存在不小的风险隐患，甚至滋生黑色产业。\n计划经济\n如果游戏中限定了资源流通的途径、可流通资源的种类以及可流通资源的价格，甚至出面打击那些不被允许的流通行为，也就是官方全面监管游戏内的流通行为，那这种被限定的自由交易下的经济模式被称为计划经济。\n同样，处理该模式下的问题需要从宏观和微观两方面出发，但是由于有官方的宏观调控和监管手段，出现问题时能够及时调整规则和策略做出干预。\n比如《梦幻西游》手游，通过采用摆摊和商会两种交易模式，实现玩家与玩家，以及玩家与系统之间的交易。\n11✦ 货币结构Currency Architecture\n货币是游戏中不可或缺的交易媒介，一款游戏可以拥有多种货币，一般会按照产出的广泛性和消耗的多样性来区分出主要货币和次要货币。\n游戏内常见的货币结构，包括：一元货币结构，二元货币结构和三元货币结构，看主要货币的数量来定是几元。\n比如，《魔兽世界》只有金币一种主货币，所以是一元货币结构。\n在可交易流通的竞技模式下，如果只有一种货币，那该货币不仅拥有基础媒介属性，还担当了玩家间的流通媒介，玩家可以选择对货币进行消耗或者存储。如果游戏的养成性价比下降，玩家不愿意消耗，但是此时系统仍然源源不断的产出货币，那将会造成流通内的货币总数量上升，从而引起通货膨胀现象，影响游戏正常的生命周期。\n使用多元货币结构，可以把交易货币和兑换货币进行分割，方便我们对交易货币进行宏观调控，但同时又不影响正常的游戏消耗。例如，在《梦幻西游》的架构中，主要货币包括银币、金币和仙玉，其中银币和仙玉属于兑换货币，银币负责养成消耗和功能消耗，仙玉负责增值性服务和补充交易货币，金币属于交易货币，玩家间的交易都需要通过金币来完成。同时，3种货币之间是单向的兑换关系。\n当游戏内发生通货通胀或者通缩现象时，采用多元货币结构可以拥有更多的手段去进行维稳。但主要货币也不宜超过3个，否则玩家的体验也会因为易用性降低而下降。\n12✦ 数据拟合Data Fitting\n数据拟合就是使用期望产出的数据，去拟合计划产出的数据。我们在游戏设计中，为了增加玩法的吸引力，会加强“掉落包”的随机性，让掉落更具惊喜感。\n例如，游戏中有一种怪物，每次击杀后有极高概率掉落3~6个道具，有中等概率掉落5~8个，极低概率掉落12~20个道具，然后根据底层架构计算，得知该怪物的计划掉落道具数量为8个。那么我们就可以反推得出各种概率的具体数值，如下图，不断尝试调整权重列数值，并保证期望值总量为8。\n而曲线拟合（Curve Fitting）则指选择适当的曲线类型来拟合观测数据，常用来在数据分析领域通过已采集到的数据来推算未来数据的走向，或者发现离散数据之间存在的发展规律。比如，手游上线后，可以通关观察短期的留存率，LTV值来推算未来的数据走势。\n13✦ 权重Weight\n权重是指某因素在整体评价中的相对重要程度。权重越高，则该因素越重要。权重有两个特点：\n每个因素的权重在0-1之间\n所有因素的权重之和为1。\n权重是数值设计和数据分析里，对问题和事物进行切分时常用到的方法。\n例如在切分养成体系时，我们可以通过属性的切分，为游戏中所有的养成渠道分配对应的属性数值，就像“分蛋糕”一样，那些分得“蛋糕”越多的养成渠道，也自然会成为游戏中玩家最热衷于追求的成长方式。\n属性的切分，并不是把属性均分给每一个养成渠道，不同养成渠道玩家的认知度不同，成长次数不同，成长节奏也不同，所以需要先清晰的判断每一种养成渠道的定位和价值，例如，可以按以下的优先级规则来区分玩家喜好：有外显的养成渠道>认知度高的养成渠道>简单的养成渠道>随机的养成渠道。根据玩家对养成渠道的喜好程度不同，属性投放的权重就会有所不同。\n14✦ 性价比Cost Performance Index\n性价比指商品性能与价格的比值关系，是反映物品可买程度的一种量化方式。\n在游戏中，性价比主要指“收益”和“成本”之间的比值关系。其中收益部分就是玩家参与游戏体验所获得的，那些可以被量化的角色属性、虚拟货币、虚拟资源等虚拟数字的价值；成本则主要是玩家参与游戏体验所需要花费的现实金钱、时间、虚拟货币、虚拟资源等消耗物的价值。\n收益和成本中出现的所有要素，一般会使用“价格”这个度量尺进行衡量，有时也会使用“时间”这个度量尺进行衡量。衡量性价比的度量尺必须统一，这样才能准确计算和比对不同游戏内容的性价比数据。\n游戏模块根据作用，主要分为成长模块和玩法模块两种。相应的，性价比的计算也会按照模块进行拆分，也就是分成针对成长模块的成长性价比，以及针对玩法模块的玩法性价比。\n不同成长模块的性价比数据，可以反映游戏成长模块的成长体验感受，帮助策划优化养成体系的数值架构，为游戏的商业化架构和商业化运营提供相应的数据支持。而不同玩法模块的性价比数据，则可以反映玩家对不同玩法模块的体验感受，从而帮助系统/关卡策划和数值策划一起评估玩法设计是否符合最初的设计目标。\n15✦ 数值复盘Data Review / Mining\n游戏数值的设计目的，是创造玩家的游戏体验，数值设计是为游戏的玩法等各项内容设计进行服务的。因此，数值设计工作并不是在游戏开发完成后就结束，需要在游戏发布后持续跟进用户的体验反馈并进行数值调优。\n在建立游戏的数值体系和进行各项数值细化时，我们都是从设计者的主观角度出发。在游戏发布后，我们需要一套客观的方法来采集用户反馈，从而进行数值设计的复盘。除了传统的问卷调研手段外，当前更流行用数据埋点和数据分析的手法来获取更客观的玩家实际数据。\n在进行数值复盘时，我们可以使用反向推导，从最底层的经济结构数值开始，依次完成各成长、战斗和玩法模块的复盘。根据复盘的结果，为玩家设定相应阶段的目标，并进行数据埋点，从而最终我们可以在游戏上线后根据埋点数据分析出玩家是否有按设计预期完成了相应的目标。\n在设计数据埋点时，我们需要把大目标切碎成更细的阶段目标，通过复盘游戏历程获得阶段的相关数据，再根据数据为玩家定制和调整阶段性目标，优化游戏的体验节奏，让游戏变得更好玩。\n参考资料：\n1.《游戏数值百宝书：成为优秀的数值策划》，袁兆阳\n2. 游戏数值策划要如何入门？--知乎\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "数值策划常用15个术语：从期望、锚点到经济模式",
+      "what": "文章以词典形式解释数值策划常用的15个术语，涵盖数值规划、期望、锚点、离散、鲁棒性、能力量化、收益与难度、边际效应、平衡性、经济模式、货币结构、数据拟合、权重、性价比和数值复盘，并说明各概念在养成、战斗与经济设计中的用途。",
+      "why": "作者按数值规划、养成与战斗、经济系统、上线后复盘等环节组织术语，强调数值设计要服务于玩家体验与商业化目标，并指出鲁棒性会带来复杂度与维护成本，需持续迭代。",
+      "for_you": "可对照文中“期望”“锚点”“性价比”等概念，研究同一套数值术语在不同游戏类型中如何落地，以及哪些定义存在歧义或需要补充边界条件。",
+      "degraded": null
+    }
+  ],
   "ai": [
     {
       "source_id": "web-5590904e33",
@@ -792,9 +879,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "b436a166afacaed7",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "key": "0e6e86c09845b214",
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://www.qbitai.com/2026/12/517110.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -802,10 +889,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-12T06:51:10+00:00",
+      "published": "2026-12-14T06:40:07+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "纯代码Coding出有声视频",
+      "summary_raw": "告别Session牢笼",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -819,14 +906,14 @@
       },
       "members": [
         {
-          "title": "Qwen-SVG离大谱，连声音都能Coding了",
-          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+          "url": "https://www.qbitai.com/2026/12/517110.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-12T06:51:10+00:00"
+          "published": "2026-12-14T06:40:07+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -838,7 +925,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -851,39 +938,39 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 30.864398265833334,
+      "age_hours": 8.011716701388888,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "Qwen-SVG离大谱，连声音都能Coding了\n纯代码Coding出有声视频\n闻乐 发自 凹非寺\n量子位 | 公众号 QbitAI\n这帮搞AI的，是真能整活儿啊！！！\n来，先把音量调大，看段视频。\n猜猜，这里面哪些东西是AI写代码生成的？\n答案是，全部。\n从星空下的小熊、旁边跳动的篝火，到小熊的动作、画面下方的字幕，甚至你耳朵听到的声音，都是AI靠一行行代码手搓出来的。\n没有调用外部音视频生成模型，也没有嵌入现成的音视频素材——\n纯Coding！\n同一句台词，小熊换了个片场，连说话的语调都换了。\n当然了，这段也是靠纯代码硬搓出来的。\n不是，手搓网页、手搓游戏、手搓3D世界也就算了，现在居然连声音都开始搓了？！\n我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的……\n到底还有啥是你们不会搓的？？\n整出这个新活儿的选手，正是阿里Qwen。\n全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成。\n一口气把四种能力给打通了：\n- CodeImage：写图像；\n- CodeVideo：写视频；\n- CodeLanguage：写文字；\n- CodeAudio：写声音。\n前面仨大家多少都见过，但最后这个CodeAudio，属实是个新物种，人声、音乐、音效，统统被Qwen做成了Coding任务。\n好好好，以前围观大模型秀Coding，看看谁家画得好看、动画做得丝滑就行了。\n现在，阿里ATH多模态生成实验室这新技术一出，连语音合成，甚至音质都要开始卷了。\nCoding生万物，正式解除静音（doge）。\nQwen-SVG上大分\n来，再听听CodeAudio用纯代码搓出来的声音。\n不仅能正儿八经说英语，连语调的抑扬顿挫都给写出来了。\n连鸟叫，Qwen也能用代码模拟。\n甚至还能模仿蜡笔小新祝福大家新年快乐：\n光听可能还没什么感觉，咱再扒拉一下背后的源码，就有点意思了。\n文件里面找不到任何音频素材的引用链接，取而代之的是一行行记录着频率成分、量化系数、能量参数的代码。\n比如刚刚那首单簧管圆舞曲的源码中，就有这么一行：\n<cosine at=”9.536s” gainOffsetDb=”-20″ bins=”50:-9″/>\n这里记录的是9.536秒处音频窗口的频率序号、量化系数及增益偏移。类似的代码沿着时间轴排列起来，就构成了整段音乐的声学表征。\n也就是说，Qwen连声音本身长什么样，都给写进了代码里。\n把源码下载下来，直接用浏览器打开，就能听到经JavaScript解码重建出来的声音。\n在视觉生成上，Qwen这次也玩得相当细。\n比如下面这张紫花与茶杯的照片，CodeImage直接用代码给复刻了一遍。\n仔细看看，花瓣上深浅不一的紫色、茶汤的色泽，甚至玻璃杯那种半透明的质感都有。\n而这些视觉细节，在代码里都有迹可循。\n扒拉一下源码就能发现，比如，物体的轮廓由<path>路径勾勒，颜色与光影的过渡由<linearGradient>渐变描述，玻璃的通透感则通过透明度来实现。\n而且，不同物体及其组成部件，在代码里还有各自的分组。\n想给花瓣换个颜色，或者调整一下茶杯的形状，直接找到对应的代码改就行了。\n还有下面这把电吉他，琴身、琴颈、琴弦等部件都有对应的代码，Qwen甚至给琴弦单独建了个代码分组，每根琴弦的起止坐标都写得明明白白。\n到了CodeVideo这里，Qwen对画面细节的控制又多了一个时间维度，连物体运动过程中产生的透视变化，也能通过代码来表现。\n比如下面这个街景，原本停留在画面中远处的一辆汽车，逐渐朝镜头方向驶来。\n源码中，汽车的位置在不断发生变化，缩放比例也从1逐渐增加到2.16，营造出了一种由远及近的视觉效果。\n相当于AI画完了素材，顺手把动画师的活儿也给干了。\n再比如这只在花丛间翩翩起舞的蝴蝶，翅膀在持续扇动，身体姿态也在随着飞行发生变化。\n这几套动作分别交给不同的关键帧规则控制，想让蝴蝶飞慢一点，或者让它扇翅的频率高一点，都有相应的代码可以调整。\n甚至到了写字这件事上，CodeLanguage还分出了两个流派。\n一种是规规矩矩地排版。\n比如这首英文诗，每行文字的字体、位置、间距都由代码控制，想改内容或者重新排版，直接编辑文本元素即可。\n另一种就有点秀了，直接用代码写书法。\n一首《春晓》，每个汉字都有独立的代码分组，字形轮廓和书写轨迹分别由不同的路径描述。\n不仅字怎么写出来的有迹可循，连落笔的顺序都给安排明白了。\n看了一圈下来，无论是画画、做动画还是写书法，Qwen生成的好歹都是些有形状、有轮廓的东西，怎么用代码去描述，多少还能想象一下。\n但声音这玩意儿，看不见、摸不着，怎么也给它整成代码了呢？\n码出万形万声\nQwen这次手搓声波的技术灵感，居然就和我们平时用来画图的贝塞尔曲线有关。\n别看画画和发声八竿子打不着，在数学上，两者还真有共通之处。\n贝塞尔曲线通过控制点的加权组合来描绘空间中的形状，而声音波形也可以通过不同频率的加窗余弦分量进行加权组合来近似表达。\n在CodeImage中，将一条二次贝塞尔曲线的中间控制点向上移动6个单位，曲线的中点就会随之抬高3个单位，两端的位置则保持不变。\n类似地，在CodeAudio中，将代码里的一个量化系数从-3改成-6，在增益不变的情况下，就能让429.7Hz这一频率分量的振幅变成原来的4倍。\n一个在空间里改形状，一个在时间里改振幅，背后用的其实是相似的数学思想：\n基函数的加权组合。\n既然描绘物体轮廓的数学参数可以被写进代码，那么描述声波的频率、系数等参数，同样也可以。\n顺着这个思路，Qwen团队设计了一套面向代码的音频表征方案——\nC-DCT（Code-oriented Discrete Cosine Transform，面向代码的离散余弦变换）。\n一段连续变化的声波，首先会被切分成一个个相互重叠的短时窗口。以16kHz采样率为例，每个窗口长64毫秒，每隔32毫秒就开启一个新窗口。\n通过改进型离散余弦变换（MDCT），每个窗口中复杂的声音信号又可以被分解为一系列不同频率的余弦分量。\nMDCT其实是音频压缩领域的老熟人了，但Qwen这次面临的任务有点特殊：\n它得把变换后的声学信息组织成既能保留声音特征，又适合大模型生成的代码。\n如果把所有频率成分的系数都一股脑儿塞进代码里，光是写出来恐怕就够费Token的了。\n所以，CodeAudio把声音分成了主要成分和背景成分两部分来表达。\n主要成分由<cosine>元素记录，包括时间位置、选定的频率序号、量化系数及增益参数。在q9配置下，量化系数只需要用-9到9之间的整数来表示。\n而且，相邻频率序号的系数还可以合并记录，一次写入最多16个连续频率序号对应的量化系数，进一步减少代码中的重复信息。\n剩余频率成分的背景能量，则交给<band>元素处理，通过11个固定频带的能量包络，描述其随时间发生的变化。\n解码时，再根据这些能量信息，用随机序列为未记录主要系数的频率分量补充背景成分。\n相当于声音中需要精细刻画的部分逐项记录，其余部分则采用更紧凑的方式来表达。\n播放的时候，甚至都不需要再请一个神经网络音频解码器出马。\n一个纯JavaScript实现的解码器，就能根据这些参数重建每个窗口的波形，再将相邻窗口重叠相加，合成完整的声音。\n比如下面这段长约4.57秒的语音，仅用107行代码，就能重建出73168个音频采样点。\n而且无论是前面听到的人声、单簧管演奏还是鸟叫，虽然声学特征各不相同，但在CodeAudio这里，都可以采用同一套代码结构来表达。\n随着声音也被纳入代码表征体系，Qwen就可以在同一份代码中组织画面、动画、文字和声音了。\n目前，Qwen-SVG已经跑通了9种不同的生成任务：\n- 文生文字（排版、书法等）；\n- 文生图、图生图；\n- 文生视频、图生视频、视频转矢量动画；\n- 文生音频；\n- 文生有声视频、图生有声视频。\n其实，让大语言模型统一生成不同模态的内容，AI圈已经探索了挺长时间。\n此前一部分模型就已经尝试将不同模态的内容转化为离散Token，再利用大语言模型擅长的Next Token Prediction来完成生成。\n但这类视觉、音频Token通常是经过专门的编码器转换得到的，单看这些Token，很难直接知道它们对应的是画面中的哪个物体，或者声音中的什么成分。\n而Qwen这次直接从表征层面入手，让大模型生成的Token本身就具有明确的渲染含义，恰好还是自己最擅长打交道的东西——\n代码。\n拿前面那张紫花与茶杯的图来说，代码里哪个部分在画花瓣、哪个部分在画杯子、哪个参数在控制玻璃的透明度，都有迹可循。\n甚至不用把代码运行起来，就能从中读取画面中的部分结构和属性。\nQwen这次统一的不只是多模态生成机制，还有不同模态内容的表达方式。\nVibe Coding的含金量还在上升\n这么一来，这两年整个AI行业在Coding上疯狂攒下的家底，搞不好还能在多模态生成领域派上用场。\n比如让AI生成一段动画，初版效果明明已经挺好了，就想改改某个角色的动作，结果重新生成一遍，连原本满意的地方也跟着变了。\n这种经历，相信玩过AI视频的朋友多少都有过。\n但在Qwen-SVG的技术路线下，这类修改有机会变成一次局部的代码修改。\n虽然这事儿对于人类来说可能没那么友好，毕竟谁没事儿会去扒拉一段音乐的频率系数啊……\n可对于大模型自己来说，代码可太熟悉了。\n尤其是如今的Coding Agent，已经能够自主阅读相当复杂的项目，定位需要修改的代码，执行之后再根据反馈进行迭代。\n如果生成的对象从软件扩展到了图片、动画乃至声音，Agent此前积累的这套本事，或许也能跟着迁移过去。\n过去Coding Agent怎么帮人类迭代软件，未来或许就能用类似的方式，帮人类迭代多模态内容。\n比如根据一段新的解说词，重新调整已有动画的演示节奏，或者将已经生成的角色复用到另一个场景中。\n程序员早就玩熟了的组件复用、组合调用等操作，或许也能在多模态创作中派上用场。\n当然，Qwen-SVG目前能够刻画的场景还有不少限制，光靠SVG显然也装不下真实世界的全部复杂性。\n但阿里这次的探索，本身就已经超出了SVG原有的表达范围，CodeAudio就是个现成的例子。\n照这个思路，以后还有多少东西会被大模型变成一道Coding题，还真不好说。\n项目主页：https://qwen.ai/blog?id=qwen-svg&show-html=home\n技术博客：https://qwen.ai/blog?id=qwen-svg\nGitHub地址：https://github.com/QwenLM/Qwen-SVG\n技术报告：https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf\n- 离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…2026-12-07\n- AI游戏狂飙后，我在武汉看到了游戏工业新的方向2026-12-01\n- 初中毕业烘焙师，1 人搓出单集千万播放科幻剧，中国AI长片杀疯了！2026-11-19\n- 双11直播间爆改AI秀场，罗永浩上手TRAE，秒变AI Coding的大众嘴替2026-11-11",
+      "body": "刚刚，TRAE上线Agent Team：打工人的三省六部\n告别Session牢笼\nJay发自 凹非寺 量子位|公众号QbitAI\n终于，国内最适合做Grok Bot的大厂下场了…\n刚刚，字节旗下TRAE正式上线「Agent Team」，专为打工人而生的「三省六部」。\n如果你是个人开发者，可按项目定制包含产品、设计、研发、测试的专属智能体团队，武装到脚趾，自此告别单兵作战。\n如果你是企业用户，现在可以一键为团队配置专属职能Agent，每个人都是Mentor，手把手教自己的智能体干活。\n真·AI Native。\n对了，新功能刚上线，已开启会员用户限免一周，家人们速冲😭。\n个人实测：告别Session牢笼\n废话不多说，直接上实测。\n我最近正好在做一个内部效率工具。原型期一个人单打独斗还算应付得来，但自从正式在内部上线后，既要修线上Bug，又要肝新Feature，还得随时响应用户沟通，精力真不太够用。。。\n借着这次更新，我决定试试TRAE的全新Agent功能——「Agent Team」，给自己拉一支云端开发突击队。\n操作起来也蛮简单，左上角点击切换到团队模式就行。\n创建团队后，系统会为你分配一名团队助理（Super Agent），这是团队的初始成员，直接对你负责。\n接着就是描述需求就行，但如果你已有GitHub仓库的话会更方便，小助理会直接根据你的项目上下文招兵买马。\n我就直接把仓库丢给它了。\n一番协商下来，我们敲定了一个5人定制小组：包含产品经理、研发、测试、运营，以及一名专门研究模型与提示词的Harness工程师。\n哦对了，在正式开工前，我强烈建议大家按工种给各个员工配一套专属Skill（我直接装了土豆姐开源的技能包）。\n虽然AI能按描述自动调用全局Skill，但实战中难免误触；让小助理按岗位职责给成员分发装备，直接在上下文层做硬隔离。\n到这一步就大功告成，可以正式开工了。\n然后我就自己浅浅折腾了一下，说实话家人们，真有点泪目了。\n不知道大家平时和AI沟通是什么习惯，我自己是有非常严重的「上下文强迫症」的。平时但凡遇到一点小需求，只要跟当前聊天窗口的主题稍微不匹配，我就必须单独新开一个窗口，生怕污染了之前的上下文导致模型降智。\n结果就是，每天轻轻松松开出二三十个Session……\n虽然本人有点ADHD，但注意力也经不起这么稀碎啊，真给我当黄仁勋整呢😭。\n这也是TRAE这个Agent Team架构最爽的地方。\n团队助理会作为唯一的交互入口统筹所有子Agent。你再也不用去啃模型吐出的一大段冗长八股文，Super Agent会把过程消化整理好，像发IM消息一样，用精炼的卡片只给你呈现关键结论。\n甚至连决定采用哪个方案时都不需要敲提示词，直接在它递过来的卡片上点一下就能确认推进。\n光说概念可能太抽象，直接来看我优化一个真实Feature的完整记录吧。我在对话框里给团队助理丢了这样一个需求：\n我们现在的消息胶囊，为了承担模型skill的选择，参数那一栏放了很多参数。现在感觉有点太挤、太占空间，而且有点复杂。你有什么优化方案吗？\n分析完需求后，助理迅速拆解任务，把第一棒派给了产品经理Agent。\n等了十多分钟，消息弹了出来——\n没有任何推理过程Slop，仅仅几条非常简单的消息气泡，还有一份可直接交互的HTML原型供我预览。\n（卡帕西诚不我欺，HTML太好用了，纯Markdown文档真不是给人看的😭）\n于是很快敲定了方案。\n剩下的活儿就全权交给超级助理去和研发、测试子Agent「对齐颗粒度」了，全程无需我手动搬运上下文。\n研发与测试跑通后，Agent自动把新功能代码推到了GitHub。\n对了，实测下来我还发现一个很舒服的细节：得益于Super Agent架构，你是可以在一个Session里实现并行开发的，有啥新想法随时可以发消息，完全不用担心打断后台进程。\n团队助理本质上只是个前端交互入口，只负责与你沟通调度，你跟它聊天不会干扰后台子Agent手头的执行任务。\n团队延展：跑通AI Native协作\n但说实话，这些可能还不是Agent Team的真正价值。\n如果只是单次开发一个新功能，在普通Agent窗口里多费点劲也能搓出来；甚至单个Session的效率可能还更高，因为无需担心跨角色传递时上下文丢失。\n但现实开发里，很多任务并非越「端到端」越好，你往往需要引入不同角色的视角，来减少项目整体的幻觉。\n比如开发和测试，我个人觉得，就是必须拆开的两个Agent工种——即便是底层用同一个模型，单独再开一个Session去审查，往往也能揪出不少新问题。\n再比如写更新日志，当然能顺手交给刚结束编程任务的Session写，但它往往会把执行过程中没必要的冗杂上下文一并塞进来，最后还得我手动清理半天。\n这些才是我认为真正需要Agent Team的场景——\n那些高度标准化、却又需要跨角色串联一大串流程的重复工作。\n对我而言，最典型的就是「版本发布」。\n每次发版，都要经历测试、线上更新、整理更新日志、同步到飞书用户群、跟进反馈……非常难受。虽然我早已把每个环节都沉淀成了独立Skill，但每走完一步，还是得靠人肉去开Session、分配上下文，纯纯成了Agent的活体Cmd+C、Cmd+V按钮😭。\n而如今，我换上了TRAE Agent Team的全新解决方案：Agent Flow。\n帮我做一个用于发版和发更新日志的Agent Flow吧。主要涵盖以下几个需求：1.测试；2.线上COS更新，这个可以参考我们已有的发布指南；3.整理一份更新日志；4.发布飞书群；5.跟进后续用户反馈。\n话音刚落，Agent Flow就在一个类似飞书白板的界面上，像拼拼图一样自动拆解出了一条可视化的标准SOP。\n说实话，和纯文本的SKILL.md比起来，这种可视化的Flow白板简直赏心悦目太多了😭。\n哪一步由哪个子Agent负责、交付什么产物、哪里需要人工卡点确认，在图上一目了然。\n用起来也很省心，整条Flow在云端7×24小时按规则待命运行，遇到同类任务就会自动触发。\n不过大多数情况下，我习惯直接手动点击运行，毕竟像发版这类标准化任务，多数时候并没有额外的上下文需要交代。\n最开始我还不太放心，经常点进后台盯运行日志，检查Agent同事们的工作情况。后来发现确实没啥必要……很多时候效果一坨往往是因为我自己需求表达不清晰。。。（敢情我才是幻觉最多的那个😭）\n唉，还是尽量少瞎指挥吧🤦♂️。\n当然，既然是团队场景，除了人和Agent团队，自然也离不开人与人之间的协作。\n对于真实团队而言，日常高频沟通的上下文都在IM软件里，而且非常碎片化。如果每次提需求、查进度都要专门切去打开独立的开发工具，协作体验依然是割裂的。\n为此，TRAE专门准备了飞书连接器。配置成功后，就能把团队助理直接拉进飞书工作群，在群聊里随时响应团队问答、汇报进度与推进任务。\n我手头刚好有个权限配齐的飞书机器人叫Qbit，就直接接上了。\n不过嘛，我现在基本是一个人Coding着玩，暂时没有多人研发协作的需求。\n所以对我来说，TRAE在群里承担的更多是用户运营的角色——日常答疑、收集反馈，最后整理成一份结构化表格交给我。\n听上去是很繁琐的一串Workflow，但实际搭起来蛮轻松。你只要把需求跟助理说一下，它就会自动给你配好一套之前说的Agent Flow。\n跑起来之后效果长这样。\n不得不说，有个小秘书真的省事太多……平时光顾着开发功能，太多AI八股文要应付了，很多时候真的没法第一时间响应用户反馈。\n现在有了小Qbit坐镇社区，不仅能帮我过滤掉大量无效噪音，还能及时承接需求、大幅提升用户转化。\n（Hmm…突然Get到了运营的重要性🤔）\n而且说实话，就算你完全没有对接社区或团队协作的需求，我也强烈建议你装上飞书插件。\n虽然市面上不少编程工具也有手机APP，但移动端真不适合Coding，调个Skill都能折腾半天。。。\n（毕竟谁也不是人手一台iPhone Duo啊）\n这时候，一个IM入口的价值就体现出来了。\n只要你提前在电脑端把技能插件配置齐全，再搭配上云端环境，就能直接在飞书里发消息指挥它干活，顺滑搞定各种标准化工作。\n我现在基本实现了随时随地发布更新日志：掏出手机给小Qbit发条指令，等上差不多二十分钟，就能看到它在群里同步更新消息。\n终于不用在聚餐时狼狈地掏出笔记本了😭。\n哦对了，虽然我因为是一个人没太用上，但在团队共建层面，TRAE还设计了一个很有意思的小彩蛋——真人带教（Mentor）。\n在TRAE Agent Team中，点开任意一位智能体员工的右侧栏，都能看到一张专属的数字工牌，在上面可以为它指定一名Mentor。\n然后呢，团队里的资深研发、测试或产品成员，就可以像带实习生一样，把自己的故障排查思路、技术规范、验证口径沉淀给对应的职能Agent。\n其他同事需要跨职能支持时，在授权范围内即可直接按需调用。\n泪目，再也不用遇到点啥事都飞书拉群对齐了。\nOne More Thing\n最后，再谈点产品功能以外的事吧。\n说实话，随着Agent独立完成长程任务的能力越来越强，我越来越觉得自己开始成为这条Loop链中最短的那一截木板。\n知识盲区和上下文太多了，说来惭愧，很多时候感觉自己的作用，就是点击Agent选择交互卡片里那项「推荐」。\n大模型的能力还在随着Scaling Law狂飙，但人类的注意力，早就触到了生理上限。\n就目前而言，开发者缺的，真的不再是一个更会写代码的聊天框；随着底层生成能力突飞猛进，产品交互形态本身，正在成为效率进一步跃迁的最大瓶颈。\n这也是TRAE Agent Team的第一性原理——\n把人从「上下文搬运工」的角色里彻底解放。让Agent去承接枯燥的SOP，把人类最宝贵的注意力，留给架构、审美与最终决策。\n从一个人单打独斗的超级团队，到一群「人+Agent」共建共享的AI Native组织——\n真正的智能协作，才刚刚开始。\n（对了，会员限免一周，速蹬速蹬）\n- ChatGPT负责人离职OpenAI，被曝转投Anthropic2026-12-14\n- 刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code2026-12-11\n- 21位AI一线大牛在北京分享的年度认知，已被300万人围观2026-12-10\n- 抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒2026-12-09",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Qwen-SVG：用代码统一生成图像、视频、文字与音频",
-      "what": "量子位报道阿里Qwen-SVG技术，以纯代码表征统一生成图像、视频、文字和音频，其中CodeAudio用C-DCT将声波分解为余弦分量参数写入代码，浏览器端JavaScript解码器即可重建声音。",
+      "title_cn": "TRAE上线Agent Team：多智能体团队与可视化流程",
+      "what": "字节旗下TRAE上线Agent Team，支持按项目配置产品、研发、测试等职能智能体，由团队助理统一调度；并提供可视化Agent Flow编排发版、更新日志等流程，以及飞书连接器和真人带教机制。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "a466c9800700b1c1",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "lang": "zh",
+      "key": "d1dd5ca9ca5426a8",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "量子位"
+        "Simon Willison"
       ],
-      "published": "2026-12-12T02:40:24+00:00",
+      "published": "2026-12-13T23:45:15+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "把自家生态整闭环了…",
+      "summary_raw": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -897,11 +984,96 @@
       },
       "members": [
         {
-          "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-          "url": "https://www.qbitai.com/2026/12/516677.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-12T02:40:24+00:00"
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-13T23:45:15+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 14.926161145833333,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "13th December 2026 - Link Blog\nshot-scraper video, to help agents make videos of their work (Datasette Advent Day 13). Earlier this year I added the shot-scraper video\ncommand to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help\noutput to learn the syntax.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "shot-scraper 新增 video 命令，便于智能体录制操作视频",
+      "what": "Simon Willison 介绍其 shot-scraper 命令行工具新增的 video 命令：用 YAML 描述对网站执行的一系列操作，并在录制视频的同时完成这些操作；该格式设计为便于智能体先阅读 --help 输出学习语法后自行编写。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "5551ad475069d8dd",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "Simon Willison"
+      ],
+      "published": "2026-12-12T23:54:53+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesk",
+      "rss_content": "",
+      "content_kind": "source_excerpt",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-12T23:54:53+00:00"
+        },
+        {
+          "title": "datasette-auth-atproto 0.1",
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-12T23:35:39+00:00"
         }
       ],
       "score": 17,
@@ -929,30 +1101,29 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 35.04384271027778,
+      "age_hours": 38.76560559027778,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "京东这个Personal Agent，已经进化到替我尽孝了\n把自家生态整闭环了…\n梦瑶 发自 凹非寺\n量子位 | 公众号QbitAI\n如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg）\n讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。\n直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。\n本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？\n买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。\n索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了：\n交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？\n更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：\n然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：\n既能跨平台办事、打电话沟通、持续推进任务，还能在交互中理解我的偏好，越用越懂我。\n不卖关子，这位替我操起了全家人的心、能驾驭长线程复杂任务的AI，正是京东刚刚开启公测的——JoyAI App。\n大家不妨将其理解为一个自带庞大商业服务生态的京东版Muse～\n一头打通京东零售、物流、外卖、健康、酒旅、家政等N多生态服务。\n一头连接飞书、微信、邮件、滴滴打车、途牛等外部平台，能调动的资源，真的远远超出了单个App的边界。\n在这个人人高喊Personal Agent的时代，一家头部厂商让这个炙手可热的概念，有了更真实、具体、生动的形状。\nAgent下半场，头部玩家争夺「Personal」时刻\n继人人都要有个Agent之后，这几个月，AI圈又流行起了人人都要有个「个人专属」Agent。\n当然，它还有个洋气且直给的名字：Personal Agent。\n到底有多火？看看头部玩家近几个月的动作就知道了——\n放眼海外，Meta抛出Muse、OpenAI端出Dots、Google紧跟Gemini Spark，个个号称要接管你的数字生活。\n国内也热闹得很，阿里上线千问Go、字节推出豆包小豆，仿佛一夜之间，人人都要拥有一个数字分身了。\n众多厂商集体下场入局的背后，其实也隐含着一个行业共识：\n随着模型推理能力和工具调用机制日趋成熟，Agent的核心价值正从信息交付向现实世界的「个体事务交付」延伸。\n但回归真实的用户体感，一个扎心的事实是，概念很性感，落地依然骨感。\n比如任务链路一长、跨平台交互稍微一复杂，一些Agent就开始丢上下文、报错、反复要授权，更谈不上懂你了。\n还有些Personal Agent，你推一下它动一下，连主动性都谈不上，充其量还是个套着Agent外壳的LLM。\n第三方应用的壁垒也很扎心，Agent一通操作猛如虎，到了下单、支付环节，链路最后一公里还得用户自己跑！！！\n△AI生成\n那问题来了，到底啥样的Personal Agent算是真正意义上好用的Agent啊？？？\n今年10月，DeepSeek团队发布了一篇颇受行业关注的文章《Super-agent设计探索：迈向更自主的Agent系统》。\n这篇文章，也让以Personal Agent为代表的下一代Super-agent的能力，长出了清晰立体的形状——\n连续：用户可以直接在日常熟悉的工作界面或第三方APP与它交互，感觉始终只存在一个Agent。\n高效：快速响应，支持多个复杂任务并行执行，避免单任务阻塞。\n主动：不用等待用户逐条下达指令，能持续观察环境事件并主动推进值得处理的事项，不需要介入时则保持安静。\n持久：始终在线、直接接入用户真实的工作环境，并在长期运行中遇到异常时自动恢复。\n四个关键词背后，也指向了Personal Agent真正的底层范式——\n理解个人意图、积累个性化记忆、跨平台调度资源，并在动态环境中自主推进复杂事务，成为一个长期运转的个人智能系统。\n值得一提的是，当行业还在摸索Personal Agent的能力边界时，已经有头部厂商提前交出了自己的答卷。\n我说的就是咱熟悉的京东搞出来的JoyAI App。\n这回他们直接把主动跟进、分身互联、个性化记忆和长线程任务执行，塞进了同一个产品里。\n技术底座，是覆盖从基础大模型到多模态、世界模型、具身智能等全链条能力的京东自研的JoyAI基座模型。\n更有意思的是，除了京东自营业务，它还把滴滴、曹操出行、麦当劳、瑞幸、微信读书等外部服务纳入了执行范围。\n所以，这……莫非真让我们蹲到了一个真·Personal Agent啊？？？\n一手实测：让JoyAI替我办事、盯进度、拿主意！\n给自己招了个7×24小时选题搭子\n现在市面上Personal Agent遍地开花，个个都说自己能干，但咱也不能光听吆喝。\n毕竟嘛，真实生活可没有提前设计好的Benchmark，需求扎堆、状况频出、一地鸡毛才是常态。\n我脑瓜一转，想着拿自己的工作和生活给JoyAI上上强度，把平时费时费力、费脑子的事儿一股脑丢给它～\n大家都知道，干我们这行的，每天基本都围着各平台的AI热点转。\n但人又不能24小时不合眼，于是我决定让JoyAI App替我当个赛博选题搭子，任务也是地狱级难度——\n7×24小时监测全球AI信源，每天12点、21点在微信推送选题，附信源、摘要、重要等级等信息。\n遇到突发新闻主动上报，重点选题深挖、交叉验证、整理资料包，还得根据我的反馈动态调整选题策略。\n一个需求嵌套八九项子任务，既要维护长线程任务状态、积累个性化记忆，又要感知外部事件、跨平台执行。\n结果，光是起手式就给我整不会了：仅凭一个笔名，JoyAI居然就把我的选题风格摸了个七七八八？？\n从公开信源中检索历史稿件，再关联、归纳出作者的选题偏好，这波开放域检索和推理能力确实有点东西～\n再来看JoyAI拟定的推送计划：早中晚三次定时投喂，突发新闻两小时内加急推送。\n相当于给同一个长线程任务配置了两套触发机制——时间触发和事件触发。\n甚至它还把选题划分成了S、A、B、C四个等级，从「今天不写就晚了」到「只配当素材」人家门儿清。\n我还顺手在JoyAI里绑定了微信、飞书在内的多个第三方平台，几步操作就搞定了跨端消息推送，超级友好：\n讲真，设置完这个选题推送的长线程任务后，我就把这事儿丢脑后了。\n直到晚上九点，微信准时传来消息，足足近4屏的AI热点，已经躺在我的微信对话框里了——\n新闻标题、核心事实、选题优先级、原始信源，全部按照约定格式完成了结构化交付，全程零干预：\n我之所以惊讶，是因为这类任务非常考验Agent的异步任务调度、跨端协同及执行稳定性。\n即便借助CLI、MCP或外部连接器打通消息渠道，Agent仍可能受限于单会话阻塞、后台运行中断或接口调用异常。\n最典型的bug就是，任务明明设好了，到点另一端App却毫无动静，这亏我可没少吃！！！\n这次我是真的久违地感受到了丝滑，毕竟Personal的终极奥义，就是后台自主运行，前台的你压根不用惦记。\n到底可以不用惦记到什么程度呢？\n瞧吧，凌晨一点，人家JoyAI还在替我蹲热点，突发新闻直接主动送上门来了……（我人傻了）\n当「赛博家务总管」也手拿把掐\n工作上的活儿交代完了，接下来咱们再上上强度，让Agent到真实的「物理世界」里摸爬滚打一番～\n正好临近年底，我想着让JoyAI承包我的年终大扫除，顺带把耽搁挺久的体检也给安排了，需求如下——\n采购收纳及清洁用品、预约上门保洁、协调商品配送与家政上门时间、预约体检，再持续跟进各项订单及服务进度。\n要知道这个任务涉及零售、物流、家政、健康等多个服务场景，而且还存在复杂的任务依赖关系。\n多任务编排、跨服务资源调度、动态重规划、真实交易闭环，这一套下来几乎把Personal Agent核心能力考了个遍。\n结果，我一个大震撼，JoyAI上来就给我秀了一波多任务并行！？\n一边弹出交互式卡片，向我确认保洁日期、房屋面积等关键信息，一边吭哧吭哧查商品比价格、摸排保洁档期。\n甚至连收货地址都没问我，直接从京东地址簿里调取了信息，「跨平台调用信息」的能力确实没得说：\n但最想让我大夸特夸的，就是JoyAI的时序统筹能力。\n懂得都懂，平时咱们自己下单，十几件商品挨个比价、核对送达时间，生怕保洁阿姨都到家了，清洁剂还在路上……\nJoyAI直接将保洁上门时间纳入选品决策，筛出的10件商品均能赶在保洁阿姨上门前送达。\n一个任务的「执行条件」直接参与另一个任务的「决策」，这种跨任务统筹能力，简直是本P人的福音！！\n更有体感的是，全程我愣是没打开过其他App，清洁用品、京东健康的体检套餐就已经躺在我的订单里了。\n从商品检索、服务预约到交易、物流，JoyAI将原本分散在不同APP服务的能力编排进了同一条任务链路。\n以前是人围着App转，现在是Agent调度服务围着人转，这大概就是Personal Agent最理想的样子～\n然后，整场实测最有赛博照进现实感的一幕来了。\n准时准点，京东保洁阿姨敲响了我的房门，当我跟阿姨说我是用京东的人工智能APP叫她来帮忙的时候——\n我眼瞅着阿姨愣了一下，短短几秒钟，质疑、理解、错愕、震惊，几种神情在阿姨脸上轮番上演。\n保洁阿姨：现在世界都发展到这程度了吗……（这才叫真正意义上的AI作用于物理世界啊！！！）\n还能替我摸底北京写真馆，拒绝消费套路！\n工作和生活琐事之外，还有一些哪怕咱们亲自上手，也未必能搞定的棘手场景，比如——跟商家斗智斗勇。（doge）\n年底想拍套个人写真，但拍过写真的朋友应该都懂，这行的消费套路有多深……\n我脑瓜一转，这活儿能不能也外包给Personal Agent？？？于是乎——\n我要求JoyAI帮我扒一圈北京写真馆的客片和真实评价，再挨家打电话，把网上没写明白的收费项目全问清楚。\n未来一周还得替我蹲优惠、盯档期，动态更新推荐，达到心理价位后主动提醒我，非常复杂的长线程的任务了：\n在这个任务中，Agent面对的是一个信息不透明、决策条件随时变化的外部环境，还涉及与真人的主动沟通。\n这就相当考验Agent的开放域信息获取、长线程状态管理及动态决策能力了。\nJoyAI直接给自己制定了分阶段追踪策略，每天上午9点半、下午3点半定时复查各平台的报价和促销信息。\n再根据上一轮的信息缺口，有针对性地致电商家，并通过微信向我同步最新进展，推进得那叫一个有条不紊：\n咱再来看看，JoyAI作为我的数字分身是咋和商家斗智斗勇的。\n值得一提的是，人家还蛮贴心，全程用独立的号码跟商家沟通，压根儿不需要暴露我的手机号。\n更有意思的是，碰上商家索要联系方式，JoyAI甚至懂得婉拒，还能接着套出关键信息。（笑死）\n这也体现了Agent在独立通信、实时对话决策和用户隐私保护的本事，知道该争取什么，也知道哪些信息不能往外给。\n我们直接看工作成果，用JoyAI自己整理的一份实时报告，看看短短24小时内，它到底替我干了多少活儿——\n摸排13家写真工作室，从客片风格、用户口碑、历史报价到消费投诉，给我拉出了一张涵盖16个维度的横向对比表。\n底片给不给、妆造包不包、精修怎么收费，甚至连各家商户的隐形消费风险，都给我做了分级标注。\n甚至这张表还在动态更新，随着后续调研的推进，JoyAI会不断补齐信息缺口、修正判断，持续缩小推荐范围。\n截至目前，JoyAI已经帮我把备选写真馆从10+家缩小到了不足5家。\n哪些值得去、哪些有消费套路、哪些还值得再等等优惠，我心里基本有数了。\n整个过程我既不用挨家咨询，也不用每天打开各个平台比价，甚至连一个销售电话都没接到。\n写真还没拍上，但最费心力的前期功课，已经被AI承包了，Personal Agent这玩意儿还是太有说法了。。。\n京东的生态家底，正在转化为JoyAI的超强执行力\n回过头来看前面几轮实测，无论是帮我张罗父母来北京的一系列事宜——\n还是找选题、大扫除，甚至替我跟写真馆斗智斗勇，大家发现没，这些任务都有一个很有意思的共性：\n我只需要抛出一个生活中的念头，JoyAI就能主动组织起一系列服务，把事情往下推进。\nemm…体感上真的类似于一个自带庞大实体商业生态的京东版Muse。\n而这种长线程、跨平台的任务执行能力，除了JoyAI模型本身足够聪明，其实也离不开京东多年攒下的生态家底。\n△AI生成\n买东西上京东、寄快递找京东物流、身体不舒服上京东健康问诊，想给家里做个大扫除，还有京东家政。\n要知道，京东生态里的很多产品和服务，本身就是我们日常生活中高频使用的。\n如今，JoyAI相当于给这些成熟的产品和服务加了一个统一的入口，通过京东成熟的履约网络，原本需要我们在不同App里分别完成的操作，现在一句话就能串联起来。\n再加上微信、飞书、QQ、Gmail、滴滴出行等第三方平台的持续接入，JoyAI能够调度的服务资源和处理的事务范围也在不断拓宽。\n由此，JoyAI在Personal Agent赛道上形成了自己的独特优势——\n向外能跨平台调度资源，向下有实体服务网络支撑，让用户的每一个念头，都有在现实世界中落地的可能。\n事实上，这也是京东今年9月提出的「全球最大物理世界运营中心」成果，在AI产品上的进一步落地——\n让AI真正进入仓库、生产线、配送站、家庭等真实物理场景，参与实际任务并产生效率与成本价值，最终得以成为全球最大的物理世界连接者和运营者。\n如果说过去京东更多是在产业端探索这一方向，那么如今从JoyAI身上，我们也看到了这套战略走进普通人生活的具体形态。\nAI攻克了多少世界级难题、刷新了多少项SOTA纪录，我们或许都没有那么真切的感受。\n但当一个靠谱的Agent走进我们的生活，记得我们的喜好，默默分担生活的琐碎，技术进步便有了切身可感的价值。\n在这个Personal Agent盛行的时代，我们对AI最纯粹的期待，不过是让生活少一点疲惫，多一点从容。\n技术进步的意义，也就在这些微小而具体的幸福里。\nJoyAI APP下载入口：http://3.cn/3fqcl-yF\n- 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET20272026-12-12\n- 听懂，正在成为端侧智能的“第一瓶颈”2026-12-12\n- 百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利2026-12-07\n- 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了2026-12-01",
-      "has_body": true,
+      "body": "12th December 2026 - Link Blog\nSign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12). This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full documentation on Datasette's approach to authentication and permissions.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "has_body": false,
       "body_truncated": false,
-      "title_cn": "京东JoyAI App公测：跨平台执行长线程个人任务",
-      "what": "量子位作者实测京东开启公测的JoyAI App，称其可跨京东零售、物流、健康、家政及微信、飞书、滴滴等平台执行订票、订酒店、预约保洁、体检、致电商家等长线程任务，并支持定时与事件触发推送。",
+      "what": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plu",
       "why": "",
       "for_you": "",
-      "degraded": null
+      "degraded": "source_excerpt"
     }
   ],
   "ai_features": [],
   "stats": {
-    "events": 165,
+    "events": 157,
     "news": 10,
-    "features": 0,
-    "ai": 2,
+    "features": 1,
+    "ai": 3,
     "ai_features": 0,
     "review_candidates": 15,
-    "multi_source": 0,
-    "deep_read": 0,
+    "multi_source": 1,
+    "deep_read": 1,
     "ai_deep_read": 0
   }
 }
