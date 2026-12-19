@@ -4,169 +4,216 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 15 条，策划精选 1 篇，AI 快讯 4 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 15 条，策划精选 3 篇，AI 快讯 7 条，AI 精选 1 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:44:50 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:34:31 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>《矮人要塞》53.18补丁：修复经典版音频与多项体验问题</title>
-  <link>https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732403</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f804a44594e829a3dea862d3</guid>
-  <pubDate>Thu, 17 Dec 2026 18:07:18 +0000</pubDate>
+  <title>《太吾绘卷》制作人茄子分享AI游戏创作工作台“意图全解析”</title>
+  <link>https://www.gameres.com/901203947.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-39496cdfbfe266765b9049da</guid>
+  <pubDate>Fri, 18 Dec 2026 07:10:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Fixes to Classic, Sorting and more 🎶 Dwarf Fortress Patch 53.18</small></p><p>《矮人要塞》发布53.18补丁，修复经典版音频加载导致无法游玩的问题，并调整神庙、公会、小队与工作订单的排序和分配，改进公告排序、自动存档显示及若干崩溃与采集问题。</p><p><small>来源：<a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732403">Steam · Dwarf Fortress</a></small></p><p><small>原文发布：2026-12-18 02:07（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>在2026游戏产业年会游戏行业AI人才发展分论坛上，《太吾绘卷》制作人茄子以《用制作人思维与AI协作》为题，介绍其正在研发的AI游戏创作工作台“意图全解析”，包括九步创作流程、项目蓝图与修改关联核对等设计。</p><p><small>来源：<a href="https://www.gameres.com/901203947.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 15:10（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《魔界战记DISGAEA 7》新DLC、Switch 2版与Steam更新上线</title>
-  <link>https://www.gcores.com/articles/223693</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7007125cc067586f35bc778f</guid>
-  <pubDate>Fri, 18 Dec 2026 05:36:42 +0000</pubDate>
+  <title>《007》新作正式公开，仍由IO Interactive开发发行</title>
+  <link>https://www.gcores.com/articles/223737</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-25160a61e55d1d1c65646aed</guid>
+  <pubDate>Fri, 18 Dec 2026 14:59:38 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>日本一宣布，《魔界战记DISGAEA 7》于2026年12月17日发布新DLC、Nintendo Switch 2 Edition及Steam版免费更新与DLC。新DLC加入系列人气角色与原创剧情；Switch 2版提升分辨率与帧率；Steam版补上主机版免费扩展内容，并推出付费与免费DLC。</p><p><small>来源：<a href="https://www.gcores.com/articles/223693">机核</a></small></p><p><small>原文发布：2026-12-18 13:36（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《007》游戏新作正式公开，仍由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方称詹姆斯·邦德将以一段全新冒险重返游戏世界。</p><p><small>来源：<a href="https://www.gcores.com/articles/223737">机核</a> · <a href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm">Game Developer</a></small></p><p><small>原文发布：2026-12-18 22:59（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《怪镇奇旅》试玩：双位面合作解谜与Hello Games发行</title>
-  <link>https://www.gcores.com/articles/223688</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-986e0223c4da86e96586650f</guid>
-  <pubDate>Fri, 18 Dec 2026 04:26:47 +0000</pubDate>
+  <title>《2026年中国游戏产业报告》发布：市场收入3714.19亿元</title>
+  <link>https://www.gcores.com/articles/223728</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1e3ed73220bda4d13137b6a3</guid>
+  <pubDate>Fri, 18 Dec 2026 11:13:08 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核作者试玩Ghost Town Games新作《怪镇奇旅》，介绍其由Hello Games发行、双人分屏各处不同位面、通过道具互动与跨世界线索拼合解谜的玩法，并称试玩demo完成度较高。</p><p><small>来源：<a href="https://www.gcores.com/articles/223688">机核</a></small></p><p><small>原文发布：2026-12-18 12:26（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>中国音数协游戏工委在2026年度中国游戏产业年会上发布《2026年中国游戏产业报告》摘要：国内游戏市场实际销售收入3714.19亿元，同比增长5.88%；用户规模6.87亿；自研游戏海外收入237.20亿美元，同比增长15.96%。</p><p><small>来源：<a href="https://www.gcores.com/articles/223728">机核</a> · <a href="https://www.gameres.com/901203950.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 19:13（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《Fate/EXTRA Record》体验版上线，存档可继承至正式版</title>
-  <link>https://www.gcores.com/articles/223677</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8569c12312431c82342b1e8c</guid>
-  <pubDate>Fri, 18 Dec 2026 02:28:53 +0000</pubDate>
+  <title>Elm Park Labs用AI让专家直接编辑VR培训内容</title>
+  <link>https://unity.com/blog/elm-park-labs-vr-training</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-04035fcd736323004ece5195</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Aniplex宣布《Fate/EXTRA Record》体验版已发布，覆盖PS5、PS4、Switch 2、Switch与Steam平台，可游玩本篇开头至第一轮结束的内容，存档可继承至2027年1月28日发售的正式版；Steam版体验版预计12月18日北京时间16点上线，官方同时公开直播与视频发布指南及新CM。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/articles/223677">机核</a></small></p><p><small>原文发布：2026-12-18 10:28（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How Elm Park Labs used AI to put experts in charge of VR training</small></p><p>Elm Park Labs在Unity项目中借助AI编码代理开发AptiveXR Tools编辑器，让领域专家通过网页编辑器直接修改VR培训脚本与知识检查题，并利用同一工作流定位Quest 3性能瓶颈。</p><p><small>来源：<a href="https://unity.com/blog/elm-park-labs-vr-training">Unity</a></small></p><p><small>原文发布：2026-12-18 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>对话《黎明杀机》团队：十年运营如何围绕核心玩法做深</title>
-  <link>http://www.chuapp.com/article/291854.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-586570eea5e9e1263f1e99ae</guid>
-  <pubDate>Thu, 17 Dec 2026 11:10:21 +0000</pubDate>
+  <title>机核播客对话《卫青传》制作组：从《海沙风云》到历史名将题材</title>
+  <link>https://www.gcores.com/radios/223703</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1f442b909a8d1d640dca678f</guid>
+  <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐在WePlay 2026采访Behaviour Interactive的Mathieu Côté与José Ramos，谈及《黎明杀机》十年来的角色扩张、恐怖与幽默的搭配、教程与平衡改进，以及团队对单一核心玩法与内容广度取舍的看法。</p><p><small>来源：<a href="http://www.chuapp.com/article/291854.html">触乐</a></small></p><p><small>原文发布：2026-12-17 19:10（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核“核电波”播客邀请异美工作室主策划谣与执行制作人昊宇，围绕《海沙风云》《梦灯花》及新作《卫青传》展开对谈，讨论从美少女题材转向历史名将题材的选择。</p><p><small>来源：<a href="https://www.gcores.com/radios/223703">机核</a></small></p><p><small>原文发布：2026-12-19 12:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>报道称Halo Studios负责人Pierre Hintze将离职</title>
-  <link>https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-57c7d8bd36e44b168c40d8de</guid>
-  <pubDate>Thu, 17 Dec 2026 19:45:00 +0000</pubDate>
+  <title>2026未成年人保护报告：七成未成年人周游戏时长不超3小时</title>
+  <link>https://www.gameres.com/901203959.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-10809ea6edba98acc7fd21f9</guid>
+  <pubDate>Sat, 19 Dec 2026 02:55:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Report: Head of Halo Studios Pierre Hintze is departing the company</small></p><p>据Variety报道，Halo Studios负责人Pierre Hintze将离开公司，由执行制作人Damon Conn与运营总监Angela Hession共同接任。报道同时提及该工作室近期的人事变动与针对Hintze管理行为的指控，但尚不清楚这些指控是否与其离职有关。</p><p><small>来源：<a href="https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company">Game Developer</a> · <a href="https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 03:45（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>中国音数协游戏工委与伽马数据发布《2026中国游戏产业未成年人保护进展报告》，称71.6%的未成年人每周游戏时长在3小时内，连续五年保持七成以上；报告同时指出，游戏超时未成年人中约七成通过冒用家长或他人身份绕开防沉迷，家庭监管成为薄弱环节。</p><p><small>来源：<a href="https://www.gameres.com/901203959.html">GameRes</a></small></p><p><small>原文发布：2026-12-19 10:55（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>GameMaker宣布重组并裁员，未披露人数</title>
-  <link>https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-273515e470f2e314e1ba1176</guid>
-  <pubDate>Thu, 17 Dec 2026 17:31:00 +0000</pubDate>
+  <title>索尼CEO称不急于推出下一代主机</title>
+  <link>https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6bf4eaf39bb94c3eed3262bb</guid>
+  <pubDate>Fri, 18 Dec 2026 18:42:07 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：GameMaker restructures, lays off undisclosed number of staff</small></p><p>GameMaker在博客中宣布将裁员并调整商业模式，以寻求更可持续的发展；负责人Russell Kay称行业近年面临严峻挑战，公司未能幸免，但未说明具体挑战、裁员人数或商业模式变化。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff">Game Developer</a> · <a href="https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 01:31（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Sony CEO says the company is not rushing its next-generation consoles</small></p><p>索尼总裁兼CEO十时裕树在瑞穗证券视频访谈中表示，PS5销量已达1亿台、平台参与度高，公司不急于推动世代更替或追逐硬件普及，将考虑玩家反馈；此前有传闻称PS6或于2027年底推出。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation">Game Developer</a></small></p><p><small>原文发布：2026-12-19 02:42（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity谈游戏难度与平衡：该调整哪些具体参数</title>
-  <link>https://unity.com/blog/difficulty-and-balancing-in-video-games</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b60d972be285e08d130fc8d6</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+  <title>RGG工作室负责人称不迎合女性玩家增长</title>
+  <link>https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e6929f47d90f164c3424deb6</guid>
+  <pubDate>Fri, 18 Dec 2026 16:45:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Difficulty and balancing in video games: What to change</small></p><p>Unity团队文章将游戏难度拆解为速度、敌人数量、生命与伤害、反应时间窗口、容错、信息提示、资源和失败代价等可调参数，并讨论如何通过观察测试者行为定位问题、一次只改一个参数，以及如何把“太难”描述成具体修改请求。</p><p><strong>背景与变化</strong><br>作者主张玩家反馈的是症状而非原因，应把“太难”转成具体参数与位置；平衡上要避免单一最优策略，让高风险有回报，并让随机性发生在玩家可反应之前。</p><p><strong>策划视角</strong><br>可研究：在测试中如何区分“难度过高”与“失败代价过高”，以及一次只改一个参数的方法在多大程度上能避免误判调整效果。</p><p><small>来源：<a href="https://unity.com/blog/difficulty-and-balancing-in-video-games">Unity</a></small></p><p><small>原文发布：2026-12-17 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：&#x27;It&#x27;s fine if they all leave:&#x27; RGG studio head dismisses growing female fanbase in livestream appearance</small></p><p>世嘉RGG工作室负责人横山昌义在ABEMA TV直播中表示，即使女性粉丝全部离开也无妨，只要男性玩家继续购买、销量不下降即可；他估计女性玩家约占《如龙》系列销量的四成，并称不会为她们改变游戏内容。该言论经翻译报道后受到批评。</p><p><small>来源：<a href="https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance">Game Developer</a></small></p><p><small>原文发布：2026-12-19 00:45（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity Pipeline 封闭测试：AI 代理无需打开编辑器即可操作项目</title>
-  <link>https://unity.com/blog/unity-pipeline-meet-you-where-you-work</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7ee2c7b6a88952b308a4b277</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+  <title>GDC反作弊报告：从玩家中招募游戏安全人才</title>
+  <link>https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6357298ed9c40e99361858f8</guid>
+  <pubDate>Fri, 18 Dec 2026 16:03:06 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Our commitment to meeting you where you work</small></p><p>Unity 宣布 Unity Pipeline 进入封闭测试，提供 API 与工具，让 AI 代理在不打开编辑器的情况下访问 Unity 项目与编辑器功能，可校验资源、修复问题、保存版本并触发构建，支持 GitHub 与 Unity Version Control。</p><p><small>来源：<a href="https://unity.com/blog/unity-pipeline-meet-you-where-you-work">Unity</a></small></p><p><small>原文发布：2026-12-17 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Give yourself a game security primer with GDC&#x27;s anti-cheat report</small></p><p>Game Developer介绍GDC Insights反作弊报告，并采访英国网络安全人才项目The Hacking Games，讨论玩家与模组作者在反作弊、行为检测和人才招募中的价值。</p><p><small>来源：<a href="https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report">Game Developer</a></small></p><p><small>原文发布：2026-12-19 00:03（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《纵横修仙界》定档1月8日全平台公测</title>
-  <link>https://www.gameres.com/901203945.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-313ec4823bae8a08afb62969</guid>
-  <pubDate>Fri, 18 Dec 2026 03:07:00 +0000</pubDate>
+  <title>英国11月零售销量指数上升0.3%，ONS称GTA 6与塞尔达重制版带动</title>
+  <link>https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1829775d5155c0c306ce7cca</guid>
+  <pubDate>Fri, 18 Dec 2026 15:12:30 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>极致游戏宣布放置RPG《纵横修仙界》将于1月8日全平台公测，并介绍挂机修炼、双花仙侣、每日法宝、无损养成、弹幕式仙术战斗与灵宠随机孵化等玩法及预约福利。</p><p><small>来源：<a href="https://www.gameres.com/901203945.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 11:07（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports</small></p><p>英国国家统计局称，11月零售销量环比增长0.3%，零售商反馈游戏与游戏主机销售表现较好；ONS同时将增长归因于《GTA 6》、《塞尔达传说：时之笛》重制版及黑色星期五折扣。</p><p><small>来源：<a href="https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 23:12（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>沐瞳与realme达成三年合作，realme 17 Ultra成M8官方比赛用机</title>
-  <link>https://www.gameres.com/901203944.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-08b0d6e81aae8850b24843c3</guid>
-  <pubDate>Fri, 18 Dec 2026 02:18:00 +0000</pubDate>
+  <title>2026年游戏业回顾：私募杠杆收购与AI反弹</title>
+  <link>https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2b8400629ac0a9ea7a285ee3</guid>
+  <pubDate>Fri, 18 Dec 2026 13:46:40 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>沐瞳科技与realme宣布三年战略合作，覆盖电竞赛事、游戏性能适配和玩家社区活动。realme 17 Ultra将作为MLBB第八届世界总决赛M8官方比赛用机，并在指定设置下支持185帧运行；双方还计划于2027年推出社区赛事realme Cup。</p><p><small>来源：<a href="https://www.gameres.com/901203944.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 10:18（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：2026 drew the battle lines for the industry&#x27;s next decade | Year in Review</small></p><p>GamesIndustry年度回顾文章指出，2026年游戏业两大趋势是私募股权与主权基金推动的巨额杠杆收购，以及消费者对AI的强烈反弹；文章认为两者将相互碰撞，并影响未来十年。</p><p><small>来源：<a href="https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 21:46（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>M8外卡赛曼谷开赛，沐瞳与泰国电竞联合会合作培养人才</title>
-  <link>https://www.gameres.com/901203943.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7257b197b065e18fdfe0d1e6</guid>
-  <pubDate>Fri, 18 Dec 2026 02:18:00 +0000</pubDate>
+  <title>GTA 6发售三周后仍占玩家55%游戏时长</title>
+  <link>https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9d7e9f3e9518bd685f48f453</guid>
+  <pubDate>Fri, 18 Dec 2026 13:34:20 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>第八届MLBB世界总决赛外卡赛12月17日在曼谷开赛，10支战队争夺3个伊斯坦布尔正赛席位。中国战队GZG小组赛1胜3负止步，DFYG于18日出战。沐瞳科技与泰国电子竞技联合会签署合作备忘录，计划自2027年起推动MLBB进入泰国全国性、大学及高中赛事，并开展分析工作坊和裁判认证培训。</p><p><small>来源：<a href="https://www.gameres.com/901203943.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 10:18（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：GTA 6 still accounts for 55% of players&#x27; gaming time three weeks after launch, according to new data</small></p><p>咨询公司Open World追踪22,585名GTA 6玩家在30款游戏中的游玩数据，发现发售三周后GTA 6仍占其总游戏时长的55%，整体时长下降39%，竞品平均仅恢复44%的发售前时长。</p><p><small>来源：<a href="https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 21:34（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《Myst》创作者Rand Miller退休，Cyan Worlds任命新CEO</title>
-  <link>https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9a50c5bfa91e7be0acc7a491</guid>
-  <pubDate>Thu, 17 Dec 2026 19:01:00 +0000</pubDate>
+  <title>2026中国移动校园电竞联赛总决赛将在南京举办</title>
+  <link>https://www.gameres.com/901203958.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-82932a10f0ad56c056ae975a</guid>
+  <pubDate>Fri, 18 Dec 2026 10:50:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Myst creator Rand Miller retires, Cyan Worlds taps new CEO</small></p><p>Cyan Worlds联合创始人Rand Miller在领导公司近40年后退休。公司以1993年的《Myst》闻名，该作曾长期保持PC畅销纪录。联合工作室负责人Hannah Gamiel将出任CEO，并继续负责工作室日常运营。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo">Game Developer</a></small></p><p><small>原文发布：2026-12-18 03:01（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026中国移动校园电竞联赛年度总决赛暨电竞狂欢夜将于12月24日至26日在南京举办，设七大项目赛事、狂欢夜和潮玩嘉年华，并通过多渠道售票，推出区块链数字盲盒门票。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gameres.com/901203958.html">GameRes</a></small></p><p><small>原文发布：2026-12-18 18:50（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Ampere分析：GTA 6上线后Minecraft玩家流失最多</title>
-  <link>https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3a7af42bf0e7ce50644b75fe</guid>
-  <pubDate>Thu, 17 Dec 2026 17:51:10 +0000</pubDate>
+  <title>《白银之城》公测同步铺开全球线下宣发与IP联动</title>
+  <link>http://www.chuapp.com/article/291858.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-346ea3fd1953a9d86b5effd8</guid>
+  <pubDate>Fri, 18 Dec 2026 10:21:30 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：GTA 6 stole the most players from Minecraft</small></p><p>Ampere Analysis研究显示，10月玩过Minecraft的440万人中，有230万人在11月GTA 6上线后未再玩Minecraft；Fortnite玩家转玩GTA 6的人数最多，但多数仍同时玩两款游戏。</p><p><small>来源：<a href="https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft">GamesIndustry</a></small></p><p><small>原文发布：2026-12-18 01:51（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐报道《白银之城》12月14日公测，在广州、首尔、东京、伦敦等地同步开展快闪、地铁展厅、主题网吧和品牌联动，并公布韩国应用商店与PlayStation Store的榜单表现。</p><p><small>来源：<a href="http://www.chuapp.com/article/291858.html">触乐</a></small></p><p><small>原文发布：2026-12-18 18:21（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Blender制作《指环王》风格环境场景</title>
-  <link>https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2e1ca23a87bbc509758c16bc</guid>
-  <pubDate>Thu, 17 Dec 2026 17:29:00 +0000</pubDate>
+  <title>触乐夜话：从观战《黄金矿工》谈高手操作与解压体验</title>
+  <link>http://www.chuapp.com/article/291857.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-34d6e8b206ca58c52f291fee</guid>
+  <pubDate>Fri, 18 Dec 2026 10:20:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Stunning Lord Of The Rings-Inspired Environment Was Made In Blender</small></p><p>3D环境艺术家Maxime Gerardin在Blender中制作了受《指环王》启发的原创环境场景，并参考法国Gorges du Verdon与Calanques de Cassis的实景。项目约耗时五天，包含渲染与制作过程拆解。</p><p><small>来源：<a href="https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender/">80.lv</a></small></p><p><small>原文发布：2026-12-18 01:29（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>作者以《黄金矿工：派对狂欢》抢先体验版和Steam“经典版”为例，讲述自己从亲自上分转向观战高手的过程，并介绍原版Flash页游的授权与停运背景，以及高手在道具规划、老虎机运气等方面的技巧。</p><p><small>来源：<a href="http://www.chuapp.com/article/291857.html">触乐</a></small></p><p><small>原文发布：2026-12-18 18:20（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>游戏数值设计：从管理复杂性到玩家体验</title>
-  <link>https://www.gameres.com/901203938.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-87755c9a33a6e863ce073e57</guid>
-  <pubDate>Fri, 18 Dec 2026 00:54:00 +0000</pubDate>
+  <title>英雄联盟2027赛季排位冲刺与选人改动</title>
+  <link>https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-rush</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d81be31a45a2682751e14692</guid>
+  <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>文章讨论数值策划如何管理复杂性，并以伤害、奖励的数学期望为例说明演算平衡不等于体验平衡；随后介绍重度MMO的成长架构、沙漏模型、规则与系统等概念，以及按在线时长分配收益的时间管理方法。</p><p><strong>设计选择</strong><br>作者主张数值服务于玩家体验而非设计者执念，强调从高潮和玩家期望出发设计，用边界条件、分段线性、伪随机分布等工具管理复杂性，并以天下手游炼化调整为例。</p><p><strong>策划视角</strong><br>可研究：当数学期望相同但体验差异明显时，如何用伪随机、分段控制或显示层调整来对齐玩家期望，同时避免掩盖真实的数值问题？</p><p><small>来源：<a href="https://www.gameres.com/901203938.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-18 08:54（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p><small>原标题：/dev: Ranked Rush</small></p><p>拳头公布2027赛季排位调整：全员重置至铁段后加速爬分，新增限时“永恒胜利皮肤”任务与商店，调整高分段LP与护盾机制，并在选人最后15秒显示敌方英雄与位置。</p><p><strong>设计选择</strong><br>作者称重置后按技术匹配并提高早期LP收益，以缩短赛季爬分；用限时变体保留旧胜利皮肤的资历含义；高分段取消大师以上护盾、回归±20基准并平滑软上限后的LP衰减；选人末段公开敌方位置，让玩家在符文和召唤师技能锁定前调整。</p><p><strong>策划视角</strong><br>可研究：全员重置加高额早期LP是否真能缩短爬分，同时不损害匹配公平；以及末段公开敌方位置会如何改变灵活选角与对线准备策略。</p><p><small>来源：<a href="https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-rush">League of Legends · Dev</a></small></p><p><small>原文发布：2026-12-19 00:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>PerfectTed如何用ChatGPT和自动化工具支持团队工作</title>
-  <link>https://openai.com/business/customer-stories/perfectted</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-55be72e95965c9304c0c82d1</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：PerfectTed is making AI everyone’s advantage</small></p><p>抹茶品牌PerfectTed在约90人的团队中推广ChatGPT与OpenAI API：用其生成舞台设计、拍摄参考图和产品技术图，并搭建活动申请与仓储物流自动化流程。公司称自动化为活动团队节省约600小时，2026年ChatGPT交互超过8.4万次。</p><p><small>来源：<a href="https://openai.com/business/customer-stories/perfectted">OpenAI</a></small></p><p><small>原文发布：2026-12-17 08:00（北京时间）</small></p>]]></description>
+  <title>1047 Games复盘Splitgate与Empulse的失误</title>
+  <link>https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f03c4eefa89ea5cb202f841c</guid>
+  <pubDate>Wed, 16 Dec 2026 18:15:00 +0000</pubDate>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p><small>原标题：1047 Games shares candid postmortem of Splitgate, Empulse struggles</small></p><p>1047 Games发布复盘文章，逐款回顾Splitgate系列与Empulse的失误，包括续作范围过大、商店与关停初代的决定过于仓促；公司称Empulse失败后曾考虑关闭，现计划收缩为小型独立游戏，并将Empulse转为免费游玩。</p><p><strong>设计选择</strong><br>作者以工作室自述形式按作品逐项复盘，将问题归因于扩张过快、决策仓促与多项目并行，并据此提出收缩产品线、放弃实时服务型项目的取舍。</p><p><strong>策划视角</strong><br>可研究：工作室在续作范围失控后转向小型独立游戏，这种收缩策略在资源与团队规模上如何落地，以及免费化与补偿老玩家的安排能否缓解信任问题。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment">Game Developer</a></small></p><p><small>原文发布：2026-12-17 02:15（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>擎羽开放36B具身模型Fi-1-Preview API，称推理成本低于7分钱</title>
-  <link>https://www.qbitai.com/2026/12/517829.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ed96cb8e4250649aa041ebec</guid>
-  <pubDate>Thu, 17 Dec 2026 11:50:19 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>擎羽科技宣布开放36B参数具身视觉语言模型Fi-1-Preview的API，获批后可免费使用，并提供在线仿真Playground。文章介绍其跨本体、跨任务零样本能力、指尖动作空间设计、视觉消融与抗扰动评测，以及单任务推理成本数据。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/517829.html">量子位</a></small></p><p><small>原文发布：2026-12-17 19:50（北京时间）</small></p>]]></description>
+  <title>《纸牌矿工》开发日志：新增特殊牌局与视觉优化</title>
+  <link>https://indienova.com/u/mHEzIfa5s6977pbC/blogread/39802</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5d25119a10ec91dcf9a20ff7</guid>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>开发者日志介绍《纸牌矿工》新增气运游戏、收拾残局、死亡游戏等特殊牌局及专属背景音乐，加入免死金牌、保险牌、银行牌、充能牌等道具卡，并接入Steam成就、调整卡牌分类与数值规则。</p><p><strong>设计选择</strong><br>作者以特殊牌局和道具卡扩展风险与解谜玩法，用统一弹窗、品质配色和流光边框改善视觉，同时简化工具牌合成与出牌规则。</p><p><strong>策划视角</strong><br>可研究死亡游戏的高风险奖励与免死、保险、银行牌如何共同调节失败惩罚，以及这些机制对玩家风险决策的影响。</p><p><small>来源：<a href="https://indienova.com/u/mHEzIfa5s6977pbC/blogread/39802">indienova 会员日志</a></small></p><p><small>原文日期未标</small></p>]]></description>
 </item>
 <item>
-  <title>Lean4Human开源24小时AI自主科研系统，用形式化验证攻克开放问题</title>
-  <link>https://www.qbitai.com/2026/12/517821.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1c1675a6a2f3db2bf1bfdfa2</guid>
-  <pubDate>Thu, 17 Dec 2026 11:48:44 +0000</pubDate>
+  <title>OpenAI测量AI代理研究中的设计决策与人类监督</title>
+  <link>https://openai.com/index/human-oversight-of-ai-research</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f5a7d8325cdeacd26cc0d0c1</guid>
+  <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位报道，The Omega Institute基于ChronoAI智能体基础设施搭建的AI科研系统以Lean4Human名义开源，称三个月内解决2700多个开放问题，包括量子物理猜想证明与反例，并已上线6200多道命题供社区提交方案。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/517821.html">量子位</a></small></p><p><small>原文发布：2026-12-17 19:48（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Staying in the loop: Measuring human oversight of agent-mediated AI research</small></p><p>OpenAI基于15万内部上下文窗口和540道理解题，统计Codex代理在研究中做出的设计决策，并调查研究人员对代理决策及内部系统的理解程度。</p><p><small>来源：<a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI</a></small></p><p><small>原文发布：2026-12-18 19:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>datasette-enrichments-re2 0.2a0 发布</title>
-  <link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-350a51225dc279ea44c6ac88</guid>
-  <pubDate>Thu, 17 Dec 2026 01:02:01 +0000</pubDate>
+  <title>OpenAI发布GPT-Live-1.2，支持全双工视频</title>
+  <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7383494091a93c77c3081e0b</guid>
+  <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：datasette-enrichments-re2 0.2a0</small></p><p>Simon Willison 发布 Datasette 正则表达式富化插件 0.2a0 版，新增 Datasette Agent 提示、预期编辑预览，并在 Pyodide/WebAssembly 环境中改用 re2-pyodide，使插件可在 Datasette Lite 中运行。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/">Simon Willison</a></small></p><p><small>原文发布：2026-12-17 09:02（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Introducing GPT-Live-1.2 with full-duplex video</small></p><p>OpenAI发布GPT-Live-1.2语音模型，在原有全双工音频架构上扩展实时视频，使模型可同时听、说、看，并支持手机屏幕共享；该模型成为ChatGPT付费版默认语音模型，API也开放视频能力。</p><p><small>来源：<a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI</a></small></p><p><small>原文发布：2026-12-18 16:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+  <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8169965918ce641088b40617</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://huggingface.co/blog/qwen4-harness-adapters">HuggingFace Blog</a></small></p><p><small>原文发布：2026-12-18 08:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>ijson-pyodide 3.6.0.post1</title>
+  <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-784d05605eb116c37747b250</guid>
+  <pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn&#x27;t yet have a WebAssembly/Pyodide wh</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">Simon Willison</a></small></p><p><small>原文发布：2026-12-19 01:30（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Datasette 插件 datasette-unsafe-root-for-all 0.1a0 发布</title>
+  <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-18e039171f2c9a2d44f8ff58</guid>
+  <pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：datasette-unsafe-root-for-all 0.1a0</small></p><p>Simon Willison 发布 Datasette 插件 datasette-unsafe-root-for-all 0.1a0，通过 actor_from_request 钩子让所有请求（含匿名请求）都以 root 身份处理，作者称用于本地开发服务器测试新插件。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Simon Willison</a></small></p><p><small>原文发布：2026-12-18 23:33（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>MiniMax发布金融AI评测集FLE v1.0，40位专家参与出题</title>
+  <link>https://www.qbitai.com/2026/12/517972.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1c89f06c0fccb4666175c69b</guid>
+  <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>MiniMax发布金融评测集Finance Last Exam v1.0，由约40位金融从业者出题，覆盖7个市场、五大业务板块的28项长程任务，并设置89条一票否决硬性标准。文中称8个前沿模型在硬性标准下平均分27.6，最高38.3。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/517972.html">量子位</a></small></p><p><small>原文发布：2026-12-18 21:33（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>快看陈安妮谈Livo仿生Agent与记忆框架MindMem</title>
+  <link>https://www.qbitai.com/2026/12/517876.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-cc99b24b7fa21adf443ae2ab</guid>
+  <pubDate>Fri, 18 Dec 2026 09:38:27 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>快看漫画创始人陈安妮介绍AI互动叙事产品Livo的二测进展：角色具备人格、主动意图、预测决策与自进化机制，主线随互动变化；团队还发布记忆框架MindMem及评测基准MemReal-Bench，并计划逐步引入实时多模态生成。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/517876.html">量子位</a></small></p><p><small>原文发布：2026-12-18 17:38（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>ChatGPT 如何构建 Intelligent UI 响应系统</title>
+  <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-835d04a5c172cb33cb97808f</guid>
+  <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+  <category>AI 精选</category>
+  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：How we built Intelligent UI in ChatGPT</small></p><p>OpenAI 介绍 ChatGPT 的 Intelligent UI：模型用 JSX 组件和 JavaScript 生成可交互界面，替代纯 Markdown；团队为此构建服务端编译器、客户端运行时和平台原生渲染器，并说明 HTML 与预置卡片的取舍。</p><p><strong>背景与变化</strong><br>作者称 HTML 生成慢、移动端 WebView 体验割裂，预置卡片难覆盖多样请求；因此采用熟悉的 JSX/JavaScript 语法、低层组件与默认样式，兼顾表达力、流式输出和 token 效率。</p><p><strong>阅读问题</strong><br>可研究：组件粒度与默认样式如何影响模型单次生成质量，以及流式渲染下自动闭合标签对交互正确性的影响。</p><p><small>来源：<a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI</a></small></p><p><small>原文发布：2026-12-18 16:00（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>
