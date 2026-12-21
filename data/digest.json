@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T13:29:04.064471+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:00:46.531355+08:00",
   "news": [
     {
       "source_id": "web-be9919cef9",
@@ -9,251 +9,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "d12dd4d40534dc5a",
-      "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-      "url": "https://www.gcores.com/articles/223750",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 2,
-      "sources": [
-        "机核",
-        "GamesIndustry"
-      ],
-      "published": "2026-12-19T09:45:29+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。 Kilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任《辐射》电视改编剧的同一职务。两个项目的导演、编剧、演员阵容和发布时间均有待进一步揭晓。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-          "url": "https://www.gcores.com/articles/223750",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-19T09:45:29+00:00"
-        },
-        {
-          "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-19T12:23:20+00:00"
-        }
-      ],
-      "score": 25,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 3
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 19.7264067975,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\n收藏\n历史\n消息\n《魔兽争霸》影视剧及《光环》电影正式官宣\nYT17\n19 小时前\n发布于\n资讯\nXbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。\nKilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任《辐射》电视改编剧的同一职务。两个项目的导演、编剧、演员阵容和发布时间均有待进一步揭晓。\n游戏\n书影音\n22\n5\n最热资讯\n文章精选\n定价2750日元（含税）\n资讯\n书籍《游戏设计师 小岛秀夫论》5月23日发售\nChimekuma\n2025-04-07\n37\n8\n狡狐暴君还是悲情枭雄？\n知识挖掘机\n《天国拯救2》文化小考2——神罗皇帝西吉斯蒙德\n吊睛白额的浣熊君\n2025-02-17\n109\n9\n不惜一切代价，我要星刃家的侏儒死！\n故事烩\n《魔兽》同文小说丨《驱煞记》戊卷·叁\n仵空小师傅\n2025-01-31\n14\n0\n评论区\n发送\n共 20 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Xbox与Skydance官宣《魔兽争霸》剧集及《光环》电影",
-      "what": "Xbox与Skydance宣布《魔兽争霸》影视剧和《光环》电影企划。《魔兽争霸》剧集将取材于该系列即时战略游戏与网络角色扮演游戏；《光环》电影由双方团队在Skydance合作构思。导演、编剧、演员及发布时间均未公布。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "692c55659307e993",
-      "title": "Studio Behind Crimson Desert Released Gameplay Trailer for Its Pokémon-Style Open-World Adventure",
-      "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-18T12:08:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "We hadn't heard any major news about DokeV from Pearl Abyss for years before this moment.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Studio Behind Crimson Desert Released Gameplay Trailer for Its Pokémon-Style Open-World Adventure",
-          "url": "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-18T12:08:00+00:00"
-        }
-      ],
-      "score": 25,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 8
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 41.35112901972222,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Studio Behind Crimson Desert Released Gameplay Trailer for Its Pokémon-Style Open-World Adventure\nWe hadn't heard any major news about DokeV from Pearl Abyss for years before this moment.\nThis adorable creature-collecting open-world adventure, which looks like the world's beloved Pokémon game, seemed to have vanished into thin air. Until now, because DokeV got a new gameplay trailer and a release window after years of uncertainty.\nThe creators of Crimson Desert, Pearl Abyss, announced DokeV all the way back in 2019, then revealed a gameplay video at Gamescom in 2021, and after that showed a music video at The Game Awards in 2021, but in 2022, major updates stopped.\nAlthough originally the studio aimed to release Crimson Desert and DokeV around the same time, the development process for the Pokémon-like title slowed down significantly because the team prioritized its largely popular medieval ARPG. This move paid off as Crimson Desert ended up receiving high ratings and won numerous awards, including PC Game of the Year at the Golden Joystick Awards 2026.\nOnce the grandiose title launched, the studio could finally breathe out and focus on DokeV again. In March, Pearl Abyss CEO Heo Jin-young announced that the core development team shifted to DokeV to pick up where they left off and speed up the game production.\nDokeV is an endlessly cute adventure inspired by the streets of Korea, where you play as a little girl who meets peculiar creatures called Dokebi as she wanders through the city. What makes these little monsters special is that adults can't see them because they \"lost their curiosity.\" It looks like not every Dokebi wants to be friends, though, because the trailer shows the girl fearlessly fighting some of the monsters in intense combat.\nIt also seems that between collecting creatures and battling monsters, you will live a normal schoolgirl's life with the protagonist. The trailer shows the main character playing baseball, football, bowling, and hanging out with her friends.\nPearl Abyss is planning to release DokeV in 2028. While we wait for further details, make sure to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore game news for you\nCrochet Your Own Cozy Isometric City with Cotton in This Cute Game\nThis Cozy Relaxing Game Where You Draw a Pet Fish Is Now on Steam\nThis Cozy, Hand-Drawn 2D Milk Delivery Sim from the Minami Lane Developers Is Out\nOut Now: Cute Ghost & His Shape-Shifting Dog Explore Afterlife in This Game Inspired by Zelda",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Pearl Abyss发布《DokeV》新实机预告，计划2028年发售",
-      "what": "Pearl Abyss在多年沉寂后发布《DokeV》新实机预告并给出2028年发售窗口。该作是受韩国街头启发的生物收集开放世界冒险，玩家扮演小女孩与Dokebi互动、战斗，并体验校园生活。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "e6b062d193d19875",
-      "title": "Hinterland Revealed the BLACKFROST: The Long Dark 2 Gameplay Trailer",
-      "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-18T10:41:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Prepare to freeze in the middle of the forest, because making a campfire in the game is an art form in itself.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Hinterland Revealed the BLACKFROST: The Long Dark 2 Gameplay Trailer",
-          "url": "https://80.lv/articles/hinterland-revealed-the-blackfrost-the-long-dark-2-gameplay-trailer/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-18T10:41:00+00:00"
-        }
-      ],
-      "score": 25,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 8
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 42.80112901972222,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Hinterland Revealed the BLACKFROST: The Long Dark 2 Gameplay Trailer\nPrepare to freeze in the middle of the forest, because making a campfire in the game is an art form in itself.\nHinterland's new survival sandbox, BLACKFROST: The Long Dark 2, takes campfire-making to a whole new level, turning it into an unbelievably challenging and immensely stressful task. From the newly released gameplay trailer, we can see that gathering a few sticks and throwing a bunch of logs on top of them is not enough to carry you through the night in this cold, lonely place.\nYou'll need to take some time to walk around with an axe and a hatchet to collect enough fuel for your only source of heat in this merciless frost. \"In BLACKFROST, getting fuel is a much more active process,\" developers state. Cut down trees, prepare logs, collect small branches, twigs, and sticks to start the fire, and make sure you plan ahead properly.\nNot only do you have to gather a solid amount of fuel, but you also need to be mindful of your time, energy, and the state of your tools before going on a hunt for more wood. If you rush into the depths of the northern forest at sunset with a dull hatchet, nothing good will come of it.\nOn top of that, each tree is different, and some require more time, sharper tools, and more precise hits to take them down. If you're lucky enough, by knocking one big boy down, you'll get more fuel if it falls onto the neighboring trees. Make sure you cut wisely, though, because a massive pine tree might drop right on your head, too.\nWhat's more, you have to prepare for unexpected weather changes. Sometimes, snowstorms last for days, forcing you to stay indoors for prolonged periods of time. Fail to stock up on fuel in advance for a cold surprise like this – and you'll freeze to death.\nAs intense as it sounds, the new survival exploration looks irresistibly enticing, and with global temperatures going crazy this winter and Antarctica rapidly turning green, freezing to death honestly doesn't sound too bad.\nYou can watch the full 20-minute-long gameplay reveal on Hinterland's YouTube. The studio is planning to release BLACKFROST in 2027, and you can wishlist it on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Hinterland公布《BLACKFROST: The Long Dark 2》实机预告",
-      "what": "Hinterland公布生存沙盒游戏《BLACKFROST: The Long Dark 2》的实机预告，展示砍树备柴、生火取暖、工具磨损、树木差异与暴风雪等生存机制，并计划于2027年发售。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "c7abd7db8c8d0612",
-      "title": "黑不提白不提，核周报 12.19",
-      "url": "https://www.gcores.com/radios/223431",
+      "key": "c32ee9533cceff41",
+      "title": "回合制肉鸽游戏《角斗士血域》DLC “反抗之火”将于1月19日凌晨推出",
+      "url": "https://www.gcores.com/articles/223786",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -261,10 +19,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-19T15:00:00+00:00",
+      "published": "2026-12-21T04:25:17+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。",
+      "summary_raw": "Daedalic Entertainment与开发商Exordium Games公布了像素风角斗士肉鸽游戏《角斗士血域》的全新DLC“反抗之火”。 《角斗士血域：反抗之火》将于 2027年1月19日凌晨 在Steam推出。DLC将加入全新地图挑战和专精树，以及一种新物品类型和一种新物品稀有度，此外还有19种新敌人、全新武器和消耗品。目前，《角斗士血域》本体和支持者捆绑包均在Steam享受5折优惠，活动持续至2027年1月5日。本体优惠价为39.50元；支持者捆绑包包含游戏本体和支持者包，优惠价为60.12元。 《角斗士血域：反抗之火》Steam页面： https://store.steampowered.com/app/5510620/ 《角斗士血域：反抗之火》包含： 全新地图挑战：在单场战斗挑战中检验角斗士的实力。每场挑战都有自定义战斗条件，完成后可根据难度获得奖励。 全新专精树——反抗之火：为庇护者解锁第4条专精树，为战斗带来全新的独特效果。 全新物品类型——饰品：利用饰品提供的全新能力，强化角斗士的战斗表现。 全新物品稀有度——独特：探索独特装备所带来的强力被动效果。 更多新内容：19种新敌人、6种新武器、19种别出心裁的消耗品等。 除了付费DLC，Exordium还将在1月19日凌晨为《角斗士血域》推出免费更新，面向新老玩家，并根据社区反馈进行调整。 本次免费更新将加入全新",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -278,14 +36,14 @@
       },
       "members": [
         {
-          "title": "黑不提白不提，核周报 12.19",
-          "url": "https://www.gcores.com/radios/223431",
+          "title": "回合制肉鸽游戏《角斗士血域》DLC “反抗之火”将于1月19日凌晨推出",
+          "url": "https://www.gcores.com/articles/223786",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-19T15:00:00+00:00"
+          "published": "2026-12-21T04:25:17+00:00"
         }
       ],
-      "score": 22,
+      "score": 30,
       "score_parts": [
         {
           "label": "来源",
@@ -293,163 +51,7 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 14.484462353055555,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\n收藏\n历史\n消息\n91:59\n24.9k\n参与者\nRyoma\nNadya\n萝萝又卜卜\n雪豆\n黑不提白不提，核周报 12.19\n双风贯耳\n14 小时前\n发布于\nGadio News\n本期时间轴制作：西楼\n本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。\n雷顿教授与蒸汽新世界\n逃离塔科夫\n流放之路2\n英雄传说\n游戏\n资讯\n神界\n159\n12\nGadio News\n15291 人关注\n订阅\n137:42\n128.1k\nGadio News\n事情不多，但聊个不停！核周报07.20\n肉肉引擎！ 等 4 人\n2024-07-20\n381\n239\n83:49\n75.3k\nGadio News\n中元节我们聊了聊尼基塔，核周报 9.6\n肉肉引擎！ 等 5 人\n2025-09-08\n807\n221\n80:53\n65.6k\nGadio News\n原神VS鸣潮 「玩家之声」花落谁家，核周报 12.6\nRyoma 等 4 人\n2025-12-06\n284\n286\n评论区\n发送\n共 77 条评论\n热门\n最新\n时刻\n回到顶部\n外观样式\n建议反馈",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "机核核周报12.19：流放之路2正式版与多款游戏消息",
-      "what": "机核《核周报 12.19》汇总本周游戏要闻：2026中国游戏产业年会上海举行，《流放之路2》1.0正式版上线，《雷顿教授与蒸汽新世界》首日全球破50万份，任天堂更新eShop开发者门户《内容规范》，拉瑞安将在PAX East公布《神界》首个实机演示，Falcom公布《英雄传说 界之轨迹2》及多款重制版。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "202ee9c658f8e5a7",
-      "title": "《咒术回战 激斗: 幸存潮汐》 “熊猫”“东堂葵”确定作为可操作角色参战！",
-      "url": "https://www.gameres.com/901203963.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-19T12:19:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "集英社游戏在JUMP FESTA 2027公开生存大逃杀游戏《咒术回战 激斗: 幸存潮汐》新情报，“熊猫”“东堂葵”确定为发售即可用的可操作角色，同步公开参战预告片。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《咒术回战 激斗: 幸存潮汐》 “熊猫”“东堂葵”确定作为可操作角色参战！",
-          "url": "https://www.gameres.com/901203963.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-19T12:19:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 17.16779568638889,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "集英社游戏宣布，在“JUMP FESTA 2027”的“咒术回战 JUMP SUPER STAGE”上，公开了预定于2027年发售的生存大逃杀游戏《咒术回战 激斗: 幸存潮汐》的最新情报。\n“熊猫”与“东堂葵”确定作为全新可操作角色，于本作发售时登场。同时，纪念两名角色参战的最新预告片也已同步公开。\n“熊猫”“东堂葵”参战预告片\n全新可操作角色“熊猫”“东堂葵”加入战局！\n在“JUMP FESTA 2027”的“咒术回战 JUMP SUPER STAGE”上，公开了“熊猫”与“东堂葵”将作为全新可操作角色登场的情报。两人将以 poncle 标志性的像素美术呈现，加入这场围绕诅咒的战斗。\n熊猫\n东京都立咒术高等专门学校二年级学生。虽然外表是熊猫，实际上却是由学校校长夜蛾正道所创造的、独一无二的咒骸。与可爱的外表相反，擅长威力十足的近身格斗。\n在游戏中，熊猫的基础技能“Knuckle Bracers”可对周围的敌人使出暴风般的连续重拳。必杀技则会切换为“猩猩模式”，将双拳砸向地面，令岩石如雨点般落满广阔范围，一口气粉碎成群的敌人。\n东堂葵\n京都府立咒术高等专门学校三年级学生，一级咒术师。兼具超乎常人的体格与对战斗的天生直觉。其术式“不义游戏”可通过拍手与目标交换位置，以难以预测的战斗风格令对手阵脚大乱。\n在游戏中，东堂的基础技能“武术”可以正面突破成群的敌人。必杀技“不义游戏”则会瞬间与被标记的敌人交换位置，同时对周围造成巨大伤害。即使身陷重围，也能在一瞬间脱身，并将战局扭转为对自己有利。\n※“熊猫”与“东堂葵”将于游戏发售时开放使用。\n关于《咒术回战 激斗: 幸存潮汐》\n祓除、竞争、通向巅峰\n《咒术回战 激斗: 幸存潮汐》是一款大逃杀游戏，玩家将化身《咒术回战》的登场角色，与众多咒灵和咒术师对手们展开竞争。\n与咒灵战斗，通过战斗提升实力，在与对手的竞争中胜利到最后吧。\n※在线游戏最多可进行8人对战。包含单人游戏模式。\n■对应平台：Nintendo Switch™ 2 / PlayStation®5 / XBOX Series X|S / Steam\n■类型：生存大逃杀\n■发售日：预定 2027 年发售\n■游玩人数：1～8 人\n■评级：未定\n■价格：未定\n■语言：简体中文 / 繁体中文 / 日语 / 英语 / 韩语 / 法语 / 意大利语 / 德语 / 西班牙语 / 葡萄牙语\n■发行商：集英社游戏\n■开发商：poncle\n■版权信息：\n©Gege Akutami/Shueisha, JUJUTSU KAISEN Project\n©SHUEISHA, SHUEISHA GAMES developed by Poncle Limited\n■《咒术回战 激斗: 幸存潮汐》\n・集英社游戏官方网站：https://jjkrsurvivaton.shueisha-games.com/\n・官方微博：https://weibo.com/ 7932599619\n・官方哔哩哔哩频道：https://space.bilibili.com/3546721709722036/\n■关于开发商poncle\nponcle 是《Vampire Survivors-吸血鬼幸存者》的开发工作室，由 Luca Galante 创立。最初只是 Luca Galante 在疫情期间独自开始的项目，如今已发展壮大为一支国际团队。工作室始终秉持“扎实的游戏机制、合理的定价、高度的重玩性、不浪费玩家时间”等理念，持续进行游戏开发。\n即便在《Vampire Survivors-吸血鬼幸存者》取得意料之外的成功之后，poncle 依然坚守创业之初的基本理念——制作“易于上手、内容丰厚、且在正确操作下能升级为疯狂混乱局面”的游戏。在不断成长的同时，poncle 也与那些持有相似理念（尊重玩家、保持合理定价、重视高重玩性）的其他开发者展开合作与支持。\n《咒术回战》简介\n作者为芥见下下。于《周刊少年 Jump》2018 年 14 号（同年 3 月 5 日发售）开始连载，2024 年 44 号（同年 9 月 30 日发售）完结。\n诅咒、辛酸、后悔、耻辱……从人类的负面情绪中诞生的不祥之力，会将人引向死亡。由于某个强大的“咒物”封印被解开，高中生虎杖悠仁踏入了围绕诅咒的战斗世界……！\n异才开拓的黑暗奇幻新境地！\n漫画共 30 卷（《咒术回战 0 东京都立咒术高等专门学校》作为第 0 卷也在发售中）。全球系列累计发行量突破 1.5 亿部（含电子版）。TV 动画第一季于 2020 年 10 月至 2021 年 3 月播出，2021 年 12 月上映的电影《剧场版 咒术回战 0》创下全球累计票房 265 亿日元的纪录，引发巨大热潮。2023 年 7 月至 12 月播出的 TV 动画第二季也以压倒性品质获得好评，2025 年 5 月将“怀玉・玉折”篇作为总集篇在影院上映。同年 10 月《剧场版 咒术回战 0》复映，11 月《剧场版 咒术回战“涩谷事变 特别编辑版”x“死灭回游 先行上映”》在影院上映。TV 动画第三季《咒术回战》“死灭回游前篇”于 2026 年 1 月至 3 月末播出。\n《咒术回战》动画官方网站：https://jujutsukaisen.jp/\n※本稿中刊载的图片均为开发中画面。\n※内容可能未经预告而变更。\nNintendo Switch is a trademark of Nintendo.\n“PlayStation Family Mark”, “PlayStation” and “PS5” are registered trademarks or trademarks of Sony Interactive Entertainment Inc.\nMicrosoft, the XBOX Sphere mark, the Series X logo, and XBOX Series X are trademarks of the Microsoft group of companies.\n©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.\n※其他品牌及产品名称均为各公司的商标。\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《咒术回战 激斗: 幸存潮汐》公布熊猫与东堂葵参战",
-      "what": "集英社游戏在JUMP FESTA 2027公开《咒术回战 激斗: 幸存潮汐》新情报：熊猫与东堂葵将作为可操作角色于发售时登场，并公开参战预告片。游戏为生存大逃杀，预定2027年发售，支持1至8人。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "7cd38f93c3fb4180",
-      "title": "《封神演义 逆命承天》最新预告片等内容 于“JUMP FESTA 2027”特别舞台一举公开！",
-      "url": "https://www.gameres.com/901203962.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-19T12:17:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "集英社游戏于“JUMP FESTA 2027”特别舞台公开《封神演义 逆命承天》最新预告、新BOSS龙王、声优阵容等情报，本作是类Rogue动作游戏，预定2027年登陆多平台。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《封神演义 逆命承天》最新预告片等内容 于“JUMP FESTA 2027”特别舞台一举公开！",
-          "url": "https://www.gameres.com/901203962.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-19T12:17:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
+          "value": 8
         },
         {
           "label": "近期",
@@ -466,171 +68,15 @@
       ],
       "topic": "战斗设计",
       "is_analysis": false,
-      "age_hours": 17.20112901972222,
+      "age_hours": 1.5915364875,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "集英社游戏宣布，在今日 （2026 年 12 月 19 日）举办的“《封神演义 逆命承天》JUMP FESTA 2027 特别舞台”上，公开了本作的最新情报。\n活动现场，太公望的配音演员小野贤章，以及作为本次惊喜嘉宾亮相、担任本作新主人公“桃辰”配音演员的户谷菊之介共同登台。此外，现场还首次公开了由原作者藤崎龙老师全新绘制的新 BOSS 角色“龙王”，以及描绘本作故事与世界观的最新预告片。\n游戏剧情与世界观揭晓！最新预告片公开\n■《封神演义 逆命承天》最新预告片\n活动现场首次公开了描绘本作剧情与世界观的最新预告片。\n故事始于封神计划结束后重归和平的人界。然而，名为“龙王”的全新强敌即将来袭。\n桃辰与搭档朱雀童子奉师父太公望之命，驱使各式法宝，向强敌发起挑战。\n主人公“桃辰”由户谷菊之介配音！搭档“朱雀童子”确定由伊濑结陆配音\n此前预告将在特别舞台上首次揭晓的主角“桃辰”声优人选，正式确定为户谷菊之介先生。\n户谷菊之介先生也亲临现场，与太公望的配音演员小野贤章先生共同登台，畅谈对本作及各自所饰演角色的感想。 此外，将与桃辰一同踏上冒险旅程的搭档“朱雀童子”，也确定由伊濑结陆先生配音。\n■桃辰（CV：户谷菊之介）\n因某个契机成为太公望的弟子。\n为了夺回人界的平稳，驱使法宝向敌人发起反击。\n■朱雀童子（CV：伊濑结陆）\n与桃辰一同冒险的鸟形灵兽。\n虽然总被容易莽撞行事的桃辰耍得团团转，仍拼尽全力提供支援。\n藤崎龙老师全新绘制！新 BOSS 角色“龙王”公开\n本次活动首次公开了本作的全新 BOSS 角色“龙王”。\n“龙王”的角色插画由原作者藤崎龙老师专为本作全新绘制，并由中谷一博先生担任配音。\n■龙王（CV：中谷一博）\n誓言向人族复仇的龙族之长\n「吾乃可自在操纵气候的龙中之龙。」\n四不象、杨戬等原作经典角色登场，豪华声优阵容倾情献声！\n本作中，众多原作中广为人知的经典角色也将悉数登场。\n除了此前已公布的太公望配音演员小野贤章外，更有多位实力声优加盟，为角色注入全新的生命力。\n■出演声优（敬称略）\n・四不象：樱井孝宏\n・哪吒：古川慎\n・杨戬：中村悠一\n・黄天化：KENN\n・申公豹：鸟海浩辅\n・黑点虎：山下大辉\n关于《封神演义 逆命承天》\n漫画《封神演义》的故事，仍在继续——\n本应重获平静的人界，再次遭受全新威胁的侵袭。\n奉师父太公望之命，桃辰与相伴的朱雀童子，运用种类丰富的法宝，踏上讨伐强敌之旅。\n接续原作漫画之后的崭新冒险，就此揭开序幕。\n《封神演义 逆命承天》概要\n■游戏平台：Nintendo Switch™2 / PlayStation®5 / Steam®\n■游戏类型：类Rogue动作游戏\n■发售时期：预定 2027 年发售\n■游玩人数：1 人\n■游戏评级：IARC 3+\n■价格：未定\n■语言：简体中文 / 繁体中文 / 日语 / 英语\n■发行商：集英社游戏\n■开发商：LASTWONDER\n■版权：\n© Tsutomu Ano, Ryu Fujisaki\n© SHUEISHA, SHUEISHA GAMES developed by LASTWONDER\n■《封神演义 逆命承天》\n・集英社游戏官方网站：https://shueisha-games.com/games/hoshinengi/\n・官方微博：https://weibo.com/7932599619\n・官方哔哩哔哩：https://space.bilibili.com/3546721709722036\n・PlayStation Store：https://store.playstation.com/zh-hans-hk/concept/10018944\n・Steam：https://store.steampowered.com/app/4474280/_/\n■开发商简介\n一家汇聚了参与过游戏开发及各类娱乐内容创作者的创意公司。\n以主机游戏与数字内容为中心，在多元的创意领域从事企划制作与制作统筹。\n※本稿中刊载的图片均为开发中画面。\nNintendo Switch is a trademark of Nintendo.\n“PlayStation Family Mark”, “PlayStation” and “PS5” are registered trademarks or trademarks of Sony Interactive Entertainment Inc.\n©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.\n※其他品牌及产品名称均为各公司的商标。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "body": "Daedalic Entertainment与开发商Exordium Games公布了像素风角斗士肉鸽游戏《角斗士血域》的全新DLC“反抗之火”。\n《角斗士血域：反抗之火》将于2027年1月19日凌晨在Steam推出。DLC将加入全新地图挑战和专精树，以及一种新物品类型和一种新物品稀有度，此外还有19种新敌人、全新武器和消耗品。目前，《角斗士血域》本体和支持者捆绑包均在Steam享受5折优惠，活动持续至2027年1月5日。本体优惠价为39.50元；支持者捆绑包包含游戏本体和支持者包，优惠价为60.12元。\n除了付费DLC，Exordium还将在1月19日凌晨为《角斗士血域》推出免费更新，面向新老玩家，并根据社区反馈进行调整。\n本次免费更新将加入全新的战斗与训练选项，优化技能树相关的升级和经验值获取，改善营房与市政厅的导航体验，并重新设计竞技场修正效果。\n《角斗士血域》免费更新与DLC“反抗之火”都将于2027年1月19日凌晨推出。游玩以上内容均需拥有《角斗士血域》本体。玩家现在即可将”反抗之火”加入愿望单。\n《角斗士血域》融合了残酷的战棋战斗、深度小队管理、RPG成长系统和肉鸽元素。玩家将扮演一名曾经沦为奴隶、如今成为富有庇护者的角斗士，在血腥竞技场中指挥近战、远程和魔法战士组成的队伍。\n做好迎接挑战的准备——角斗士一旦阵亡便无法复生。他们的离去将改变你的复仇之路，而你的目标，是向杀害父亲、夺走你青春的暴君皇帝讨回公道。\n游戏以醒目的视觉风格融合黑暗奇幻与粗粝的像素血腥表现，适合喜爱《XCOM》《暗黑地牢》《魔法门之英雄无敌》《陷阵之志》《最后一战》（The Last Spell）和《战场兄弟》（Battle Brothers）的玩家——尤其是追求深度战术玩法与长期成长体验的玩家。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《封神演义 逆命承天》公开新预告片与角色情报",
-      "what": "集英社游戏在JUMP FESTA 2027特别舞台公开《封神演义 逆命承天》最新预告片，介绍新主人公桃辰、搭档朱雀童子及新BOSS龙王，并公布部分声优阵容。游戏为类Rogue动作游戏，预定2027年登陆Switch 2、PS5和Steam。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-70e4da96dc",
-      "source_url": "https://www.gameres.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "3acf86a97827b6dc",
-      "title": "高奇幻策略RPG《叙世沙》首曝，起笔测试招募开启",
-      "url": "https://www.gameres.com/901203961.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes"
-      ],
-      "published": "2026-12-19T10:26:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "高奇幻策略RPG《叙世沙》首曝，公开PV与实机演示，介绍其架空西幻世界观、角色设定及三人混抽卡牌玩法，同步开启「起笔测试」招募。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "高奇幻策略RPG《叙世沙》首曝，起笔测试招募开启",
-          "url": "https://www.gameres.com/901203961.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-19T10:26:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 19.051129019722225,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "高奇幻近古冒险策略RPG新作《叙世沙》（MyriaSands）通过官方社交媒体账号发布首曝了PV与开发组实机图文，同步开启首测招募。Anime News Network（ANN）首发实机试玩演示。\n《叙世沙》是一款以古典西幻为背景的二次元策略卡牌游戏。首曝PV中，一位蒙眼的法师登上王座。实机演示则展示了三人小队如何通过卡牌展开战斗。\n题材定位与世界观格局\n《叙世沙》采用高奇幻（High Fantasy）设定。故事发生在一片有着独立历史与神话体系的架空大陆上，人类、兽族、精灵、矮人等多个种族共同生活在这里。\n整片大陆常年处在多方纷争之中，魔力能源之争、种族之争以及神权与王权之争彼此交织，形成了多个国家与势力割据的版图。故事开篇聚焦于“成也海神，败也海神”的银鸥群岛——这里曾长期在海神庇护下垄断海上贸易，却也因此导致本土军防松懈。\n过去，船只只有获得海神的圣徽才能平安出海。故事开始时，海神突然陷入沉默，不再约束海上的船只，银鸥群岛赖以抵御外敌的屏障也随之消失。海的另一边，还有不朽巴比伦帝国和银火荒原上的兽族部族，主角将在冒险中结识与这些势力有关的盟友。\n主角身份与核心角色设定\n《叙世沙》的第一章名为“始于自救”。玩家将扮演一位身负诅咒的法师，为寻找解咒之法来到银鸥群岛。在各方势力的纷争中，主角逐步登上王位。此后，如何在不同族群与信仰的冲突中守护自己的子民，成为这位法师国王要面对的“力量之外的难题”。\n首曝PV中骑龙登场的海瑟安，初遇主角时却一心想留下来当侍女。被发现一路跟踪主角后，她甚至提前替对方想好了留下自己的理由。海瑟安看中了这位法师的力量，也认定两人有着相近的抱负。她想找的，正是一位能和自己共同实现理想的同行者。\n另一位角色赫卡蒂亚则在主角重返王位后发出挑战。“倾尽你的力量，杀了我。这场战争，才算真正拉开序幕。”这番话也为加冕之后的故事留下了悬念。\n三人混抽与角色养成\n《叙世沙》采用三人小队作战。三名队员的卡牌混入同一牌库，玩家需要结合手牌和当回合的行动点，安排队员之间的配合与出牌顺序。实机演示中，玩家打出卡牌后，可以看到相应的队员在战场上施展招式。\n角色养成也会影响玩家能打出怎样的一手牌。每位角色都有两条天赋分支，切换分支即可尝试不同的专属卡牌。进入冒险后，随机遭遇、战后选牌和商店交易又为调整卡组提供了机会。\n「起笔测试」与后续开发规划\n随着首曝PV公开，《叙世沙》即将迎来「起笔测试」。据制作人介绍，团队在过去一年中持续打磨玩法框架，希望借此次测试了解玩家对出牌手感、小队配合与构筑自由度的真实感受。\n制作人还谈到了团队对箱庭探索的设想。比如，玩家在野外击败魔法生物后，或许就能拿到对应的卡牌。团队正在打磨更多地图随机事件，也希望增加中立牌的种类。后续还计划围绕赛季主题更新挑战内容，并探索轻度PVP对抗与多人共斗玩法。\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "高奇幻策略卡牌RPG《叙世沙》首曝并开启起笔测试招募",
-      "what": "《叙世沙》是一款高奇幻二次元策略卡牌RPG，官方发布首曝PV与实机图文并开启首测招募。游戏采用三人小队共用牌库的战斗方式，角色有两条天赋分支，冒险中可通过随机遭遇、战后选牌和商店调整卡组。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "dca2de1015fcd170",
-      "title": "搜打撤也能萌，《雾海之下》想要这个品类更轻松",
-      "url": "http://www.chuapp.com/article/291860.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-19T10:21:14+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "在一款搜打撤游戏里，成功撤离之后，你通常会做什么？整理仓库，卖掉战利品，换上新的装备，然后开始下一局。 但来到《雾海之下》，你可以回到陆兽背上的家园，去附近的城镇转转，看看其他猎人都带回了些什么，或者约上几个朋友，玩会儿小游戏，再商量下一次冒险去哪里。 对一款以撤离为核心目标的游戏来说，这多少有些特别——它似乎花了不少心思，去设计整个世界的幻想、与玩家撤离之后的生活。 在昨晚的二测前瞻直播中，《雾海之下》公布了更多关于这个世界的新内容。 “千万撤离”测试将在1月25日开启 这款由网易雷火织屋工作室开发的“吃打撤”游戏，自今年8月首曝并开启首测以来，就被外界视为一款有潜力成长为大DAU产品的新作。1月25日，游戏将开启规模更大的第二次测试。 此前，触乐也参与了首测。那次测试中，游戏已经形成了相对完整的玩法循环。绘本式美术风格、以料理为核心的MOBA式战斗，也让它与传统搜打撤游戏有了明显区别。 给我留下最深印象的是，《雾海之下》通过家园、角色养成和更轻快的局内战斗，丰富了搜打撤的乐趣，让玩家获得的满足感，不再只来自成功撤离的那一刻。 本周早些时候，我们和《雾海之下》团队进行了一次深入交流。谈到产品定位，团队的想法其实很直接：他们希望做一款玩家想和朋友一起玩时，随时都能拿出来的多人合作社交游戏。 《雾海之下》已经拿到版号，距离公测还有多远？ ■ 轻度 “实际进来的玩家比我们想象的还要更轻",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "搜打撤也能萌，《雾海之下》想要这个品类更轻松",
-          "url": "http://www.chuapp.com/article/291860.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-19T10:21:14+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": false,
-      "age_hours": 19.13057346416667,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "“在网易做产品需要靠独特来取胜。”\n在一款搜打撤游戏里，成功撤离之后，你通常会做什么？整理仓库，卖掉战利品，换上新的装备，然后开始下一局。\n但来到《雾海之下》，你可以回到陆兽背上的家园，去附近的城镇转转，看看其他猎人都带回了些什么，或者约上几个朋友，玩会儿小游戏，再商量下一次冒险去哪里。\n对一款以撤离为核心目标的游戏来说，这多少有些特别——它似乎花了不少心思，去设计整个世界的幻想、与玩家撤离之后的生活。\n在昨晚的二测前瞻直播中，《雾海之下》公布了更多关于这个世界的新内容。\n这款由网易雷火织屋工作室开发的“吃打撤”游戏，自今年8月首曝并开启首测以来，就被外界视为一款有潜力成长为大DAU产品的新作。1月25日，游戏将开启规模更大的第二次测试。\n此前，触乐也参与了首测。那次测试中，游戏已经形成了相对完整的玩法循环。绘本式美术风格、以料理为核心的MOBA式战斗，也让它与传统搜打撤游戏有了明显区别。\n给我留下最深印象的是，《雾海之下》通过家园、角色养成和更轻快的局内战斗，丰富了搜打撤的乐趣，让玩家获得的满足感，不再只来自成功撤离的那一刻。\n本周早些时候，我们和《雾海之下》团队进行了一次深入交流。谈到产品定位，团队的想法其实很直接：他们希望做一款玩家想和朋友一起玩时，随时都能拿出来的多人合作社交游戏。\n“实际进来的玩家比我们想象的还要更轻度一些。”交流一开始，团队就向我们分享了首测数据中的一个意外发现。\n团队推测是因为画风。《雾海之下》采用的是绘本风格，8月首曝PV发布时，很多玩家都用“可爱”“治愈”“萌”来形容。这种视觉风格为它带来了不同的用户群体：除搜打撤玩家外，也会吸引一些偏轻度的社交用户。\n事实上，选择这种视觉风格，最初是团队立项时基于自身条件作出的决定。网易内部的美术团队原本就擅长风格化美术，可以发挥自身优势。“在网易做产品需要靠独特来取胜。”团队表示。\n从结果来看，这种视觉风格也让《雾海之下》与传统搜打撤产品形成了很大的差异化。首测之后，数据让他们对这条路径有了更明确的判断：轻度玩家或许不是传统搜打撤的核心用户，但《雾海之下》的世界和玩法，对他们同样有着持续的吸引力。\n“我们目前的长线运营思路可能更类似于内容型游戏，会基于《雾海之下》的世界观持续做内容更新。”团队告诉我们。\n团队将未来的赛季更新形容为一部“公路片”：每过一段时间，玩家都会跟随陆兽前往一个新的区域。每个区域都有自己的故事和挑战，比如受到魔兽侵扰、资源短缺等，而解决这些问题就构成了当季的主线。围绕新区域，团队还会加入新的地图、怪物族群，以及与之对应的料理能力。\n这套更新思路，也来自团队对搜打撤玩法的理解。在他们看来，搜打撤介于内容型游戏和纯单局型游戏之间。后者可以主要依靠竞技规则和平衡性调整维持玩家活跃，而搜打撤则需要不断提供新的地图、探索内容和世界幻想。\n“比如，MOBA游戏哪怕完全不做内容更新，只调整平衡性，玩家也能持续玩上千小时。”团队用自己熟悉的MOBA举例。但搜打撤不一样，它需要持续为玩家提供新的探索目标：新地图、新故事，当然，还有新的料理。\n料理，是《雾海之下》里一个相当巧妙的设计。\n首先，它把世界观和玩法连接了起来。玩家进地图，狩猎魔物获得食材，再制作料理提升能力。它是玩家探索世界、了解不同生物的一种方式。并且，对于讲究“民以食为天”的中国玩家来说，这样的设定也天然带有亲切感——而且从美术上，《雾海之下》的料理看起来真的很好吃。\n但料理在《雾海之下》里承担的设计功能不止于此。\n团队很看重玩家在游戏中的代入感和沉浸感。“首测时，我们发现玩家很希望在这个世界里去扮演一个角色，或者说至少是培养一个角色。”团队告诉我。《雾海之下》本质上仍然带有RPG属性，玩家需要在这个世界里建立起一个属于自己的角色。\n然而，搜打撤又有自己的特殊性。它包含PVP对抗，玩家很难始终固定使用某一种角色。于是，料理出现了：玩家可以根据自己的喜好和战斗需求，搭配不同的能力，而角色本身的成长和代入感也得以保留。与此同时，团队还能在料理的设计上，继续发挥过去制作MOBA英雄时积累的经验。\n对于《雾海之下》的团队来说，设计料理其实是一件相对熟悉的工作。制作人艾露曾是《王者荣耀》的核心主创，参与设计过李白、露娜、公孙离、大乔等英雄，团队非常擅长俯视角下战斗和技能的设计。\n目前，团队已经储备了非常丰富的料理。在二测中，玩家将体验到其中的11种，相较于首测增加了3种。这些料理并不是凭空构想出来的。“我们的料理和世界有紧密关联，它是玩家击杀特定魔物后获得的能力。”\n换句话说，料理不仅决定玩家如何战斗，也和玩家在地图中遇到什么、狩猎什么联系在一起。探索、战斗、搜刮和养成，由此被串成了一套循环。\n任何涉及PVP的游戏，平衡性都是最棘手的问题。对《雾海之下》来说，这件事可能还要更复杂一些。\n游戏里的战斗能力由两套系统共同决定：一套是料理提供的技能，另一套是不同武器带来的攻击模组。玩家可以自由组合料理和武器。这次二测，玩家将有多达14种武器选择，算上11种料理就将产生上百种组合方式。三人组队时，还会形成坦克、法师、战士、治疗等不同定位，以及相应的团队策略。\n这意味着，团队需要考虑的不只是单个技能或武器是否过强，还要考虑不同组合之间的相互作用。对于战斗能力的平衡性，团队有一套自己的测试方法。“团队内部，我们每天都在打比赛，会组织各种PK赛。所以策划们对于不同组合的平衡性，在体感上是比较清晰的。”\n不过，《雾海之下》的平衡问题不止在局内的战斗。搜打撤还有一套更复杂的风险与收益机制。例如，首测时的“彩虹布丁”就是一个典型例子：由于有隐身能力，玩家使用它，可以在避免战斗的情况下“爽吃”。\n“搜打撤的玩家生态是非常多元的，既有喜欢独自跑刀爽吃的，也有喜欢猛攻清图的。我们想要同时满足多元化的体验需求。”团队和我们说到，但具体的标准，他们也还在摸索。\n此前在线下调研中，团队曾询问一些同时玩其他搜打撤游戏的玩家，为什么会对《雾海之下》感兴趣。得到的一个常见回答是，他们希望找到一款可以和朋友一起玩的新游戏。对一些玩家来说，市面上已有的搜打撤产品对操作和团队配合要求较高，游戏环境也比较紧张，和朋友一起玩时，未必总能获得轻松的乐趣。\n团队也在尝试控制撤离失败带来的挫败感。相比部分强调高风险、高损失的传统搜打撤产品，《雾海之下》希望提供相对友好的撤离体验，让不同水平的玩家都有机会获得探索和积累资源的满足感。\n从团队对于游戏平衡性的取舍来看，《雾海之下》希望保留搜打撤的探索、战斗和资源积累，同时降低对抗带来的压力，让组队和社交成为更重要的体验。\n某种程度上，这也让它带有一些派对或者MMO游戏的气质。二测新增的城镇系统，正是这种思路的延伸。\n城镇系统是这次二测更新中，我最关注的内容之一。\n“在设定上，这座城镇是这个赛季玩家的陆兽停靠的地方。”团队透露，“玩家从家园走出来，大概一分钟就能到达。”\n前瞻直播对新增的城镇“香果村”做了详细介绍：“这里聚集了不少热情的美食猎人，你可以来闲逛、聊聊天，交到新朋友后，还能直接拉进队伍，一起开启下一场狩猎。我们还会继续建设这里，加入更多好友间的互动玩法和欢乐小游戏。”\n香果村的加入进一步放大了《雾海之下》的多人合作社交属性。\n“很早之前，我们就为《逃离塔科夫》的玩法感到惊艳。”团队和我分享，“当时大家觉得，它最让人兴奋的地方在于，找到了一条途径，把两大游戏品类——MMO和单局竞技结合起来。我们做《雾海之下》，其实也是希望在单局冒险之外，引入一部分MMO风味的成长、世界探索的幻想体验。”\n因此，对《雾海之下》来说，香果村既是玩家社交和互动的场所，也是展示装备和养成成果的空间。搜打撤玩家当然需要展示自己的战利品，这也是为什么不少同类游戏会设计个人据点。但相比只能独自经营的据点，一座能让其他玩家聚集、停留和互动的城镇，显然提供了更直接的展示机会。\n除此之外，团队还设计了专门的竞技模式“荣耀战场”。玩家可以带着自己养成的装备进入其中，即使在对局中死亡，也不会损失装备。它充当一个供玩家检验赛季成果的擂台：玩家可以放心地使用自己的装备，与其他玩家进行纯粹的竞技对抗。\n在传统搜打撤游戏里，玩家即使在仓库里积累了很好的装备，也未必舍得拿出来使用。毕竟，一旦带进地图却没能成功撤离，装备就可能随之损失。如果是删档的模式，到了赛季末，玩家可以趁着删档前放手一搏；但如果是长期保留资产的模式，很多好装备反而只能在仓库里“吃灰”。\n而《雾海之下》的“荣耀战场”则能满足大家对于奢侈一把的需求。攒了一个赛季的好装备，是不是可以在PVP竞技场里打个爽？\n看起来，《雾海之下》对于终局玩法已经有了非常明确的方向，也恰恰是团队擅长的方向。\n在交流过程中，我感受到《雾海之下》是一个相当务实的团队。他们既能从创作审美出发，也习惯根据调研和数据反馈做迭代，也善于结合多年的从业经验，从不同类型的成熟产品中寻找值得借鉴的设计，再将它们融入自己的游戏。\n这或许也是为什么，从8月首曝到如今的二测，还不到半年的时间，《雾海之下》已经呈现出了一套相当完整的产品框架。\n此前的一次用户调研中，有一类反馈引起了团队的注意：“很多玩家和我们说，这些年想和朋友一起玩一款新游戏时，真正符合大家兴趣和体验门槛的选择并没有那么多。新出的游戏很多是单机、二游，但要跟朋友玩的话，没有太多新鲜选择。”\n这正是《雾海之下》想要尝试的方向。它用搜打撤提供单局冒险，用RPG养成建立长期目标，再通过家园经营、城镇和社交，为玩家提供持续回到游戏的理由。从首测体验和目前公布的设计来看，我认为它确实有机会做出一些不一样的东西。\n但找到一个方向，不代表就一定能走通。《雾海之下》能否真正吸引玩家？又能否让他们在新鲜感过去之后，依然愿意留在这个世界里？这或许是决定游戏长期表现的关键，也是这次二测最值得观察的地方。\n不过，至少对我个人来说，从首测结束的那一刻起，我就已经开始期待下一次回到陆兽背上的家园了。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《雾海之下》二测前瞻：用料理、家园与城镇降低搜打撤压力",
-      "what": "网易雷火织屋工作室的搜打撤游戏《雾海之下》公布二测内容，包括新增城镇“香果村”、11种料理与14种武器，以及不损失装备的竞技模式“荣耀战场”。团队称希望以绘本风格、家园养成和社交降低对抗压力。",
+      "title_cn": "《角斗士血域》DLC“反抗之火”将于1月19日推出",
+      "what": "Daedalic Entertainment与Exordium Games公布像素风回合制肉鸽游戏《角斗士血域》的DLC“反抗之火”，将于2027年1月19日在Steam推出，加入新地图挑战、专精树、新物品类型与稀有度、19种新敌人及新武器和消耗品；同日还有免费更新。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -641,21 +87,20 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "2c9fea9b1e480082",
-      "title": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
-      "url": "https://www.gcores.com/articles/223724",
+      "key": "6cbb4fa4f8b16579",
+      "title": "2026 PUBG黄金大奖赛开战",
+      "url": "https://www.gcores.com/articles/223785",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
-      "coverage": 2,
+      "coverage": 1,
       "sources": [
-        "机核",
-        "GameRes"
+        "机核"
       ],
-      "published": "2026-12-18T10:16:26+00:00",
+      "published": "2026-12-21T04:16:49+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Steam冬季特卖现已开启，活动将持续至 2027年1月4日 。Team17、Daedalic Entertainment、astragon Entertainment、Curveball Games、Rockfish 等多家发行商与开发团队携旗下作品参与促销，涵盖合作游戏、动作冒险、生存、策略及模拟经营等多种类型。 本次特卖中，《逃脱者2》《Police Simulator: Patrol Officers》《永恒空间》和《The Wanderer》均优惠90%；《一起开火车！》优惠85%，《永恒空间 2》优惠80%。以下折扣均指 优惠比例 ，并非折后价格。 Team17：合作、冒险与战术射击作品限时优惠 《战狗 WARDOGS》——优惠20% 《人间地狱：越南》——优惠20% 《胡闹厨房2》——优惠75% 《银松镇》——优惠20% 《逃脱者2》——优惠90%——平史低！ Daedalic Entertainment：合作与冒险佳作参与促销 《潜渊症》——游戏本体、Supporter Pack 和 Supporter Edition 均优惠50% 《星际迷航：航海家号 - 穿越未知》——游戏本体优惠30% 《木木屋》——Endless Summer Edition 优惠35%，游戏本体优惠25% 《一起开火车！》——优惠85% 《喵门镖局》——优惠67% astragon Ent",
+      "summary_raw": "27支战队将为线下晋级名额展开较量，Xleft小叮当、JY戴士等主播将于星光之夜带来全明星娱乐对决，赛事期间直播间还将送出游戏道具与外设福利。2026斗鱼PUBG黄金大奖赛将于12月18日19:00正式开赛。 线上突围赛将于12月18日至20日举行，每晚19:00—22:00。晋级队伍将于12月25日参加线下精英赛，在18:00—22:00的比赛中争夺本年度黄金大奖赛总冠军。 赛事精彩还将延续至星光之夜。12月26日至27日每日18:00，Xleft小叮当、JY戴士等全明星主播将齐聚现场，展开娱乐对决；2026 PUBG年度之星颁奖典礼也将同期举行。 观赛期间参与直播间活动，还有机会获得超级巨星夹克（7天）、斗鱼摩托夹克等游戏道具及外设好礼。 线上突围赛将在S.U.P.E.R赛制下进行，27支战队通过单循环赛制展开对抗，角逐16个线下晋级名额。 星光之夜将由16支全明星战队采用TPP四排模式进行两日共10局对抗，按S.U.P.E.R积分规则累计淘汰分与排名分，每日最后一局分别开启“爆破大战”和“狙击精英”娱乐模式。 观赛指引：斗鱼搜索【黄金大奖赛】，锁定直播间。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -669,28 +114,14 @@
       },
       "members": [
         {
-          "title": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
-          "url": "https://www.gcores.com/articles/223724",
+          "title": "2026 PUBG黄金大奖赛开战",
+          "url": "https://www.gcores.com/articles/223785",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-18T10:16:26+00:00"
-        },
-        {
-          "title": "模拟游戏发行商astragon旗下多款模拟游戏参与Steam冬季特卖",
-          "url": "https://www.gcores.com/articles/223722",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-18T10:02:17+00:00"
-        },
-        {
-          "title": "Steam冬促来袭，热门大作19.9元起",
-          "url": "https://www.gameres.com/901203951.html",
-          "source": "GameRes",
-          "lang": "zh",
-          "published": "2026-12-18T07:56:00+00:00"
+          "published": "2026-12-21T04:16:49+00:00"
         }
       ],
-      "score": 20,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -702,7 +133,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -710,20 +141,332 @@
         },
         {
           "label": "多源",
-          "value": 3
+          "value": 0
         }
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 43.210573464166664,
+      "age_hours": 1.7326475986111112,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Steam冬季特卖现已开启，活动将持续至 2027年1月4日。Team17、Daedalic Entertainment、astragon Entertainment、Curveball Games、Rockfish 等多家发行商与开发团队携旗下作品参与促销，涵盖合作游戏、动作冒险、生存、策略及模拟经营等多种类型。\n本次特卖中，《逃脱者2》《Police Simulator: Patrol Officers》《永恒空间》和《The Wanderer》均优惠90%；《一起开火车！》优惠85%，《永恒空间 2》优惠80%。以下折扣均指优惠比例，并非折后价格。\nDaedalic Entertainment：合作与冒险佳作参与促销\nastragon Entertainment：模拟游戏折扣一览\nCurveball Games：动作、策略与足球经营游戏\nSteam冬季特卖将持续至 2027年1月4日。感兴趣的玩家可以前往 Steam 商店查看活动页面与各游戏的具体优惠。",
+      "body": "27支战队将为线下晋级名额展开较量，Xleft小叮当、JY戴士等主播将于星光之夜带来全明星娱乐对决，赛事期间直播间还将送出游戏道具与外设福利。2026斗鱼PUBG黄金大奖赛将于12月18日19:00正式开赛。\n线上突围赛将于12月18日至20日举行，每晚19:00—22:00。晋级队伍将于12月25日参加线下精英赛，在18:00—22:00的比赛中争夺本年度黄金大奖赛总冠军。\n赛事精彩还将延续至星光之夜。12月26日至27日每日18:00，Xleft小叮当、JY戴士等全明星主播将齐聚现场，展开娱乐对决；2026 PUBG年度之星颁奖典礼也将同期举行。\n观赛期间参与直播间活动，还有机会获得超级巨星夹克（7天）、斗鱼摩托夹克等游戏道具及外设好礼。\n线上突围赛将在S.U.P.E.R赛制下进行，27支战队通过单循环赛制展开对抗，角逐16个线下晋级名额。\n星光之夜将由16支全明星战队采用TPP四排模式进行两日共10局对抗，按S.U.P.E.R积分规则累计淘汰分与排名分，每日最后一局分别开启“爆破大战”和“狙击精英”娱乐模式。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Steam冬季特卖开启，多款游戏最高优惠90%",
-      "what": "Steam冬季特卖已开启，持续至2027年1月4日。Team17、Daedalic、astragon、Curveball Games、Rockfish等发行商与开发团队参与，涵盖合作、动作冒险、生存、策略及模拟经营等类型；《逃脱者2》《Police Simulator: Patrol Officers》《永恒空间》《The Wanderer》优惠90%，《一起开火车！》优惠85%，《永恒空间2》优惠80%。",
+      "title_cn": "2026斗鱼PUBG黄金大奖赛开赛，27支战队争夺线下名额",
+      "what": "2026斗鱼PUBG黄金大奖赛于12月18日开赛，27支战队在S.U.P.E.R赛制下进行线上突围赛，争夺16个线下晋级名额；12月25日举行线下精英赛，12月26日至27日举办星光之夜全明星娱乐对决及年度之星颁奖典礼。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "822df1e0521c77a2",
+      "title": "MLBB首次登顶全球电竞年度收视峰值榜，M8世界总决赛16强揭晓",
+      "url": "https://www.gameres.com/901203976.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes"
+      ],
+      "published": "2026-12-21T02:59:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "M8世界总决赛外卡赛落幕，16强全部产生，正赛2027年1月将首次在欧洲举办，总奖金100万美元；MLBB首次登顶2026年全球电竞年度收视峰值榜。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "MLBB首次登顶全球电竞年度收视峰值榜，M8世界总决赛16强揭晓",
+          "url": "https://www.gameres.com/901203976.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-12-21T02:59:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 3.029592043055555,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "12月20日，第八届MLBB世界总决赛（M8）外卡赛在泰国曼谷ICONSIAM落幕。土耳其战队FUT Esports在外卡赛决赛中击败越南战队Saigon Phantom，获得最后一个正赛席位。至此，本届赛事16强全部产生。M8正赛将于2027年1月在土耳其伊斯坦布尔举行，赛事总奖金为100万美元。这是MLBB世界总决赛首次在欧洲举办。\n本届外卡赛共有10支战队参加，分为两组进行单循环比赛。各组第一名直接晋级正赛，第二名和第三名通过交叉淘汰赛争夺最后一个正赛席位。12月17日，中国战队Guangzhou Gaming（GZG）在A组比赛中以1比0战胜Saigon Phantom，其余三场分别负于LYON、Titan Esports Club和Team Yandex，最终以1胜3负位列小组第五。次日，中国战队DianFengYaoGuai（DFYG）在B组先后战胜Tenacity和Aurevia Team，随后负于FUT Esports和泰国战队Leon Esports。DFYG与Leon Esports同为2胜2负，但因在直接交锋中落败，位列小组第四。最终，两支中国战队均止步小组赛。\n来自东欧中亚赛区的Team Yandex和Aurevia Team分获A、B两组头名，直接晋级正赛。其中，Team Yandex四战全胜，Aurevia Team取得3胜1负的战绩，加上今年MLBB全球季中杯（MSC）冠军Team Spirit，东欧中亚赛区首次有三支战队同时晋级M系列世界赛正赛。\n此前，FUT Esports在MLBB土耳其锦标赛（MTC）第八赛季决赛中错失直接晋级的机会。凭借在外卡赛中的胜利，FUT Esports将与同赛区的Aurora Gaming一同在主场出战。\nM8正赛第一阶段采用瑞士轮赛制，首轮对阵已抽签确定。2027年1月3日，卫冕冠军Aurora Gaming PH将在瑞士轮首轮迎战今年的MSC冠军Team Spirit。另一场比赛中，东道主战队FUT Esports将对阵连续六届夺得MLBB马来西亚职业联赛冠军的Selangor Red Giants。\n电竞数据机构Esports Charts近日公布2026年电竞项目收视榜单。按赛事同时在线观看人数峰值计算，MLBB首次位居年度榜首。今年1月，超过568万人同时在线观看M7世界总决赛，创下移动电竞赛事收视纪录。\n沐瞳相关负责人Marcus Lim表示：“M7让世界看到了有多少人关注MLBB，M8则让我们看到了更多人参与这项赛事的可能。我们为各赛区增加了晋级途径，让更多战队有机会争夺世界冠军。世界各地的观众也可以参加集体观赛活动，或通过赛事通行证（M Pass）参与其中。M系列世界赛首次来到欧洲，我们希望让更多人看到比赛，也希望他们能亲身参与。”\n沐瞳在赛后新闻发布会上宣布，土耳其流行音乐组合Manifest将演唱M8官方主题曲《WE STAND ABOVE》。这首歌围绕“GEN.M: One Generation. One Passion”这一主题创作，表达了各国选手和观众对MLBB的共同热爱。歌曲及MV将于2027年1月1日同步发布。\nManifest于2025年出道，曾位居音乐平台Spotify土耳其艺人日榜首位。该组合与歌手Ajda Pekkan合作的单曲《Hileli》是2026年Spotify土耳其区播放量最高的歌曲。除演唱主题曲外，Manifest还将亮相M8开幕式和总决赛。开幕式将于当地时间2027年1月2日18时（北京时间当日23时）在伊斯坦布尔举行。\n根据赛程，M8淘汰赛将于2027年1月14日至19日在伊斯坦布尔的ESA Espor Arena举行。1月23日，晋级总决赛的两支战队将在当地的Ora Arena争夺世界冠军。淘汰赛和总决赛门票将于2026年12月22日公开发售。\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "MLBB首次登顶全球电竞年度收视峰值榜，M8世界总决赛16强揭晓",
+      "what": "MLBB世界总决赛M8外卡赛在曼谷结束，FUT Esports击败Saigon Phantom获得最后正赛席位，16强全部产生；两支中国战队止步小组赛。Esports Charts数据显示，MLBB首次位居2026年电竞项目同时在线观看人数峰值榜首。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "bf7d57c51df9d2c4",
+      "title": "中国音数协游戏工委主任委员敖然在“游戏+”论坛上的致辞",
+      "url": "https://www.gameres.com/901203972.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes"
+      ],
+      "published": "2026-12-21T02:01:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "2026中国游戏产业年会“游戏+”论坛在上海举办，中国音数协游戏工委主任委员敖然出席致辞，点明“游戏+”发展新机遇，从三方面提出推动跨界合作走深走实的方向。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "中国音数协游戏工委主任委员敖然在“游戏+”论坛上的致辞",
+          "url": "https://www.gameres.com/901203972.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-12-21T02:01:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 3.996258709722222,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "12月17日上午，2026中国游戏产业年会“游戏+”论坛在上海西岸国际会展中心举行。中国音像与数字出版协会游戏出版工作委员会主任委员敖然出席论坛并发表致辞。\n内容全文如下：\n各位嘉宾、各位同仁：\n大家上午好！很高兴与各位相聚“游戏+”论坛，围绕“跨界的下一程”展开交流。首先，我谨代表中国音像与数字出版协会，向论坛的顺利举办表示热烈祝贺！向长期关心和支持游戏产业发展的各界朋友，向承办本次论坛和参与筹备工作的各方，表示衷心感谢！\n今年以来，我国游戏产业保持良好发展态势。在产业规模稳步增长的同时，游戏在技术应用、文化传播和服务社会等方面也展现出更多可能。如何把产业发展积累的优势转化为服务经济社会发展的实际成效，是推动游戏产业高质量发展需要答好的重要课题。\n当前，“游戏+”迎来了新的发展机遇。今年上海出台的“游戏沪十条”，明确支持游戏科技赋能医疗、教育等行业。与此同时，游戏引擎、创作编辑器和人工智能辅助工具不断发展，创作效率进一步提高，也为其他领域的从业者运用游戏化形式呈现专业内容、回应实际需求创造了条件。\n经过多年的探索，“游戏+”已积累了一定的实践经验。下一步，如何推动跨界合作走深走实、落地见效？我认为，可以从以下三个方面把握：\n第一，把握技术进步带来的新起点，推动跨界应用更加深入。\n过去，游戏开发的专业门槛较高，许多跨界创意需要依托游戏企业的研发能力才能落地。如今，人工智能辅助工具降低了编程、美术、内容制作等环节的门槛，为更多创意转化为作品创造了条件。然而，制作效率的提高，并不直接等于应用价值的提升。我们既要关注作品“能不能做出来”，更要关注它“能否真正解决问题”。要从教育、医疗、文化等领域的实际需求出发，尊重各领域的专业规律，在实际应用中检验成效，把技术优势转化为应用价值。\n第二，关注参与创作的新主体，激发跨领域创新活力。\n随着创作工具日趋轻量化、易用化，学生、玩家以及各行各业的从业者都有了更多参与创作的机会。他们扎根各自领域、熟悉一线需求，能够为创作带来新的视角和表达方式。这也意味着，“游戏+”正从以游戏企业为主导的跨界协作，向多领域主体共同参与共创的方向延伸。我们要重视这支新生力量，依托创作平台、课程实训、赛事交流等载体，为具备专业积淀、怀揣真实需求的创作者搭建参与通道。同时，也要持续加强游戏素养与数字素养培育，引导创作者重视知识准确性、尊重原创价值、扛起社会责任。\n第三，拓展游戏行业的新角色，为持续共创提供专业支持。\n参与创作的主体愈发多元，专业协同的重要性就愈发凸显。创作门槛降低，绝不代表专业能力不再重要。恰恰相反，如何打造良好的交互体验、科学评估应用成效、实现作品迭代完善，都离不开深度的专业协作。游戏企业既是内容作品的开发者，也可以成为跨界共创的服务支撑者。希望有条件的企业主动开放适配的工具、成熟经验与优质资源，凭借产业链长、协同效应强等特点，通过技术赋能、可参照的商业模式和强交互属性，实现跨界应用的价值外溢，进而打造可持续增长的消费市场。\n今天论坛设置了趋势研讨、创作大赛交流、典型案例分享等环节，还将发布G4G联合恺英网络打造的生态科普游戏《水润敦煌》。中国音像与数字出版协会将持续发挥桥梁纽带作用，支持有益探索、推动行业交流，与各方携手，不断拓宽游戏产业服务经济社会发展的空间。\n最后，预祝本次论坛圆满成功！谢谢大家！\n———————— END ————————\n来源：中国音数协游戏工委\n撰稿：钟艺雯｜陈慧琳\n责编：杜娜\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "中国音数协游戏工委主任委员敖然在“游戏+”论坛致辞",
+      "what": "12月17日，2026中国游戏产业年会“游戏+”论坛在上海举行，中国音数协游戏工委主任委员敖然致辞，提出从技术进步、参与创作的新主体和游戏行业新角色三方面推动跨界合作落地，并提及将发布生态科普游戏《水润敦煌》。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-70e4da96dc",
+      "source_url": "https://www.gameres.com/rss.xml",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "11d7a8c21e088932",
+      "title": "中国音数协游戏工委主任委员敖然：守其魂 新其形 中国游戏IP长线发展之路",
+      "url": "https://www.gameres.com/901203971.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes"
+      ],
+      "published": "2026-12-21T02:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "2026年度中国游戏产业年会“游戏IP价值论坛”在沪举办，中国音数协游戏工委主任委员敖然出席致辞，从“守其魂”“新其形”两方面探讨中国游戏IP长线发展路径。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "中国音数协游戏工委主任委员敖然：守其魂 新其形 中国游戏IP长线发展之路",
+          "url": "https://www.gameres.com/901203971.html",
+          "source": "GameRes",
+          "lang": "zh",
+          "published": "2026-12-21T02:00:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 4.012925376388889,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "12月17日上午，2026年度中国游戏产业年会“游戏IP价值论坛”在上海西岸国际会展中心举办，本次论坛以“从‘爆款’到‘长红’：游戏IP的穿越周期之道”为主题。中国音像与数字出版协会游戏出版工作委员会主任委员敖然出席论坛并发表致辞。\n内容全文如下：\n尊敬的各位来宾、各位朋友：\n大家上午好！\n非常高兴与大家相聚上海，共同参加2026年度中国游戏产业年会“游戏IP价值论坛”。首先，我谨代表中国音像与数字出版协会，对论坛的举办表示热烈祝贺！对上海市委宣传部、徐汇区委区政府给予本次活动的大力支持表示衷心感谢！\n去年，我们围绕游戏IP价值的确立与保护展开讨论；今年，我们要聚焦一个更深远的命题：怎样让IP价值跨越周期、长久延续。\n随着我国游戏产业规模不断扩大，产品类型日益丰富，市场竞争也逐步从单一的产品市场表现延伸至原创能力、内容积累和IP长期运营能力的综合竞争。市场热度可以在短期内形成，而要让一个IP真正沉淀下来，持续获得用户认同，并在不同文化环境中保持生命力，则需要企业以更长远的眼光审视产品创作与经营。围绕本届年会“数智铸精品，游拓新天地”的主题，我想结合当前行业发展，谈两点认识。\n第一，守其魂，筑牢IP长远发展的根基。\n游戏IP之“魂”，首先在于文化底色。越来越多的游戏从中华优秀传统文化中汲取养分，让戏曲、古建、非遗在新的叙事中焕发光彩，赢得海内外年轻人的喜爱。例如，获得央视“CPOPwave长红IP”出海特殊荣誉的《原神》，围绕中国传统节庆文化打造“海灯节”，通过烟花制作、灯影解谜等互动内容，让全球玩家在参与游戏活动的过程中感受传统习俗的魅力。在这一设计中，传统文化不再只是游戏的背景元素，而是成为玩家能够感知和参与的实际体验。\n游戏IP之“魂”，同样体现在创作者对内容品质的长期坚守。一款作品最初能够吸引玩家关注，或许源于某个创新玩法或鲜明角色；而要维系玩家的长期热情，关键在于持续的内容产出与稳定的品质把控。《原神》不断拓展的世界观与剧情体系、《崩坏：星穹铁道》围绕星际旅程展开的多元文明叙事，都印证了优质内容积累的重要价值。而《黑神话：悟空》以七年磨一剑的匠心，将中国古典文学与现代游戏工业深度融合，一经问世便引发全球关注，证明了对品质的长期坚守本身就是IP最有力的表达。做好长线运营，不能简单依靠提高更新频次、延长产品生命周期。企业应尊重创作规律，合理把握内容更新的节奏，珍视与玩家建立的情感联结，避免因追逐短期热度透支IP价值。只有保持创作定力和经营耐心，才能让IP经得起时间检验，形成持久的市场影响力。\n第二，新其形，拓展游戏IP价值实现的空间。\nIP的长期发展，既需要保持核心价值的稳定，也需要不断完善内容体系、丰富表达形式，拓展价值实现空间。\n一方面，要以系统化开发提升IP的延展能力。一个优质IP应当具有稳定且能够引发广泛共鸣的精神内核，并围绕这一内核建立完整、自洽的世界观体系。在此基础上，鲜明的角色形象、清晰的人物关系和不断丰富的故事内容，让用户在体验中逐步建立情感认同，形成黏性较高、愿意自发传播和参与二次创作的粉丝群体。同时，IP还应具备跨媒介的适配能力，使角色、故事和核心设定能够根据不同载体的特点进行转化，在保持自身特色的基础上形成多样化的内容形态。例如，迪士尼围绕经典角色持续创作，将其延伸至动画电影、主题乐园和衍生产品等；宝可梦则以相对稳定的角色设定、世界观以及核心玩法为基础，逐步拓展至动画、卡牌、电影等领域，形成长期发展的IP生态。对于游戏企业而言，应在产品研发初期明确IP的主题内涵、世界观和角色形象，建立相对统一的内容设定，并充分考虑后续不同载体的开发需求，避免在衍生创作中出现形象偏离、设定冲突等问题。\n另一方面，要以跨界融合延伸IP价值边界。游戏IP的价值并不局限于游戏产品本身，还可以通过跨领域合作，在文化传播、文旅体验和其他消费场景中获得更广泛的体现。近年来，游戏与文化、商业、旅游等领域的联系日益紧密，IP所积累的用户认同和文化影响力，也为不同领域之间的合作创造了新的空间。以今年《原神》内置创意平台“千星奇域”与上海文旅联合推出的“星境奇景·沪上奇缘”特别联动为例，双方将上海文化地标融入游戏场景，让玩家在游戏体验中认识城市风貌与人文底蕴。这类合作既拓宽了游戏IP的价值实现空间，也使城市文化借助游戏这一年轻化的媒介获得新的传播机会。未来，行业还应进一步探索IP内容与不同领域的结合方式，推动游戏IP在更广泛的社会文化生活中形成持续影响。\n各位来宾，朋友们！守其魂，方能行稳；新其形，方能致远。期待今天的论坛能够凝聚行业共识，激发新的思路，共同探寻中国游戏IP发展的更多可能。最后，再次感谢各位的到来，也预祝本次论坛取得圆满成功！\n谢谢大家！\n登录 后参与讨论\n暂无评论，来抢沙发",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "敖然谈中国游戏IP长线发展：守其魂、新其形",
+      "what": "中国音数协游戏工委主任委员敖然在2026年度中国游戏产业年会“游戏IP价值论坛”致辞，提出游戏IP长线发展要“守其魂、新其形”：以文化底色和内容品质为根基，以系统化开发与跨界融合拓展价值空间。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "fd72cd6c364f4fc4",
+      "title": "前343员工称老玩家毁掉《光环》系列，引发强烈反弹",
+      "url": "https://www.gcores.com/articles/223775",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "机核"
+      ],
+      "published": "2026-12-21T01:20:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "近日，一名前 343 Industries 与 Turn 10 Studios 员工 Farrox 在X平台发表争议言论，引发《光环》玩家反弹。创作者 evolved117 发文表示，看好《光环》更换开发团队。这名前员工则在反驳时指责老玩家毁掉了这个系列，并说：“就是你这样的人弄死了这个系列。现在不是2000年代初也永远不会是。你们不再是《光环》的目标受众。放弃吧。” 截至发稿前，这条回复浏览量超过19.2万次，收到755条回复和140多条引用转发，但点赞只有151个。随着批评增多，Farrox 并未退让。他表示，如果2012年后的每部《光环》都讨厌，那就不算粉丝。他还认为，动视不应迎合 Bungie 时代的老玩家，因为这批人不会提供维持项目所需的数百万美元。 面对其他网友的异议，Farrox 反问对方是否愿意购买动视《光环》未来推出的战斗通行证和微交易，不愿意就不是目标受众。不过对于毁掉系列的指责，他澄清自己并非创意总监或首席设计师，而是在《光环：无限》发售很久后才加入 343 Industries 负责支持和反作弊执法工作。 不用说，这番言论触动了《光环》核心玩家长期的不满。十多年来，Xbox 老玩家一直抱怨343 Industries 追逐外部潮流和变现模式，没有围绕最初的受众开发游戏。不少网友在回复中点出 Farrox 简介里的“前”字，evolved117还艾特了 Xbo",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "前343员工称老玩家毁掉《光环》系列，引发强烈反弹",
+          "url": "https://www.gcores.com/articles/223775",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-21T01:20:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "战斗设计",
+      "is_analysis": false,
+      "age_hours": 4.679592043055555,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "近日，一名前 343 Industries 与 Turn 10 Studios 员工 Farrox 在X平台发表争议言论，引发《光环》玩家反弹。创作者 evolved117 发文表示，看好《光环》更换开发团队。这名前员工则在反驳时指责老玩家毁掉了这个系列，并说：“就是你这样的人弄死了这个系列。现在不是2000年代初也永远不会是。你们不再是《光环》的目标受众。放弃吧。”\n截至发稿前，这条回复浏览量超过19.2万次，收到755条回复和140多条引用转发，但点赞只有151个。随着批评增多，Farrox 并未退让。他表示，如果2012年后的每部《光环》都讨厌，那就不算粉丝。他还认为，动视不应迎合 Bungie 时代的老玩家，因为这批人不会提供维持项目所需的数百万美元。\n面对其他网友的异议，Farrox 反问对方是否愿意购买动视《光环》未来推出的战斗通行证和微交易，不愿意就不是目标受众。不过对于毁掉系列的指责，他澄清自己并非创意总监或首席设计师，而是在《光环：无限》发售很久后才加入 343 Industries 负责支持和反作弊执法工作。\n不用说，这番言论触动了《光环》核心玩家长期的不满。十多年来，Xbox 老玩家一直抱怨343 Industries 追逐外部潮流和变现模式，没有围绕最初的受众开发游戏。不少网友在回复中点出 Farrox 简介里的“前”字，evolved117还艾特了 Xbox 首席执行官 Asha Sharma，感谢她清理团队。",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "前343员工称老玩家毁掉《光环》系列，遭玩家反弹",
+      "what": "一名自称曾在343 Industries负责支持与反作弊工作的前员工在X平台称，老玩家已不是《光环》目标受众，并质疑其是否愿意购买战斗通行证和微交易；相关言论引发玩家反弹。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -734,9 +477,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "9cf7dc128590a463",
-      "title": "Explore Afterlife in This Fear & Hunger-Like Gory Horror JRPG",
-      "url": "https://80.lv/articles/explore-afterlife-in-this-fear-hunger-like-gory-horror-jrpg/",
+      "key": "10fb5f469ff1d30e",
+      "title": "2D-Inspired 3D Take On Lilith From Netflix's Steps",
+      "url": "https://80.lv/articles/2d-inspired-3d-take-on-lilith-from-netflix-s-steps/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -744,10 +487,10 @@
       "sources": [
         "80.lv"
       ],
-      "published": "2026-12-18T15:26:00+00:00",
+      "published": "2026-12-18T14:54:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Mondrayn lets you attack different parts of an enemy's body, but even cutting off their head might not be enough.",
+      "summary_raw": "Mani Salguero brought Anastasiia Platoshyna's original vision into 3D.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -761,11 +504,11 @@
       },
       "members": [
         {
-          "title": "Explore Afterlife in This Fear & Hunger-Like Gory Horror JRPG",
-          "url": "https://80.lv/articles/explore-afterlife-in-this-fear-hunger-like-gory-horror-jrpg/",
+          "title": "2D-Inspired 3D Take On Lilith From Netflix's Steps",
+          "url": "https://80.lv/articles/2d-inspired-3d-take-on-lilith-from-netflix-s-steps/",
           "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-18T15:26:00+00:00"
+          "published": "2026-12-18T14:54:00+00:00"
         }
       ],
       "score": 17,
@@ -793,42 +536,42 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 38.05112901972222,
+      "age_hours": 63.112925376388894,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Explore Afterlife in This Fear & Hunger-Like Gory Horror JRPG\nMondrayn lets you attack different parts of an enemy's body, but even cutting off their head might not be enough.\nSalidon Games\nMondrayn is a gruesome 2D JRPG developed and published by Salidon Games, featuring turn-based combat and survival horror. It has a unique system for party wipes: when you die, you can roam around Limbo, a strange afterlife filled with its own people and items.\nIn order to come back alive to the real world, you need to complete a ritual. Otherwise, you can return with a so-called \"heavy burden\".\nThe story starts with you waking up in a diseased, ruined city. Your memories are fuzzy. There are monsters everywhere, and there are cultists sacrificing to their deities. You will need to recruit friends to learn about your history and the reason behind the unrest of the dead.\nAbandoned military bunkers and Gothic temples stand tall. Catacombs under the now-deserted towns could hold encounters with some of the previous residents. Using abilities and items, you will be able to access new places and go back to old ones.\nSalidon Games\nFor those who know Fear & Hunger, there are similarities in the combat system of Mondrayn. You can attack different parts of the enemy, and the damage dealt affects their behavior. However, even without a head, they can be dangerous.\nCertain strategies used against organic beings might not work on ghosts or other creatures. You will need to discover what attacks and items are best suited for each enemy.\nSalidon Games\nYou can avoid turn-based combat by using traps or attacking enemies from afar. Certain rituals can be done during exploration, but due to the scarcity of resources, you will need to time them properly.\nBack at the base, you can manage your inventory, create items at the workbench, and purchase items from merchants.\nIf you enjoy a gory art style, Mondrayn might be just the game for you. There is no release date yet, but you can wishlist it on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nKeep reading\nMore Indie Horror Games to Explore",
+      "body": "2D-Inspired 3D Take On Lilith From Netflix's Steps\nMani Salguero brought Anastasiia Platoshyna's original vision into 3D.\nNetflix's latest animated fantasy comedy Steps, which follows Cinderella's sharp-tongued stepsister, Lilith LeGrand, is a 3D production, but much of its concept art was created in 2D. Mani Salguero, known for his impressive 2D-style 3D projects, like this portrait of Dungeon Meshi's Laios, decided to recreate one of these in his own way:\nThis project is based on Anastasiia Platoshyna's design of Lilith's ball costume, and Mani used Maya and Arnold: if you're interested in learning his approach, he has a course on stylized 3D in Maya. More recently, he has shifted his workflow to Blender and launched a dedicated toolkit for creating stylized 3D art. It offers a variety of looks, including anime, comic, manga, and painterly styles, all of which you can freely customize.\nHere's a closer look at Mani's 3D version of Lilith:\nPlatoshyna served as the Character Art Director on Steps and has shared several of her drawings online. For a closer look at the film's visual development, we recommend checking out the online art book, The Art of Steps.\nAdditionally, we recommend checking out our interview with Mani, where he breaks down how he created Serie's portrait from Frieren. You can also see how Abby Boyce filmed her own live-action performance to animate Steps' Priscilla.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Mondrayn：可探索冥界的血腥恐怖JRPG",
-      "what": "Salidon Games开发的2D回合制恐怖JRPG《Mondrayn》公布玩法：角色死亡后可进入冥界Limbo，需完成仪式才能复活，否则会带着“沉重负担”返回；战斗可攻击敌人身体部位，但断头未必致命。游戏尚无发售日期，Steam可加入愿望单。",
+      "title_cn": "Mani Salguero用Maya与Arnold将《Steps》莉莉丝2D设定转为3D",
+      "what": "80.lv报道，Mani Salguero以Anastasiia Platoshyna为Netflix动画《Steps》设计的莉莉丝舞会服装2D概念图为参考，用Maya和Arnold制作了3D版本；文中还提到他近期转向Blender并推出风格化3D工具包。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "56e171e7306c5a3a",
-      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-      "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+      "key": "816ab9ad48ff37b6",
+      "title": "Build a Forest for Three Seasons With This Unity Asset Pack",
+      "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GamesIndustry"
+        "80.lv"
       ],
-      "published": "2026-12-18T11:22:30+00:00",
+      "published": "2026-12-18T14:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees.",
+      "summary_raw": "Build a beech forest in Unity with Forest 2 Environment - Dynamic Nature. Create summer, fall, and winter scenes and control where snow settles in URP or HDRP.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -839,11 +582,11 @@
       },
       "members": [
         {
-          "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-          "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
-          "source": "GamesIndustry",
+          "title": "Build a Forest for Three Seasons With This Unity Asset Pack",
+          "url": "https://80.lv/articles/build-a-forest-for-three-seasons-with-this-unity-asset-pack/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-18T11:22:30+00:00"
+          "published": "2026-12-18T14:30:00+00:00"
         }
       ],
       "score": 17,
@@ -869,122 +612,44 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 42.109462353055555,
+      "age_hours": 63.51292537638889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use\nWorkers must allegedly \"be ready to show where AI is part of your work and to explain where it is not\"\nParadox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees.\nAccording to an AI town hall presentation viewed by Vertical Slice, the new policy requires \"mandatory use\" of the technology and states that \"refusing has consequences.\"\nEmployees must allegedly \"be ready to show where AI is part of your work and to explain where it is not.\"\n\"What we no longer accept: Opting out. Waiting it out. Hoping AI goes away. Choosing not to build the skill. None of these will do,\" the presentation reportedly read.\nSerge de Gosson de Varennes, Paradox vice president of data, analytics, and AI, reportedly acknowledged on the developer's Slack server that \"the tone [of the presentation] landed badly\" for some, but stated that \"it would be dishonest not to make it clear that these expectations come with consequences.\"\nOne employee said that Paradox management has \"been extremely patronising\" toward those voicing concerns about the policy. Others claimed that AI usage is now being considered in performance evaluations.\n\"If AI usage is part of your evaluation, your manager could theoretically use your unwillingness to use it to deny promotions and pay bumps,\" one worker said.\n\"Hell, you could be put on a PIP [Performance Improvement Plan] for it. I have not heard of people officially getting in trouble yet, but the fact that the possibility is there, paired with the aggressive messaging from management, is making people very nervous.\"\nIn response to Vertical Slice's report, a spokesperson from Paradox said: \"Over the last year, Paradox has held a series of optional town halls to discuss how teams can effectively use AI. In a town hall today, regrettably, some of the language and tone used in parts of the presentation was unnecessarily aggressive. The language chosen there was not appropriate and does not reflect how we want to communicate.\"\n\"We expect them to explore and test how these tools can add value to their work and benefit our players, and the teams have flexibility and freedom in how to test and implement in a way that makes sense for them and their work.\"\n\"However, we do want them to utilise AI and have a plan for it, as we believe it is a tool that can support us.\"\nLast week, several leads at Paradox outlined how the company uses AI following backlash over its use in DLC for Crusader Kings 3.\nParadox Development Studio head Thomas Johansson stated that while \"developers use AI as a tool to assist them, it is their creative vision and hard work that makes our games what they are.\"\n\"PDS is a group of highly independent studios, and each has taken their own approach suited to a team's strengths and the specific challenges and requirements of their game.\"\n\"Ultimately, no matter what tools we use, we believe that great games are the results of human collaboration, hard-earned skills, and a strong creative vision. We have always made the games we want to play ourselves, and that won't change.\"",
+      "body": "Build a Forest for Three Seasons With This Unity Asset Pack\nBuild a beech forest in Unity with Forest 2 Environment - Dynamic Nature. Create summer, fall, and winter scenes and control where snow settles in URP or HDRP.\nUsing NatureManufacture's Forest 2 Environment - Dynamic Nature, you will be able to create a path in a beech grove in Unity and view the result in summer, fall, and winter.\nThe package comes with the demo scenes of the forest and meadow for all three seasons, and also all the project files from the developer's video.\nTo create a river crossing, you have four wooden bridges, mossy logs, and rocks to decorate the banks. In fall, you can replace the stones with foliage-covered variants and add some extra leaves falling from the trees.\nIn winter, you have a global option to control the snow on all supported materials. Then you can use Vertex Painter to mask out areas like the ground beneath the bridge with a collider. The ice shader on the river has a parallax effect to show bubbles and cracks under the surface.\nThe package has 183 photoscanned models in 667 prefabs. Some of the most interesting ones are:\n- Vegetation: 13 beech trees, 10 bushes, 29 grass and plant models, and 16 mushrooms with different levels of detail.\n- Stones and debris: 14 rocks in 42 prefabs and another 176 from 37 objects such as branches, stumps, logs, and small pebbles.\n- Terrain: 104 ground textures in 34 sets, from roots and wet soil to ice and snow, plus six background mountains in summer and winter versions.\n- Construction: 42 wooden building prefabs and three stair steps to go with the bridges.\n- Surface details and VFX: 13 decals for roots, moss, wet areas, and more, plus 11 effects from falling leaves to blizzards.\n- Water: a non-tessellated trial version of R.A.M 3's river, lake, and swamp water.\nThe package is compatible with URP and HDRP in Unity 6.5 and above.\nForest 2 Environment - Dynamic Nature is available on the Unity Asset Store. Get it now to create your first gorgeous forest.",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Paradox被曝推行强制使用生成式AI政策",
-      "what": "据Vertical Slice报道，Paradox Interactive在内部宣讲中要求员工强制使用生成式AI，并称拒绝会有后果；员工需说明工作中哪些部分用了AI、哪些没用。公司发言人称部分措辞和语气过于激进，但表示希望员工使用AI并制定计划。",
+      "title_cn": "Unity 森林环境资源包支持夏秋冬三季场景",
+      "what": "NatureManufacture 的 Forest 2 Environment - Dynamic Nature 资源包可在 Unity 中搭建山毛榉林，提供夏、秋、冬三季演示场景，并支持在 URP 或 HDRP 中控制积雪覆盖范围。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "b3ae397db20953b2",
-      "title": "对话“暗黑地牢”传播总监：两代游戏并行，维持更长久的生命力",
-      "url": "http://www.chuapp.com/article/291855.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-18T10:20:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "2026年8月，正式发售10年的《暗黑地牢》迎来一次少见的更新：开发商Red Hook Studios推出DLC《The Fire's Edge》，把原本在续作《暗黑地牢2》里登场的“逃离者”和“决斗家”重新适配回初代游戏里，同时加入的还有灼烧机制与3座新的小镇建筑。 一款老游戏在10年后“反向吸收”续作的角色和系统，这在当下的游戏行业里并不多见。 实际上，两代“暗黑地牢”有着截然不同的形态。2016年发售的初代《暗黑地牢》主打地牢探险与回合制战斗。玩家在小镇招募并培养佣兵，带着4人小队深入阴暗遗迹作战；除了血量与站位，队伍还得时刻盯着不断上升的压力——一旦压力失控，角色可能当场崩溃、拒绝听从指令，甚至拖垮整支小队。2023年正式发售的《暗黑地牢2》，开发团队把冒险搬上一辆持续行驶的马车。玩家在单局公路旅途中选路、应对随机遭遇，并处理队友间随时变化的关系。 两代游戏节奏和重心各不相同，而开发团队Red Hook Studios选择了并行维护的运营思路。这意味着他们需要同时听取不同地区玩家针对不同作品提出的反馈和建议。那么，他们到底是怎么做的？团队如何保持这套系统良好运行，又是如何听取国内玩家的声音？ 在WePlay 2026现场，触乐与Red Hook Studios传播总监Michaela Pontellini进行了简短的交流。围绕两代“暗黑地牢”怎样维持生命力、新旧内容的平衡，",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "对话“暗黑地牢”传播总监：两代游戏并行，维持更长久的生命力",
-          "url": "http://www.chuapp.com/article/291855.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-18T10:20:00+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": false,
-      "age_hours": 43.15112901972222,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "“暗黑地牢”系列的特色，很大程度上在于挣扎和坚持。\n2026年8月，正式发售10年的《暗黑地牢》迎来一次少见的更新：开发商Red Hook Studios推出DLC《The Fire's Edge》，把原本在续作《暗黑地牢2》里登场的“逃离者”和“决斗家”重新适配回初代游戏里，同时加入的还有灼烧机制与3座新的小镇建筑。\n一款老游戏在10年后“反向吸收”续作的角色和系统，这在当下的游戏行业里并不多见。\n实际上，两代“暗黑地牢”有着截然不同的形态。2016年发售的初代《暗黑地牢》主打地牢探险与回合制战斗。玩家在小镇招募并培养佣兵，带着4人小队深入阴暗遗迹作战；除了血量与站位，队伍还得时刻盯着不断上升的压力——一旦压力失控，角色可能当场崩溃、拒绝听从指令，甚至拖垮整支小队。2023年正式发售的《暗黑地牢2》，开发团队把冒险搬上一辆持续行驶的马车。玩家在单局公路旅途中选路、应对随机遭遇，并处理队友间随时变化的关系。\n两代游戏节奏和重心各不相同，而开发团队Red Hook Studios选择了并行维护的运营思路。这意味着他们需要同时听取不同地区玩家针对不同作品提出的反馈和建议。那么，他们到底是怎么做的？团队如何保持这套系统良好运行，又是如何听取国内玩家的声音？\n在WePlay 2026现场，触乐与Red Hook Studios传播总监Michaela Pontellini进行了简短的交流。围绕两代“暗黑地牢”怎样维持生命力、新旧内容的平衡，以及对玩家反馈的反应，我们聊了聊团队的思路。\n问：今年8月，初代《暗黑地牢》通过DLC加入了新角色，很多老玩家都感到意外。这是否意味着一代还有后续更新计划？\nMichaela Pontellini（下文简称Michaela）：我们想把Runaway和Duelist加到初代里，已经有一段时间了。十周年正好是个机会。我们觉得先不透露这件事，到时候给大家一个惊喜，会很有意思。我们也知道，大家看到这次更新时既惊讶又兴奋。\n不过，目前我们没有继续为初代增加内容的计划。这次DLC是一次特别的周年纪念。除了新角色，8月的更新还带来了新的模组工具，我们也更新了模组加载器。模组对初代很重要。我们希望把工具做得更好，让玩家愿意回来继续玩、继续创作，让这款游戏有更长的寿命。\n问：初代《暗黑地牢》新DLC发售后，哪类玩家的反应最出乎你们的意料？有了续作之后，仍有很多玩家继续玩一代，你们怎么看待这一点？\nMichaela：我们知道有些玩家从十年前就一直在玩，预料到他们会高兴。我们有点没想到的是，整个社区的反响会这么热烈。原本以为DLC会让还在玩一代的人开心，结果不少人说，自己已经好几年没玩了，这次想回来试试。\n还有人只玩过二代，因为喜欢这两个英雄，想着或许可以去试试初代。看到这么多老玩家回来，也看到二代玩家想去体验初代，我们很高兴。\n问：二代改用3D画面后，模组社区的产出少了。你们预料到这种变化了吗？在改变画风的过程中，除了模组制作，还有哪些地方需要取舍？\nMichaela：我们知道模组是“暗黑地牢”社区很重要的一部分，做二代时就考虑过要推出制作工具。我们也预料到，3D游戏制作新内容更费时间，做模组也更难，所以二代的模组社区规模会小一些。\n这些年，我们陆续推出了更多工具。最初能做的东西比较有限，玩家可以做一些增益效果，或者给英雄制作自己的配色方案。如果我没记错，上一次模组更新是在2025年。现在玩家已经能自己制作英雄了，不过要掌握不少技能。\n最近，我们还看到了越来越多的英雄模组，有的英雄甚至有自己的动画。有位玩家把制作过程一步步记录下来，分享给了社区。我们把帖子转到官方Discord并置顶，希望想学的人能照着他的步骤试一试。我们知道这有多难，所以看到大家做出来的东西，还是觉得很了不起。\n问：二代的新DLC《The Butcher's Asylum》里，你最希望玩家留意什么？\nMichaela：我希望玩家留意到，《The Butcher's Asylum》提供了体验《暗黑地牢2》的第3种方式。它是一个独立于《Confessions》和《Kingdoms》的新模式，像一座血腥的角斗场。你要迎战一拨又一拨的敌人，尽可能往更高的挑战推进。前两种模式里的敌人都会出现，但你会遇到在其他地方见不到的组合。\n这个模式很侧重战斗，组队也很重要。尝试不同的队伍，本来就是二代玩家很喜欢做的事。这次组队会有一些随机因素，玩家得多试几种搭配。希望它在2027年初上线后，大家能玩得开心。\n问：“暗黑地牢”系列的一大特色是随机性。现在市面上有很多Roguelike游戏，你们怎么理解这个类型？《暗黑地牢2》的Roguelike玩法有什么不同？\nMichaela：我们想做一种长流程的Roguelike。你要带着一队英雄走一段很长的路，沿途作出会影响这趟冒险的选择。这对我们来说是个很有意思的设计挑战。二代有自己的风格，放在初代旁边，也能补充整个系列的体验。\n我觉得，它最特别的一个地方是每次出发都可以组一支不同的队伍，试试新的搭配。我们也调整了回合制战斗系统。路上会发生各种事件，你的选择会影响当下的冒险。英雄们在旅途中的情绪也会有变化，去了解他们经历了什么，同样是这款游戏很独特的一部分。\n问：不少玩家都觉得，“暗黑地牢”的强烈挫败感是它的一大特色。初代里，英雄会永久死亡；二代里，英雄死亡后会失去记忆和怪癖，玩家有时会觉得自己受到了惩罚。你们想过减轻这些惩罚吗？还是说，这正是“暗黑地牢”之所以是“暗黑地牢”的原因？\nMichaela：难度确实是这个系列的核心。两作都要求你尽可能用好手头的资源，挣扎本身就是体验的一部分。早在2013年开始开发时，我们就说过，这款游戏未必适合所有人。反复失败可能会让一些玩家觉得不好玩，我们完全理解，也接受这一点。\n在续作里，我们确实加了一些可以缓和难度的设计。比如你可以给马车装备一支火炬，每趟冒险都会给队伍带来一点增益，帮你继续走下去。但与此同时，难度仍然是游戏特色的重要组成部分。一款游戏很难满足所有人的需求。有时你想玩一款轻松温馨的游戏，有时则想玩“暗黑地牢”，我们觉得这两种体验可以各自成立。“暗黑地牢”系列的特色，很大程度上就在于挣扎和坚持。\n问：所以，在逆境里突然生出信念、扛住压力的那一刻，才会让人觉得格外振奋，对吗？\nMichaela：承受了很大的压力，最后终于化解，那一刻的感觉确实很好。\n问：“暗黑地牢”系列的魅力之一，是把回合制战斗和地牢探险、寻宝、模拟经营、Roguelike等玩法结合起来。以后还能期待你们把回合制战斗和更多要素结合起来吗？\nMichaela：现在能分享的消息还不多。团队眼下全力在做二代的新DLC，希望明年推出。之后的计划暂时还没有消息可以公布，有消息我们会告诉大家。Red Hook Studios会继续做用心打磨、有价值的作品。\n问：Red Hook Studios也在几个中国社交平台发布了新DLC的预告片。平台上的评论、简中模组这些渠道里的反馈，是怎么传到开发团队的？有没有哪条中国玩家的反馈，让你们留意到英文社区容易忽略的问题？\nMichaela：我们最近开通了Bilibili、小红书和小黑盒的官方账号。Red Hook Studios很希望加强和中国社区的联系，也为此聘请了一位社区经理。她是上海人，现在住在温哥华。她负责在中文平台发帖、收集评论，还组建了一些QQ群。她和我们在同一间工作室，可以直接把反馈转给开发者。我们因此收到了越来越多的反馈，和玩家讨论问题也更容易了。\n不过目前，我们还没发现中文社区有哪一类特别不同的反馈，大家提出的问题大体相近。但以后也许会有某个问题对一部分玩家影响更大。我们希望尽可能多听到不同的声音，这也是我们设立这个岗位、想在这里扩大社区的原因。\n问：玩家经常引用“暗黑地牢”里的台词来调侃或者自嘲，比如“过度自信是缓慢而阴险的杀手”。你们在哪些意想不到的地方见过有人引用这句台词？团队内部会用它开玩笑吗？\nMichaela：我一时想不起特别具体的例子。我们经常看Reddit等社交平台，能看到很多人拿游戏台词做表情包，或者做些很有意思的东西。团队看到这些都很开心。还有的人会引用游戏里的台词，自己却从来没玩过。我每次看到这种情况，都觉得挺有意思。\n问：Red Hook Studios有什么想对中国玩家说的话？\nMichaela：谢谢大家。能来WePlay当面见到玩家，我真的很兴奋。中国社区的热情让我们很震撼。有很多Coser来到展位，有人给我们看自己做的同人作品，也有人给我们看自己已经玩了上千个小时的记录。亲眼看到这些，真的很不可思议。\n我们很珍惜大家对游戏的热情。这也是我们开通中国社交平台账号的原因之一，希望能和大家有更多交流。我们当然也希望再来WePlay，或者在其他展会上见面。最想说的还是，真心谢谢中国的玩家和粉丝。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "暗黑地牢传播总监谈两代并行与初代十周年更新",
-      "what": "触乐在WePlay 2026采访Red Hook Studios传播总监Michaela Pontellini。她介绍初代《暗黑地牢》十周年DLC加入续作角色、灼烧机制与小镇建筑，并更新模组工具；团队目前无继续为初代加内容的计划，二代新DLC《The Butcher's Asylum》预计2027年初上线。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "2ee9d18d337e7f5c",
-      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
-      "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+      "key": "b736bd8a9739a38a",
+      "title": "Cartesian Caramel Recreates Spider-Verse's The Spot With Geometry Nodes",
+      "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GamesIndustry"
+        "80.lv"
       ],
-      "published": "2026-12-18T09:22:40+00:00",
+      "published": "2026-12-18T13:55:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.",
+      "summary_raw": "Learn how he made it.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -995,11 +660,11 @@
       },
       "members": [
         {
-          "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
-          "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-          "source": "GamesIndustry",
+          "title": "Cartesian Caramel Recreates Spider-Verse's The Spot With Geometry Nodes",
+          "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-18T09:22:40+00:00"
+          "published": "2026-12-18T13:55:00+00:00"
         }
       ],
       "score": 17,
@@ -1025,272 +690,33 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 44.106684575277775,
+      "age_hours": 64.09625870972222,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures\nLive viewership from Western audiences rose by 32%, peaking at over 5.7 million viewers\nThe Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.\nThis figure covers the full broadcast and excludes clips, trailers, video-on-demand views, and viewer numbers from Disney+ and Prime Video.\nThe show aired live in China across 23 platforms, and in India (JioHotstar), South Korea (CHZZK, SOOP), Indonesia (Vidio), Hong Kong (Now TV), Singapore (mewatch), and Japan (niconico).\nAccording to StreamsCharts, live viewership across Western platforms grew 32%, peaking at over 5.7 million concurrent viewers compared to 4.35 million last year.\nTikTok saw substantial growth, generating over 88 million impressions across official streams and co-streams, up more than 550% year-over-year. Official livestream views increased 305%.\nCo-streaming was popular this year, with nearly 30,000 creators worldwide participating. More than 19,800 creators streamed on Twitch, an 18% increase year-over-year, and over 9,800 on YouTube.\nLive viewership on YouTube rose 54% year-over-year, reaching over 3.7 million peak concurrent viewers. On Twitch, peak concurrent viewers exceeded 1.93 million, with total hours watched up 16% to over seven million.\nPosts about The Game Awards on X increased 54% to over 2.7 million, while unique authors rose 59% to 1.1 million. Livestream viewership on the platform grew 200% year-over-year.\nThe ceremony was also broadcast on Roblox for the first time, reaching approximately 70,000 peak concurrent 18+ viewers and over 480,000 unique attendees \"playing along with the show.\"\nGrand Theft Auto 6 dominated this year's ceremony, winning eight of its nine nominations, including Game of the Year.\nRockstar's title also received awards for Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action/Adventure Game, and Player's Voice. Manni L. Perez won Best Performance for her role as Lucia Caminos, one of the game's dual protagonists.\nThe event included several major announcements, such as the next BioShock game, a remake of the original BioShock, a Legolas Lord of the Rings game from Crystal Dynamics, and a remake of Star Wars: Knights of the Old Republic.\nResident Evil Veronica, Spyro: A Realm Beyond, and The Witcher 4 also debuted new trailers. The latter featured a surprise appearance by Lady Gaga, who will portray the main villain, Aurelia Vanderhoff.",
+      "body": "Cartesian Caramel Recreates Spider-Verse's The Spot With Geometry Nodes\nLearn how he made it.\nIf you missed Cartesian Caramel's work on our site, or are seeing it for the first time, you need to check out this experiment below. Inspired by the latest mind-blowing Spider-Man: Beyond the Spider-Verse trailer, the artist explored how particles can create ink-like splatter effects, resulting in something that looks very much like the main antagonist of the Spider-Verse films:\nCartesian Caramel took to a livestream to break down this project, along with another that looks straight out of a FromSoftware game. While Spider-Verse blends 2D and 3D animation, Cartesian Caramel wanted to recreate The Spot entirely in 3D, using as little compositing as possible. Watch the full video below to see how he did it off using billboard particles:\nHere's another cool recent project from Cartesian Caramel: a simple Blender shader setup for creating iridescent butterfly specters, which you can download here. Geometry Nodes are used to move points and instance planes with the material.\nWe highly recommend checking out Cartesian Caramel's other projects, including this web tornado from Spider-Man: Brand New Day, and grabbing his fabric wrinkle shader. He also showcased Blender 5.3 running on an Android tablet.\nLooking to recreate the Spider-Verse style in Blender? Tawan Sunflower just released a free shader, and Omar Faruq Tawsif published a tutorial showing how to achieve a similar look.\nDon't miss the trailer for Sonic the Hedgehog 4, which Cartesian Caramel also worked on. Subscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "2026年游戏大奖全球直播观看量达2.05亿，同比增长20%",
-      "what": "2026年游戏大奖全球直播观看量达2.05亿，同比增长20%；西方平台直播观看人数增长32%，峰值超570万。TikTok、YouTube、Twitch和X的观看与互动数据均有增长，活动首次在Roblox播出。《侠盗猎车手6》获八项大奖。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "f0f7e7e93effff60",
-      "title": "Blackbird Interactive unionizes with CWA Canada",
-      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-17T16:08:39+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "The studio behind Hardspace: Shipbreaker and Minecraft Legends unionizes with over 90 percent of the vote in some provinces.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Blackbird Interactive unionizes with CWA Canada",
-          "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-17T16:08:39+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 61.340295686388885,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Blackbird Interactive, a game studio known for original titles like Hardspace: Shipbreaker and extensive co-development and work-for-hire projects on games like Minecraft Legends, and updates for Starfield, has unionized with the Communication Workers of America-Canada (CWA Canada). The union brings together 160 staff in British Columbia, Ontario, and Quebec and covers quality assurance, audio, software engineers, artists, designers, producers, and more as part of a wall-to-wall bargaining unit.\nThe union was certified by the Canada Industrial Relations Board after a majority vote in early November and has been officially made a part of the Victoria-Vancouver Island Newspaper Guild (CWA Canada Local 30223).\nThe unionized Blackbird Interactive workers are now discussing a voluntary recognition agreement with studio management, which would reinforce the board certification already established. \"We are excited for this new chapter, and we look forward to establishing a positive and productive working relationship with the union,\" said Blackbird CEO Eric Torin.\nThe new union may reshape the production process on the studio’s upcoming games, which include new entries in the Hardspace series. In 2025, Blackbird bought back the rights to Hardspace: Shipbreaker from co-owner Focus Entertainment and announced that \"multiple\" projects under the Hardspace label were in the works.\nRead more about:",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Blackbird Interactive 与 CWA Canada 达成工会化",
-      "what": "游戏开发商 Blackbird Interactive 的160名员工在加拿大工业关系委员会认证后加入 CWA Canada 下属的 Victoria-Vancouver Island Newspaper Guild，覆盖 QA、音频、软件工程、美术、设计、制作等岗位，形成全岗位谈判单位。",
+      "title_cn": "Cartesian Caramel用几何节点在Blender中复刻《蜘蛛侠：纵横宇宙》斑点人",
+      "what": "80.lv报道，艺术家Cartesian Caramel受《蜘蛛侠：超越宇宙》预告片启发，在Blender中用几何节点和广告牌粒子制作墨迹飞溅效果，尝试以尽量少的合成手段在纯3D中复刻《蜘蛛侠：纵横宇宙》反派斑点人，并在直播中拆解该项目。",
       "why": "",
       "for_you": "",
       "degraded": null
     }
   ],
-  "features": [
-    {
-      "source_id": "author-ye-zitao",
-      "source_url": "https://docs.xpaidia.com/portfolio",
-      "platform": "作者网站",
-      "evidence_kind": "developer_article",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": false,
-      "publication_scope": "public",
-      "body": "# 再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design\n\n那么，重要的考虑因素就变成了「系统如何运作」，以及最重要的「你提供给系统了什么」\n\n本文是我与沈希辰2021年6月26日在上海温哥华电影学院举办的 Audiokinetic 中国2021互动音乐沙龙上分享的部分文字版本。\n\n\n\n除了这一场外，我推荐非音频专业的朋友听听侯老师谈的《线性音乐创作与非线性音乐创作距离到底有多远》以及最后重轻老师参与的行业讨论会。\n\n这是同时希望面向音频设计师与游戏设计师的分享，当然我认为没有门槛，所以也推荐任何对游戏、声音艺术有兴趣的朋友进行阅读和观看。\n\n《再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design》\n\n介于我在分享中使用了大量的视频与游戏展示，文字内容会有缩减，\n\n建议直接观看视频，文本作为补充。\n\n（侯老师，希辰，还有重轻老师的视频和节目都给了我很大的帮助）。\n\n## **再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design**\n\n本次分享的内容主要分为三个层次。\n\n首先我会谈论这样一个奇怪的主&#x9898;**「Re-Reunion」**&#x4ECE;何而来，其次下落到具体的游戏设计与例子、Demo实践层面去谈论我所说的「**音频-游戏设计 Audio-Gameplay Design**」，最后我希望重思电子游戏作为「**视-听-交互的递归系统**」，从而试图在生成式音乐（Generative Music）与音频-游戏设计（Audio-Gameplay ）之间做一次展望与勾连。\n\n### Reunion\n\n今天我分享的题目是 再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design，这个Re-Reunion是我一个生造的词，首先要问的是：Reunion是什么？\n\nReunion是在1968年的一次当代艺术实践，是由大家想必熟悉的蘑菇学者（顺便是个做音乐的）传世沉默之作《4：33s》的作者约翰凯奇 John Cage, 和国际象棋大师（顺便也是个艺术家）马歇尔杜尚 Marcel Duchamp 以及其夫人Teeny Duchamp进行的实践。\n\n\n\n> *Reunion is an event without a score; originally performed by playing a game of chess on a chessboard created by Lowell Cross. The game works as an indeterminate structure: as a game of chess is played, the moves of the players on the board activate four compositions and distribute them to eight speakers surrounding the audience.*\n\n> *《团圆》是一个没有乐谱的活动；最初是通过在洛厄尔-克洛斯（Lowell Cross）创造的棋盘上下棋来表演。这个游戏作为一个不确定的结构起作用：随着棋局的进行，棋盘上的棋手们的动作激活了四个作品，并将它们分配给观众周围的八个扬声器。*\n\n\n\n今天在网上有人重置了这个行为的网络版本（  ），区别在于，当时的演奏是即兴，而现在的网络版本是保存的版本。\n\n我其实尝试了几次，与我想象的不同，我以为是完全由下棋来触发的各类音乐的生成，但似乎不是，音乐和下棋之间的逻辑似乎没有那么容易可以被辨识出来。\n\n关于这个这个棋盘的设计者后来写了一篇论文分享，有兴趣的朋友可以去读读看：Lowell Cross Reunion: John Cage, Marcel Duchamp, Electronic Music, and Chess&#x20;\n\n\n\n这或许是一次难得的 前电子游戏时代的游戏互动音乐设计的例子。\n\n\n\n我理解这里的Reunion，是Reunion of Play and Audio，是作为游戏高手杜尚，与作曲家John Cage之间的交锋、也是「玩」与「声音」之间、棋盘与乐手之间的交锋与某种重聚。\n\n\n\n或许从这里，我们可以观察到在那个可能可以作为标志性的，交互和声音还未分化的点，在这个作品中，声音和游戏是各自以某种独立的逻辑结合并且运行，之间更多是一种平行的状态。\n\n### Re-Reunion\n\n但如果我们看今天的游戏中的音频设计，就像是希辰常常跟我开玩笑的，在代码中，往往是这样写的\n\n```\ninstantiate(ParticleEffect,transform.position,Quaternion.identity); //生成粒子特效\nak.soundengine.postEvent(\"soundEvt\"); //发送声音事件\n```\n\n这里想要说的是今天的声音常常被人所忽视，在大部分的游戏中，它仅仅只是一个纯粹反馈的增加，甚至可以在工作流的最末端才被添上，作为效果的补充与Polish，不参与任何gameplay意义上的内容。\n\n这样的问题原因想来有很多，对于声音的滥用，今天不同媒介都寻求响度上能够夺人耳目，声音嘈杂，滥用高音量，叙事性音频的强化，使得声音的丰富的意义被压扁了，人们平均的音乐和声音的素质并不高，而其从表现上也远不及类似视觉，交互等刺激性强烈地东西来得容易抓人眼球，而今天的音乐制作对一般人也有高的门槛，合成器的使用和理解都显得复杂不易上手。\n\n这就导致了某种双向的问题，游戏设计师可能会无意识地忽略声音设计的重要地位，而就算有意识，或许无论在工作流或者是在理论能力上有难有办法在早期便与作曲家做深入的交互音乐的设计。\n\n美国作曲家艾伦·科普兰写道：\n\n> 富有意味的音乐要求聆听者全神贯注，唯有当个体愿意全心接纳时才能做到一心一意，才能感受到对音乐的需要。将音乐看作用来挑逗听觉感官的仙馔密酒，与此同时，思想意识又被其他事务所侵占，任何严肃对待创作的作曲家对这种做法皆深恶痛绝。—— 艾伦·科普兰 《论音乐》\n\n在今天的游戏声音中听来显得有些讽刺，因为这正是如今游戏中的声音的存在，某种意义上，今天大部分的游戏声音更多之所以存在是为了不存在，存在是为了让玩家不注意到自己（为了让玩家不感觉到异样，「不出戏」，自然地认为这就是一个真实可信的虚拟世界）\n\n所谓标题中的Re-Reunion，**这里的Reunion涉及到的是声音和游戏之间的某种联结**，而我加这个Re首先是我们或许应该重新回到杜尚和John Cage的那次合作中去重思电子游戏和音乐声音之间的相互关系，寻找到另一种可能性的道路；\n\n\n\n而Re当然也有反的意思，那也是我这次的分享的主要内容：我们能不能构想出为了声音呈现，或者是声音作为核心的驱动的那类电子游戏，颠倒 Gameplay-Centric 的逻辑，寻找某些声音应该在其中占有核心地位，而不总是「第二性」的创作可能。\n\n## Audio-Gameplay Design 音频-游戏设计\n\n### Audio-Driven\n\n（这一部分叙述最好参考视频内容）\n\n\n\n我试图谈论这部分内容的框架来自一种抽象，在这种系统视角式的抽象中，就如同前文谈论的Reunion，我将游戏的交互与游戏系统Gameplay System / Mechanics 与声音相关的 Audio 区分开来，并且构造出两条谈论的回路：音频驱动（Audio-Driven）系统设计，与系统驱动音频设计 System-Driven，除此之外，我还希望简单谈论一下其他声音的可能。\n\n这里我使用 Audio-Gameplay 连字符的表达 声音-游戏，来试图说明在这样的游戏创作中，声音与游戏玩法紧密联系，难解难分的状态，互相生成。\n\n#### Audio-Driven: Audio as Level Design\n\n首先谈论到声音游戏最先想到的是音游，而音游的某种意义上可以理解为是将音乐作为关卡设计 Level Design + Visual Feedback | Gameplay 。本质是**将音乐的乐音（Notes）映射为对玩法系统有意义的关卡讯号**，例如今天借助Unity的插件便可直接将Midi文件导入并且转化为可使用的映射到不同位置的下落音符：Midi - System - Level Signal。\n\n（此处有视频展示）\n\n\n\n在我希望展示的以下这些作品中《Dynamix》《Muse Dash》《Dancing Line》还有《Beat Racer》《再见：狂野之心 sayonara wild hearts》《Just Shapes & Beats》《Rez: Infinite》中。\n\n我希望你们以游戏设计视角留心观察的是：乐音是在多少个维度上出现的？是离散的还是连续的？对应了多少种交互？为什么？（音乐游戏、muse dash、跳舞的线）。\n\n\n\n其次的观察是，在这些游戏中，乐音是完全作为关卡挑战一定需要玩家去精确响应，或只是作为非必要的关卡要素来进行引导或躲避?（电音超跑，sayonara wild hearts，just shapes & beats）。\n\n这会造成不同的影响，例如在《再见：狂野之心 sayonara wild hearts》中，设计虽然大量使用的音画协同，但是我觉得他们希望呈现的是某种自由和解放的感觉，所以你能看到玩家移动空间是连续的，而这些乐音只是作为非必要的引导与强化，并不强制玩家的交互;\n\n而在《只有形状与节奏 Just Shapes & Beats》中，即便音画如此具有表演性与反馈，但是本质上玩家是作为一个躲避者而不是响应者——意味着是其音画讯号所勾勒的负空间在起作用而不是乐音的讯号本身。\n\n所以这个是这种做法的优劣：\n\n优势在于，输入与输出的音乐的mapping带来了强烈的演奏快感，而这种效果的身体性的体验，增强了反馈，与视觉形成了呼应，并且在玩法成立了之后内容生产成本较低，重玩性高。\n\n缺点也明显，在于on-rails 的轨道式体验，固定化，每首歌每关都是相对固定且与时间点一一对应的，而对于类似音画协同表演性的作品，其中音乐讯号追求视听表现，但玩法层面难以掌控，难以保证其有其Gameplay意义。\n\n#### Audio Driven - Beat\n\n\n\n除了旋律乐音之外，声音的重要属性便是节奏/节拍，而其本身的玩法，即对于节奏的时间性掌握，预测，重复，本身就完全可以单独作为作品加以扩大。\n\n大家也很熟悉：例如处理节奏 Timing的《太鼓达人》，对节奏进行预测与变化的独立游戏《节奏医生 Rhythm Doctor》，对节奏进行重复的《节奏天国》与《Planet Quest》\n\n但这里希望谈论的两个更复杂的设计（此处有视频展示）\n\n#### Audio Driven - Beat-Driven\n\n首先是由**节拍来驱动游戏性 Beat-Driven**，可以理解为节拍可以触发玩家/游戏世界中的某些改变，在诸如《140》《Laserwave》中是这样做的，玩家的角色会在不同节拍点上自动触发对应动作，其好处在于节拍驱动非常容易浮现出不同种的模式，并可进行参数式的替换。\n\n\n\n例如在我制作的Demo中，其展现为当玩家在进行OOXOOOXX的节拍，并且当O的时候触发冲刺，而X的时候触发攻击，那我们完全可以轻易地替换OX的节拍和循环风格（Style），可以从不同的BPM中去构造出不同的游戏战斗体验，而仅仅只需要去调整速度，替换武器类型，替换动作，那如果整体游戏世界调校清楚，那近乎可以浮现出无限的战斗体验。而缺点也很明显，这类游戏往往较为不可控，体验不是所有人都能接受。\n\n#### Audio Driven - Beat- Driven Input Timing\n\n\n\n此处为另外一种节拍驱动的方式，节拍驱动输入时间窗。\n\n在《节奏地牢 Crypt of the NecroDancer》以及《每分钟子弹数 BPM: BULLETS PER MINUTE》中，我们可以看到这种设计，不同于节拍直接驱动游戏，而是节拍在这里如同音游一样，创造了一个时间窗口，玩家的行为节奏被固定在了这样一个窗口中。\n\n\n\n而这实际上构成了一层输入滤镜，使得某些你会立刻反应的交互需要延迟（开枪节奏），而某些你来不及反应的交互（瞄准）需要提前，并且从声音上强化了游戏的世界逻辑（例如给回合制作品加入了动作感，带动整体游戏循环的递进和展开）。\n\n其效果是惊人的，这使得一个如果脱离了节拍玩法就乏善可陈，内容稀少的射击游戏，加上了这层滤镜后，拿到了很高的评价，并且在我游玩了四五个小时之后，才堪堪掌握其基础的快速射击与换弹的逻辑，并且有很深的乐趣。\n\n#### Audio as Input\n\n还有值得一提的，便是声音作为输入，无论是在节拍输入上做文章的《啪嗒砰 Patapon》，还是曾经在主播圈备受欢迎的，处理响度检测的《八分音符酱 休むな！8分音符ちゃん》，再或是前段时间推出的，进行频率和音高判断的《One Hand Clapping - sing your song》都是很不错的例子。\n\n\n\n### System Driven 系统驱动\n\n就如同前文所说，大部分今天的游戏音频是服务于玩法的，即由玩法系统驱动和触发的，这里我所要谈论的是类似的逻辑，但不同的是：**在有些游戏中，这样的由玩法驱动的 System-Driven 却有着声音的呈现效果为目的的！**\n\n即希望玩家所触发的这些声音能够形成具有良好可听性的声音，其核心在于如何将游戏的音效Audio Effect作为音乐性的一个有机组成，进入电子游戏的整体性系统holistic system之中。（而这部分也正是下文可与Generative Music进行的对照）\n\n（此处有视频展示）\n\n\n\n这块的内容可能大家会比较熟悉，我自己认为比较好的例子是《Ape Out》的爵士鼓的即兴设计，背景音乐的虚拟鼓手会随着整体游戏情形改变其激烈程度，音色，伴随着玩家的击杀，会有鼓手的即兴的加花等等。\n\n《Tetris Effect》是《Rez：Infinite》的游戏设计师水口哲野的作品，他的作品一向以联觉著称，通过分层和类似Stinger，节奏量化的方式让整个游玩的过程非常顺畅，以至于能够进行沉浸和代入。\n\n《My Singing Monster》也是一个很好的例子，在这个游戏里，声音成为了一个玩家主要搜集的对象，这是非常性价比的设计，对照现在的大家动辄卡面动辄剧情故事动画皮肤的高制作成本，而声音本身制作成本可能较低，并且能够通过在首页的组合出各种有趣的音效Loop，完全就是一个鼓机。\n\n（此处有视频展示）\n\n\n\n我做了一个构想，这样的一个System driven需要的是是什么？需要循环，其中的某些部分可以被量化处理，玩家需要去改变和调整这样的整体的音色，循环等等。基于这样的考虑，我做了两个塔防Demo，塔本身在攻击的时候是有一定各自的声音和循环的，而我根据位置制作了一个鼓机，其触发是由其位置决定的，玩家去改变塔的位置，那么同时也会改变整体音乐的循环，甚至玩家可以使用某些覆盖式的法术（Filter），由此带来对其中某些声音的改变效果Effects（音调、响度、高通、低通等等）等等。\n\n这部分的内容其实完全可以与Generative Music以及声音玩件结合在一起思考：《Play Ground》《The Sound Forest 》友人Wenzy 的《Bouncing Music》John Mak 的《Everyday Shotter》，《Get Even》《ELECTROPLANKTON》等等有许多实践。\n\n### Audio-Itself 音频自身的可能\n\n除了我刚才说的这种更加粗线条的audio-driven，system-driven的思路外，其实audio还有无数的维度可以供挖掘，我不是专业的，这些例子仅供参考。\n\n\n\n例如前段时间放出Demo的《The Signal State》本身就是对于模块合成器的信号处理逻辑而做的数学解谜，《Circuits》作为以多轨音乐还原为目的，间接让我体会到了对于音乐不同层的觉察。\n\n《140》我是极推荐的，它也是2014年的IGF最佳音效奖的得主，对于声音微妙属性变化的视觉式呈现，以及以140bpm为节拍贯穿始终的平台跳跃设计都很巧妙。《Dark Echo》将声音的音波传播的方式作为恐怖游戏进行制作，腾讯功能游戏《长空暗影》则采用声像（Panning）来标识方位，确实构造出可以给盲人游玩的游戏。\n\n\n\n而从VJ的角度，同样以Shader作为主要调制玩法的《Mu Cartographer》让人想到了频谱分析，而从一些互动音频的教程上也能看到更多的交互可能，例如Ableton Live 的 Learning Synth 中具象的小蜜蜂对应frequency，以及图形化的合成器应用 ROTOR的交互。\n\n## &#x20;重思电子游戏作为视-听-交互的递归系统\n\n### Music as Generative System\n\n在分享的前几天，我正好翻译了氛围音乐的开创者 Brian Eno的演讲《生成式音乐 Generative Music》，他是这样描述和理解生成式音乐的创作的：\n\nThe Considerations that are important, then, become questions of how system works and most important of all what you feed into the system. 那么，重要的考虑因素就变成&#x4E86;**「系统如何运作」**，以及最重要&#x7684;**「你提供给系统了什么」**\n\n&#x20;—— Generative Music. Brian Eno, 1996\n\nBrian Eno自己晚年也做了很多交互式的音乐软件，其中最有名的就是他讲自己的一张专辑Reflection以交互应用的方式发布，如今依旧可以在AppStore找到这个208块人民币的应用\n\n\n\n除此之外John Cage 也同样说过类似的话：\n\n&#x20;*\"ask questions rather than make choices\", then the answers, instead of coming from my likes and dislikes, come from chance operations, and that has the effect of opening me to possibilities that I hadn't considered. Chance-determined answers will open my mind to the world around.*\n\n*问问题，而不是做决定。其给出的回答，与其说来自于我个人的喜好，不如说来自于运气（chance）的运作，并且为我敞开某种我从未考虑过的可能性，这种取决于运气的回答打开了我对于周遭世界的思维。*\n\n—— John Cage 1985\n\n我们能在他们对于系统音乐的设计过程的描述中寻找到许多与游戏设计相类似的表述，因为游戏设计本身也是对可能性空间的探索与约束：无论是Jonathan Blow在演讲《游戏设计的真如 Truth in Game Design》中的谈的「系统会你答案你」Systems give you something back that you didn't put in，亦或是在Steve Swink 的《游戏感 Game Feel》一书中将电子游戏和游戏设计同样理解为关于可能性空间的设计（Game Design is also about set up possibilities space），这其中有非常类似的思路：\n\n\n\n即我们完全可以将游戏系统理解为一个已经成型的系统，即回答了Brian Eno的第一个问题：「系统如何运作？」，而将我们音频设计师需要进行的声音设计理解为对第二个问题的回答「你提供给系统了什么？」，当然这需要的是音频设计高度了解游戏的互动层面甚至算法与数据层面的事情并且将其用做自己创作的领域。\n\n这在2018年IGF 最佳音效奖获奖作品《Mini Metro 迷你地铁》的作者Rich Vreeland分享《GDC 2018 Serialism & Sonification in Mini Metro 》（笔记可见豆瓣@叶梓涛）中可以窥见这种合作的影子：\n\n\n\n在这个短小只有16分钟的演讲中，他叙述了一种Generative的方式，来自于Game Data 游戏数据与Authored Data 作者赋予的数据之间的结合（Reunion），即如何将这些数据进行十二音阶化，使其变得可听sonification，不使用循环的音轨，而是使用sequential sets of data to generate music and sound. 用游戏数据来设置声音的音高，响度，节奏，音长... 例如通过玩家的不同线路上的车站数量和位置进行不同节拍的生成，将车站形状映射为不同声音，将X轴的位置映射为声像，乘客映射为音量等等。\n\n\n\n在采访《The Programmed Music of Mini Metro》中，他也提到了启发了他的作曲家Steve Reich and Philip Glass，还有远被低估和在中文世界被忽视的动画大家，Norman McLaren的两分钟的实验动画作品《Dots 舞动的点》（Norman McLaren - Dots (1940)）。\n\n\n\n而实际上McLaren可能最令人惊叹的作品是他对于卡农的可视化表达和实验，1964年拍摄的实验短片《卡农 Canon》，可以说是在视觉动画与声音上开了先河与做了大量的工作，而这也是在视觉和声音上可能是更早的某种未被完全揭示（可能之后我会写McLaren以及音画协同）的Reunion。\n\n\n\n但实际上在这里希望揭示的是在玩法系统与声音之外再讲视觉同样作为一个生成式的存在拉入考量，这样的System Reunion所面向的某种目标，Rich Vreeland 也有很好的描述，对此，我认为对于一个游戏「好」的评价，至少需要有这个标准 —— **Holistic 整体化**，这或许来自于对于交互、视觉、声音之间不同颗粒度切分与展开的对应，某种意义上，所有的生成性的音乐与视觉都是对于不同系统的规则的设定与颗粒度切分。\n\n*Granularity of System allows the soundscape to respond to game state instaneously and evolve with the metro system as it grows and a holistic system handles all of the gradation for you, ambient signature just becomes a part of music.*\n\n*系统的颗粒性允许了整体的声景去立刻地回应并且随着游戏的状态生长，就像是一个整体性的系统为你展现出每段层次，氛围式音效缓缓成为整体音乐的一部分。*\n\n所以在这个角度上来说，游戏音频设计在于如何用将声音与整个游戏贯穿起来，然后你可以用无人深空的那个的表达，就是将整个乐队搬进游戏中，也可以用另一个比方：\n\n**把整个游戏变成一件量身定做的乐器。**\n\n\n\n所以在这个意义上，Reunion不仅仅是指声音和游戏系统之间的某种纠缠与重聚，背后也是对于音频设计师与游戏设计师的双向要求，如何相互理解对方所拥有的工具，如何对于整体游戏系统有精细化的理解并且能够相互协作构建映射，这样的整体性系统的一定是建立在视-听-玩法三方相互深刻理解的上的。\n\n这",
-      "has_body": true,
-      "body_truncated": true,
-      "classic_discovery": true,
-      "key": "023751ff7afafaaf",
-      "title": "再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design",
-      "url": "https://docs.xpaidia.com/ficstruction/undo/re-reunion",
-      "lang": "zh",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "叶梓涛 · 落日间"
-      ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "# 再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design 那么，重要的考虑因素就变成了「系统如何运作」，以及最重要的「你提供给系统了什么」 本文是我与沈希辰2021年6月26日在上海温哥华电影学院举办的 Audiokinetic 中国2021互动音乐沙龙上分享的部分文字版本。 除了这一场外，我推荐非音频专业的朋友听听侯老师谈的《线性音乐创作与非线性音乐创作距离到底有多远》以及最后重轻老师参与的行业讨论会。 这是同时希望面向音频设计师与游戏设计师的分享，当然我认为没有门槛，所以也推荐任何对游戏、声音艺术有兴趣的朋友进行阅读和观看。 《再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design》 介于我在分享中使用了大量的视频与游戏展示，文字内容会有缩减， 建议直接观看视频，文本作为补充。 （侯老师，希辰，还有重轻老师的视频和节目都给了我很大的帮助）。 ## **再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design** 本次分享的内容主要分为三个层次。 首先我会谈论这样一个奇怪的主题**「Re-Reunion」**从何而来，其次下落到具体的游戏设计与例子、Demo实践层面去谈论我所说的「**音频-游戏设计 Audio-Gameplay Design**」，",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "再重聚：音频驱动的游戏设计视角 Re-Reunion: Audio-Gameplay Design",
-          "url": "https://docs.xpaidia.com/ficstruction/undo/re-reunion",
-          "source": "叶梓涛 · 落日间",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 38,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 8
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": true,
-      "content_type": "经典阅读",
-      "section": "features",
-      "title_cn": "再重聚：音频驱动的游戏设计视角",
-      "what": "作者以约翰·凯奇与杜尚的《Reunion》为起点，梳理音游、节拍驱动、声音输入与系统驱动音频等案例，提出把声音作为玩法核心而非末端反馈，并借生成式音乐讨论视听交互的整体系统。",
-      "why": "作者区分音频驱动与系统驱动两条回路，比较音游映射、节拍触发与输入时间窗的取舍，并以《迷你地铁》等说明游戏数据如何映射为声音。",
-      "for_you": "可研究：当声音从反馈变为玩法驱动时，如何划分系统颗粒度，使视听与交互共同生成可听且可玩的结果？",
-      "degraded": null
-    }
-  ],
+  "features": [],
   "ai": [
-    {
-      "source_id": "web-3ae57466b5",
-      "source_url": "https://openai.com/news/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "71afcb862db80027",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "OpenAI"
-      ],
-      "published": "2026-12-18T00:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "source": "OpenAI",
-          "lang": "en",
-          "published": "2026-12-18T00:00:00+00:00"
-        }
-      ],
-      "score": 23,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 53.484462353055555,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "How a small wealth firm puts ChatGPT, Codex, and dots to work\nAbundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.\nA person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors(opens in a new window) aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.\nRyan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.\nTo manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT(opens in a new window) and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all.\n“The common thread with my dot is continuity. I can tell it what I’m waiting for, what is worth interrupting me about, and what should remain a draft or require my decision. It keeps the context across conversations and helps me follow through on those small, ongoing commitments.”\nAutomating everyday tasks with ChatGPT\nOne of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork.\nKeeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run.\nRyan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview.\nRyan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently.\n“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said.\nThe packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review.\n“With ChatGPT, I’ve taken what was hours of work down to minutes of work. And the material is better. The interviews are better.”\nA person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records.\nCatching issues proactively with dots\nRyan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts.\nDuring the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning.\nIn another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation.\n“At a small firm, I’m juggling a lot. I love having my dot in my corner. It’s another set of eyes on things I haven’t even looked at yet, and it remembers what I’m waiting for. I don’t have to keep checking everything myself.”\nManaging schedules and tasks with dots\nRyan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself.\nWhen Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date.\nRyan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities.\nRyan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed.\nDriving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week.\nBuilding tools the team can use with Codex\nRyan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background.\nRyan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone.\nCodex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform.\nThrough The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex.\nGiving advisers more time to focus on clients\nRyan sees another opportunity for AI in the work that happens between client meetings.\nAt Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship.\nThe firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.\nFor Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "小型财富管理公司如何用ChatGPT、Codex与dots处理日常事务",
-      "what": "Abundance Wealth Counselors的运营负责人Ryan Ohlson介绍，团队用ChatGPT拆分K-1税表PDF、整理退休计划邮件和客户沟通记录，用Codex搭建内部工具，并用名为Cayde的dot在后台标记邮件、表格错误和待办事项。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
     {
       "source_id": "web-d1c587ecba",
       "source_url": "https://simonwillison.net/atom/everything/",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "f103ba79bc06bd45",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "key": "9f1bd4c13b26efc4",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -1298,10 +724,10 @@
       "sources": [
         "Simon Willison"
       ],
-      "published": "2026-12-19T21:53:24+00:00",
+      "published": "2026-12-20T22:50:17+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: ",
+      "summary_raw": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-past",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1315,11 +741,11 @@
       },
       "members": [
         {
-          "title": "Quoting Maciej Cegłowski",
-          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
           "source": "Simon Willison",
           "lang": "en",
-          "published": "2026-12-19T21:53:24+00:00"
+          "published": "2026-12-20T22:50:17+00:00"
         }
       ],
       "score": 22,
@@ -1345,17 +771,17 @@
           "value": 0
         }
       ],
-      "topic": "开发动态",
+      "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 7.594462353055556,
+      "age_hours": 7.174869820833333,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "19th December 2026\nThere was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n— Maciej Cegłowski, Notes From Atop the AI Summit\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "body": "20th December 2026 - Link Blog\nThe <datasette-lite> Web Component (Datasette Advent Day 20). Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm\nor load directly from a CDN.\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Maciej Cegłowski谈AI峰会上编程者与文本使用者的分歧",
-      "what": "Simon Willison引用Maciej Cegłowski对AI峰会的观察：用AI写代码或处理数据的人认为AI具有变革性，而人文学科与社会科学参与者更倾向视其为炒作和版权问题来源，双方难以沟通。",
+      "title_cn": "Datasette Lite 发布可复用 Web Component 与配置工具",
+      "what": "Datasette Lite 借助 Pyodide 和 WebAssembly 在浏览器中运行 Datasette。作者发布 datasette-lite npm 包，将其封装为可复用的 Web Component，可通过 npm 或 CDN 加载，并提供配置工具生成可粘贴的 HTML 以展示自有数据。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1366,9 +792,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "1c5bf031cfd4c1bd",
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "key": "4add7486fedd9b49",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1376,10 +802,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-19T00:48:24+00:00",
+      "published": "2026-12-20T09:23:58+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "summary_raw": "科学大模型正在突破人类感知极限",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1393,14 +819,14 @@
       },
       "members": [
         {
-          "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-          "url": "https://www.qbitai.com/2026/12/517993.html",
+          "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+          "url": "https://www.qbitai.com/2026/12/518027.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-19T00:48:24+00:00"
+          "published": "2026-12-20T09:23:58+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -1412,7 +838,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -1425,15 +851,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 28.67779568638889,
+      "age_hours": 20.613480931944444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027\n从预测结构到设计功能，生命科学迎来关键跃迁\n编辑部 整理自MEET2027\n量子位 | 公众号QbitAI\n从预测蛋白质结构，到从头设计蛋白质，再到赋予分子特定的功能，AI在生命科学领域正在迎来一次关键跃迁。\n人类能否根据自己的需求，快速设计出具有相应功能的分子？\n在量子位MEET2027智能未来大会上，分子之心高级副总裁张德强发表演讲，分享了AI蛋白质设计在创新药研发、合成生物学等领域的最新进展。\n在他看来，下一阶段产业竞争的关键，在于能否持续、规模化地产出高价值分子，并以尽可能小的候选集完成实验验证。\n这一能力已经在分子之心的实践中得到初步验证：\n在跨5类靶点的19个分子设计项目中，18个项目获得了经实验确认的结合分子，项目成功率达到94.7%，而每个项目实际测试的候选分子不超过50个。\n除此之外，AI还可以为药物设计“安全开关”，使其在特定环境下选择性激活，或定向改造工业酶，助力解决白色污染等问题。\n从理解生命到设计生命，AI正在推动生物工程走向可编程时代。\n为了完整体现分子之心的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。\nMEET2027智能未来大会是由量子位主办的智能产业峰会，20余位产业代表与会讨论。线下参会观众近1200人，线上直播观众300万+，获得了主流媒体的广泛关注与报道。\n核心观点梳理\nAI在生命科学领域的应用正从结构预测拓展至分子生成与功能设计，下一阶段产业竞争的关键，在于持续、规模化生成高价值分子，并在湿实验验证中取得高成功率的能力。\n蛋白质结构预测技术已相对成熟，但实际工业级应用在抗体-抗原复合物预测等复杂场景仍存在瓶颈，需要专用的高精度复合物结构预测工具来破局。\n生物模拟中大分子体系的高精度量子力学计算耗时极长，将密度泛函理论（DFT）、过渡态数据与AI结合训练专用模型，能把原本难以计算的反应模拟压缩至亚秒级。\n从头设计VHH等工程能力的关键，是在缩小候选集规模的同时保持高命中能力，利用AI将传统海量筛选收敛至单靶点仅验证数十个甚至个位数候选分子，显著降低湿实验成本。\nAI设计复杂药物能兼顾有效性与安全性，例如通过pH敏感性设计延长慢性病给药间隔，或通过遮蔽肽等开关机制，使药物在肿瘤病灶中选择性激活并发挥作用。\n蛋白质是连接数字智能与生物制造的分子机器，在合成生物学中可以利用AI定向改造酶的活性、表达量、耐酸性等性能，打通从分子设计到工业级绿色制造的路径。\n……\n以下为张德强演讲全文：\n从预测结构到设计功能，生命科学迎来关键跃迁\n大家下午好，我今天给大家带来的是《从预测结构到可编程生物工程》。\n刚才大家听到了很多关于AI的进展，一个非常显著的事实是：\nAI已经从数字世界进入了物理世界。\n而今天，在AI进入物理世界的路上，有三个边界正在被拓展：\n第一是计算的边界。大家可以看到，量子计算现在是非常火的领域，大家都在探索新的计算能力。\n第二是行动的边界。这具体表现在具身智能方面，我们希望通过AI，让机器能够感知并执行任务。\n第三，也是今天我要重点分享的——创造的边界。\n也就是AI在AI4S（AI for Science）方面的应用，即利用AI来发现规律，利用规律来设计新的分子。\n我们知道，AI过去一段时间在数字世界取得了非常大的进步，刚才大家也看到了，在文字、短视频生成方面，已经做到了非常极致的程度。\n在生命科学当中，我们今天也正面临关键的跃迁，核心就是：\n如何把功能方面的需求，快速变成可验证的分子，并应用到医疗、生物制造当中。\n国际前沿的三个层次：预测、生成与设计\n在国际前沿，我们可以看到技术的发展趋势分成三个阶段：\n第一个是预测结构，第二个是生成分子，第三个是设计功能。\n我们一个一个来看。\n首先是结构预测。\n十年前，也就是2016年，分子之心的创始人许锦波教授第一次把AI应用在蛋白质结构预测上，在这个困扰了人们将近60年的问题上取得了0-1的突破。\n我认为，这是AI4S领域的第一个突破。\n在蛋白质结构预测被解决之后，基于许锦波教授的工作，DeepMind陆续推出了AlphaFold系列，把蛋白质结构预测做到“破圈”，从学术走向产业。\n理解生物分子的结构帮助我们进一步理解其功能，但是，产业真正的需求不仅仅是理解，而是“获得”：\n我们能不能用原子级的约束来创造新的蛋白质，也就是AI生成？\n实现AI生成之后，我们希望把生成效率提高，做到可重复验证，做到跨靶点、跨分子类型，用小的候选集做验证设计。\n所以，我们产业竞争的下一步，就是持续、规模化地产生高价值分子的能力。\n我们AI生成的对象，是以蛋白质为代表的生物大分子，说到蛋白质，它是连接数字智能和产业的分子机器。\n在医药方面，蛋白质可以是一个靶点，也可以是一个抗体、一个多肽，它是新药发现的起点。\n在另一个领域——合成生物学方面，它也可以作为工业酶出现，实现催化反应，把分子设计连接到生物制造的过程当中。\n从结构预测到从头设计，AI如何提高分子研发效率\n为了做好AI大分子设计，分子之心推出了一个功能全面、性能强劲的AI生物基础设施——MoleculeOS。\n在基础层，我们以大数据、蛋白质基础模型以及湿实验验证平台为基础。\n在能力层，我们具备从蛋白质结构预测、复合物结构预测、蛋白质动力学预测，到骨架生成、序列生成，再到基于细胞的检测验证等全链条能力。\n在平台层，我们也沉淀出了一系列设计平台，包括VHH（重链抗体可变区，常被称为纳米抗体）和环肽的从头设计、pH敏感性设计、多抗设计、前药设计、可开发性优化等。\n大家可以通过MoleculeOS平台进行体验（体验地址：\nhttps://mos.moleculemind.com）。\n在底层，我们依托的是分子之心自研的多模态AI蛋白质基础大模型NewOrigin。\n这是一个为“设计”而生的多模态AI蛋白质基础大模型，采用多模态数据协同训练，其底层逻辑为创造全新的大分子而打造，目前已经可以实现零样本生成，突破自然进化对蛋白质设计空间的限制。\n下面我介绍几个核心能力。\n第一是高精度的复合物结构预测，我们针对这个任务打造了MMFold模型。\n刚才提到，蛋白质结构预测现在已经非常成熟，但在实际工业应用中，尤其是抗体-抗原复合物预测方面，还有一段路要走。\n这张图列出了世界上领先的模型在FoldBench数据集上的表现，包括AlphaFold 3、Boltz-1、Chai-1等，最后两列是分子之心自研的MMFold。\n大家可以看到，MMFold的准确率相比其他模型要领先很多。\n第二个核心能力是融合了AI和量子力学的QuantaMind模型。\n它利用DFT（密度泛函理论，一种用于研究物质电子结构的量子力学计算方法）计算得到的高精度数据，包括一些化学反应过渡态的数据，进行AI模型训练。\n我们训练这个模型的目的，是希望“看到”生物大分子的作用机制和反应过程——此前没有方法可以在当前算力可及的条件下精准地实现观察。\nQuantaMind做到了。\n举个例子，在生物模拟中，10万个原子的体系很常见。\n如果直接使用传统DFT方法进行计算，完全是不可能的。\n假设能够完成计算，大约需要1300万天。\n而利用QuantaMind模型，相应的计算耗时仅为0.25秒，效率提升达到数万亿倍，且保持DFT精度。\n这张动图展示的是利用QuantaMind模拟的一次酶催化反应，大家可以看到，在这个过程中发生了质子传递。\nQuantaMind是全世界唯一一个实用的、可以做到全链条化学反应模拟的工具。\n[图片没有可用地址]\n第三个核心能力是从头设计，我们推出了MMDesign平台。\n我们在跨5类的19个靶点上都做了测试，有18个项目获得了成功，成功率达到了94.7%。\n每个靶点我们只需要设计50个以下的分子，最少设计了9个，都拿到了成功与靶点结合的VHH抗体。\n其中包括GPCR，这是一类复杂的跨膜蛋白，是公认的难成药靶点。\n我们在6个GPCR靶点上都获得了成功的分子。\n其中在NK3R这个靶点上，我们设计了30个分子，全部命中。\n当然，也有一些难度更高的靶点，命中率只有4%到5%左右。\n应用案例：AI如何设计更聪明的药\n下面，我用三个案例来告诉大家，我们的AI如何设计更加聪明的药。\n第一个案例，是我们利用pH敏感性来做的一个设计。\n在一些慢性病治疗方面，我们经常面临每周需要注射一次的情况，用药不方便，还容易造成副作用堆积。\n利用AI来设计pH敏感性药物，我们就可以把用药周期从每周一次，变成三个月用药一次，大大改善患者的体验。\n但是这种药物很难在湿实验室里筛到，我们用AI进行设计，只用了两个月，经过两轮计算与实验迭代，就达到了远超预期的60倍pH敏感性。\n同样，可以用AI设计更加复杂的药。\n药物有两个非常重要的维度，一个是有效性，另一个是安全性。\n如果我们能够给药物加一道“安全开关”，就有望进一步提高药物的安全性。\n在这方面，可以采用多种AI设计策略，其中一种就是利用遮蔽肽。\n当药物被注射到人体内、在血液中循环时，它处于被遮蔽的状态；当药物到达肿瘤部位后，在特定条件下，遮蔽肽被切除，药物才被激活并发挥作用。\n也就是说，到了该起效的地方，才打开开关。\n第三个案例，是AI蛋白质生成技术在合成生物学方面的应用。\n大家知道，今天塑料的用量非常大，导致自然界中有很多白色污染。\n很多种塑料因为是人工研制的，自然界还没有进化出可以高效降解它的酶。\n我们借助AI设计的一个高分子材料降解酶，在特定菌株中表达量大幅提升，反应效率也有几百倍的提升。\n我们现在也正在设计耐低pH酸性环境的版本，希望在工业应用中有更好的前景。\n综上所述，我们今天希望实现的是：\n让我们需要的分子，成为可以设计的分子。\n让分子设计成为一种基于AI、可编程、可快速实现的能力。\n谢谢大家！\n- 京东这个Personal Agent，已经进化到替我尽孝了2026-12-12\n- 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET20272026-12-12\n- 蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET20272026-12-14\n- 听懂，正在成为端侧智能的“第一瓶颈”2026-12-12",
+      "body": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027\n科学大模型正在突破人类感知极限\n编辑部 整理自 MEET2027\n量子位 | 公众号 QbitAI\n科学智能（AI4S）正在成为人工智能赋能科技创新的重要方向。\n随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。\nAI与科研的结合，正在从单一工具辅助走向覆盖科研全流程的智能化协同。\n在MEET2027智能未来大会上，中国科学院自动化研究所副总工程师、紫东太初大模型研究中心主任、中科紫东太初董事长王金桥分享了团队在科学智能领域的最新实践，并抛出了他的核心判断：\nAI正在不断改变科学研究的全流程。未来，需要打通从科学问题定义到自主实验验证的完整闭环，实现从多模态理解、跨模态思考到物理交互的能力跨越。\n要跑通这个闭环，大模型首先要突破人类的感知边界。它得把波、光、场、振动等肉眼看不见的自然科学传感信号，以及分子式、化合物结构，全部转化为与语言和科学知识对齐的Token。\n更进一步的挑战在于“干湿实验闭环”。科研人员在调动数千个专业工具完成计算机仿真后，一旦进入无菌实验室做真实的物理配比，往往会遇到大量的细节偏差。这要求大模型必须具备空间理解与具身操作能力，直接走入实验室操控高端仪器。\n围绕这一目标，紫东太初如何持续推动多模态大模型技术迭代，一路演进至5.0版本；又是如何在高能物理、低温光谱和广谱疫苗研发中跑通真实科学发现的？\n为了完整体现王金桥的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带来更多启发。\nMEET2027智能未来大会是由量子位主办的智能产业峰会，21位产业代表与会讨论。现场观众近1200人，线上直播观看300万+，获得了主流媒体的广泛关注与报道。\n核心观点梳理\n- AI4S 的核心在于构建干湿实验端到端闭环： AI正在渗透科研全流程，其价值 不应局限于文献分析、数据处理与跨学科猜想，更需要打通计算机仿真（干实验） 与真实实验（湿实验）之间的协同链路。通过科研工具开展仿真计算，并结合机器人自主操作，将真实实验结果实时反馈至仿真环节，动态调整实验参数，形成 从方案设计到实验验证的完整闭环。\n- 多模态感知向更广泛的信号与知识表征拓展： 面向科学研究的模型需要突破传统视觉、听觉和语言的感知边界，将波、光、场、振动等传感数据，以及分子、 化合物等结构信息，转化为与语言和知识对齐的Token，推动不同模态信息的统一表征与关联理解。\n- 多模态大模型推动科研能力从信息理解走向物理世界交互： 紫东太初5.0-9B将多模态能力延伸至科研空间理解与任务规划，并对齐国内50多家机器人、机 械臂与灵巧手企业的设备能力，使科研人员能够通过自然语言调用设备，完成复杂实验操作，推动模型从数字空间走向真实科研环境。\n- 基于多源证据链构建科研可信验证机制：紫东太初ScienceX平台将科学想法提出、方案评审、科研工具调用、仿真验证与实验执行纳入证据链体系，通过全球文献、专利、国家标准及仪器参数等多源信息提供支撑，增强科研过程的可追溯性，降低大模型幻觉。\n- 自主实验室与领域专用模型推动科研效率提升： AI正从辅助科研分析走向参 与实验执行，并在多个领域展现应用价值：高能物理大装置低频伽马探测精度提升2.5倍；低温拉曼光谱采样密度提升10倍；通用流感疫苗研发，周期有望从10年缩短至3年。AI正逐步成为科研人员开展复杂研究的重要伙伴。\n以下为王金桥演讲全文：\n以多模态大模型为核心，推动科研从理解走向自主实验\n很高兴参加今天的大会，今天我为大家分享的是多模态大模型如何驱动AI4S（AI for Science）的能力跃迁。\n我们看到，现在AI4S正在成为国家科技创新的重要基础设施。中国在这方面已经进行了系统布局，在“人工智能+”行动计划中，明确提出“人工智能+科学技术”，推动人工智能深入数理化、天地生等各个领域，从顶层设计、高端科学仪器到具体科学实验，全面赋能科学研究。与此同时，国际上也在加快相关布局，人工智能与科学研究的融合正在成为全球科技创新的重要方向。\n在人工智能的加持下，AI已经从单一的科研工具渗透到了研究过程的所有阶段。\n首先是文献分析与知识底座的构建。现在的文献和数据越来越多，单靠人是看不过来的。全球高质量的语料已经有2.6亿，特别是今年在人工智能领域，单是ICLR会议的投稿量就超过了6万篇。论文量增加得特别多，对每一个科研工作者来讲，去读这些文献并进行筛选和发现，本身就是一个很复杂的过程。因此，首先要让AI帮我们分析文献，更好地服务于知识底座。\n第二是扩展科学工作者的想象力，通过跨学科的科学方案和路径加速科学发现。当科研的深度越深，往往就越专业，有很多专业名词。比如我们跟物理学家、天文学家交流时，他们讲拉索（LHAASO，高海拔宇宙线观测站）、讲射线、讲中微子是怎么从地球背面穿透到海洋，再穿透到我们身上，每天有多少个中微子在穿透，我们听起来就像听天书一样。\n但实际上，很多科学问题在某个领域已经被定义了，如果把它抽象成一个基本原理，在其他领域其实存在着同样的问题。如何实现跨学科的融合，把通用的底座模型和各个领域的专业数据更好地融合起来，是非常重要的一部分。\n第三是实现自主实验，把科研人员从复杂的重复劳动中解放出来。在干细胞、疫苗、材料、制药等领域，科研人员需要在无菌实验室里重复做很多配比实验，以合成新的材料和化合物。\n这就涉及到仿真实验与真实实验的结合，也就是怎么让“干湿实验”形成闭环。当我有一个科学发现或猜想时，我先利用三千个、五千个科研工具把它仿真出来；但仿真实验做完之后，真正用人工去做物理实验时，往往会发现很多细节不一样。\n做实验发现问题时，怎么通过AI定位问题、改进科学发现的路径、重新调整仿真参数，从而让科研结果更加有效？\n整个过程需要AI从科学问题的定义到自主实验验证，实现从头到尾、端到端的闭环。\n打通科学发现全链条，紫东太初多模态大模型五代进阶\n要实现这个端到端的闭环，里面涉及到非常多的因素。\n首先是多模态的理解。我们要处理各种各样的传感器数据，除了视觉、听觉、语言，还有波、光、场这些我们人看得见和看不见的信号与粒子。怎么让它们更好地被AI解释，变成语言能够解释的Token？\n这就需要拓展人类的感知能力，让模型实现对自然科学各种传感数据的理解。\n其次是从多模态理解走向跨模态思考。理解了这些信号之后，怎么对它背后的机理进行深入思考，并在思考之后，通过工具进行仿真，通过自主实验室把异构的科学数据、语言模态以及实验流程对齐？\n这其实就是人工智能大模型与学科全流程融合的过程。我们需要从语言模型逐渐跨越到自然科学的感知、思考与交互领域，实现多模态信号更统一的理解和深度建模，让机器更像科学家一样去做科研。\n紫东太初一直在这方面做深入的研究：\n紫东太初1.0在2021年发布，主打图、文、音三模态，实现图、文、音三模态融合。\n到了2.0阶段，我们拓展多模态感知边界。从图文音拓展到了深度、波、光、场、振动等人看得见和看不见的信号，以及分子式、化合物等结构，希望把这些结构与我们的语言和知识对齐，打造一个科学的知识底座。\n3.0阶段，增强模型理解与长程推理能力，我们致力于让模型在看到一个新的信号、新的粒子或新的结构时，能够知道它的原理、背后的知识与科学依据，从而进行科学思维链的长程思考和推理。同时，我们把各个学科的实验数据、仿真数据和各种各样的科研工具融合起来，让科学猜想能够直接通过工程仿真和实验得到验证。\n4.0阶段实现了多模态交错式的思考和仿真。在这一阶段，紫东太初进一步推动多模态理解、科学推理与仿真验证的融合，让模型能够在思考与仿真之间交错协同，将多模态信息理解、科学分析与仿真验证结合起来，通过持续探索与验证，推动科学猜想逐步形成可验证的方案，进一步提升复杂科研任务的协同处理能力。\n5.0阶段则是我们最近开源的模型，迈向空间理解与具身交互。我们希望模型能够更好地理解科研环境、实验与空间，并能够与高端科学仪器、科学装置进行交互。为此，我们对齐了国内50多家机器人，包括机械臂、协作臂，还有两指、三指、五指的灵巧手，使它们能够操作各种各样的仪器设备。\n我们把从训练到验证的模型全部开源了出来。在10B参数以下的多模态模型中，它的下载量排行第一；在空间理解、规划以及具身智能领域的9个榜单里，有8个排在第一。我们也会在这个月发布并开源一些新的模型，打通多模态理解、多模态思考以及交互的闭环，让设备和仪器无缝连接到模型上，直接通过自然语言来操作。\n除了开源模型之外，我们还有一个面向科学领域的千亿参数MoE大模型。在物理、生物、化学等六大学科的评测中，我们拿下了五项第一、三项第二、一项第三，但目前在数学上还是GPT-6最强。\n我们在整个模型体系里接通了3000多个专业的科研工具和仿真器，通过实验模拟来验证它的能力。目前，我们已经深入到100多个应用场景中，服务中国科学院的100多个研究所，加速科研创新的进步。\n构建ScienceX平台，把3000+科研工具封装成Skill\n围绕科研全流程，我们推出了一个开放式的服务平台——ScienceX，全面打通了知识、推理以及自主实验。它主要包含三个核心模块：\n第一个是数据底座ScienceVault。我们把全球的文献、专利、国家标准、各种仪器的参数以及高端学者库全部融合到一起，服务于文献的分析与理解。从提出想法、评审、验证到证据闭环，模型所有思考的过程都可以通过证据链形成闭环，从而最大化地减少幻觉。\n第二个是科研智能体ScienceClaw。我们把3000多个科研工具和所有的科研流程都封装成了各种Skill（技能），把实验的想法和实验工具融合起来，实现科学的仿真、验证和自主执行。比如，它可以帮你从100个想法中筛选出几个比较有效的，再经过人工修正和调整，确定最终的实验方案，大幅加速科学实验和仿真的过程。\n第三个是自主实验平台ScienceLab。它支持机器人和设备仪器的自主交互，把空间感知、定位、抓取点识别、路径规划、空间规划，以及50多种机器人、机械臂和灵巧手的能力都对接了进去。\n这是一个“一脑多形”的科学自主实验平台，而且模型是开源的。只要把各类机器人的运控接进去，或者直接调用现有的已融合设备，大家就可以直接用自然语言通过智能体调用平台，自动完成这些实验。\n落地高能物理与生物医药，让AI成为科学家的研究伙伴\n这套体系已经在很多真实的科研与产业场景下完成了验证。\n在生物医药领域，我们具备974个工具模型，把决策、执行和数据有效融合起来，在干细胞、生物制药、疫苗等场景中实现了从仪器到实验的闭环。\n在生物制造与传染病监测领域，我们构建了面向病原微生物的大模型框架，最近也会开源出来。在加强传染病症候群监测方面，它主要对五大类重点症状进行有效监测。这是一个百亿参数、每次激活10亿参数的专用模型，目前我们已经把方案做好了，接下来就是推进干湿实验验证。\n在高能物理方面，特别是在“拉索”（LHAASO）大科学装置上，我们通过AI将伽马射线的探测精度在低频阶段提升了2.5倍。这相当于把原本只能看到10光年的分辨率，提升到了可以看到25光年的能力，大幅提升了大装置的探测性能，使其在科学发现领域发挥更重要的作用。\n在凝聚态物理方面，我们和相关院所联合打造了低温拉曼光谱自主实验室，并在低温光谱实验中发现了新的物理现象，目前正在与人工检测分析做详细的比对。这套自主实验室最大的优点是可以7×24小时不间断做实验，采样密度比人工增加了10倍，在科学发现过程中起到了越来越重要的作用。\n在医疗与疫苗研发领域，以流感疫苗为例，流感病毒每年都在进化。我们的目标是找到T细胞免疫应答中每年进化里保持不变的保守片段，从而把它精准靶向掉，这样所有的流感就都能解决了。通过AI辅助，我们完成了整个T细胞靶向方案的设计，把疫苗的研发周期从10年减少到了3年，下一步就是推进在猴子和人身上的实验。\n可以看到，我们发展AI4S，是为了更好地帮助科学家拓展他们的想象力，把人工智能从单纯的科研工具，真正变成研究者的合作伙伴。谢谢大家！\n- 2万+大学生涌入CANN开源社区搞开发2026-12-14\n- 仅145页论文！黎曼猜想被OpenAI用全新方法证明2026-12-13\n- Qwen-SVG离大谱，连声音都能Coding了2026-12-12\n- 昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET20272026-12-13",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "分子之心张德强：AI蛋白质设计从结构预测走向功能设计",
-      "what": "分子之心高级副总裁张德强在MEET2027演讲中介绍AI蛋白质设计进展：从结构预测扩展到从头设计与功能设计，并展示复合物结构预测、AI与量子力学结合的反应模拟、VHH抗体设计及pH敏感性药物、降解酶等案例。",
+      "title_cn": "紫东太初分享AI4S实践：多模态大模型与干湿实验闭环",
+      "what": "量子位整理紫东太初王金桥在MEET2027的演讲，介绍其多模态大模型从图文音融合演进到空间理解与具身交互，并推出ScienceX平台，将科研工具封装为Skill，对接机器人与仪器，在高能物理、低温光谱和疫苗研发中开展干湿实验闭环实践。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1444,9 +870,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "c94eb48298ed37ff",
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "key": "ff6d04806a65bfa1",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1454,10 +880,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-19T00:38:55+00:00",
+      "published": "2026-12-20T07:11:46+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "编程成本暴降30%",
+      "summary_raw": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1471,14 +897,14 @@
       },
       "members": [
         {
-          "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-          "url": "https://www.qbitai.com/2026/12/517989.html",
+          "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+          "url": "https://www.qbitai.com/2026/12/518022.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-19T00:38:55+00:00"
+          "published": "2026-12-20T07:11:46+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -1490,7 +916,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -1503,93 +929,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 28.835851241944447,
+      "age_hours": 22.816814265277777,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "刚刚，谷歌发布新一代Gemini：为并行开发而生\n编程成本暴降30%\n一觉睡醒，又有新的元素周期表要背了😭。\n刚刚，谷歌发布Gemini Helium（氦），又是个新Flash模型。距离上一代Gemini 4 Hydrogen（氢）发布，才过去一个多月……\n定位方面，Helium接棒Hydrogen，主打高并发、低延迟、高性价比。\n在默认思考档位下，Helium的智能水平直接追平上一代满血版，同时输出Token减少超过40%。具体到Coding场景，编程成本降低了20%～30%，单轮编程速度最高实现翻倍。\n在Artificial Analysis最新的智能指数（Intelligence Index v5.1）上，Helium也从上一代的50分涨到了55分。\n前端能力更是谷歌的传统艺能，在Code Arena WebDev榜单上狂涨56分，顺便拿下了榜单前十中速度最快的模型这一头衔。\nGemini Helium来了：为高频任务量身定制\n正如谷歌CEO桑德尔·皮查伊（Sundar Pichai）在社交媒体上所强调的，这是一款为高强度并行任务而生的模型：\nGemini Helium为高容量工作负载、并行子代理以及复杂的日常任务，将同类最佳的智能水平与速度和效率结合在了一起。在内部测试中，它的默认思考设置就能在大幅降低输出Token的同时，达到上一代的最高智能水平。\nAgent时代，大模型单打独斗已经不再是唯一解。\n从谷歌这次的官方介绍来看，Helium有一个非常明确且极具想象力的应用场景：在Agent工作流中，承接那些交给超大模型来做既昂贵又缓慢的高频任务。\n现在的Agent动不动就需要拉起一堆Subagent来并行处理复杂问题。要是每个Subagent都开着最强旗舰模型，顶着最高思考档位干活，别说算力撑不住，开发者的钱包和每周的订阅额度也绝对顶不住。\n按照谷歌的全新设想，面对一个复杂的开放式任务，可以由Gemini Neon这样的大模型作为「总包」负责整体规划和协调，再把具体的信息调研、文件检索、代码实现等工作，分发给多个Helium作为「外包小弟」并行处理。\n作为Flash小弟，定价自然是极具竞争力的，Gemini Helium拥有100万Token的上下文窗口，每百万输入Token仅需1.50美元，每百万输出Token为7.50美元。\n能力相比Hydrogen也有不少提升。\n在复杂的实际业务表现中，Helium的多步工作流能力在Zapier的AutomationBench v1.5上取得了52.0%的高分。\n具体到Coding场景，Helium可以独立完成局部代码修改、Bug修复、后端PR、UI迭代、代码库调查等日常开发任务。对于涉及多个环节的复杂工程任务，它也支持并行批量调用工具，完成调试、根因分析、SQL及API相关工作。\n而在顾问模型的统筹下，Helium展现出更好的表现——\n专门考察模型修复Bug能力的SWE-sweep测试中，同样开到xhigh思考档位：\n- 使用mini-SWE框架，Helium的得分从Hydrogen的5.3%跃升至9.1%，单任务成本反而大幅降低。\n- 换上Antigravity CLI测试平台，配合并行Subagent，成绩更是从13.5%直接飙升至18.9%。\n能力暴涨，价格更香了\n相信很多开发者都遇到过这种让人抓狂的情况：明明只是让AI帮忙改个按钮的颜色，结果它读了半天代码，觉得你之前的架构不够优雅，顺手把整个核心组件都给重构了。问它为什么，它还会冠冕堂皇地告诉你，这是「为了长期可维护性考虑」。\n为了解决这种「热心办坏事」的痛点，谷歌这一次专门针对Agent的执行纪律（Agent Discipline）做了深度优化。\n在面对已有代码库时，Helium会被约束得更加克制，它会倾向于精准修改目标代码，竭力避免重写周围无关的逻辑部分。更令人安心的是，遇到未经验证的信息和存在潜在风险的假设，Helium会在动手修改之前主动停下来向你指出并确认。\n根据谷歌内部的严苛评测，相比Hydrogen，Helium未经要求擅自执行的操作减少了一半以上，凭空捏造的说法也减少了近一半。\n在内部真实编程环境测试中，表现更为直观：\n- 重复读取文件的次数减少54%。\n- 开发者取消或回滚AI修改的频率降低40%。\n这对于那些将其集成到生产环境自动化工作流中的企业来说，意味着更高的稳定性和更少的人工善后成本。\n写代码之外，Helium在日常办公和知识工作方面的能力，同样迎来了一波全面且大幅的升级。\n在Artificial Analysis专门衡量模型真实办公交付能力的AA-Briefcase评测中，Helium拿下1753 Elo，相比上一代暴涨190分，直接杀到了总榜第四，甚至超过了部分参数规模大得多的模型。其中，制作演示文稿和分析类任务进步尤为明显，分别提升了262分和239分。\n再来看几项Benchmark：\n- 高难度跨学科推理测试HLE-Diamond：58.8%提升至64.7%。\n- 智能体综合能力测试Agents」Last Exam：67.3%提升至74.3%。\n- 多步骤业务自动化测试AutomationBench v1.5：拿下52.0%，跨级打怪超过部分前沿模型。\n最令人咋舌的跨越体现在长上下文能力上。在GraphWalks的256K～1M Token极长文本测试区间，Helium的成绩从上一代的58.5%，直接干到了86.8%，一口气拉升了近30个百分点。\n那么最关键的问题来了：能力涨了这么多，实际用起来到底能省多少钱？\n作为谷歌新一代轻量级模型，Gemini Helium拥有100万Token上下文窗口，API基础定价为输入1.5美元/百万Token，输出7.5美元/百万Token。\n并且，应广大开发者要求，谷歌这次还把此前的minimal（最低）思考档位给加回来了，极大地降低了那些对延迟高度敏感、每天又有海量调用需求的工作流的迁移成本。\n对于实际开销，谷歌给出了两组极为确切的数据。\n首先是在内部真实编程测试中，相比Hydrogen，Helium在medium思考档位下的预估成本降低了20%～30%，而在xhigh思考档位下，完成单轮编程任务的速度最高可以达到上一代的2倍。\n其次是极具参考价值的Arena Agent Arena Index测试。同样开启xhigh档位，Helium的得分从1265提升至1284，同时完成任务的耗时中位数降低了43%，单任务成本中位数降低了17%，绝对速度位居整张榜单第二。\n如果与部分更大规模的竞品相比，Helium能以约一半的单任务成本，达到同等甚至超越的能力水平。\n具体落实到账单上，就是每任务1.25美元对比2.42美元的区别。\n目前，开发者已经可以通过Gemini API、Google AI Studio以及Google Antigravity随时调用Helium。、\n蹬吧，你就蹬吧，一蹬一个不吱声。\n最后，按照元素周期表的顺序……\n下一个该轮到Gemini Lithium（锂）了吧？（doge）\n- 清华数学系退学转码做3A，他带着1个亿逐梦游戏圈2026-12-19\n- 绷，GPT-6.3 Astra学会汽修了，听声就能修。。。2026-12-19\n- 菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明2026-12-19\n- 刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创2026-12-18",
+      "body": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得\n还在被写论文折磨的朋友，速速带上自家Agent来偷师！！\n一水 发自 凹非寺\n量子位 | 公众号 QbitAI\n还在被写论文折磨的朋友，速速带上自家Agent来偷师！！\n就在刚刚，论文被引超10万次的普林斯顿大学助理教授刘壮（Zhuang Liu），把自己过去10年积累的AI论文写作经验，一股脑儿开源了。\n没错，原本给自家实验室学生准备的内部资料，现在就这么水灵灵地出现在了GitHub上。\n总共两份.md文件，一份教你怎么写论文，一份教你怎么画图，甚至还贴心地准备了中文版。\n而且刘老师特意强调，希望这两份资料能够帮助到更多的——\n人类和Agent。\n好好好，这年头不仅人能拜师学艺，连Agent都能跟着沾光了。（doge）\n至于这两份资料的含金量……\n这么说吧，大名鼎鼎的DenseNet、ConvNeXt，都是出自这位大佬之手。\n咱去扒拉了一圈，发现刘老师管得是真细啊！从论文怎么讲故事、实验怎么做，到柱状图能不能有圆角，甚至连AI写出来的破折号，都没逃过他的眼睛。\n刘壮其人\n开始之前还是先介绍一下刘壮，为啥他的论文写作经验值得咱专门学一学？\n这么说吧，人家还在清华读本科的时候，就已经拿下了计算机视觉领域的顶级荣誉——\nCVPR最佳论文奖。\n获奖的正是2017年那篇后来被写进无数深度学习教材的DenseNet，刘壮是共同一作。\n而且同一年，他还以一作身份在ICCV上发表了Network Slimming，研究怎么给神经网络「瘦身」。\n好家伙，本科期间一口气整出两篇经典之作……\n从清华姚班毕业后，刘壮去了UC伯克利读博，师从计算机视觉大牛Trevor Darrell。\n然后又干了件啥事儿呢？\n当时正值Transformer从NLP一路杀进CV领域，风头无两，颇有种要把卷积神经网络拍死在沙滩上的架势。\n结果到了2022年，刘壮偏偏带着CNN杀了个回马枪。\n一篇《A ConvNet for the 2020s》，也就是后来大名鼎鼎的ConvNeXt，愣是让纯卷积网络又和当时主流的视觉Transformer打得有来有回。\n这篇论文，刘壮也是一作。\n博士毕业后，刘壮去了小扎的Meta FAIR继续搞研究。\n这回也不局限于CV了，多模态、大语言模型领域的一些知名研究，像ImageBind、Wanda，翻开论文作者名单都能找到他的名字。\n到了2025年7月，刘壮又解锁了一个新身份——普林斯顿大学助理教授。\n自己发了这么多年论文，这下轮到他教学生发论文了。\n截至目前，刘壮的论文累计引用量已经超过了10万次。\n有意思的是，手握这么多经典之作的刘壮，在个人主页上介绍自己的研究偏好时，用的却是一句特别朴素的话：\n喜欢用简单的方法解决复杂的问题。\n好嘛，等咱再翻开他给学生准备的论文写作指南，发现刘老师对「简单」的追求，已经到了什么程度呢？\n哪怕论文里提出了好几个创新点，也别急着给每个创新点都起个专有名词，再配上一串英文缩写。\n毕竟审稿人是来看你做出了什么新东西的，又不是来背单词的！（doge）\n再往下翻，好家伙，一边看一边疯狂记笔记……\n第一份.md：论文写得好不好，先看有没有为难读者\n正式开讲之前，刘老师先给大家打了个预防针：\n即便你已经写完了完整的论文初稿，按照以往学生的经验，想要满足这份指南里的所有要求，至少还得全职干上5天。\n多少？？初稿都写完了，还得再搭进去整整一个工作周？？\n咱倒要看看，这5天究竟都得干些啥。\n首先，整份指南开篇就强调了一个最核心的原则：\n写论文的时候，脑子里要装着读者。\n前面提到的少造新词，就是其中一个典型例子。\n除此之外，刘壮甚至建议学生打破一个相当常见的论文写作惯例：\n把Related Work（相关工作）挪到论文末尾、结论之前。\n为啥？\n你想啊，读者刚看完Introduction（引言），好不容易搞明白你要解决什么问题，正好奇你是怎么解决的呢，结果迎面而来的却是一大段前人研究综述。\n刚被勾起来的好奇心，这下又给打断了。\n刘壮自己那篇ConvNeXt，就是这么安排的。\n而且为了让读者读起来不费劲，刘老师甚至把论文里每个段落的长度都给安排明白了。\n通常5-8行，9行就快到上限了；摘要控制在15-17行以内；小标题也尽量别超过4个英文单词。\n至于实验部分，还有一个要求挺有意思的：\n多给读者看看自己的模型是怎么翻车的。\n尤其是做视觉语言模型、视觉问答、生成模型的朋友，别光顾着挑那些效果惊艳的案例往论文里放。\n在刘壮看来，一篇只展示成功案例的论文，反而容易让人对模型的真实能力产生怀疑。\n同样的道理，研究贡献没那么大也没关系，实验做得扎实、结论经得起推敲就行，没必要硬往大了吹。\n甚至连novel（新颖的）、critical（关键的）、great（出色的）这些用来自夸的词，刘壮都不建议学生使用。\n再往下翻，画风就更有当下AI时代的特色了。\n刘老师也开始整治论文里的「AI味儿」了！\n比如AI特别爱用的delve（深入探究），能换就换。\n一句话里套了好几个which、that，能拆就拆。\n还有那个几乎快被网友玩成AI识别器的破折号——\n刘壮专门交代，如果是AI写出来的破折号，记得删掉。\n好好好，看来科研圈也没逃过这场破折号保卫战。（doge）\n当然，比AI味儿更严重的是AI幻觉，尤其是参考文献。\n论文里每一条引用的标题、作者、年份，都得核实，别回头审稿人顺着参考文献找过去，发现这篇论文压根就不存在……\n不过，刘壮操心的还不只是怎么把论文写出来。\n他甚至连论文发出来之后，学生该怎么宣传都给安排好了。\nGitHub上发布代码和模型，X上发长帖，LinkedIn上发动态，做项目主页或者博客，还可以录个5分钟左右的论文讲解视频传到YouTube。\n毕竟在刘壮看来，现在越来越多的人了解一项研究，靠的已经是论文之外的各种材料了。\n好嘛，从埋头搞科研到抬头做传播，刘老师这是一条龙教学啊！\n而这，还只是文字部分的要求。\n至于画图，刘老师干脆又单独整了一份指南……\n第二份.md：好的论文，甚至不用读正文就能看懂\n画图这事儿，刘老师的要求就更绝了。\n理想情况下，读者拿到你的论文，正文一个字儿都没读，光是扒拉扒拉里面的几张图，就已经知道你这篇论文最重要的发现是啥了。\n实在不行，再看一眼图注。\n所以，那些恨不得把自己毕生所学都塞进一张模型架构图里的朋友，注意了！\n图画得复杂，和研究做得厉害，完全是两码事。\n刘壮直接搬出了何恺明等人的经典论文MoCo来打样。\n你瞅瞅，就这么几个简简单单的模块，核心机制已经交代得明明白白了。\n还有一种刘壮相当推荐的画法：\n直接把自己的方法和别人的方法摆在一起，最好还能拿几个具体的数字，带着读者现场算一遍。\n比如他自己参与的大语言模型剪枝论文Wanda，就是这么干的。\n三种剪枝方法，区别到底在哪儿？\n来来来，同样一组数字，咱们挨个儿算。\n甚至如果你的算法本身足够简单，连图都可以省了，直接上代码！\n还是Wanda这篇论文，核心剪枝算法用寥寥几行PyTorch代码就给交代清楚了。\n好好好，做科研的人多动点脑子，争取让看论文的人少动点脑子是吧？？（doge）\n当然了，除了让人看得懂，还得让人看得舒服。\n刘老师甚至细致到了什么程度呢？\n- 图里的字用Arial或者Helvetica，没事儿别乱加粗；\n- 柱状图老老实实画成矩形，别给它整圆角；\n- 折线图的坐标轴也别全权交给matplotlib，冒出来一堆难读的小数记得自己调。\n至于表格，刘壮又cue到了何恺明。\n想知道表格该怎么画？去翻翻Kaiming的论文，看看人家的表格是怎么做到不用竖线的。\n△图源：MAE论文，Table 1\n甚至连配色这种事儿，刘老师都怕学生纠结，直接给了三个可以拿来用的色号。\n#483e8c、#1b76d2、#dc8969。\n有需要的朋友速速收藏，科研配色作业都给咱准备好了。\n不过，最让咱没想到的还是下面这一条：\n论文里不能连续两页都没有图表。\n而且也别一页全是图、下一页全是表，折线图、柱状图、示意图、实际案例，尽量穿插着放。\n为啥？\n读者看久了也是会累的啊！\n一圈看下来，多少有点理解刘壮为啥要把「脑子里时刻装着读者」放在写作指南那么靠前的位置了。\n从论文的故事怎么讲，到读者翻到下一页时眼睛会不会累，刘老师是真的替读者操碎了心\n。\n就…不愧是拿过顶会最佳论文奖的人，主打一个苦了自己，也不能苦了审稿人。（doge）\nOne More Thing\n看到这儿，是不是已经有点想摇AI来帮忙了？\n巧了，刘老师连这事儿都给安排明白了。\n论文PDF、LaTeX源文件统统丢给AI，GPT、Claude、Gemini轮番上阵，一轮检查完了，还可以新开个对话再来一轮。\n甚至刘老师这份写作指南，也可以一并丢进去，让AI照着检查。\n当然，AI给出的修改建议还得自己过一遍脑子，别整段整段地往论文里复制。\n也是没想到了，有朝一日咱还能让自家Agent跟着普林斯顿教授进修一下。\n学费0元，Token费自理。\n不说了，我将携自家Agent逐帧学习了……\n开源地址：\nhttps://github.com/zlab-princeton-internal/figure-guide/blob/main/README_CN.md\nhttps://github.com/zlab-princeton-internal/writing-guide/blob/main/README_CN.md\n参考链接：\nhttps://x.com/liuzhuang1234/status/2133331389726736708\n- AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET20272026-12-19\n- 京东这个Personal Agent，已经进化到替我尽孝了2026-12-12\n- 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET20272026-12-12\n- 蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET20272026-12-14",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "谷歌发布Gemini Helium：面向并行代理的轻量模型",
-      "what": "谷歌发布轻量模型Gemini Helium，主打高并发、低延迟与低成本，支持100万Token上下文，API定价为输入1.5美元、输出7.5美元每百万Token，可用于并行子代理、代码修改与多步自动化任务。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "a2a99abff26e8bfc",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-18T08:03:51+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Quoting Hang Xu",
-          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-18T08:03:51+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 45.42029568638888,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "18th December 2026\nUnlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\nInstead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n— Hang Xu, with the perfect illustration of working with coding agents\nRecent articles\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Hang Xu：AI设计工具先做加法，设计师转为删减者",
-      "what": "Simon Willison 引述 Hang Xu 的观点：与从简单 MVP 逐步扩展的传统做法不同，AI 设计工具一开始就生成宽泛而复杂的产品，设计师的工作因此变成决定删除哪些功能，从“建造者”转为“解构者”。",
+      "title_cn": "刘壮开源AI论文写作与配图指南，含AI辅助检查方法",
+      "what": "普林斯顿助理教授刘壮将过去十年积累的AI论文写作与配图经验开源为两份中文Markdown指南，内容涵盖论文叙事、实验呈现、图表规范，以及用GPT、Claude、Gemini检查论文和核实参考文献的方法。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1597,14 +945,14 @@
   ],
   "ai_features": [],
   "stats": {
-    "events": 195,
-    "news": 14,
-    "features": 1,
-    "ai": 5,
+    "events": 182,
+    "news": 9,
+    "features": 0,
+    "ai": 3,
     "ai_features": 0,
-    "review_candidates": 15,
-    "multi_source": 2,
-    "deep_read": 1,
+    "review_candidates": 17,
+    "multi_source": 0,
+    "deep_read": 0,
     "ai_deep_read": 0
   }
 }
