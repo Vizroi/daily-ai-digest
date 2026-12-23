@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-22T06:54:46.793196+00:00",
+  "checked_at": "2026-12-23T06:23:13.990064+00:00",
   "sources": [
     {
       "id": "youtube-gmtk",
       "name": "Game Maker’s Toolkit",
       "platform": "YouTube",
       "url": "https://www.youtube.com/@GMTK",
-      "state": "ok",
-      "count": 1,
-      "detail": "官方 Atom 元数据；未获取字幕，需观看后再编入精选"
+      "state": "degraded",
+      "count": 4,
+      "detail": "公开入口返回 HTTP 503；使用公开频道页标题候选，精确发布日期未知，未获取字幕"
     },
     {
       "id": "youtube-gdc",
@@ -114,9 +114,9 @@
       "name": "Steam · Slay the Spire",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/646570/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-10-30（北京时间）"
+      "state": "ok",
+      "count": 1,
+      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-23（北京时间）"
     },
     {
       "id": "steam-dead-cells",
@@ -150,9 +150,9 @@
       "name": "Steam · Sid Meier's Civilization VI",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/289070/",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-19（北京时间）"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-12-19（北京时间）"
     },
     {
       "id": "steam-dwarf-fortress",
@@ -222,9 +222,9 @@
       "name": "Game Developer",
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 0 条候选"
+      "state": "ok",
+      "count": 2,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -232,8 +232,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamesindustry.biz/feed",
       "state": "ok",
-      "count": 5,
-      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 5 条候选"
+      "count": 7,
+      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 7 条候选"
     },
     {
       "id": "web-9667abeb70",
@@ -258,18 +258,18 @@
       "name": "Unity",
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 0 条候选"
+      "state": "ok",
+      "count": 2,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
     },
     {
       "id": "web-70e4da96dc",
       "name": "GameRes",
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/rss.xml",
-      "state": "ok",
-      "count": 20,
-      "detail": "读取 25 条订阅记录；72 小时时间窗内取得 20 条候选"
+      "state": "error",
+      "count": 0,
+      "detail": "网络请求超时；重试后仍失败"
     },
     {
       "id": "web-be9919cef9",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 4,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 4 条候选"
+      "count": 7,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 7 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -314,7 +314,7 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 20,
-      "detail": "读取 1487 条订阅记录；720 小时时间窗内取得 20 条候选"
+      "detail": "读取 1490 条订阅记录；720 小时时间窗内取得 20 条候选"
     },
     {
       "id": "web-0ea3c11e0b",
@@ -322,8 +322,8 @@
       "platform": "网站 / RSS",
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
-      "count": 14,
-      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 14 条候选"
+      "count": 15,
+      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 15 条候选"
     },
     {
       "id": "web-33e649875b",
@@ -376,8 +376,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-news/",
       "state": "ok",
-      "count": 5,
-      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 5 条候选"
+      "count": 6,
+      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 6 条候选"
     },
     {
       "id": "manual-inbox",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 182,
-    "deduplicated": 181,
-    "retained": 181,
+    "raw": 176,
+    "deduplicated": 176,
+    "retained": 176,
     "restricted_withheld": 0
   }
 }
