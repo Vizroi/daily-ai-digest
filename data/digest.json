@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:24:10.919971+08:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:32:27.215134+08:00",
   "news": [
     {
       "source_id": "web-be9919cef9",
@@ -9,9 +9,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "45f0a2f95ab6e2e8",
-      "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
-      "url": "https://www.gcores.com/articles/223884",
+      "key": "fb6771647bd0c5e9",
+      "title": "《深空当铺：可能是偷的》现已实装圣诞节更新",
+      "url": "https://www.gcores.com/articles/223918",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -19,12 +19,12 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-23T03:25:36+00:00",
+      "published": "2026-12-24T01:35:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。 游戏介绍 《智龙迷城》系列最新作《TASK BAR & DRAGONS》是一款不干扰 PC 工作、可在桌面一角游玩的常驻型放置类防御游戏。无论是工作、看视频，还是玩其他游戏，只要保持启动，冒险就会在画面下方不断推进。 《智龙迷城》中大家熟悉的宠物与扭蛋龙，将以小巧可爱的 Q 版形象登场。组建属于自己的最强队伍后，宠物们便会接连出发攻略地下城。在电脑的一角，随时展开一场大冒险吧。 主要特色 1. 工作的最佳搭档！可在画面一角游玩的常驻设计 常驻于 PC 桌面下方的小巧设计。无须停下手中的工作，就能在闲暇间隙观察冒险的进展。 2. 搭载融入背景的「透视模式」 支持透视显示，自然融入桌面壁纸与工作画面。可根据心情与工作环境自由切换风格。 3. 放置期间也不断变强 即使关闭游戏，金币也会持续累积，忙碌的玩家也能按照自己的节奏轻松推进游戏。 4. 放置×策略的自动防御，全自动进行的放置战斗 自动召唤出宠物们并展开战斗，接连突破地下城！小小画面中上演的大乱战不容错过。 5. 收集、养成、创造！丰富的收集、合成与养成要素 从地下城奖励的",
+      "summary_raw": "《深空当铺：可能是偷的》现已实装圣诞节更新。官方表示，这次小更新给大家带来了圣诞装饰、自动存档，以及一系列体验优化和问题修复。杰克逊博士终于发现了玩家倒买倒卖的小生意：从他那儿进的货，转头就按他自己加过价的价格卖回给他。博士表示，这门生意该收摊了。以下是本次更新的亮点及补丁说明： 装饰你的商店 小店的圣诞装饰上线了/打开“王尔德的人脉网络”升级界面，在新增的“装饰”标签页上，可以找到它们。店主们也可以把新增物品海报挂在店内，为小店增添一点节日氛围。 自动存档与手动存档 现在可以在设置中调整自动存档的时间间隔，也可以按 Esc 打开菜单，点击新增的 “手动存档\"按钮。两种存档方式都需要等到没有顾客排队时才能生效。",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -36,11 +36,11 @@
       },
       "members": [
         {
-          "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
-          "url": "https://www.gcores.com/articles/223884",
+          "title": "《深空当铺：可能是偷的》现已实装圣诞节更新",
+          "url": "https://www.gcores.com/articles/223918",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-23T03:25:36+00:00"
+          "published": "2026-12-24T01:35:00+00:00"
         }
       ],
       "score": 30,
@@ -66,42 +66,276 @@
           "value": 0
         }
       ],
-      "topic": "战斗设计",
+      "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 2.976366658611111,
+      "age_hours": 4.957559759444444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。\n《智龙迷城》系列最新作《TASK BAR & DRAGONS》是一款不干扰 PC 工作、可在桌面一角游玩的常驻型放置类防御游戏。无论是工作、看视频，还是玩其他游戏，只要保持启动，冒险就会在画面下方不断推进。\n《智龙迷城》中大家熟悉的宠物与扭蛋龙，将以小巧可爱的 Q 版形象登场。组建属于自己的最强队伍后，宠物们便会接连出发攻略地下城。在电脑的一角，随时展开一场大冒险吧。\n常驻于 PC 桌面下方的小巧设计。无须停下手中的工作，就能在闲暇间隙观察冒险的进展。\n支持透视显示，自然融入桌面壁纸与工作画面。可根据心情与工作环境自由切换风格。\n即使关闭游戏，金币也会持续累积，忙碌的玩家也能按照自己的节奏轻松推进游戏。\n自动召唤出宠物们并展开战斗，接连突破地下城！小小画面中上演的大乱战不容错过。\n5. 收集、养成、创造！丰富的收集、合成与养成要素\n从地下城奖励的蛋与宝箱中，获得新宠物与道具！一点一滴积累，强化属于自己的队伍。\n用收集到的金币加强基地，将陆续解锁让养成与战斗更加便利的新功能！\n同时队伍编队名额也会增加，可率领更多宠物，享受魄力十足的战斗。",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "《深空当铺：可能是偷的》实装圣诞节更新",
+      "what": "《深空当铺：可能是偷的》推出圣诞节更新，加入圣诞装饰、可调间隔的自动存档和手动存档，并带来体验优化与问题修复；存档需在无顾客排队时生效。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "9e2202d3a76f339b",
+      "title": "《空洞骑士：丝之歌》“钢铁杀手”DLC将于2027年推出",
+      "url": "https://www.gcores.com/articles/223920",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "机核"
+      ],
+      "published": "2026-12-24T01:20:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Team Cherry 于日前公开了《空洞骑士：丝之歌》的第二个扩展内容“钢铁杀手”，将于2027年推出。 在“钢铁杀手”中，沉睡的利刃已经苏醒，三名致命刺客将成为玩家的对手。据悉，本次扩展将带来新的头目战和扩充武器库的新工具，以及 Christopher Larkin 创作的新配乐。",
+      "rss_content": "",
+      "content_kind": "rss_summary",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "《空洞骑士：丝之歌》“钢铁杀手”DLC将于2027年推出",
+          "url": "https://www.gcores.com/articles/223920",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-24T01:20:00+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 5.207559759444444,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "《空洞骑士：丝之歌》第二扩展“钢铁杀手”定于2027年推出",
+      "what": "Team Cherry 公布《空洞骑士：丝之歌》第二个扩展内容“钢铁杀手”，计划2027年推出。该扩展将加入三名刺客对手、新头目战、扩充武器库的新工具，以及 Christopher Larkin 创作的新配乐。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "cf34fca6a76a707c",
+      "title": "Fight Demons & Confess Your Sins as a Forsaken Nun in This Blasphemous-Style 2D Survival Horror",
+      "url": "https://80.lv/articles/fight-demons-confess-your-sins-as-a-forsaken-nun-in-this-blasphemous-style-2d-survival-horror/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-23T19:49:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Aria is just a nun seeking salvation in a decaying, violent world.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Fight Demons & Confess Your Sins as a Forsaken Nun in This Blasphemous-Style 2D Survival Horror",
+          "url": "https://80.lv/articles/fight-demons-confess-your-sins-as-a-forsaken-nun-in-this-blasphemous-style-2d-survival-horror/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-23T19:49:00+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 10.72422642611111,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Fight Demons & Confess Your Sins as a Forsaken Nun in This Blasphemous-Style 2D Survival Horror\nAria is just a nun seeking salvation in a decaying, violent world.\nMETAMORPHOSIS is an absolutely surreal and gorgeously horrifying 2D survival horror where you play as Aria, a forsaken nun seeking salvation in a decaying, violent world. You must confess your sins and fight demons both inside and around you on the excruciatingly tough path to absolution.\nThe game is set in a future where humanity ultimately failed itself, collapsing into the abyss due to never-ending war and decay. The world is dead, and Aria falls into its depths, hoping for one thing – to find salvation amid this horror and chaos.\nluxan\nluxan\nluxan\nThe world around the lonely nun is full of violence, and you have to lead her through the mortifying, indescribable dangers of this nightmare that seems to drag on forever. You must fight grotesque, ruthless, blood-hungry enemies in high-risk combat.\nBetween intense battles, you can explore large, interconnected areas with hidden pathways, solve puzzles, and manage your precious resources along the way. You'll find familiar spaces from before humanity destroyed the world around – there are divine systems left behind, so make sure to confess your sins before it's too late to be saved, but be careful because you never know who might be listening.\nThe release date for METAMORPHOSIS has not been revealed yet, but you can wishlist the game and join the playtest on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《智龙迷城》新作《TASK BAR & DRAGONS》开启Steam抢先体验",
-      "what": "GungHo宣布《智龙迷城》系列新作《TASK BAR & DRAGONS》于2026年12月23日在Steam开启抢先体验。该作为桌面常驻型放置防御游戏，基本游玩免费并含内购，支持透视显示、离线累积金币、自动战斗及宠物收集养成。",
+      "title_cn": "《METAMORPHOSIS》：修女在衰败世界中的2D生存恐怖",
+      "what": "80.lv介绍2D生存恐怖游戏《METAMORPHOSIS》：玩家扮演被遗弃的修女Aria，在人类因战争与衰败而崩溃的未来世界中战斗、探索、解谜并管理资源，通过忏悔寻求救赎。游戏尚未公布发售日期，Steam可加入愿望单并参与试玩。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "steam-slay-the-spire",
-      "source_url": "https://store.steampowered.com/news/app/646570/",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "926d277536242126",
+      "title": "Civilization Meets Slay the Spire in DeckTerra, Now in Early Access",
+      "url": "https://80.lv/articles/civilization-meets-slay-the-spire-in-deckterra-now-in-early-access/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-23T15:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Solo developer Murray Smith has launched DeckTerra in Early Access on Steam, a game that puts the empire building of Civilization together with the deckbuilding of Slay the Spire. It has been almost two years in the making.",
+      "rss_content": "",
+      "content_kind": "rss_summary",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Civilization Meets Slay the Spire in DeckTerra, Now in Early Access",
+          "url": "https://80.lv/articles/civilization-meets-slay-the-spire-in-deckterra-now-in-early-access/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-23T15:00:00+00:00"
+        }
+      ],
+      "score": 30,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 15.540893092777777,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "DeckTerra登陆Steam抢先体验：融合文明建设与卡牌构筑",
+      "what": "独立开发者Murray Smith在Steam推出抢先体验游戏DeckTerra，将《文明》式的帝国建设与《杀戮尖塔》式的卡牌构筑结合，开发历时近两年。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "steam-no-mans-sky",
+      "source_url": "https://store.steampowered.com/news/app/275850/",
       "platform": "steam",
       "evidence_kind": "official_announcement",
       "requires_transcript": false,
-      "key": "a9b1ff8a07e14888",
-      "title": "The Neowsletter - December 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753560",
+      "key": "af283d87d4804923",
+      "title": "Celebrating our 7th Labor of Love Nomination with Anniversary Expedition Redux",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754882",
       "lang": "en",
       "tier": 1,
       "tier_weight": 18,
       "coverage": 1,
       "sources": [
-        "Steam · Slay the Spire"
+        "Steam · No Man's Sky"
       ],
-      "published": "2026-12-23T02:07:44+00:00",
+      "published": "2026-12-23T11:08:30+00:00",
       "undated": false,
       "published_precision": "timestamp",
-      "summary_raw": "Happy Neowlidays, Slayers--it's the last Neowsletter of the year!! 2026 has been a whirlwind of a year for our team and we want to thank everyone yet again for all of the passion you've shown for our little game called Slay the Spire 2 . From streams to memes to strategy guides to cosplays to fanart to mods, all of your creations have made our time crafting this world that much more fun. Not to mention your feedback, which has been helping us immensely in our construction of this new Spire! The team is now on our holiday break but we're excited to catch up on everything you all create and disc",
-      "rss_content": "Happy Neowlidays, Slayers--it's the last Neowsletter of the year!! 2026 has been a whirlwind of a year for our team and we want to thank everyone yet again for all of the passion you've shown for our little game called Slay the Spire 2 . From streams to memes to strategy guides to cosplays to fanart to mods, all of your creations have made our time crafting this world that much more fun. Not to mention your feedback, which has been helping us immensely in our construction of this new Spire! The team is now on our holiday break but we're excited to catch up on everything you all create and discover while we're gone. Speaking of fan creations, thank you to our modders for your patience during the recent pause on Steam Workshop mod approvals. We've now implemented a new system to mitigate security issues with mods going forward (for both StS2 and StS1), which comes with a new set of modding rules that you can view on our site here . Now it's time to curl up with some Very Hot Cocoa and dig into the rest of this Neowsletter! Q&A with C&A KingsWit asks: I had a question about the usage of randomized enemy intents in Slay the Spire (by which I mean an enemy has multiple possible potential moves as opposed to a fixed order—think Jaw Worm Vs. NIbbit). In the original game enemies frequently had randomized intents (77% of them did, including 70% of elites and 60% of bosses) while in Slay the Spire 2 randomized intents are much rarer (only 20% of enemies do, including 8% of elites and 0% bosses). I'm super curious to know what caused your design philosophy of enemies to shift so strongly away from randomized intents, particularly for bosses? Casey: Many people found that the randomized intents added too much chaos/unfairness during combats so we scaled back on them. We have quite a bit more chaos-inducing things in Slay the Spire 2 like Afflictions (when your cards are modified for that combat) and a larger variance of Status cards so this is sort of our way to balance that. --- Waddle asks: Me and a friend were talking about the Necrobinder’s dialogue with the Architect at the end of a run and it raised an important question that we couldn’t settle on an answer to. How much do the playable characters remember after being revived by Neow? Slay the Spire 1 implied they didn’t remember previous runs through stuff like the Ranwid event, and the Cursed Tome says that they only remember fragments of their past selves when they get resurrected. Slay the Spire 2 seems to corroborate this, with the Necrobinder giving the same speech to the Architect every time and being surprised when he knows what she’s going to say. So if they aren’t supposed to remember much of their past when they get resurrected, then why is the Regent seemingly an exception to that? He has dialogue with several of the Ancients where he mentions being there before and remembering them. So is he specifically just immune to the amnesia? Or can all of them remember previous runs now and the Necrobinder is just pulling an Inigo Montoya? Casey: His highness has an untaintable Astral Memory. --- Joseph asks: I'm wondering, was the Blitz mode added in the new update inspired in any way by Deadlock's Street Brawl? They're very similar in that they both allow you to focus only on building and immediate gameplay (micro) while eliminating larger choices and strategy elements from the game. I also remember reading in a Neowsletter earlier that the old Doormaker boss was inspired by Deadlock's Doorman Casey: A keen observation, Joseph! Yes, I play a lot of Deadlock but as an old man (I kid, I'm still a youthful 38 year old boy), many of the folks I play with aren't as try hard anymore so we Street Brawl. Thinking about this and my ~1 hour Slay the Spire runs, I desired a shorter casual mode. --- A fan asks: I'm a big fan of Slay the Spire 2! I’ve really been enjoying the “More Animation” mods for several characters on the Steam Workshop. The extra animations add so much personality and make playing those characters even more fun. Are there any plans to add more character animations and visual effects to the base game in future updates? I’d love to see more of these touches in the official game. Casey: We tend to focus on extra animations/VFX when we're more in a \"Content Lock\" or \"Feature Complete\" part of development. --- Jar of Gibbons asks: Was the fact that the very first line of the card \"Sneaky\" says \"Sly\" a reference to Anthony's username SneakySly? I have to assume you designed the \"Sly\" mechanic and realized you couldn't resist throwing in an Easter egg reference. Maybe the username even helped you brainstorm the name for the Sly keyword? Casey: We be cheeky sometimes. --- Casey asks: Anthony you didn't answer any questions this time around. Uhh, do you wanna share your Holiday plans with us or something? Anthony: no Casey: >:( Steam Awards 2026 We are very excited that Slay the Spire 2 has been nominated for not just one but TWO Steam Awards this year!! Thank you very much to everyone who nominated us for the Best Handheld and Just 5 More Minutes awards; if we could get your vote for one or both of those categories we would be even more excited and very grateful. :) You can cast your vote right here ! Slaying the Screen We may not have taken a trophy home at The Game Awards but we did have something special for you all! As you may have already heard, something very exciting was revealed... Slay the Spire will be in Secret Level Season 2 on Prime, arriving Summer 2027!! While we can't share too much more right now, be sure to stay tuned for more details! Merch Madness You still have a chance to grab your very own Byrdpip plushie or Silent hoodie, now until December 31st ! And what's more: there's now a stretch goal to get a bonus holo sticker of the Byrdonis Egg card which will be included in all orders if met! Grab them here while you can! Mega Critmas! Brrr... do you feel that? It must be that time of year again... time to wish your fellow Slayers a Mega Critmas! That's right, much like with October's Mega Crit-or-Treat, our Discord hosts an annual event where community members can share their holiday-themed Spire creations in exchange for a special limited-time role. Eligible submissions include fanart, costumes, decorations, recipes, mods, or anything else suitably festive or wintery! This year's event lasts until Monday, January 4, so participate while you can! Also: looking for a way to incorporate the Spire into your home this Critmas season? Display this classic Slay the Spire Yule Log on your TV (or any screen) to transform any room into a cozy, festive rest site. It even features jingly renditions of StS1 boss themes!! Mapsterpieces The return of the beloved map drawing segment is here, so let's check it out! Adorable doodles of The Fool and friends by Whimsical_existence ! A very cute Tanx illustration from Valonide ! Spire-y holiday wishes from one of the community's most dedicated map artists, MS32 ! Connections Section Warm up with this month's Slay the Spire Connections puzzle! Community Corner Thank you to AlmightyJanitor for this month's festive cover image! Thank you to our runner ups Ash IThink, Child of the Stars, EightByteOwl, tecanec, Agata, and Aliza for these other beautiful, cozy submissions! Next month's theme is: Happy Neow Year! If you'd like to submit your art for consideration, reminder that it must be submitted to us via fanmail@megacrit.com or in our Discord's fanart channel, have dimensions of 800x450px, feature no text, and leave room for a title! Please make your submission by Friday, January 8th. Now let's take a look at some Fool-ish community highlights from the past month! Possibly the first-ever Fool cosplay (posted just a week after the big beta patch dropped) by Sapp ! This vibrant, cute art of The Fool by Bloopee ! This amazing extra animation mod for The Fool by page_ ! That's a wrap on this Neowsletter; see you all again in the new year!!",
+      "summary_raw": "[p]Hello,[/p][p]Wow, what a year! If you'd have told us 10 years ago that our tiny team would still be able to work on this game we love so much and be enjoying one of the nicest communities in gaming, we'd struggle to believe you.[/p] [p]This year has been another massive year for the team, from the industriousness of REMNANT , the zany creature battling of XENO ARENA , the large scale space battles of THE SWARM to the spooky vibes of FORSAKEN and the complete space overhaul of COSMOS . [/p] [p]We even managed to release a fully fledged iOS version and are super-proud of this major technical ",
+      "rss_content": "[p]Hello,[/p][p]Wow, what a year! If you'd have told us 10 years ago that our tiny team would still be able to work on this game we love so much and be enjoying one of the nicest communities in gaming, we'd struggle to believe you.[/p] [p]This year has been another massive year for the team, from the industriousness of REMNANT , the zany creature battling of XENO ARENA , the large scale space battles of THE SWARM to the spooky vibes of FORSAKEN and the complete space overhaul of COSMOS . [/p] [p]We even managed to release a fully fledged iOS version and are super-proud of this major technical achievement. iPhone and iPad owners can play the free trial now .[/p] [p]In amongst all that we obviously had the chance to celebrate our 10th Anniversary. Such was the speed of updates, that the special \"Our Journey Continues\" anniversary expedition we put out in the shadow of COSMOS was easy to miss.[/p][p] [/p][p]Each milestone of this expedition represents one of the forty or so major updates that we have released since the initial launch in 2016 and comes complete with a brief audio commentary from me about what was going on at the time, and some of the inspiration and challenges behind each moment. [/p][p][/p][p]A lot of work went into it and we're pleased to be able to bring it back as part of No Man's Sky's now-traditional expedition redux season.[/p][p] [/p][p]As ever, the \"Our Journey Continues\" expedition comes complete with limited-time rewards, including an exclusive Golden Rasamama S36 starter ship and a vintage Sentinel Interceptor. The expedition redux starts today and continues until 6th January.[/p][p] We are proud to have been nominated for the Labor of Love category in the Steam Awards on seven different occasions and, although we have been blessed with several other award wins over the past 10 years (including 2 TGAs and 2 BAFTAs), a Labor of Love win still eludes us. Given that it's voted for by the Steam community, it would mean the world to us to finally secure some Valve silverware![/p][p][/p][p]If you've ever enjoyed the No Man's Sky universe over the past 10 years, please consider putting a tick in our box.[/p][p] [/p][p]The team have already started work on next year's content and an exciting 2027 is planned.[/p][p]Our journey continues.[/p][p]Sean[/p]",
       "content_kind": "official_announcement_body",
       "category": "games",
       "pool": "main",
@@ -114,11 +348,11 @@
       },
       "members": [
         {
-          "title": "The Neowsletter - December 2026",
-          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753560",
-          "source": "Steam · Slay the Spire",
+          "title": "Celebrating our 7th Labor of Love Nomination with Anniversary Expedition Redux",
+          "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754882",
+          "source": "Steam · No Man's Sky",
           "lang": "en",
-          "published": "2026-12-23T02:07:44+00:00"
+          "published": "2026-12-23T11:08:30+00:00"
         }
       ],
       "score": 28,
@@ -146,283 +380,41 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 4.274144436388888,
+      "age_hours": 19.39922642611111,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Happy Neowlidays, Slayers--it's the last Neowsletter of the year!! 2026 has been a whirlwind of a year for our team and we want to thank everyone yet again for all of the passion you've shown for our little game called Slay the Spire 2 . From streams to memes to strategy guides to cosplays to fanart to mods, all of your creations have made our time crafting this world that much more fun. Not to mention your feedback, which has been helping us immensely in our construction of this new Spire! The team is now on our holiday break but we're excited to catch up on everything you all create and discover while we're gone. Speaking of fan creations, thank you to our modders for your patience during the recent pause on Steam Workshop mod approvals. We've now implemented a new system to mitigate security issues with mods going forward (for both StS2 and StS1), which comes with a new set of modding rules that you can view on our site here . Now it's time to curl up with some Very Hot Cocoa and dig into the rest of this Neowsletter! Q&A with C&A KingsWit asks: I had a question about the usage of randomized enemy intents in Slay the Spire (by which I mean an enemy has multiple possible potential moves as opposed to a fixed order—think Jaw Worm Vs. NIbbit). In the original game enemies frequently had randomized intents (77% of them did, including 70% of elites and 60% of bosses) while in Slay the Spire 2 randomized intents are much rarer (only 20% of enemies do, including 8% of elites and 0% bosses). I'm super curious to know what caused your design philosophy of enemies to shift so strongly away from randomized intents, particularly for bosses? Casey: Many people found that the randomized intents added too much chaos/unfairness during combats so we scaled back on them. We have quite a bit more chaos-inducing things in Slay the Spire 2 like Afflictions (when your cards are modified for that combat) and a larger variance of Status cards so this is sort of our way to balance that. --- Waddle asks: Me and a friend were talking about the Necrobinder’s dialogue with the Architect at the end of a run and it raised an important question that we couldn’t settle on an answer to. How much do the playable characters remember after being revived by Neow? Slay the Spire 1 implied they didn’t remember previous runs through stuff like the Ranwid event, and the Cursed Tome says that they only remember fragments of their past selves when they get resurrected. Slay the Spire 2 seems to corroborate this, with the Necrobinder giving the same speech to the Architect every time and being surprised when he knows what she’s going to say. So if they aren’t supposed to remember much of their past when they get resurrected, then why is the Regent seemingly an exception to that? He has dialogue with several of the Ancients where he mentions being there before and remembering them. So is he specifically just immune to the amnesia? Or can all of them remember previous runs now and the Necrobinder is just pulling an Inigo Montoya? Casey: His highness has an untaintable Astral Memory. --- Joseph asks: I'm wondering, was the Blitz mode added in the new update inspired in any way by Deadlock's Street Brawl? They're very similar in that they both allow you to focus only on building and immediate gameplay (micro) while eliminating larger choices and strategy elements from the game. I also remember reading in a Neowsletter earlier that the old Doormaker boss was inspired by Deadlock's Doorman Casey: A keen observation, Joseph! Yes, I play a lot of Deadlock but as an old man (I kid, I'm still a youthful 38 year old boy), many of the folks I play with aren't as try hard anymore so we Street Brawl. Thinking about this and my ~1 hour Slay the Spire runs, I desired a shorter casual mode. --- A fan asks: I'm a big fan of Slay the Spire 2! I’ve really been enjoying the “More Animation” mods for several characters on the Steam Workshop. The extra animations add so much personality and make playing those characters even more fun. Are there any plans to add more character animations and visual effects to the base game in future updates? I’d love to see more of these touches in the official game. Casey: We tend to focus on extra animations/VFX when we're more in a \"Content Lock\" or \"Feature Complete\" part of development. --- Jar of Gibbons asks: Was the fact that the very first line of the card \"Sneaky\" says \"Sly\" a reference to Anthony's username SneakySly? I have to assume you designed the \"Sly\" mechanic and realized you couldn't resist throwing in an Easter egg reference. Maybe the username even helped you brainstorm the name for the Sly keyword? Casey: We be cheeky sometimes. --- Casey asks: Anthony you didn't answer any questions this time around. Uhh, do you wanna share your Holiday plans with us or something? Anthony: no Casey: >:( Steam Awards 2026 We are very excited that Slay the Spire 2 has been nominated for not just one but TWO Steam Awards this year!! Thank you very much to everyone who nominated us for the Best Handheld and Just 5 More Minutes awards; if we could get your vote for one or both of those categories we would be even more excited and very grateful. :) You can cast your vote right here ! Slaying the Screen We may not have taken a trophy home at The Game Awards but we did have something special for you all! As you may have already heard, something very exciting was revealed... Slay the Spire will be in Secret Level Season 2 on Prime, arriving Summer 2027!! While we can't share too much more right now, be sure to stay tuned for more details! Merch Madness You still have a chance to grab your very own Byrdpip plushie or Silent hoodie, now until December 31st ! And what's more: there's now a stretch goal to get a bonus holo sticker of the Byrdonis Egg card which will be included in all orders if met! Grab them here while you can! Mega Critmas! Brrr... do you feel that? It must be that time of year again... time to wish your fellow Slayers a Mega Critmas! That's right, much like with October's Mega Crit-or-Treat, our Discord hosts an annual event where community members can share their holiday-themed Spire creations in exchange for a special limited-time role. Eligible submissions include fanart, costumes, decorations, recipes, mods, or anything else suitably festive or wintery! This year's event lasts until Monday, January 4, so participate while you can! Also: looking for a way to incorporate the Spire into your home this Critmas season? Display this classic Slay the Spire Yule Log on your TV (or any screen) to transform any room into a cozy, festive rest site. It even features jingly renditions of StS1 boss themes!! Mapsterpieces The return of the beloved map drawing segment is here, so let's check it out! Adorable doodles of The Fool and friends by Whimsical_existence ! A very cute Tanx illustration from Valonide ! Spire-y holiday wishes from one of the community's most dedicated map artists, MS32 ! Connections Section Warm up with this month's Slay the Spire Connections puzzle! Community Corner Thank you to AlmightyJanitor for this month's festive cover image! Thank you to our runner ups Ash IThink, Child of the Stars, EightByteOwl, tecanec, Agata, and Aliza for these other beautiful, cozy submissions! Next month's theme is: Happy Neow Year! If you'd like to submit your art for consideration, reminder that it must be submitted to us via fanmail@megacrit.com or in our Discord's fanart channel, have dimensions of 800x450px, feature no text, and leave room for a title! Please make your submission by Friday, January 8th. Now let's take a look at some Fool-ish community highlights from the past month! Possibly the first-ever Fool cosplay (posted just a week after the big beta patch dropped) by Sapp ! This vibrant, cute art of The Fool by Bloopee ! This amazing extra animation mod for The Fool by page_ ! That's a wrap on this Neowsletter; see you all again in the new year!!",
+      "body": "[p]Hello,[/p][p]Wow, what a year! If you'd have told us 10 years ago that our tiny team would still be able to work on this game we love so much and be enjoying one of the nicest communities in gaming, we'd struggle to believe you.[/p] [p]This year has been another massive year for the team, from the industriousness of REMNANT , the zany creature battling of XENO ARENA , the large scale space battles of THE SWARM to the spooky vibes of FORSAKEN and the complete space overhaul of COSMOS . [/p] [p]We even managed to release a fully fledged iOS version and are super-proud of this major technical achievement. iPhone and iPad owners can play the free trial now .[/p] [p]In amongst all that we obviously had the chance to celebrate our 10th Anniversary. Such was the speed of updates, that the special \"Our Journey Continues\" anniversary expedition we put out in the shadow of COSMOS was easy to miss.[/p][p] [/p][p]Each milestone of this expedition represents one of the forty or so major updates that we have released since the initial launch in 2016 and comes complete with a brief audio commentary from me about what was going on at the time, and some of the inspiration and challenges behind each moment. [/p][p][/p][p]A lot of work went into it and we're pleased to be able to bring it back as part of No Man's Sky's now-traditional expedition redux season.[/p][p] [/p][p]As ever, the \"Our Journey Continues\" expedition comes complete with limited-time rewards, including an exclusive Golden Rasamama S36 starter ship and a vintage Sentinel Interceptor. The expedition redux starts today and continues until 6th January.[/p][p] We are proud to have been nominated for the Labor of Love category in the Steam Awards on seven different occasions and, although we have been blessed with several other award wins over the past 10 years (including 2 TGAs and 2 BAFTAs), a Labor of Love win still eludes us. Given that it's voted for by the Steam community, it would mean the world to us to finally secure some Valve silverware![/p][p][/p][p]If you've ever enjoyed the No Man's Sky universe over the past 10 years, please consider putting a tick in our box.[/p][p] [/p][p]The team have already started work on next year's content and an exciting 2027 is planned.[/p][p]Our journey continues.[/p][p]Sean[/p]",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《杀戮尖塔2》十二月通讯：敌人意图与模组规则调整",
-      "what": "Mega Crit 在《杀戮尖塔2》十二月通讯中说明，为降低战斗随机性，续作大幅减少随机敌人意图，并称以 Afflictions 和更多状态牌平衡混乱度；同时宣布 Steam 创意工坊模组审核恢复，并实施新的安全系统与模组规则。",
+      "title_cn": "《无人深空》十周年远征返场并回顾年度更新",
+      "what": "Hello Games 宣布《无人深空》十周年“Our Journey Continues”远征返场，持续至1月6日，含限时奖励；公告回顾了 REMNANT、XENO ARENA、THE SWARM、FORSAKEN、COSMOS 等更新及 iOS 版发布，并呼吁玩家为 Steam 奖项投票。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "228780ce5221078e",
-      "title": "Destiny Mobile Game Shutting Down Less Than 18 Months After Launch",
-      "url": "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 2,
-      "sources": [
-        "80.lv",
-        "GamesIndustry"
-      ],
-      "published": "2026-12-22T13:36:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Destiny: Rising was nominated for Best Mobile Game at The Game Awards 2025, just a few months after its release.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Destiny Mobile Game Shutting Down Less Than 18 Months After Launch",
-          "url": "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-22T13:36:00+00:00"
-        },
-        {
-          "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
-          "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-22T11:00:00+00:00"
-        }
-      ],
-      "score": 25,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 3
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 16.803033325277777,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Destiny Mobile Game Shutting Down Less Than 18 Months After Launch\nDestiny: Rising was nominated for Best Mobile Game at The Game Awards 2025, just a few months after its release.\nNetEase Games has stated that its free-to-play mobile shooter Destiny: Rising will be closed in February. A player on Reddit shared an in-game message stating that the title will \"officially cease operations on February 21, 2027, at 23:00 (PST, UTC-8).\"\nNetEase\nThe game was taken off the Apple and Google stores, and new registrations and top-ups have been turned off since December 20. Existing account holders may continue to play until the server goes offline. The announcement does not state why the game is being closed, and there is no information on refunds or compensation from NetEase.\nDestiny: Rising is not a mobile version of Destiny 2. In October 2024, NetEase unveiled the game as a new title developed and published by NetEase Games and officially licensed by the Destiny franchise creator, Bungie. The game was released on iOS and Android on August 28, 2025. It is a new story set in an alternate timeline of Destiny after the Dark Age. The game can be played both in first person and third person.\nOnly Destiny: Rising is affected by this. Destiny 2 is still available and active despite Bungie stopping all live-service updates after June 9, 2026.\nIn December, at The Game Awards 2025, Destiny: Rising was nominated for Best Mobile Game along with Persona 5: The Phantom X, Sonic Rumble, Umamusume: Pretty Derby, and Wuthering Waves. This, unfortunately, didn't help its fate.\nAppMagic estimated that in the first six days of release, the game made about $2 million in gross player spending on the App Store and had over 1 million installs.\nA later report mentions AppMagic suggesting $10.2 million in gross player spending on the App Store and Google Play in the first month.\nNetEase Games\nThere is another season coming. Season 7, Season of Afterglow, starts after maintenance on December 24 and continues till the game closes. Save Point Gaming reports that the season introduces a six-player mode, Showdown on the Leviathan.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nKeep reading\nMore on Destiny and recent game shutdowns",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "网易《Destiny: Rising》宣布将于2027年2月停服",
-      "what": "网易宣布免费移动射击游戏《Destiny: Rising》将于2027年2月21日停服，游戏已从应用商店下架并停止新注册与充值；公告未说明停服原因，也未提及退款或补偿。该作2025年8月上线，曾获TGA 2025最佳移动游戏提名。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-531f01f744",
-      "source_url": "https://unity.com/blog/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "9baabb69a6ad9746",
-      "title": "What is a roguelike game?",
-      "url": "https://unity.com/blog/what-is-a-roguelike-game",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "Unity"
-      ],
-      "published": "2026-12-22T00:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "A roguelike is a game of short runs, random levels and permadeath. Learn how roguelike games work, how roguelites differ, and how to plan your first one.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "What is a roguelike game?",
-          "url": "https://unity.com/blog/what-is-a-roguelike-game",
-          "source": "Unity",
-          "lang": "en",
-          "published": "2026-12-22T00:00:00+00:00"
-        }
-      ],
-      "score": 23,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 30.403033325277775,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "What is a roguelike game?\nUnity Team - Unity Technologies\nKey takeaways\n• A roguelike is a game played in short runs through randomly generated levels, where dying ends the run and you start over.\n• A roguelite keeps that run structure but lets some progress, like upgrades or unlocks, carry over between runs.\n• Roguelikes stay fresh because each run is different, so every failed attempt teaches you something for the next one.\n• Planning a roguelike comes down to two choices: what changes between runs and what the player keeps after their character dies.\nA roguelike is a video game made of short, repeatable runs through randomly generated levels. When your character dies, the run ends and you start again from the beginning, usually on a different map. If you’ve lost an evening to a roguelike video game and wondered what it would take to make your own, you can try describing your idea in Unity Spark, the browser-based AI game creation tool from Unity.\nThe confusing part is the vocabulary. Store pages and reviews use “roguelike” and “roguelite” for games that play quite differently, and players argue about which label fits which game. Below, you’ll find where the term comes from, the features the genre is built on, how roguelites differ, and the decisions you’ll face if you plan one yourself.\nWhere does the word roguelike come from?\nThe name means “like Rogue.” Rogue was a 1980 game from Epyx, Inc. in which you explored a dungeon in search of a magic amulet. The layout, the monsters, and the treasure were placed at random each time you played, and if your character died, your progress was wiped and you started again from the top.\nOther games built on the same ideas followed. NetHack, released in 1987 by the NetHack Development Team, is still held up as one of the finest examples. In 2008, players and developers at the International Roguelike Development Conference wrote the Berlin Interpretation, a list of high-value and low-value features for scoring how roguelike a game is. Random generation, permadeath, and turn-based play sit near the top of that list. Text-character graphics and dungeons of connected rooms and corridors sit lower down.\nWhat makes a game a roguelike?\nMost games called roguelikes today share a handful of features, even when they look nothing like Rogue. Unity Learn’s Game Genres tutorial sums the genre up as procedural generation, permanent death, and a run-based structure:\n- Procedural generation: The game builds its levels, enemy placement, and loot from rules each time, so no two runs share the same map.\n- Permadeath: When your character dies, they’re gone. You don’t reload a save; you start a new run.\n- Runs: A run is one attempt, start to finish. It ends in a win or, far more often, a death, and the game is designed to be played again and again.\n- Resource management: Health, items, and currency are limited inside a run, so every choice about what to use, and when, matters.\nClassic roguelikes like NetHack are also turn-based. Many newer games swap that for real-time action, platforming, or card battles and keep the run structure. Genre labels mix freely now, and most modern games are hybrids, so one game can be a roguelike and an action platformer at once.\nRoguelike vs. roguelite: what’s the difference?\nThe short answer: In a roguelite, some progress survives death. A roguelite keeps the runs, the random levels, and the restarts, but lets you carry something forward, such as permanent upgrades, new weapons, or characters you’ve unlocked. This is often called meta-progression: growth that happens outside a single run.\nIn a strict roguelike, the only thing you keep is what you learned. Each run starts at zero, and winning depends on your skill and the luck of the map.\nIn practice, the line is blurry. Plenty of games sold as roguelikes have meta-progression, which makes them roguelites by the stricter definition, and some developers simply pick the label they think will draw players in. If you’re planning a game, don’t spend long on the label. The useful question is what, if anything, the player keeps when a run ends.\nWhy do players keep starting new runs?\nEvery roguelike turns on the same loop: start a run, explore, fight, collect what you can, die or win, and start again. Unity’s guide to finding your core game loop asks what makes a player want to play one more time. In a roguelike, that question is the whole design.\nVariety is the first answer. Because the levels and items change every run, the next attempt could go differently, and players want to find out how. A roguelike that plays the same way each time loses its pull quickly.\nLearning is the second. A death costs you the run, but you come away knowing which enemy to avoid or which item to save, so even a bad run leaves you better prepared. Roguelites add a third reason on top: the upgrades you bring back make each run a little easier.\nWhy are roguelikes a good fit for first-time game builders and small teams?\nRoguelikes suit small teams, solo devs, and first-time game builders because randomness does the work that content normally does. A handful of rooms, enemies, and items can recombine into runs that feel different every time, so you don’t need hours of hand-built levels to keep players coming back.\nA traditional adventure game needs every level designed, tested, and polished one at a time. A roguelike needs a good set of building blocks and rules for how they fit together. You spend your time on the rules, and the game multiplies the result.\nTesting is easier too. Runs are short and the core loop repeats, so you can play through your game many times in a day and find problems fast.\nRandom generation has its own problems, of course. It can produce unfair or boring runs, and balancing a game where no two playthroughs match is hard. If your building blocks are too similar, players notice the pattern after a few runs. You make fewer assets, but you do more tuning.\nFor a first project, that trade is usually worth it. Start small: one character, a few room types, a handful of enemies. Get it playable, then add variety.\nHow do you plan your first roguelike?\nWhen you make a roguelike, you design the rules that build each level, which changes how you plan. These are the decisions worth making before you build:\n- Pick the core action. Decide the one thing players do most: jump, fight, match or explore. The core game loop guide helps you put it in a single sentence.\n- Decide what changes between runs. Room layouts, enemy types, item drops, or all of them. Every extra source of variety is more to build and test, so a good place to start is a small set of rooms that shuffle into a new order each run.\n- Decide what the player keeps after dying. When a run ends, does everything reset, or do some upgrades, weapons, or characters carry over to the next run? If they keep nothing, you’re making a roguelike, and most of your effort goes into making each run feel different. If they keep upgrades, you’re making a roguelite, and you’ll also need to plan how much stronger players get across runs, so the game doesn’t turn into a grind or get too easy.\n- Decide how a run ends. Set your win and lose conditions: reach the final room, beat a boss, survive a number of waves. Unity’s guide to rules, states, and win conditions covers how to define them.\n- Write it on one page. A roguelike’s systems can grow fast. A one-page design document keeps the first version small enough to finish.\nMore systems don’t automatically make a better roguelike. In our profile of Old Skull Games’s roguelike dungeon crawler Cryptical Path, the team described stacking feature on feature before realizing that extra mechanics weren’t adding depth. Their turning point came from a frustration they saw in the genre, players having little control over a random path, which they answered by letting players place their own rooms and build their own route.\nHow can you build a roguelike game in Unity Spark?\nUnity Spark is an AI browser-based game creation tool from Unity. You describe the game you want in a chat, and Unity Spark builds it with artist-created assets from the Unity Asset Store or assets it generates for you. You then shape it further, by asking for changes or by making them yourself, and you can publish it to Unity Play or Playground so other people can play it.\nA good first prompt might cover who you play as, where the game happens, what you do, how you win or lose, and how it should look. For a small roguelike, that might read:\nA top-down roguelike game where I play an explorer carrying a lantern through a flooded crypt. The rooms come in a different order every time I start. I collect coins and dodge skeletons. If I’m hit three times, the run ends and I go back to the entrance. Dark, moody pixel art.\nYour first version won’t be perfect, and it doesn’t need to be. Play it, notice what feels off, and change one thing at a time, so you can tell which change fixed it (or broke it). Unity’s beginner’s guide to Unity Spark walks through the screen and each step.\nWhy roguelikes reward early playtesting\nRoguelikes make one game design habit impossible to skip: build something small, play it many times, and change it based on what you see. Because every run is different, one playthrough tells you very little. Play plenty of runs yourself, then watch someone else play a few. Unity’s guide on how to playtest your first video game covers how to run those sessions and act on what you learn.\nFAQ\nWhat does roguelike mean?\nRoguelike means a game that is like Rogue, a dungeon-crawler game from 1980. Today the term describes games built on short runs, randomly generated levels, and permadeath, where dying sends you back to the start.\nWhat is permadeath in games?\nPermadeath in games means that when your character dies, they’re gone for good. You can’t reload a save, so you start a new run from the beginning.\nHow do you make a roguelike?\nYou make a roguelike by deciding what players do most, ",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "Unity解读Roguelike定义、设计取舍与制作方法",
-      "what": "Unity团队文章介绍Roguelike的起源与核心特征，区分Roguelike与Roguelite，并讨论随机生成、永久死亡、局内资源管理及跨局成长等设计选择，同时给出小团队制作与测试建议。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-531f01f744",
-      "source_url": "https://unity.com/blog/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "11ec8ddbab35c345",
-      "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
-      "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "Unity"
-      ],
-      "published": "2026-12-21T00:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Boyoung, Unity's head of APAC marketing, had never made a game. He used Unity Spark to turn his favorite childhood movie into one. Here's how.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
-          "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
-          "source": "Unity",
-          "lang": "en",
-          "published": "2026-12-21T00:00:00+00:00"
-        }
-      ],
-      "score": 23,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 54.403033325277775,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "How Boyoung turned a childhood memory into a game with Unity Spark\nUnity Team - Unity Technologies\nBoyoung is head of APAC marketing at Unity, and he had never made a game. He used Unity Spark to build a tribute to the movie his grandmother took him to see when he was ten.\nIt was summer vacation, and Boyoung was in fifth grade. His grandmother decided to take all of her grandkids to the theater: Boyoung, his brother, and his cousin. The movie she picked was a phenomenon in South Korea that year, and Boyoung badly wanted to see it. It was the first time she took him to a theater, and the last.\nHe loved the movie so much that he has since watched it more than 50 times. His grandmother has passed away, but that afternoon at the Daehan Theater in Seoul is the memory of her he holds onto most.\nThis year, Boyoung turned that memory into a video game. It's called 88 Mile Per Hour Run, a racing game inspired by that very first movie. He made it with Unity Spark, AI-native game creation platform for a new generation of creators.\nA Unity marketer who had never made a game\nBoyoung works at Unity, but not as a developer. He leads marketing for the Asia-Pacific region, and he is the first to say he isn't a game developer. \"There is a clear technical hurdle for me,\" he says.\nHe had tried to make something with the Unity Editor before and didn't get far. Making a game always sounded like something he would do someday, with someone else's help.\nUnity Spark changed that. Once he started, he realized he could build the thing in his head, and that was the part he enjoyed most.\nThe part that surprised him: it all happens in chat\nBoyoung says the most impressive part of Unity Spark was how little else he needed. He described his idea in a chat, Unity Spark built it, and he refined it the same way. When the game was ready, he published it from the same chat. He never left the conversation.\nFor someone who had given up on building games before, that was the difference. The idea in his head and the playable game on his screen were separated by a conversation, not a skill set.\nThree stages, and a family that beat them too fast\nBoyoung showed the game to his family first. They beat the stages quickly, faster than he could, so he made it harder. Stage 3 is now difficult enough that he only just clears it himself. His family immediately asked for more stages and more gameplay.\nHe also noticed something about himself. Since finishing the game, he keeps ending up back at his desk with Unity Spark open, wanting to build the next thing.\nWhat it changed about his day job\nMaking the game changed how Boyoung talks about Unity Spark at work. Before, he marketed Unity without ever having built a game himself, and he says that made it hard to explain the process to people who are just starting out.\nNow he has done it. He is more confident introducing Unity Spark to beginners because he was one a few weeks ago.\nThe moment he remembers best came after he finished. He played his own game, saw it come to life on his screen, and thought of that summer afternoon with his grandmother. He hadn't expected that when he started building.\nPlay 88 Mile Per Hour Run, then join the Unity Spark waitlist\nYou can play 88 Mile Per Hour Run here.\nIf Boyoung's story made you think of a person or a memory you'd like to build a game around, try Unity Spark.\nUnity Spark is in closed beta (18+, select regions).",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Unity营销负责人用Unity Spark制作赛车游戏纪念童年",
-      "what": "Unity亚太区营销负责人Boyoung此前没有游戏开发经验，他用AI原生游戏创作平台Unity Spark，通过聊天描述创意、迭代并发布了一款受童年观影记忆启发的赛车游戏《88 Mile Per Hour Run》。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "ea8c00f37bc7433d",
-      "title": "在拉斯维加斯，千人公开赛成了一场玩家的嘉年华",
-      "url": "http://www.chuapp.com/article/291866.html",
+      "key": "86bbe5e3f499f487",
+      "title": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+      "url": "https://www.gcores.com/articles/223938",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "触乐"
+        "机核"
       ],
-      "published": "2026-12-23T06:20:00+00:00",
+      "published": "2026-12-24T05:02:56+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "拉斯维加斯，一座向来不缺热闹的城市。 刚下飞机，航站楼里一排排亮着灯的老虎机就已经出现在眼前。沿着拉斯维加斯大道，大大小小的酒店、霓虹灯牌和各式娱乐设施共同构成了这座城市独特的景象。 这座建在沙漠里的城市，习惯把运气与博弈摆在最显眼的地方。把一场同样讲究刷新概率与临场决策的比赛放在这里举办，倒显得格外契合。 受拳头邀请，我在12月中旬来到拉斯维加斯，现场报道今年的《英雄联盟：云顶之弈》（后文简称云顶之弈）拉斯维加斯公开赛。2023年首届公开赛在这里举办，此后赛事先后来到澳门和巴黎，今年时隔3年重返拉斯维加斯。 刚抵达拉斯维加斯时，我在Uber上和司机闲聊，随口提起自己此行的目的。司机听完笑了笑，从后视镜里瞥了我一眼，说：“巧了，昨天我刚从机场接了个年轻人，也是专程飞过来打这个比赛的。” 见我对当地不熟，司机顺势向我介绍起这周拉斯维加斯的热闹景象。这座城市一年到头都在承接来自世界各地的会议、展会和体育娱乐活动。光是这个周末的拉斯维加斯会议中心里，就有好几拨画风截然不同的人同时报到：既有背着装备包来参加巴西柔术比赛的运动员，有戴着宽檐帽、踩着皮靴，赶来参加牛仔相关活动的客人，还有不少像昨天那位乘客一样来参加电竞赛事的年轻人。 一进场馆，最显眼的就是这只巨大的充气胖胖龙 等开赛那天真正走进拉斯维加斯会议中心，在牛仔、柔术运动员和挂着赛事证件的人群之间找到自己该去的地方时，我才直观感受到，",
+      "summary_raw": "世嘉宣布，ATLUS新作RPG《女神异闻录４ Revival》全球心愿单数量已突破200万，由ATLUS的设计师副岛成记绘制的全新纪念插画也已公开。本作将于2027年2月18日登陆XBOX Series X|S、Windows、XBOX Game Pass、PlayStation 5、Steam；Nintendo Switch 2 版预计于2027年5月20日发售。 此外，第二弹“服装展示影片”也已公开，展现了角色们身着各式服装进行战斗的风姿。继第一弹之后，这次的视频也展示了角色们身着各类个性服装进行战斗的片段。角色们换上风格与往常不同的服装后，战斗场景也将更加绚丽多彩。 <内嵌内容，请前往机核查看>",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -434,11 +426,11 @@
       },
       "members": [
         {
-          "title": "在拉斯维加斯，千人公开赛成了一场玩家的嘉年华",
-          "url": "http://www.chuapp.com/article/291866.html",
-          "source": "触乐",
+          "title": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+          "url": "https://www.gcores.com/articles/223938",
+          "source": "机核",
           "lang": "zh",
-          "published": "2026-12-23T06:20:00+00:00"
+          "published": "2026-12-24T05:02:56+00:00"
         }
       ],
       "score": 22,
@@ -464,43 +456,121 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "战斗设计",
       "is_analysis": false,
-      "age_hours": 0.06969999194444444,
+      "age_hours": 1.492004203888889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "3天、两位冠军，以及赛场之外的故事。\n拉斯维加斯，一座向来不缺热闹的城市。\n刚下飞机，航站楼里一排排亮着灯的老虎机就已经出现在眼前。沿着拉斯维加斯大道，大大小小的酒店、霓虹灯牌和各式娱乐设施共同构成了这座城市独特的景象。\n这座建在沙漠里的城市，习惯把运气与博弈摆在最显眼的地方。把一场同样讲究刷新概率与临场决策的比赛放在这里举办，倒显得格外契合。\n受拳头邀请，我在12月中旬来到拉斯维加斯，现场报道今年的《英雄联盟：云顶之弈》（后文简称云顶之弈）拉斯维加斯公开赛。2023年首届公开赛在这里举办，此后赛事先后来到澳门和巴黎，今年时隔3年重返拉斯维加斯。\n刚抵达拉斯维加斯时，我在Uber上和司机闲聊，随口提起自己此行的目的。司机听完笑了笑，从后视镜里瞥了我一眼，说：“巧了，昨天我刚从机场接了个年轻人，也是专程飞过来打这个比赛的。”\n见我对当地不熟，司机顺势向我介绍起这周拉斯维加斯的热闹景象。这座城市一年到头都在承接来自世界各地的会议、展会和体育娱乐活动。光是这个周末的拉斯维加斯会议中心里，就有好几拨画风截然不同的人同时报到：既有背着装备包来参加巴西柔术比赛的运动员，有戴着宽檐帽、踩着皮靴，赶来参加牛仔相关活动的客人，还有不少像昨天那位乘客一样来参加电竞赛事的年轻人。\n等开赛那天真正走进拉斯维加斯会议中心，在牛仔、柔术运动员和挂着赛事证件的人群之间找到自己该去的地方时，我才直观感受到，今年这场聚会的体量与形态确实比三年前庞大得多。\n拳头首次推出了名为“Convergence Fest（联合盛典）”的多日线下活动，将云顶之弈拉斯维加斯公开赛与实体集换式卡牌游戏符文战场的北美地区冠军赛放在同一座场馆举行。两项赛事共同撑起了整片展厅。\n毫无疑问，两项主赛依然是这三天里最核心的活动。上千名普通玩家和职业选手在这里同台竞技。但真正置身其中时，整座场馆给人的感受却不只是紧绷的胜负较量，反而更像一场属于玩家的嘉年华。\n不少玩家专程赶到拉斯维加斯，参加这场为期3天的活动。然而，对于绝大多数参赛者而言，主赛的赛程在第一天就会结束。\n符文战场北美区域锦标赛首日进行6轮瑞士轮，拿到至少12分才能进入第二天。首日成绩表记录的373人中，最终只有119人过线。云顶之弈公开赛则设置了1024个主赛席位，选手被分进128个八人小组，每组打4局，按总分留下前两名。也就是说，按满员计算，4局比赛结束后，就有四分之三的选手被淘汰。两边的赛制不同，但到了晚上，大多数选手都已无缘冠军。\n来自休斯敦的玩家SpectreHarlequin是其中之一。首日开打后，他的晋级之路几乎在前半程就已失去悬念：前两局他分别拿到第7和第8名，而同桌的另一位选手Jdzielinski22却连续赢下两局、早早拿到16分——后者后来一路突围，打进了最终的八人决赛。\n不过，聊起他的比赛过程时，他的语气里并没有多少沮丧。\n他告诉我，他从第一赛季就开始玩这款游戏，三年前遗憾错过了首届拉斯维加斯公开赛，这一次终于第一次站上了云顶之弈线下赛的舞台。对他而言，能坐进这片千人赛场亲身体验比赛，本身就已经足够难得。\n因此，哪怕打到后半程、竞技之路已经提前失去悬念，他也没有敷衍了事，依然认真对待剩下的每一局比赛，做好每一次运营与站位，并最终在最后一局拿下第一名，赢得了一枚“第一名纪念徽章”。\n在云顶之弈公开赛的现场，徽章是一种很特别的荣誉载体。主办方为单局第一名准备了专门的金属徽章，选手们习惯把赢来的或交换来的徽章别在挂绳和背包上。对于绝大多数无法站上决赛舞台的普通玩家来说，这枚小小的徽章就是最实在的证明。它意味着你曾在这样一个世界级公开赛的某张桌子上，实实在在地击败过另外七名对手，其中很可能就坐着平时只能在直播间里见到的职业选手。\nSpectreHarlequin今年53岁。说起自己的徽章时，他半开玩笑地说，自己“可能是全场年纪最大的单局第一名了”。他并不知道现场有没有比自己更年长的获胜者，但这丝毫不影响他为那一局感到高兴。\n首日就刷掉了四分之三的参赛者，加上本届专程赴美的中国选手本就不多，能站上第二天赛场的中国选手更是寥寥无几。第二天在主赛区四处走动时，我无意间看到一台电脑上显示着中文游戏界面，便停下脚步看了一会儿。\n坐在电脑前的是JorC，首日淘汰后留下的256名选手之一。他是北京人，此前在美国读书，如今也在美国工作，因此这次也是以美国赛区选手的身份出战。今年已经是他第三次参加云顶之弈公开赛，前两次的经历算不上顺利：澳门站首日便早早出局，去年巴黎站则在第二天第一轮止步。\n我在现场旁观了他的其中一局较量。前几个阶段他的局势并不乐观，生命值一路滑落到大约30点的危险边缘，他最终从低血量打了回来，又拿到一个第一。比赛结束时，周围不少人都很惊讶：刚才他还在淘汰边缘，而上一局的第一名也是他。凭借第4、第1、第1的成绩，JorC顺利进入下一轮，跨过了去年在巴黎停下的地方。\n趁着休息间隙和他聊起目标，JorC说自己来之前定的目标其实很实际，就是打进奖金圈；当时这个目标已经达成，接下来当然希望能走得更远、多拿一点奖金。\n然而，公开赛严酷的赛制容不得半点失误，一旦陷入被动便很难有容错空间。在随后的第三轮较量中，JorC没能延续手感，最终在此结束了他的本次拉斯维加斯比赛之旅。\n无论是在第二天遗憾止步的JorC，还是首日便被刷下的768名选手，都让赛制本身成为现场绕不开的话题。今年主赛名额增加至1024个，但进入第二天的席位依然维持在256个。去年巴黎站时，除了每个小组的前两名直接晋级外，规则还为其余选手保留了64个按总积分递补晋级的名额；而今年，这条递补规则被取消了，首日淘汰率直接攀升至75%。\n对大多数专程赶来的选手而言，竞技意义上的赛程到这里就已经画上了句号。但整场活动一共要办三天——比赛结束了，他们的拉斯维加斯周末才刚刚开始。\n在JorC身后看比赛时，我和旁边的另一位观众聊了起来。\n她叫小庄，自己也是云顶之弈玩家。这次她和男朋友从香港飞来拉斯维加斯，男朋友是闪电狼战队的选手，去年也参加过巴黎公开赛，今年两人又一起赶来。她告诉我，这次的票很难抢，能来到现场并不容易。\n虽然她的男朋友第一天就出局了，但第二天，他们还是准时回到了场馆。闪电狼还有队友留在比赛中，他们要留在场边给队友加油。趁着有空当，她又跑来围观JorC——她也是JorC的粉丝，很喜欢看他比赛。\n在JorC只剩下约30点生命值的时候，我们站在旁边，看着他一点点把局势打回来。等他最终拿下第一，周围的观众都很惊讶。对小庄来说，虽然男朋友已经结束了主赛，但她自己也玩云顶，能在现场看到喜欢的选手比赛，仍然是一件有趣的事。\n在网上看比赛时，观众能看到什么，通常要由直播镜头决定。到了现场，选择权更多地交回了观众：你可以找到自己支持的选手，站在他的身后，看他买牌、调整阵容，再和周围的人一起等这一局的结果。\n对于那些手还痒、想继续在棋盘上一较高下的被淘汰选手来说，主办方在主赛区之外准备了各种Side Event（娱乐赛）。除了常规的个人对局，现场还有4v4团队赛等不同形式。相较于去年的巴黎站，今年主办方也为没有主赛资格的普通观众开放了更多参与娱乐赛的机会。\n但玩家的参与热情与场地的实际承载能力之间，很快出现了肉眼可见的落差。\n我每次经过娱乐赛报名处，都能看到一条长长的队伍。也总能看到玩家抱怨，说提前开放预订的云顶之弈娱乐赛名额早在开赛前就已售罄，而到了现场想要参加即时组局，往往需要排队等上很久。小庄和她的男朋友原本对娱乐赛很感兴趣，但走到报名处看到长队后，最终还是选择了放弃。\n这种“想玩却排不上”的落差，显然不是个例。在媒体采访环节，我见到了云顶之弈第16、第19赛季的设计负责人Julien Camaraza。此前他也曾参与过第10赛季以及第13赛季的设计开发。我们原本主要围绕新赛季的内容展开交流，不过借着这场线下盛会的契机，我也顺势向他问起了不少场馆里的实际见闻。\n对于娱乐赛区前的长队，Julien没有回避这个问题，坦言自己和其他开发团队成员在现场同样需要排队，因此非常能够理解玩家的感受。他也承诺会把这一情况转达给负责电竞赛事的Bryce，并提到团队其实已经意识到了这个痛点。\n不过，排队只是现场体验的一个侧面。采访快结束时，我又问了Julien一个更根本的问题：如果一名玩家专门买了机票和门票来到拉斯维加斯，结果第一天打完4局就出局了，开发团队希望靠什么让他觉得这趟旅行依然值得？\nJulien几乎没有犹豫，给出了一个很朴素的答案：“玩家社区吧。”他解释说，主办方当然可以在场馆里安排各种各样的活动，但归根结底，云顶之弈是一款网络游戏，绝大多数时候，玩家都是一个人坐在电脑前打排位。能够有机会走到线下，和其他玩家面对面聊天，认识同样热爱这款游戏的人，在他看来，这才是大家飞到巴黎、澳门或者拉斯维加斯最值得收获的东西。\n听到这里，我对他说，前几年这项活动给人的感觉更像是一场单纯的比赛，而现在，它越来越像一场属于玩家的嘉年华。Julien笑着接过话头，用了一个更平实的定义：“这就是一场展会（Convention），对吧？赶上云顶之弈的一个重要时刻，大家聚在一起办了这么一场活动。”\n而这种属于玩家的线下聚会，同样在反过来触动开发者。Julien说，平时在工作室里，开发团队看到的往往是后台胜率曲线、调查问卷和论坛上的帖子；而在线下，每当有玩家走到他面前，告诉他“你做的某个赛季是我最喜欢的”，或者说起这款游戏曾陪自己熬过生活中的一段艰难时光时，他坦言自己真的会感动到想哭。对他而言，这些面对面的交流，正是线下聚会无法被线上数据替代的部分。\n在场馆的展区里，我遇到一位和男朋友从洛杉矶开车来的女生。两人平时玩得更多的是《英雄联盟》，对云顶之弈的比赛不太了解。正好这次有机会，他们便开了几个小时的车来到拉斯维加斯，看看这场线下活动。\n在她的视角里，哪怕不是来参加比赛，她依旧觉得这里能做的事情比自己想象中多。她很喜欢创作者市集，那里有不少画师售卖自己画的插画、制作的贴纸和小周边。她觉得这些作品质量挺高，“比很多漫展的质量都要高”。\n我们在周边商店外聊起战利品时，她向我展示了自己买的东西：一只企鹅玩偶、一只龙玩偶，还有两顶提莫队长的帽子。我随口问她最满意的是哪一样周边，她却指向了背后那个印着活动主视觉的购物袋，笑着说：“其实我最喜欢的反而是这个袋子，刚才结账时觉得印得太好看了，我还特意问工作人员多要了一个。”\n除了逛摊位、买周边，她还向我提到了一个最让她感到意外的现象：她原本以为云顶之弈才是整场活动的重点，现场应该全是坐在电脑前下棋的人，没想到走进场馆后发现，玩实体卡牌的人竟然占了整个展会差不多一半的位置。\n她的直观感受，恰恰点出了今年拉斯维加斯站最核心的变化。在过往的公开赛体系中，《英雄联盟》IP旗下的实体集换式卡牌游戏符文战场一直只是外围点缀：2024年澳门站时，它还只是场馆里供人尝鲜的试玩摊位；到了巴黎站，现场才搭起专门的对战区域，举办规模有限的现开赛。而今年在拉斯维加斯，符文战场第一次彻底摆脱了“附属试玩区”或“小型边赛”的身份，以北美区域冠军赛的规格正式成为与云顶之弈公开赛并列的主赛，整场活动也因此启用了Convergence Fest这一新名字。\n为什么会把这两款游戏放进同一个场馆里？在采访时，我们也向Julien问起了背后的原因。他用一句话概括了团队的想法：“喜欢策略游戏的人就是喜欢策略游戏。卡牌也好，英雄也好，六边形的棋格也好，都只是表现策略的工具。”\n他认为，两款游戏的玩家群体本身就有很大的重合度，哪怕一个人平时只玩其中一款，试过另一款之后也很有可能会喜欢上它。虽然是云顶之弈的设计师，Julien本人就是个重度卡牌游戏爱好者，过去还参与过《Legends of Runeterra（符文之地传说）》的开发，这次在采访间隙，他自己也跑去看了几场符文战场的比赛。\n不过，除了团队所设想的玩法本身的相互吸引，在场馆里，还有一样更直接、更现实的东西把两边的玩家联系了起来：奖品墙（Prize Wall）。\n在娱乐赛中赢取奖券、再去奖品墙兑换周边，这在以往的线下赛事中本是常规配置；但这一次，由于云顶之弈与符文战场同馆举行，两边的娱乐赛直接共用同一套奖券与同一面奖品墙。无论你在哪一边赢下奖券，都可以用来兑换另一款游戏的限定周边或卡牌。奖品墙上的兑换门槛跨度极大：普通的卡牌补充包只需1张奖券，赛事限定牌垫需要12张，而最受卡牌收藏者追捧的限量版金属英雄卡，则标价高达40张奖券。\n就在奖品墙旁，我亲眼撞见了一幕颇有“暗黑交易”意味的场面：一名玩家直接从钱包里掏出几张美元现金递给另一名玩家，随即从对方手里换走了几张奖券。\n好奇之下，我上前和他聊了两句。他顺势给我科普起了现场不成文的“行情”：活动第一天的奖券价格最高，而那张需要40张奖券才能兑换的限量版金属英雄卡，由于这种卡牌数量稀少，甚至有收藏者愿意出价数千美元求购其中的热门卡牌。正因如此，现场有相当一部分玩家参加活动的目标非常明确，就是奔着凑齐这40张奖券来的。\n只要在云顶之弈最普通的娱乐赛中拿下第一名，就能直接获得3张奖券。这也使得不少玩家在现场认真对比起云顶之弈和符文战场哪边的娱乐赛攒券更有效率，甚至有不少卡牌玩家专门跑去报名云顶之弈的娱乐赛。\n看着场馆里在两片赛区之间穿梭的人群，我又想起了Julien之前的判断。同馆办赛确实让不少玩家坐进了另一款游戏的赛桌前。有一部分人的动力甚至是冲着奖券去的，只是不知道在攒券之余，他们会不会也顺便体会到了对面那款游戏的乐趣。\n第三天早上，我比平时到得稍早。前两天在会议中心走廊里经常见到的牛仔和柔术运动员已经不见了，偌大的拉斯维加斯会议中心，终于完全留给了为了活动最后一天而来的玩家们。\n无论外围的市集和娱乐赛多么热闹，支撑起整座Convergence Fest的核心骨架，依然是主舞台中央那份属于冠军的荣誉。\n中午，人群就开始向主舞台汇拢。按照官方的赛程安排，最后一天将先进行符文战场北美区域锦标赛决赛，随后再迎来云顶之弈的公开赛决赛。\n对符文战场而言，这一刻有着相当直接的象征意义。前两天还在展厅另一侧长桌上铺开牌垫、低头洗牌的实体卡牌对局，第一次被完整地搬上了主舞台的聚光灯下。\n来自ASC战队、使用凯南卡组的A Turtle，与来自100 Thieves战队、使用瑟提卡组的Collin K展开了三局两胜制的较量。两套卡组的风格截然不同：凯南擅长通过灵活的法术和战场调度打乱对手节奏，偏向后期发力，随着比赛推进逐渐建立优势；而瑟提则更强调正面交战与主动进攻，通过不断强化和保护己方单位将战力优势转化为得分，试图在对手发力之前尽早终结比赛。\n面对对手瑟提卡组的正面推进，Turtle凭借更灵活的节奏控制与关键回合的资源调度，最终以2比1击败对手，捧起了冠军奖杯。当主舞台周围为这位卡牌冠军响起欢呼声时，前面提到的“双赛并列”才算真正在竞技层面落了地。\n舞台灯光重新暗下又亮起，紧随其后的是整场活动最初的原点——云顶之弈公开赛决赛。主舞台周围很快聚起了更多观众。\n决赛采用的是经典的登顶夺冠制。每局结束后，8名选手按照名次获得1到8分；一名选手先累计到20分，就取得了争夺冠军的资格，也就是玩家们常说的“听牌”。听牌之后，他还需要再拿一次单局第一，才能真正赢得冠军。\n对于中国观众而言，今年的决赛日多少带着几分遗憾。从前年澳门公开赛的逝去到去年巴黎公开赛的幻灭，中国选手曾连续两届捧起象征公开赛最高荣誉的弈士腰带。而今年重返拉斯维加斯，中国选手的最好成绩止步于64强，没能延续前两届公开赛的出色表现，决赛桌上也没有了中国选手的身影。\n不过，把这一结果放回具体的参赛背景中来看，也并非难以理解：受限于跨洋行程、签证以及时间成本等现实因素，今年专程前往拉斯维加斯参赛的中国选手人数本就相对有限。在首日淘汰率高达75%的情况下，本就相对有限的参赛人数，也让中国选手突围至决赛的难度进一步增加。\n最终捧走今年拉斯维加斯公开赛冠军头衔与弈士腰带的，是来自日本ZETA DIVISION战队的选手summertimer。\n这场决赛的进程，几乎把登顶赛制的戏剧张力推向极致。前五局比赛中，summertimer一直采取前期卖血换取经济、专注冲击后期阵容上限的打法，可节奏并不算顺，五局过后仅积17分，第四局甚至一度第八出局。与此同时，场上已有其他选手率先跨过20分门槛——第四局结束时已有3位选手拿到“听牌”资格，第五局结束时听牌人数更是扩大到了6位，当时在场绝大多数人都觉得比赛随时就要结束了。\n转折出现在第六局。背水一战的summertimer终于拿下了自己在决赛中的第一个单局第一，将总积分提升至25分，成功“听牌”。这一局的胜利不仅延续了他的争冠希望，也让云顶之弈公开赛的决赛首次打到了第七局。\n第七局开打前，场上全部8名选手的积分都已经超过20分。这意味着算分已经彻底失去意义，这一局谁能拿下第一，谁就是最终的冠军。更添戏剧性的是，这局生死战甚至开出了“棱彩局”——在云顶之弈中，棱彩局意味着整场对局的强化符文都被提升至最高规格的棱彩阶，所有选手都能获得远超常规对局的经济与战力上限，平时难得一见的顶级后期阵容也更容易在场上成型。\nsummertimer在开局选择了能帮助自己更快提升等级的强化符文“升级咯！”，场上又有与娑娜解锁条件有关的“合奏”弈子，解说便猜测他的阵容方向很可能会围绕着娑娜去成型。此时，另一位解说突然想起来，Julien此前似乎就预测过，今年公开赛的夺冠阵容会是K/DA娑娜。\n“他可能会是个预言家。”解说开玩笑说，“就好像他花了好几个月设计这个赛季一样。”\n几分钟后，summertimer顺利升到10级，娑娜真的出现在了他的棋盘上。\n在这样一局容错极低、战力上限又被彻底拉满的较量中，每一回合的博弈都牵动着看台的神经。每当有选手在关键回合挑出意想不到的强化符文、有人残血险些出局，或是两套大成阵容撞在一起打出极其胶着的团战时，观众席上总会接连传出“No way!”和“OMG!”的惊呼。\n进入第七局大后期，场上陆续有选手在高压对决中出局，最终留在棋盘上争夺前两名的，是凑齐10级K/DA娑娜体系的summertimer，以及在最后关头追出三星伊芙琳的Bananaramic。颇具宿命感的是，这两位打到最后一刻的选手，恰好正是第六局开始之前，整张决赛桌上唯二还没有拿到听牌资格的人。最终，summertimer的阵容在残局交锋中顶住了三星伊芙琳的攻势，凭借第六、第七局的两连胜完成惊天反超，在全场欢呼声中举起了属于冠军的弈士腰带。\n这场胜利也让summertimer成为首位赢得云顶之弈公开赛的亚太赛区选手。赛后接受采访时，他说过去第17、第18两个赛季自己的成绩并不理想，那段低谷反而激起了他更强的胜负欲，让他带着满满的动力来到拉斯维加斯；而在拿下这条冠军腰带后，他的下一个目标，是继续向个人第三个大赛冠军发起冲击。\n这场棱彩局的巅峰对决，在某种程度上也是对当前第19赛季设计理念的一次公开检验。Julien在采访中向我透露，去年在巴黎观看第16赛季公开赛决赛时，他曾对当时的局势感到非常不满。在去年的登顶赛制下，纳什男爵成了争夺冠军的最优解，结果决赛桌上出现了大约四名选手同时追逐同一套体系的局面。“翻来覆去看着一样的东西互相打，实在没什么意思。”他说。\n正是带着这份反思，他在主导设计第19赛季时，有意增加了更多具有极高后期上限的阵容，让选手在进入听牌状态之后，不必都奔着同一张弈子去。他希望这一次，自己能在公开赛的决赛中看到更多不同的获胜方式。从第七局里10级娑娜与三星伊芙琳在最高舞台上的正面对决来看，这一季的高上限设计，确实为公开赛留下了足够令人难忘的终局画面。\n决赛结束后，随着散场的人流往场馆外走，我又想起了当天早上在会议中心餐饮区看到的一幕。\n那天我到得稍早，主展厅还没有开门，入场通道外才刚刚排起长队。但在一旁的休息区里，几名早到的符文战场玩家已经把随身携带的牌垫铺在了快餐桌上，咖啡杯就放在手边，掏出卡组面对面打起了牌。这里没有裁判，没有转播镜头，赢了也不会得到任何奖品，这场比赛自然也不会出现在任何一张赛事成绩表里。\n这种随时随地都想坐下来玩上一局的氛围，多少也感染到了我。在飞往拉斯维加斯之前，我对符文战场几乎一无所知，平时最多只是偶尔玩几局云顶之弈。但在展厅里待了三天，看着半个场馆的长桌前都坐满了“牌佬”，很难不对他们所游玩的项目感到有兴趣。我也趁着空当体验了一下，还跟着几位熟手玩家摸索着打完了几局。\n从拉斯维加斯回来后，我做的第一件事，就是打开手机搜了搜住处附近有没有符文战场玩家比较多、会举办店赛的卡牌店。\n一场公开赛的冠军奖杯永远只属于站在主舞台中央的那一个人，当然，对这次Convergence Fest来说是两位。但当上千名玩家真正聚在同一屋檐下时，那些不被写进赛程表的对局和偶遇，往往才是整场聚会最真实的部分。对我而言，这趟拉斯维加斯之行带回来的东西，显然比我出发前预想的要多一些。",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "《女神异闻录４ Revival》心愿单突破200万",
+      "what": "世嘉宣布，ATLUS新作RPG《女神异闻录４ Revival》全球心愿单数量突破200万，并公开副岛成记绘制的纪念插画及第二弹服装展示影片。游戏将于2027年2月18日登陆Xbox Series X|S、Windows、Xbox Game Pass、PlayStation 5和Steam，Switch 2版预计2027年5月20日发售。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "81c99d46462a5e2e",
+      "title": "Generate Procedural Fractures In Blender With This Free Tool",
+      "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-23T17:55:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Jolan Huijskes' generator is finally out.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Generate Procedural Fractures In Blender With This Free Tool",
+          "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-23T17:55:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 12.624226426111111,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Generate Procedural Fractures In Blender With This Free Tool\nJolan Huijskes' generator is finally out.\nIf your project needs some controllable fractures, Jolan Huijskes has just released his Geometry Nodes-powered tool that you can grab for free. He developed it as part of his fan art project, where he imagined a desert biome for Saros and explored how environment art tools can create large-scale game levels with maximum creative control.\n\"To create the fracturing system I was envisioning, I first had to generate the fractured pieces of my modular kit without affecting the modularity of the meshes. This was extra challenging with this seamless architecture. Any fracture lines or edge damage on the top/bottom of a pillar would reveal where one piece ends and the next begins.\nTypically, offline mesh fracturing is done in Houdini with tools like the RBD Fracture Node. Houdini is undoubtedly the most powerful and versatile solution, but it clashes with some of the principles I laid out before.\"\nFor a closer look at Jolan's thought process, the exact workflow, and the project as a whole, check out the full article here.\nHe has continued working on the tool, making it more user-friendly and improving its performance and consistency. It's now released under a CC0 license, meaning you're free to use, modify, and adapt it for any project, which Jolan encourages you to do. We asked him to share a few details about what's new and some of his own favorite settings:\n\"Since that time, I've started a full-time job and found myself busy. Still, I managed to finish\nthis project and share it with you all! I made some improvements since the original project.\nHere are some of the newer features:\n- Manual cut mode, using the Geometry Nodes gizmo feature\n- Significant performance improvements\n- More consistent 'smart' cutting behavior\n- Tooltips/Descriptions for all controls\nMaybe you can improve the tool as well? Let me know! Here are some interesting\nchallenges:\n- Can you make the fracturing algorithm follow other patterns for interesting effects?\n- Can you switch out the noise to create effects like wood splintering or another kind\nof surface? - The tool doesn't support non-manifold inputs. Can you change that?\n- Or come up with something else!\nJolan Huijskes\nThis is my preferred setup for fracturing architecture: Bevel + Fracture + Smooth By Angle + Weighted Normals. Give it a try!\nJolan Huijskes\nI exposed all of the Noise nodes to the top level. This allows you to easily change this\nbehavior to something different. Try switching the noise for something more directional,\nand you may be able to create wood-like splinters!\"\nThe tool is compatible with Blender 5.2 and newer and can be downloaded via Remote Asset Libraries. Go to Preferences, then Asset Libraries, and select Add Remote Library. Then, you need to copy and paste: https://jolanpiep.github.io/JolansAssetLibrary/\nIn the Modifier Panel, find the tool, right-click it, and select Download Asset.\nLearn what's new in Blender 5.3 and don't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "云顶之弈拉斯维加斯公开赛：千人赛制与玩家嘉年华",
-      "what": "触乐记者现场报道云顶之弈拉斯维加斯公开赛：赛事首次与符文战场北美冠军赛同馆举办，主赛1024人首日淘汰75%，娱乐赛排队、奖券兑换周边，日本选手summertimer夺冠。",
+      "title_cn": "Blender免费几何节点工具可生成可控程序化碎裂",
+      "what": "Jolan Huijskes发布了一款基于Blender几何节点的免费碎裂生成工具，以CC0许可开放。该工具源于其为Saros制作沙漠生物群系同人作品时的环境美术需求，新增手动切割模式、性能改进、更一致的智能切割行为和控件提示，兼容Blender 5.2及以上版本。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
+      "source_id": "web-68554a31d0",
+      "source_url": "https://www.chuapp.com/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "98a2d159e69a851e",
-      "title": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线",
-      "url": "https://www.gcores.com/articles/223885",
+      "key": "b5fca5edf96c83b1",
+      "title": "消除不了压力源，游戏从业者：我觉得逃跑比较好",
+      "url": "http://www.chuapp.com/article/291867.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "机核"
+        "触乐"
       ],
-      "published": "2026-12-23T03:27:24+00:00",
+      "published": "2026-12-23T11:05:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "12 月 23 日，米哈游与 HoYoverse 联合开发的 UE5 都市开放世界预研产品《雨之城》（《Varsapura》）发布角色纱雪的Vlog 视频。此前 12 月 22 日前后，《Varsapura》境内各平台官方认证账号陆续更名为《雨之城》，宣告官方中文名正式确认。 本次发布的 Vlog 以角色纱雪为主角，并采用了中文配音。视频中，纱雪计划开设专栏记录自己在城中的生活，她探访了一家甜品店，却被店员误以为是来检查食品店许可证。片尾，纱雪向观众征集后续拍摄建议。视频中还展示了雨之城的部分街头风景。 <内嵌内容，请前往机核查看> 《雨之城》于 2025 年 11 月首次亮相，当时发布了 31 分钟实机演示视频，展示了一座以亚洲城市为蓝本设计的开放世界都市。首曝视频展示了主角初入控制局（SEAL）、经历测试、进入“里世界”并与伙伴一起对抗“沼泽化”的段落，其中纱雪是主角在控制局认识的巡警，也是与主角并肩作战的伙伴。",
+      "summary_raw": "当事情都堆在那里，但就是不想做时，他们会觉得：“该离开工位走走了。” 小宁曾在一座二线城市做游戏文案策划，也是一名外包。压力上来的时候，他会戴着耳机下楼，什么也不想，就在园区里走走。一圈不够，要走好几圈。他会走上20分钟再回去，在工位待一会，再下去转转。最早他只在周六加班时散步，后来工作日也会出去。小宁将这种排解压力的方式视作合理的“摸鱼”。反正待在工位上，他也什么都做不了。 “不然会憋坏的。”炸弹如此解释。现在他在上海工作。在某个工作日的下午茶时间，他还会走出大楼，沿着河流堤岸走，一路走到商圈。最远一次，他走了两小时。 市场环境日新月异，游戏体量逐渐膨胀，团队规模动辄数百上千人，一款游戏开发四五年是常事。伴随AI的发展，小项目的开发速度也越来越快。但结果是不确定的，没有人能够确保游戏真的能上线，即使上线后，也无法保证能够持续运营下去。 海外游戏行业调查显示，67%的受访从业者在过去一年经历了过度压力 “如果不能把压力源消除掉的话……我觉得逃跑比较好。”炸弹如此总结自己的职场生存经验。 ■ 游戏还能上线吗？ 炸弹进入游戏行业是出于兴趣。学了四年设计，玩了几千小时游戏，他在毕业后去了心仪的单机游戏团队担任关卡策划。 他想起那段日子就觉得开心。公司就像一家社团。他感觉大家都是很纯粹的人，不加班，还是双休。“虽然是在上班，但大家玩得很好”。每天下午6点半吃完饭后，大家就结伴去散步，“和在",
       "rss_content": "",
-      "content_kind": "rss_summary",
+      "content_kind": "article_body",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -512,11 +582,11 @@
       },
       "members": [
         {
-          "title": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线",
-          "url": "https://www.gcores.com/articles/223885",
-          "source": "机核",
+          "title": "消除不了压力源，游戏从业者：我觉得逃跑比较好",
+          "url": "http://www.chuapp.com/article/291867.html",
+          "source": "触乐",
           "lang": "zh",
-          "published": "2026-12-23T03:27:24+00:00"
+          "published": "2026-12-23T11:05:00+00:00"
         }
       ],
       "score": 22,
@@ -544,405 +614,15 @@
       ],
       "topic": "关卡设计",
       "is_analysis": false,
-      "age_hours": 2.946366658611111,
+      "age_hours": 19.457559759444443,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "",
-      "has_body": false,
-      "body_truncated": false,
-      "title_cn": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪Vlog上线",
-      "what": "米哈游与HoYoverse联合开发的UE5都市开放世界预研产品《Varsapura》官方中文名确认为《雨之城》，并发布角色纱雪的中文配音Vlog，展示部分街头风景。",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "2d8678a1461f81bd",
-      "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-22T23:45:57+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-          "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-22T23:45:57+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 6.637199991944445,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Third-parties hoping to run a Steam event that fills the hole Valve left when it cancelled Steam Next Fest for February 2027 have been told those submissions will not be approved, because they suffer from all the same issues that got the actual Steam Next Fest cancelled. That's according to a blog post from Valve, which is tightening the rules on third-party events to ensure they are more clearly defined.\nAfter the cancellation of February's Steam Next Fest, an event meant to showcase demos for upcoming games, third-parties apparently submitted a number of replacement demo events around the same time period. Valve argues that these events, which would require demos to be submitted to Valve and approved or denied, still run into the same issues of overcrowding Valve's submission pipeline and delaying the ability to supervise all releases on Steam. While Valve once again declined to specifically name the issues causing such an uptick in submissions, the rise of AI development and clones is possibly the major reason.\n\"Third-party events on Steam are a great way to host a sales event or even just set up an on-Steam presence for something being hosted off the platform, and that part is not changing; the new guidelines are part of our overall efforts to improve the overall developer and customer experience on Steam,\" the blog post reads. \"These updates come as we make substantial progress in both build review timing and new partner onboarding, while continuing our work to better personalize things like the Discounts & Events page.\"\nThe new documentation indicates that events are now part of Valve's overall move to an algorithmically-dictated front page and will appear in the same way that sales and recommendations do. Thus, Valve now requires them to be more narrow and specific in their theming so that they can get properly categorized and showcased for discovery. How it helps overall discovery on Steam still remains to be seen.\nRead more about:",
+      "body": "寻找一些微小的确定性。\n当事情都堆在那里，但就是不想做时，他们会觉得：“该离开工位走走了。”\n小宁曾在一座二线城市做游戏文案策划，也是一名外包。压力上来的时候，他会戴着耳机下楼，什么也不想，就在园区里走走。一圈不够，要走好几圈。他会走上20分钟再回去，在工位待一会，再下去转转。最早他只在周六加班时散步，后来工作日也会出去。小宁将这种排解压力的方式视作合理的“摸鱼”。反正待在工位上，他也什么都做不了。\n“不然会憋坏的。”炸弹如此解释。现在他在上海工作。在某个工作日的下午茶时间，他还会走出大楼，沿着河流堤岸走，一路走到商圈。最远一次，他走了两小时。\n市场环境日新月异，游戏体量逐渐膨胀，团队规模动辄数百上千人，一款游戏开发四五年是常事。伴随AI的发展，小项目的开发速度也越来越快。但结果是不确定的，没有人能够确保游戏真的能上线，即使上线后，也无法保证能够持续运营下去。\n“如果不能把压力源消除掉的话……我觉得逃跑比较好。”炸弹如此总结自己的职场生存经验。\n炸弹进入游戏行业是出于兴趣。学了四年设计，玩了几千小时游戏，他在毕业后去了心仪的单机游戏团队担任关卡策划。\n他想起那段日子就觉得开心。公司就像一家社团。他感觉大家都是很纯粹的人，不加班，还是双休。“虽然是在上班，但大家玩得很好”。每天下午6点半吃完饭后，大家就结伴去散步，“和在大学校园里的感觉差不多”。\n这样的幸福持续了很久，直到炸弹离开前的两三月，当时，他在公司中结交的朋友一个个离开——虽然炸弹没和他们细聊，但能感受到的是，他们感觉看不到未来。这时候，团队重点筹备的新游已经制作了五六年，却始终无法上线。\n“其实不是项目组内的问题，”炸弹回想后觉得，“只是因为时代变了，所以标准也变了，就看不到尽头。”两年前看着不错的东西，现在就显得没那么好了。不加班成为了他们的短板——团队想要改变，但也卷不过那些加班的公司，“最后就会成为一个很难上线的循环”。\n在离开前，炸弹觉得：“倒闭都可以待一辈子，但肯定是因为好朋友在。如果不在了，那就没必要待了。”虽然想法有些幼稚，但炸弹说自己当时就是这么想的。\n从业者有种说法：同时入行的两个人，后来的境遇一部分取决于当初进的项目是否会上线。但很多时候，从业者自己并不能决定项目的上线与否。\nR曾经觉得自己是一个幸运的人。2020年，他在大学毕业后踏入游戏行业，在一款IP游戏中从事服务器开发工作。虽然在他加入时，该款游戏已经历过一轮大改版，但当时他认为：“IP产品不可能有问题。”他相信公司有科学的立项策略。\n正式上线前，这款游戏在反复面向玩家测试。他无法推测管理层的想法，但觉得整个试错路径不清晰，许多玩法的尝试非常随机。“每次测试成绩都一般，测完就改，改完再测，怎么都不行。”而玩法一变，服务器系统也得改变。有次，项目直接增加了完整的核心玩法模块，R重写了一套系统模块。后来，因为测试效果不理想，这套玩法又被删掉。\n测试改动量大，公司随之宣布开启单休。在大家顶不住时，再用大小周和双休调剂一段时间。“只有双休不双休，没有早走的说法，”R还能想得通，“拿的工资高，你晚上应该要加班，这是个默认的常识，工资是把加班的钱算进去了。”落实到工期表上，大家都默认工期表上的一天是“早上10点到晚上10点”。\n公司的整体氛围比较压抑，在刚入职时，R觉得情绪上还过得去。他对工作抱有新鲜劲，觉得可以学习很多。可一旦新鲜劲褪去，压力和焦虑就开始冒头，生活被工作占据，睡觉前，他也在想工作，开始失眠。\n最重要的是，他看不到游戏上线的那天。每次测试后，公司领导层都会传递“稳中向好”“明年就上”的讯息。但作为服务器开发者，“七日留存”“日活”等数据都瞒不过他。他在吃饭时和同事交流，发现所谓的稳中向好，只不过是从“40分”到了“42分”，相关数据都没有及格。直到R离开时，游戏都没有上线。\n对于文案策划来说，围绕文本反复修改会带来一种徒劳感。即使他们知道游戏会上线，也无法抵消收获感缺乏导致的虚无。\n小宁在一个大型项目组做角色技能策划。在刚进项目组时，他的工作节奏比较规律，也能双休。但当游戏开启测试，加上内部版本需要定期向制作人交付时，他们就进入了单休。\n版本交付和对外测试前，是小宁最忙的时候。他们每隔四个月向制作人提交新的验收版本。项目上交后，压力会减轻。可等到当期版本审核结束，他们又会收到许多反馈，也会涉及“战斗技能”的调整。\n围绕战斗技能，主要涉及美术、文案等。小宁所做的“技能描述”工作处在美术生产的“上游”，资产更轻。大家认为，美术资源需要控制修改幅度，但技能文本只涉及策划，可以大改。“策划又不值钱。”小宁吐槽。小宁所在的项目原本希望游戏体验足够硬核，后来结合玩家反馈做了简化。有一次，整个职业技能结构重构，写好的文本全部作废。\n据小宁说，他们负责的文字体量大约有几十万字。改到后来，他觉得自己像在做无用功，“不管你把它修改得多么简单、多么简洁、多么合理，它也只是一个修改语句的过程”。\n在这个过程中，小宁体会不到成就感。工作量如此爆炸，他也不知道能否真的做好。\n同事的离职成为压垮他的一根稻草。最初同事负责文本规划和统筹，离职后，这份重担落到了他的头上。看见成山的修改反馈，他感到恐慌，一方面担心做不完，一方面也不知道能否真的做好。他变得有些厌恶工位，每天手里压着一百条要改的文本，坐在电脑前大脑却无法运转，他只能下楼散步。\n如果周末碰见这种情况，他还会思考工作时长。因为公司规定，如果没有达到固定时长，就不会被算作调休。他就会在散步后不再上楼，直接回到住处。\n他提过两次离职。第一次在2025年，第二次在2026年。离职的冲动除了来自工作，也夹杂一些个人情感，他分不清主次，有时还需要回到住处难过一会。第一次提离职时，领导试图安慰他，向他描述了职业发展路径。在小宁看来，这些很空虚。但领导告诉他：“这些东西不空虚，直接承诺给你发奖金才是空虚的。”他听了感觉更加虚无了，因为他觉得，领导确实无法许诺他任何东西。\n在离开如天堂般的公司后，炸弹也经历过不少工作中的“无用功”。他将这种无力感总结为：“人到了就得干活，但是要产出又没有用，真的恶心。”\n2025年，他在一家上海UE5项目中做动画演出。在投入生产前，团队需要先研究管线和流程，人员进场也有先后。但在他进入项目组时，尽管项目已经进入“扩招铺量”的阶段，剧情演出的生产工具链还没搭好。炸弹讲述，自研工具连物体在剧情里的移动、旋转都做不到。他们却需要每两周交付一个版本。\n没有好的工具，人力也短缺，做不出达标的东西，就很难跟上版本节奏。他们花了很多心思，也只能把半成品放上去。面对这个结果，炸弹感到不满意、难过，但也毫无办法。\n压力最大时，炸弹会下楼走路。他最喜欢边沿着苏州河走边听歌。工作日的下午河边没什么人，冬天的太阳又很暖和。回想起那阵子听的歌，他好像就会闻到苏州河的水臭味。因为河里的水是绿油油的，也不怎么流动。\n他向我分享了几首当时最常听的歌曲。其中一首是《Celebrate》专辑里的《Good Enough》。他向我指了第一句歌词“Nothing's ever good enough”。既然制作人认为他自己什么都做不好，歌词也替他喊出来了，他感受到一种宣泄，的确“没有什么是足够好的”。\n如果在工作时间不能闲逛和听歌就很糟糕了。他在脉脉上听说，在有的公司，员工一旦离开公司门禁闸机，这段时间便不再计算为工作时间。\n碰上封包时，炸弹所在的演出组会熬到凌晨三四点，但到了第二天十点照常上班。他解释说：“大部分游戏公司都是这样，没有强制要求你加班，只不过你做不完了，没办法。”\n用游戏购买玩家的游戏时长，根据在线时长换取长线收益。这类游戏被称为长线运营游戏。相比光速停服，长线运营当然更好，但它也意味着压力没有终点，版本一个追着一个，工作内容也变得更加流程化。\n老张是一家出海游戏公司的系统策划。他主要负责为长线运营的游戏设计活动玩法，据他所说，他所制作游戏的用户回本周期在两年。而他所策划的活动，主要便围绕“用户付费”展开。\n在过去三年里，他共在六款游戏上做了两百多个活动。围绕一套核心玩法，他需要花3个月策划，跟进测试、美术，最后再上线。做完十余个活动后，接下来一年，老张便需要围绕这些基础玩法做题材包装，也就是“换皮”。此外，还有一些拉新、留存和周年庆活动。这些小的活动，更新周期为每周一次。因此，他每周都需要加班。\n大概工作不到两年，他就习惯了这样的工作节奏。唯一的变量是近两年AI的发展。“因为有了AI，能做的事情变多了。”老张说。过去两个人维护四五款游戏，现在变成一个人管七个。从去年开始，老张除了持续运营的游戏，也需要开发新的休闲游戏。\n老张对自己的位置有清醒的认识。“大部分时候都是螺丝钉，工作就是当螺丝钉，哪里需要我就在哪。”他向我解释道：“简单来说，就是做得好的不是你的，做错的才是你的。”\n在老张待的公司，公司KPI带来的压力不大，最主要是不要犯错。最近，因为他没有将需求写进工期表，上线出了事故，最终他被扣了工资，还连累同事也被扣钱。他对我说，他在开会时说过这件事，但对方一口咬定说没听到。他感到生气和难受，但也没办法，他确实没有在工期表留下记录与证据。\n除此之外，苹果商店对AI内容的审核也给老张增加了不少工作量。审核方认定他们的游戏“粗制滥造”“与市面产品内容相似”。为此，他们已经停工了几个月，打包代码到美术截图证明自己没有粗制滥造。同时，他们还要准备圣诞版本，赶在审核放假前提审。毕竟错过这个节点，等于错过全年最大的一笔收入。\n为了不耽误进度，老张有次赶到了凌晨。这恐怕是他今年加班最久的一次。\n除了工作本身会带来压力，游戏行业从业者还会受到来自人际关系和制度的压力。\n炸弹向我回忆其中一份工作经历时说：“我不记得他说过什么，但我还记得他的表情。”那是他回老家后的第一份工作，他在一款单机游戏担任关卡策划。在记忆中，那张脸皱着眉、眯眼、嘴角向下撇，带着一点嫌弃和愤怒。因为他交上去的东西，对方不喜欢。但炸弹说：“我挺喜欢我自己做的东西。”\n在这家公司，有许多压力来自制度。制作人有关项目的修改内容只在口头上描述，没有文档，所有人只能猜测含义。游戏玩法改过许多次，有时候只取决于负责人最近玩了什么。炸弹仅待了半年，他所在项目的主线流程就改了五六次。项目原本是一款种田游戏，因为老板玩了《刺客信条》，就要改成开放世界。这也导致此前主策一两年的工作成果直接白费。而新来的制作人说不清要什么，下属做出来的内容不满意，他就再打回重做。\n当时，每个人每天都要填满八小时的工单，填不够就会被PM约谈。老资历的员工可以把三两个小时的活摊成一整天，也没人询问，而炸弹填不够，就要被谈话。最让他无法理解的是，PM会通过天花板的摄像头看员工在做什么，会来到工位说：“你别玩手机了。”\n被劝导的同事和炸弹聊起这事，他们都觉得不可思议，但作为一位合格的现代公司员工，他们都知道，任何聊天软件都可能被公司监控，他们只会在下班后当面吐槽。\n再到后来，他到了上海。在上一家公司工作时，内部又有一套投诉机制，同事之间可以互相投诉。只要他们觉得对方对接不专业、态度不好，都可以向组长、部长和HR投诉。而投诉不会告诉本人，炸弹觉得自己“应该是被投诉过的”，从对接时对方的只言片语里，或者是从领导微妙的态度里，比如领导的白眼，他就知道自己被投诉了。\n离开时，他只觉得这里“烂透了”。不过比起这些，在老家工作的半年，让炸弹无法接受的是，他几乎没有同龄同事，也没有可以说话的人。\n“上班只能闷头工作，这也太恐怖了。”他尝试过去街上走走，但楼下没什么可逛的。走了两三次，他就只有探索楼下不同的便利店了，但他也觉得一个人逛也没意思。\n项目规模越大，人越像孤岛。在写这篇文章时，触乐接触的从业者所在团队的规模大多在500人以上。为了缓解压力，公司有时会组织团建聚餐。小宁会参加项目组的文案团建，整个组有三十来人，他认识的总共不超过10个人。部门负责人希望大家“不要和熟悉的人坐在一起”，吃到一半还要求换桌交流。直到散场时，他也没有因此多认识任何人。\n因为担任执行工作，老张认识公司80%的同事。但是离开办公间以后，他私下有联络的人也不算多。“毕竟工作的压力都来自于彼此，基本上不会交流工作的压力”，另一方面，他认为，行业竞争导致大家比较有紧迫感，不需要太多敷衍的交流。\nR就更为直接，他说：“私下吐槽可以说贯穿了整个职业生涯，聊的内容也无非是加班、需求不合理，这些乱七八糟的内容。”但R也知道吐槽能发泄，不能解决问题。“这个行业要么卷要么死，所有人过得都不幸福。”\n他问我：“你知道《全民超神》吗？当年的MOBA游戏，品质也不差，后面直接没有了。”\n对于游戏从业者来说，游戏行业的福利也在以肉眼可见的速度收缩。小宁入职前，零食就从办公室里消失了，节日礼盒一年比一年薄，楼下新装的制冰机是他为数不多的安慰。他喜欢喝冰水，遛弯回来就会接一杯。但是团建的餐标人均不到两百，他觉得自己出去也可以吃。\n在聊了许久后，尤其是聊到让自己感到神伤的制作人时，炸弹语气疲惫地说：“我不想聊太多负能量的东西，聊点正能量吧。”在周五晚上，特别是第二天还要上班的情况下，他希望让自己轻松点。\n短短四年间，炸弹待了四家公司。根据经验，他把工作带来的压力分为两种，之前的工作压力来自人，现在的压力就来自能力的不足，“但这种压力有办法面对，大家会帮助你。”\n在逃离3家公司后，炸弹目前筛选到了理想的团队，他在为一款持续运营的游戏做剧情动画。他觉得这里环境不错，组内氛围友善到让他“有点慌张”。“我觉得我自己做得很烂，但是他们都不骂我。”炸弹的语气显得十分诚惶诚恐。他不否认自己还是颗螺丝钉，但他能接受。“我先把螺丝拧好，如果我能成为那种不会被替换的人，我才能说我不是一个螺丝钉。”\n在新的岗位上，炸弹负责的游戏通常需要一个半月更新一次版本。理论上，只要干满8小时就走，但在赶版本时，加班至午夜也是常事。但他不觉得累：“因为上线的东西玩家能玩得到，就很幸福。”\n在上家公司工作时，炸弹会练琴，还一度想组建乐队。他的住处离公司很近，只有十几分钟路程。回到房间，他不会刷视频，也不想打游戏，但会拿起带到上海的电吉他一口气弹到凌晨，再去洗澡睡觉。他还会和朋友连线，开视频一起练习。但后来，组乐队这件事因为同事的离开无疾而终，现在，他来到了新公司，就更没时间练琴了。\n面对“如何缓解工作压力”的课题，似乎每个人都有自己的疏解方式。他们大多选择了与自我和解。\nR最终去了二线城市，选择了一个生活节奏更平缓的地方。对于当初的压力，他用一个词“优绩主义”解释，也就是什么都想争第一。他尝试在公司平台找心理咨询，对方告诉他不要把职业当成所有，不是只有这一条主线。通过翻阅心理书籍，他知道自己不想要什么。最近，他感觉自己的心理状态好了不少。\n“大家都需要有个情绪出口。”老张补充：“在当下，大家有一份工作不容易。有责任心的人多分担一些工作，项目流程还是能正常运转。”平时，老张会选择做点自己喜欢的事转移注意力，年龄大了，也愿意自我调节了。比起加班这些制度性的压力，反而，AI带来的压力更大。最近，他会思考：“在AI爆炸发展的今天，找到自身的独特性成为了最大的机会。”\n炸弹对我说，他一直不排斥压力，但他更希望从中获得成长。他希望做出好的动画演出，在他看来，一段优秀的动画演出，不仅要抓到重点，还要能够让玩家感受到情绪的起伏。他希望自己可以做好，也对未来抱有美好期望。\n今年年初，小宁提出离职，在下定决心的一瞬间，他觉得“自己整个人都好了”。离职后，他去找朋友玩了一圈。听了许多来自朋友的苦恼，有人因为焦虑症而痛苦，有的朋友因为学业苦恼，还有人为了工作和家人担忧。\n他也在反思：“我之前的人生好像一直在逃跑。”最早他学习工科，学不下去考研便选择了跨专业。在后来的一份工作中，小宁说：“我也在想，是不是可以尝试一下，不要逃跑，努力勇敢面对，但最终，我还是没有坚持。”\n回到家里后，他现在不再喜欢散步，而是躺在床上。他会想起在公司散步时，也会约着同事一起去小卖部买零食。他说这是一种社交和想吃点什么的需求。炸弹也喜欢吃零食缓解压力，尤其是酸味软糖。当我好奇炸弹为什么喜欢吃酸糖时，他说：“因为糖酸完过后就是甜的。”\n（炸弹、小宁、R、老张均为化名，题图选自游戏《Office After Hours》《Yuppie Psycho》，与本文内容无关。）",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Steam收紧第三方活动规则，不再接受Next Fest替代活动",
-      "what": "Valve宣布收紧Steam第三方活动规则，不再批准为填补2027年2月Steam Next Fest取消后空缺而提交的替代试玩活动，理由是这些活动会加重提交审核压力；新规要求活动主题更窄更具体，以便纳入算法化首页展示。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "95c00c45437d76ef",
-      "title": "You Can Do Everything Right and Your Indie Game Can Still Fail",
-      "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-22T21:37:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "After 12 years in games, a marketer turned indie publisher reflects on launch flops, Steam wishlists that didn’t translate into sales, and what makes a game worth another shot.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "You Can Do Everything Right and Your Indie Game Can Still Fail",
-          "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-22T21:37:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 8.786366658611112,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "You Can Do Everything Right and Your Indie Game Can Still Fail\nAfter 12 years in games, a marketer turned indie publisher reflects on launch flops, Steam wishlists that didn’t translate into sales, and what makes a game worth another shot.\nI’ve been in the video games industry for over 12 years. I’ve started as a AAA marketer, moved on to the indie/AA scene, and for the last two years, I've been publishing my own titles. I’ve experienced the highest of the highs (Steam front page banner featurings, games hitting a million dollars in their first days of release), to the lowest of the lows—poor sales, VERY poor wishlist conversions (those hurt), and the worst of them all, studios going bankrupt.\nAnd the 12 years of doing this work made me realize that the people in this industry—the indie devs, the marketers, the publishers—deep inside, we’re all gamblers. Putting money, time, and life into finding that life-changing hit.\nNow, I do need to lay out all the cards. It is the bitterness of recent failure that made me write these words. And it is hard to swallow failure when you see others basking in their successes on your social feed. However, this piece is not all doom and gloom either.\nAs Martin Short said himself, “I would say my career has been 80 percent failure, and I think those are pretty good odds.” I feel this mantra is also applicable to our turbulent industry too. So I hope that my ponderings on failure will be an optimistic gust of wind for your wings if you’re now feeling a bit low. Let’s go!\nIt's All a Bit of a Gamble\nI know that we all like to minimize risks. And to a degree, I agree: there are certain steps you should take first before committing all out with your time, effort, and money—unless financial success is not your prerogative (if you’re chasing accolades instead, I don’t know if that is even more psychologically exhausting…). Yes, look at market trends - putting millions into a visual novel is riskier than making a simulator.\nChoosing a genre that performs better on Steam over a low performer is also a risk mitigator. And yes, cheap friendslops and idlers at the moment make “sense”. However, these are not guarantees of success. You can follow every piece of advice on LinkedIn, read gamedev blogs, and analyze each overnight success over and over, and that still won't guarantee you millions. Trust me, I know.\nThis trailer got over 24 million views on IGN in just around two months.\nAt the end of the day, it’s all about the market and how it reacts to your game on release. You can collect hundreds of thousands of wishlists, and on launch they won’t convert. I worked on a game that had over 140k in wishlists on release, and it has only reached 700 reviews on Steam three years after launch.\nYou can also make a killer game that reviews well, but the market just won’t connect with it for some reason and sell nothing at all. And you can make a killer game in a genre that is peaking right now and release just when the hype for these games plummeted (that happened to me more than once).\n50,000 wishlists on release, but just under 6,000 units sold a few months later. Not every game is a hit.\nThe only advice I can give you is that looks matter, so make something that stands out visually, make a REALLY good demo, and work on that median playtime (demo and game). And if you shared your game around, be it on socials, IGN, etc., and you don’t see excitement, those are early signs from the market that they might not be interested in what you’re making.\nGive it one shot, two shots, three shots max. If there's no reaction, then it might be time to move on or lower expectations. And that’s ok too—why work on something people might not want to play?\nKeep Trying—Odds Are in Your Favor if You Try\nI don’t want to quote too much of Martin Short, but it’s hard not to fall in love with that man’s ethos on failure. I also like this quote of his: “Don't you know? 98 percent of this is failure, because that's the job. Nothing works, and then something works.” This is sooo true—if you don’t try, nothing will happen. Not trying guarantees zero success 100% of the time.\nAn embodiment of this “keep on trying” attitude is the young Brazilian dev Gagonfe. Now, I don’t know if Gagonfe is a Martin Short fan, but looking at his Steam Publisher page, it is the epitome of Shortness. Since May 2020, he has released 13 games. The first 11 were not what you’d call financial successes; the most successful of the bunch has 208 reviews, with some hovering in the 20 to 50 review mark.\nAnd then he hit something big. On the 16th of November 2025, Shelldiver released. Since its release, the game has over 5,000 reviews on Steam, making it a certified “banger”. I’m so glad that this dev didn’t give up and kept on trying.\nShelldiver\nOh, and remember that studio that had 140k wishlists and only 700 reviews from earlier? Well, I am thrilled to say that they released game number two a few months ago this year and have hit 1k in reviews already!\nEveryone Talks About Success, But No One Talks About Failures\nWe all know that social media is more artificial than Coke Zero. It’s the microplastics of content. It’s fake and curated, dressed as “personal brand”. However, it’s REALLY hard not to look at it and compare yourself to how others are doing better than you. I’ll be the first to admit, I do like to post on my LinkedIn and toot my own horn—no one else is going to do that for you, and it is part of the “marketing game”. And when you don’t have many tunes to toot, your confidence hits, especially when others seem to be spraying out success all over your feed. But here’s a thought from my friend Maciej on this very notion: “LinkedIn is like a large green open field, with lots of dogs, all sniffing and licking each other’s asses”. Perfection.\nSo don’t get down by what you see on socials. You never know the full spectrum of the person who posts. Sure, having other people liking your success feels great, but they, and their likes, are not the judges of your success—you are that judge. Their goals might not align with yours, so their approval (or lack of) means nothing. Only you can verify the success that you set out. So don’t believe all that’s on social media. It’s all bots anyway. And whatever you do, be wary of LinkedIn gaming “experts” who seem to have popped out of nowhere lately with their analysis of what made a particular game successful, but never worked a day in the industry. They know absolutely nothing about gamedev.\nThat indie hit from February? Creature Kitchen. Pretty damn good game if you ask me!\nOur Industry Has a Short Attention Span\nRemember that hit indie game that came out in the first week of February? Yeah, neither can I. The one thing I realized is that our industry moves at a breakneck pace—every two weeks there’s a new celebrated success story, with last week’s flavor no longer the talk of the town.\nAnd you know what? That’s okay. If you think people will remember your failures and taint your new creations, then don’t worry too much. Even the best of publishers have their own “duds” (or, to put it better, their lessons). This is very freeing. It means you can reinvent yourself often, and keep trying. See the point above.\nIt's Not a Failure if You Learn From It\nFinally, I’m going to try to “flip the script” as they say in Hollywood (no idea if that’s true—can anyone from there confirm?). A failure only remains a failure if you don’t take any lessons from it. Because as soon as you do, that failure becomes an experience and wisdom, even if you consider yourself a bit of an idiot. And failures are the biggest teachers out there, because they hurt.\nSo go out there and fail, learn, and keep doing it over and over. This industry, as life itself, is just one giant casino. You make bets, you cross your fingers, and you await the results. Watch the game, learn what works, and just keep making those bets. Hopefully they will pay off quicker and more often than not.\nHowever, one thing is certain. If you don’t play and take a bit of a risk, you won’t win at all. Here’s to us hitting that jackpot. Just keep playing, but please gamble responsibly.\nMichal Napora, Founder of 32-33 and UNIKAT Label\nKeep reading\nMore Indie Game Publishing Insights",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "独立游戏发行商谈失败：愿望单与销量未必转化",
-      "what": "一位有12年游戏营销与发行经验的独立发行商回顾自身及同行案例，指出高愿望单未必转化为销量、好评游戏也可能卖不动，并建议重视视觉辨识度、试玩版与中位游玩时长，最多尝试几次后调整预期。",
-      "why": "作者以自身发行经历和同行案例为据，认为市场反应难以预测，建议用社交与媒体反馈作为早期信号，并强调从失败中学习、持续尝试。",
-      "for_you": "可研究Steam愿望单与实际销量脱节的原因，以及试玩版、中位游玩时长等指标在发行前评估中的实际预测力。",
-      "degraded": null
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "aaad45197f3939bb",
-      "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-22T17:35:50+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-          "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-22T17:35:50+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 12.805811103055557,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "A California judge has dismissed a lawsuit against Sony that sought compensation for customers that bought PlayStation 5 consoles during the period in which they were burdened by tariffs for being sold in the United States. The suit, which was filed in California earlier this year, was immediately met with a dismissal motion from Sony, which a judge agreed with on Saturday.\nAccording to court filings, the plaintiffs in the class action lawsuit wished for Sony to repay tariffs that were refunded by the US government after the Supreme Court labeled their specific application unconstitutional, prompting $130 billion in refunds to affected companies. In a recent earnings report, Sony estimated their cut to be about $500 million, which effectively doubled their compensation from the tariffs when taking the raised PlayStation 5 prices into account. The plaintiffs asked for that money to be returned to consumers that bought the higher-priced goods, arguing that they were paying for a fee that Sony got refunded, anyway.\nU.S. district judge Charles Breyer of the Northern District of California disagreed with this motion and granted the motion to dismiss, writing \"Plaintiffs assert that they are entitled to a share of the tariff refunds that the federal government owes to importers on whom President Trump illegally imposed tariffs. The Court disagrees and therefore grants Sony's motion to dismiss.\"This likely sets a bad precedent for the plaintiffs in similar lawsuits against Nintendo and Microsoft, both suits in which consumers argue the tariff refund should be going back to consumers who paid the higher prices. Nintendo has argued that a price increase for any reason, and a customer buying at that agreed-upon price, does not entitle anyone to a refund, which is seemingly backed up by this new dismissal ruling. The maker of the Playdate, Panic, disagrees, refunding customers the tariff price difference for items bought through direct-sale.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "加州法官驳回针对索尼的关税退款集体诉讼",
-      "what": "加州北区法官Charles Breyer驳回一项集体诉讼，该诉讼要求索尼将美国政府退还的关税返还给在关税期间购买PS5的消费者。索尼此前估计其关税退款约5亿美元。报道称，这一裁决可能影响针对任天堂和微软的类似诉讼。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "d9b67df0f41189b9",
-      "title": "This Relaxing, Meditative VR Game Where You Explore Serene Scenes Is on Sale",
-      "url": "https://80.lv/articles/this-relaxing-meditative-vr-game-where-you-explore-serene-scenes-is-on-sale/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-22T17:03:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Lucent VR lets you dive underwater or enjoy views of outer space.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "This Relaxing, Meditative VR Game Where You Explore Serene Scenes Is on Sale",
-          "url": "https://80.lv/articles/this-relaxing-meditative-vr-game-where-you-explore-serene-scenes-is-on-sale/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-22T17:03:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 13.353033325277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "This Relaxing, Meditative VR Game Where You Explore Serene Scenes Is on Sale\nLucent VR lets you dive underwater or enjoy views of outer space.\nShahzod Boyhonov's meditative VR experience, Lucent VR, which lets you take a break from the stress of the real world, is on sale. You can get this beautiful, relaxing adventure for Meta Quest to decompress and recharge during holidays.\nThe game has 7 interactive environments for you to explore:\n- Island\n- Grass Land\n- Snow\n- Rainy Indoor\n- Night Sky\n- Underwater\n- Space\nShahzod Boyhonov\nShahzod Boyhonov\nShahzod Boyhonov\nTo unlock all of them, you need to collect items as you wander through the scenes, so pay attention to what's around you – although if you decide to zone out and fully surrender to the peaceful views, so be it.\nEach environment is incredibly immersive, and the sounds make it feel tangible. You will hear soft water splashes, the subtle rustle of grass, the crisp crunch of snow, the monotonous melody of raindrops hitting the ground, and more.\nWith its visual aesthetic and color grading, Lucent VR is reminiscent of the Frutiger Aero-style games. Though seemingly simple, users praise this VR experience for its outstanding sound design, surprisingly realistic physics, and juicy graphics.\nCheck out the calming Meta experience and get it for 30% off here.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "冥想式VR游戏Lucent VR开启七折促销",
-      "what": "80.lv报道，Shahzod Boyhonov的冥想式VR体验《Lucent VR》正在Meta Quest平台七折促销。游戏包含岛屿、草地、雪地、雨天室内、夜空、水下和太空七个互动场景，玩家需在场景中收集物品以解锁全部环境。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "61f5ce82a17bcddb",
-      "title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
-      "url": "http://www.chuapp.com/article/291850.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-22T11:05:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "“从做游戏PV到现在做第三款游戏，你们觉得自己从未改变的部分是什么？” “不变的是要赚钱。” 对面答案抛得太快，让我有些惊讶。我原本以为会获得一个相对理想主义的回答，没想到却如此实际。我眼前的人是谣，成都异美科技的研发负责人，在新作《卫青传》里任主策划一职。面对我短暂的沉默，他有些好笑地强调：“开公司、做产品不是为了赚钱，是为了什么梦想吗？” 不过，他们制作游戏的路径，看起来却没那么实际。成都异美在2020年成立，从前叫红茶Games，核心成员来自同人社团二维镜像。从2021年起，他们在3年内推出了硬派+黑色幽默风格的《海沙风云》和双女主文字冒险游戏《梦灯花》。近日，在12月中旬，他们又曝光了一款新游，即历史推演RPG《卫青传》。新游戏不再以过往鲜明的2D视觉表达作为主要卖点，还包含战斗、地图探索和AVG网状叙事要素。这三款游戏，分别是三种完全不同的题材与玩法，他们的立项思路让人有点摸不着头脑。 青年卫青建模 于是，在《卫青传》正式曝光前，我带着疑惑来到了成都异美。 这家团队位于成都的繁华商圈银泰IN99。在公司大门右转就是办公区，一人高的书柜按职能将团队分隔成不同区域。书柜的格间内摆满了他们珍藏的动漫立牌与周边。我和谣坐在会议室里交流，一旁的小黑板上写有“采访要点”：实事求是，如果卡了就喊cut，如果说不清楚就是积累不够，还得练。 一些采访要点 团队告诉我，在前两款游戏的技术积累",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
-          "url": "http://www.chuapp.com/article/291850.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-22T11:05:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": false,
-      "age_hours": 19.319699991944443,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "他们是我见过最自信的团队。\n“从做游戏PV到现在做第三款游戏，你们觉得自己从未改变的部分是什么？”\n“不变的是要赚钱。”\n对面答案抛得太快，让我有些惊讶。我原本以为会获得一个相对理想主义的回答，没想到却如此实际。我眼前的人是谣，成都异美科技的研发负责人，在新作《卫青传》里任主策划一职。面对我短暂的沉默，他有些好笑地强调：“开公司、做产品不是为了赚钱，是为了什么梦想吗？”\n不过，他们制作游戏的路径，看起来却没那么实际。成都异美在2020年成立，从前叫红茶Games，核心成员来自同人社团二维镜像。从2021年起，他们在3年内推出了硬派+黑色幽默风格的《海沙风云》和双女主文字冒险游戏《梦灯花》。近日，在12月中旬，他们又曝光了一款新游，即历史推演RPG《卫青传》。新游戏不再以过往鲜明的2D视觉表达作为主要卖点，还包含战斗、地图探索和AVG网状叙事要素。这三款游戏，分别是三种完全不同的题材与玩法，他们的立项思路让人有点摸不着头脑。\n于是，在《卫青传》正式曝光前，我带着疑惑来到了成都异美。\n这家团队位于成都的繁华商圈银泰IN99。在公司大门右转就是办公区，一人高的书柜按职能将团队分隔成不同区域。书柜的格间内摆满了他们珍藏的动漫立牌与周边。我和谣坐在会议室里交流，一旁的小黑板上写有“采访要点”：实事求是，如果卡了就喊cut，如果说不清楚就是积累不够，还得练。\n团队告诉我，在前两款游戏的技术积累后，他们想要走向新的商业化。团队将《卫青传》定义为一款2A品质的游戏，他们已经为《卫青传》投入了3000万，但谣告诉我，题材方向却是他们随便定的。\n交流下来，成都异美可能是我今年见过的最自信的团队。\n前些年，大家对成都异美的印象还是国产视觉小说团队，当他们决定制作3D RPG时，这难免让我感觉，他们恐怕疯了。\n对此，我很期待听到一段惊心动魄的转型情节，但谣往后压了压帽子，回忆了一段时间说：“记不太清了，其实真的没什么故事。”\n2023年中旬，在做完《梦灯花》后，团队成员在公司群里进行了一次公开投票：是做《梦灯花》DLC、将《海沙风云》3D化，还是做新游戏？谣记得，几乎所有人都投了选项三，尽管他们对新游戏的题材、玩法还一无所知。\n谣说：“如果让《海沙风云》和《梦灯花》的老玩家们也参与这场投票，结果或许就没那么一边倒了。”\n谣将这种选择形容为“像浪子一样做游戏”。他知道，许多玩家依然期待着与那些熟悉的角色重逢。而对团队来说，过去几部作品所积累的经验，也让他们对自己究竟还能做出怎样的游戏，产生了越来越多的好奇。他们也希望带着前作中积累的经验与尚未实现的想法，在新的作品中探索更复杂的系统和玩法。\n“你可以理解为整体是由小变大的，一种很正统很王道的路线。”谣说。\n据谣回忆，决定做新游后，大家就在会上“乱聊”。在异美，大师是制作人，主要决定游戏PV的思路剪辑、剧本和世界观大纲，也把握大的东西。可能是制作人大师提议：“做一款国风RPG吧。”他们觉得可以，就理性地做了这个决定，彼此也没有什么争执和想法的碰撞，整体非常平和。在谣看来，大师的提议或许也是临时想到，没有要追赶国风浪潮的意思。哪怕是闯入，也是一种误入。\n整体来说，他们不希望太过纠结题材，做什么都可以，也不会对某种题材抱有执念，他们相信自己能驾驭各种题材。谣分享，异美存在一种特殊的决策流程，他们认为，如果考虑两天也不觉得能获得正确答案，既然每样决定都各有利弊，还不如直接靠抽签、投硬币、扔骰子决定。\n异美的转型，似乎比我想象得还要随性。经过大半年的预研和工具制作，2024年4月，《卫青传》正式立项。\n方向可以随性敲定，在聊为何是西汉与卫青时，谣对我说，接下来就是更加理性和具有逻辑的筛选。\n他们想从历史中摘取一段横截面，既保留AVG要素，也能挑战更大体量的RPG。主角可以让玩家代入，有故事可写，还不能具有太大争议。在他们看来，这已能筛掉大部分选项。\n随后，卫青进入了他们的视野。谣告诉我，他们最初觉得卫青很神秘。从平阳公主府的骑奴，经过七次出塞后成为大将军，他的成长速度异于常人，但这段历史留下不少空白。相较性格鲜明的霍去病，大家对卫青性格的印象是谨慎、稳重。但他们正好看中了卫青成长经历的空白和性格的神秘，让他们自己更有发挥空间。\n他们希望刻画卫青的青年时期，让玩家自己体会他经历过哪些事、做了哪些决策、抓住了哪些机会，最终成为哪样的人。卫青会有自己的人际网和部分情感线，故事会彼此交织，就像《海沙风云》那样。\n做历史题材也需要考虑一种微妙的平衡。创作时，他们需要尊重大众共识，充分考虑历史，定下故事的大致走向。但他们也会给出不同if线的结局。\n我也听说《卫青传》曾经的代号叫《大游侠》。他们曾经想过走架空路线，留下“如有雷同纯属巧合”的余地。但开发团队想了想：“玩家没那么傻，肯定知道原型是谁，你做出不符合原型的行为照样被骂OOC，架空也躲不开争议，还得多设计一套架空的东西。不如干脆叫《卫青传》，《赵云传》《曹操传》也都是这么过来的。”\n但我仍然对他们大幅转向3D视觉表现感到不解。在既往作品中，这家成都团队展现了足够风格化的2D美术能力，他们为何要选择埋没长处，去市场拼自己的短板？\n对此，谣的回答很坦白：“3D相比2D，想保留风格确实很难，但我们会持续探索3D的强风格化。”\n谣指着会议室角落《梦灯花》两名角色的立牌说：“《卫青传》是历史厚重的题材，将她们放进去肯定不可能，也不该想办法放进去，我们的长处从来不是精美，我们擅长适配，为题材设计一套全新的风格。”\n他们认为真正可以积累下来的经验应该具有推广性。从《梦灯花》到《卫青传》，题材改变后，虽然游戏内不再能继续加入广义的二次元美少女，但这不代表《梦灯花》的经验不再适用。他们换了一个角度：“你做某个题材的作品，就要深入挖掘这个题材的受众具体喜欢什么，哪些部分有魅力，哪些部分能调动情绪。”\n从这个角度看，他们希望《卫青传》面向RPG和历史爱好者，目前呈现的风格的确能让人想起一些武侠RPG游戏的体验，但这种风格能否在游戏中保持统一，我现在还无法判断。\n在谈到钱时，一些问题变得更加具体。\n根据谣的说法，他们一年的开发成本在1000万左右。目前，他们在《卫青传》中已投入大约3000万，但不会奔着5000万去。开发过程中人力成本是最大头，至少占一半，而且还没算场地、设备和职能部门。同时，他们也身处繁华的CBD商圈。\n虽然他们想要赚钱，但现在不少资金其实来自融资。《海沙风云》曾获得了一笔预付款，在未上线前就获得了盈利，后来销量超过了20万。关于《梦灯花》，谣也说加上公司整体投入其实没有收回成本。但谣对我说，他们目前仍有足够的开发资金。\n关于《卫青传》，他们有自信能够将作品做出来，但他们还未真正在某一款作品上，实现公司层面的盈利，因此也没有可以直接复制的成功方法。谣说，他们希望尽量节省，将“该舍弃的都舍弃”。\n如果你习惯了3A游戏精致的光影渲染和建模精度，《卫青传》的美术画风乍看可能会带有粗糙感。它没有在精度上砸钱，但细密的竹林、裸露的岩石质感还有整体低饱和的色彩，会让我想到一些香港古风武侠电影的布景和氛围，像是胡金铨电影中的落日和山水。\n谣没有明确这么表述。他们追求的是一种真实“古朴”质感，不卷精度，用风格化和视觉差异强化《卫青传》的视觉感受。“我们走我们的路”，谣认为这个抉择很实际。\n因此，除了保留部分UI和2D美术资产，他们只要求3D角色有识别度和设计感，让玩家能辨认年代特征，而不是将每处资产都做到极致。\n但在控制成本的基础上，他们也看重视觉表达。\n在设计UI时，谣讲了一个例子。西汉没有精美的玻璃、青花瓷，只有棕色的陶器，所以没有精美的羊脂玉净瓶作为“回血药”，而是用布包着草粉。当时纸张尚未普及，没有太多装饰性纹样可参考，用竹简呈现竖行字体又不够直观，最后，他们选择放弃实物化的包装。\n根据谣的说法，3D美术资产主要由从前的2D美术人员转型制作。在观看实机视频时，我发现他们非常看重场景内3D角色对2D立绘的还原。人物角色的面庞比较俊秀，服装会有线条描边，也会有真实的布料质感，服饰上还有柔和的光影。他们还曾经前往茂陵、自贡和邛崃盐井地和陕西省博物馆秦汉馆采风，在场景中尝试融入了汉阙和宫殿设计以及不同地域的城市风貌。\n眼下的《卫青传》离谣心里想要的样子还有一段距离。要是再往里投钱，许多地方都能做得更细。可做到什么地步就该停手了呢？\n他们愿意在一部分3D模型的精细程度上让步，UI和2D美术却要保留。剧本的篇幅也得算一笔账，多写一段，就多一份翻译和配音的开销。他们打算把文本量控制在35万到40万字。\n至于游戏系统，谣说，该有的一个都不能少，战斗体验也不能打折。他补充道：“做产品不是你能做多久，而是你知道什么时候该停，收益达到边际了就停了。”\n听见他们说这些话，我会恍惚感到一种矛盾感。他们看似很随意，但在题材选择和创作上格外谨慎。他们看似理想主义，但又非常注重控制成本。当然，3000万已不是一笔小数目。\n目前《卫青传》呈现的规模，让我有些迟疑。\n在赶去异美工作室前，我曾看过《卫青传》的一段实机视频。视频呈现了卫青从汉武帝处接下任务后的一段流程。大地图会有事件探索点和卡牌对决玩法。玩家进入关卡地图后，也有与环境的交互以及地图的探索。玩家还能跟随剧情检定人格特质，而这些选择也会继续反哺卫青的能力。面对敌人时，会有据点战和首领战的区分，甚至也有闪避、格挡，《卫青传》还设置了七八种武器和好几种武器派别。\n根据谣的说法，他们现在已经做完一个十几小时的demo。他们认为这段游戏体验或许过长，正在考虑压缩，但也希望主线剧情至少保持在三四十个小时。ARPG的战斗系统、大世界探索玩法再加上网状叙事的剧情，这让《卫青传》已经超过了我心中有关“中型游戏”的范畴。\n相较剧情和探索玩法，战斗体验是我相对担心的部分。\n在实机演示视频中，卫青会使出一些酷炫的拳法，刀刃挥出的特效也比较赏心悦目，整体战斗节奏还各有快慢。但要打磨不同武器的操作手感，这对于没有做过第三人称越肩视角动作游戏的团队具有难度。\n在两年半的具体研发过程中，谣认为，《卫青传》的战斗体验和《梦灯花》相似，但是换了视角，就需要提高精度，这本质是“钱”的问题。据谣说，《卫青传》沿用了《梦灯花》当时搭建的3D战斗资产制作工具，对手从“没有性格的怪物”变成了“有名有姓的历史人物”。招式、特效甚至是战斗中喷的“垃圾话”，都要承载人物性格。真正的难点在于提高动作识别性。在《梦灯花》中，敌人的出招主要靠特效和UI提示。但在第三人称近身战斗中，“一个特效就容易糊满屏”，他们需要在视觉上平衡动作与特效。\n谣认为，要解决这些难题的本质是学习。他们主要靠核心主创团队主导，再招募有相关产品经验的人一同开发和摸索。在谣看来，他们不是无头苍蝇：“第三人称动作战斗产业做了很多年，有成熟经验，我们也不是在搞科研。”\n因为没能亲自上手，我无法确定《卫青传》目前的战斗体验如何。这款新游的战斗体验很重要，毕竟战斗在《梦灯花》中仍是添头，但在《卫青传》中成为重要的主线体验之一。\n他们当然希望战斗体验具有爽感，但这需要反复堆时间打磨。谣也没有表达对这件事的十足把握：“如果我已经能做出玩起来很爽的战斗，那我们下辈子不用愁了，财富密码都找到了。”\n聊到后来，我对成都异美身上的矛盾感有了一些认知。\n尽管谣提到，他们正在变得更像一家商业团队，但我仍能感受到他们身上带有的创作者气质。成都异美最早是同人社团模式，他们会有一些自信、激进的态度，工作流程不会特别循规蹈矩，但他们身上显然具有另一种非理想主义的气质，这两种特点同时存在。\n2019年，当时只有大师在国内线下，他在武汉的“二维映像”做视频PV的技术顾问。而谣还在加拿大学数学，正是大四数学系最忙的时候。除了学习和睡觉，他每天会用8小时做《海沙风云》。团队现在的主美同期也还在日本的手游公司工作。其他股东都在茫茫人海中，谣打了比方：“大家还没有把卡抽出来。”《海沙风云》就在大家彼此分居各地，大部分时间在线上合作的过程中开发了出来。\n“大家没有抱着拿多少钱的心态，我也想看看在这行能不能干出来。”谣说。\n直到2020年，异美在成都成立，他们才逐渐转向线下办公。《梦灯花》成为他们落地为线下公司后的第一款产品。围绕这部作品，他们搭建了3D管线和发行部门，也制作了用于3D战斗资产开发的工具。团队把这些工具称为“轮子”。谣说：“所有积累直接会沿用，造过的轮子不会再造。”\n如果说从《海沙风云》到《梦灯花》，他们完成了从2D到3D、从没有战斗到加入战斗的转变，那么从《梦灯花》到《卫青传》，他们希望把这些积累进一步放大，实现“从1到100”。但谣也说：“没有质变，我们现在就在1.5。”\n谣对我说，他们现在是一家商业化的公司，平时不会团建，大家主要聊项目，不怎么谈论生活。但异美仍然有着近似社团的那种非常弹性的工作时间，多数人会在下午才来到公司，到晚上9点再下班，只设定了“13:30到18:30”的核心工作时间段。\n这种弹性时间制会让创意表达更加自由，但或许不一定适合产出非创意的工作内容，而游戏创作显然也需要工业化的流程管理。据谣说，他们正在逐渐搭建一些游戏生产流程。\n我问了一些关于AI的话题，谣对我说，在异美，AI主要会记录会议内容，汇总大家提到的问题。每天到了固定的时间，它再把各人当天要办的事分头发过去。他们还自己做了一套内部管理系统。说起为什么连这个也要自己做，谣又算起了账。\n“因为外部软件古老、接不进AI，不如自己做一个，还能省一笔订阅费。”谣说。\n“好，采访就到这里。”\n在我之后，谣还接受了新华网的采访。补光灯打开，谣就被按下了播放键，开始讲述新游《卫青传》。补光灯关闭后，谣就回到日常状态，说要去AI那里收菜，回到了电脑桌前。在他的桌上，还有他用铅笔在纸上随手画下的机甲图。\n到了晚间9点，他们陆续离开，我和接待我的异美伙伴在楼下等车。期间和两位下来的异美同事打了招呼，是主美和核心美术，他们都曾活跃在同人圈。这家社团出身的团队，还依稀保留了一些过往的影子。\n在交流后，我最初的疑惑其实没有完全消失。但异美的解释在公司层面是自洽的，他们不对特定题材抱有执念，相信自己能胜任各种题材。他们也在积极控制成本，在已经搭建的“轮子”上继续丰富玩法。他们并非理想主义者，认为理想依赖公司的存续。但解释自洽，不等于这套方法已经得到验证。尤其是战斗手感和实际体量的控制，也不是一段首曝PV和实机演示视频能回答的。\n谣对《卫青传》的预期也很实际。他猜测，游戏最后可能只有多半好评。二次元和AVG相对小众，而他们要走出小圈子，第一个要面临的挑战就是质疑和不同的声音。如果因为产品质量过差导致没有相应回报，那也没什么好后悔的，“技不如人，愿赌服输。”\n采访临近结束时，我曾问：“你们的核心竞争力是什么？”\n“能把游戏做出来算吗？”谣回答，“我们已经做了两款游戏。还需要第三款证明，可能还需要第十款。”\n对于已经做出两款游戏的团队来说，这种自信当然不是毫无根据。但这份自信也的确仍然需要等到玩家实际体验来验证。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "不到40人的异美科技如何用3000万做3D历史RPG《卫青传》",
-      "what": "触乐采访成都异美科技研发负责人谣，介绍这家从同人社团起步、做过《海沙风云》《梦灯花》的团队如何立项3D历史推演RPG《卫青传》，包括题材筛选、成本控制、3D风格化与战斗系统开发思路。",
+      "title_cn": "游戏从业者谈压力：项目难上线、加班与离职",
+      "what": "触乐采访多名化名游戏从业者，讲述项目长期无法上线、反复改需求、单休与加班、工具链不完善、AI提高工作量等压力来源，以及散步、离职等应对方式。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -953,9 +633,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "37df6b26e3541e41",
-      "title": "New satirical comedy based on Bungie's development of Halo in the works",
-      "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+      "key": "1a6b89fe78227e5b",
+      "title": "Do game subscription platforms owe developers more? | Opinion",
+      "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -963,10 +643,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-22T09:00:00+00:00",
+      "published": "2026-12-23T09:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.",
+      "summary_raw": "The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals like EA Play a win-win for studios, players, and platform holders alike? Or is their model now holding back wider industry success? And are they even sustainable? Last year saw Xbox significantly raise the price of all its Game Pass tiers ; a confident move at the time that has since been reversed , potentially following the backlash from subscribers.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -980,11 +660,11 @@
       },
       "members": [
         {
-          "title": "New satirical comedy based on Bungie's development of Halo in the works",
-          "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+          "title": "Do game subscription platforms owe developers more? | Opinion",
+          "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-22T09:00:00+00:00"
+          "published": "2026-12-23T09:00:00+00:00"
         }
       ],
       "score": 22,
@@ -1012,17 +692,17 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 21.403033325277775,
+      "age_hours": 21.54089309277778,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "New satirical comedy based on Bungie's development of Halo in the works\nTitled Halo'd, the film is based on Steve Haske's Vice oral history 'The Complete, Untold History of Halo'\nA satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.\nAs Deadline reports, the movie adapts writer Steve Haske's 2017 Vice oral history, 'The Complete, Untold History of Halo'.\nThe film will star Severance actor Ólafur Darri Ólafsson, who is also portraying Thor in Amazon's God of War series. The script is being written by David Schneider (The Death of Stalin) from an original screenplay by Sam Mazany (Billion Dollar Boy).\nPer the official synopsis, Halo'd follows the \"story of how a small Chicago game studio – a group of friends barely keeping the lights on – accidentally made one of the biggest game franchises of all time, got swallowed whole by Microsoft and very nearly destroyed themselves in the process.\"\nLee Murphy of Raised By Robots and Jörg Tittel (The White King) are attached to produce. Filming is scheduled to begin next year.\n\"Everyone knows Halo. Hardly anyone knows it was made by a few friends in Chicago who had no idea what was coming,\" said Murphy. \"This is a film that celebrates the humans behind the games we love.\"\nLast week, Xbox announced a partnership with Skydance to produce a Halo feature film and a Warcraft TV series.\nThis was the first announcement from Xbox XP, the platform holder's transmedia division, which launched in October to expand the company's gaming brands.\n\"Halo and Warcraft are extraordinary worlds that mean a great deal to millions of people, including me,\" said Skydance chairman and CEO David Ellison.\n\"They've been built over decades by exceptional creators and sustained by communities who care deeply about them. We take that responsibility seriously. Our commitment is to work closely with the creative talent behind these franchises to make films and television that are worthy of the worlds they've built and the fans who love them.”",
+      "body": "Do game subscription platforms owe developers more? | Opinion\nServices like Game Pass promise a win-win for consumers, studios, and platform holders. But with arguments that developers deserve a better deal gaining momentum, change may be needed\nThe role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals like EA Play a win-win for studios, players, and platform holders alike? Or is their model now holding back wider industry success? And are they even sustainable? Last year saw Xbox significantly raise the price of all its Game Pass tiers; a confident move at the time that has since been reversed, potentially following the backlash from subscribers.\nBefore diving into their impact on the industry, let's break down the fundamentals of subscription services. Most present a similar proposition, largely being distinguished by their respective game libraries. For a regular fee, subscribers are granted access to a vast, varied, evolving catalogue of titles. The customer gets hundreds of titles without breaking the bank, while developers and publishers are ensured income and increased market exposure. The providers, meanwhile, capture and retain an audience in a singular ecosystem.\nHow the deals work for game makers and publishers is a closely guarded secret – although we know that in many cases different sized teams get bespoke terms and offers from platform holders. And how those deals work sits at the crux of where games go next. Subscriptions have entered the mainstream of game distribution. But what does that mean for the future?\nA fair deal?\nEarlier this year, Microsoft revealed the first technical details of the next era of its Xbox hardware, codenamed Project Helix, following the appointment of the new Xbox CEO. Within the announcement for Project Helix, Microsoft restated its commitment to Game Pass, its premium subscription offering, and the Xbox Play Anywhere service, allowing Xbox owners to play its games across console, mobile and PC. It's clear that Microsoft is sticking with subscription services as its multi-system games offering.\nFor consumers, subscription services ask that ownership is sacrificed. Should a platform close down, so would access to all those games. But a large number of people are happy with those terms: Xbox Game Pass reportedly has around 30 million subscribers. And as the game distribution ecosystem opens up and diversifies as the number of alternative storefronts booms, subscription offerings let old guard platform holders like Microsoft and Sony hold on to their players, keeping those audiences from taking flight to alternative options.\nFor publishers and developers, things are a little less clear cut. Smaller teams might get an upfront payment based on projected and expected sales – though sales forecasting is often harder for studios without AAA levels of resource. In other cases, a platform holder might even fund the whole project in advance. Larger teams and games may instead get a regular payment, often based on engagement and interest in the game – a tempting offer in an era when cashflow issues are leading to closures and redundancies at a global scale.\nPotentially, however, developers on an engagement-based deal may earn less than if selling games directly. Games generally are also arguably devalued by their very existence on entities such as PC Game Pass, making both subscribed players and those without access less inclined to buy individual titles, such is the impact on the perception of game value.\nThe counterpoint to all that is that a subscription deal can cover all of a studio's development and production costs, letting them release a game having already broken even.\nThe cost of content\nDespite that potential, Pete Hines, former Bethesda marketing chief, expressed concern in an interview with Dbltap.\n\"When you talk about a subscription that relies on content, if you don't figure out how to balance the needs of the service and the people running the service with the people who are providing the content – without which your subscription is worth jack s*** – then you have a real problem,\" Hines said. \"You need to properly acknowledge, compensate and recognise what it takes to create that content and not just make a game, but make a product.\"\nAccording to Hines, that tension is limiting those teams making games, as they increasingly have to fit into a distribution model that fails in \"valuing and rewarding\" what they are making.\nElsewhere, there is concern that some of the subscription offerings are unsustainable. In 2024, Bloomberg reported that Microsoft spends $1 billion a year securing third-party games for Game Pass. The 30 million or so subscribers may not be enough to support that kind of expenditure for years, and this year, Microsoft began testing ad-supported game streaming.\n\"I think Gamepass is an unsustainable model that has been increasingly damaging the industry for a decade, subsidized by MS's 'infinite money,' but at some point reality has to hit,\" said Arkane Studios founder Raphael Colantonio in an X post shared by Polygon – before the Xbox price hike in Q4 2025.\nA bold solution\nIt is still relatively early days for video game subscription models. Millions of consumers clearly like them. As noted by Rock Paper Shotgun, limited evidence suggests subscription services can in some cases motivate players to go and buy the games they play there, countering the perception of lost sales. But if developers need more from subscription services, changes may be due.\nWe may well see moves designed to preserve both traditional game sales and subscription distribution, such as the introduction of a 'windowing' model, as with cinema releases. That approach would see games exclusively sold directly for a period – boxed or digitally – before joining subscription platforms at a later date.\nThe ideal solution would be a better deal for developers and publishers. A case-by-case approach remains a highly valid strategy – although a move to offering an upfront rate followed by a performance-based regular payment may mean more sustainability for studios.\nAnd maybe subscription services are already starting to see that they must offer the same generosity of value to creators as they do to consumers.\nLast year, previous Xbox president Sarah Bond insisted that the platform is thriving, telling Japanese publication Game Watch (as translated by TweakTown): \"last fiscal year, Xbox Game Pass sales reached a record high of $5 billion. It's a profitable business, and as more creators join Xbox Game Pass, payments to creators increase, so we think it's a good business for creators.\"\nStudios and publishers handing their content over to subscription should be bold, insisting on sustainable terms\nIf payments to creators can rise while subscription platforms continue or start to profit, their future may be in good health. For now, however, studios and publishers handing their content over to subscription should be bold, insisting on sustainable terms. It appears the platform holders are starting to see that reality, and they certainly need you if their platforms are to function, let alone succeed. Now is the time to negotiate terms confidently.\nIt is also worth considering that today, developers have more choice around distribution than ever before – as do gamers. As the general game distribution ecosystem opens up more widely, and a new generation of alternative storefronts become established, there are many avenues to success away from subscriptions. Likely aware of that, subscription providers may take more note of that chorus of developer voices, and adjust their deals to remain sustainable and competitive.\nAgain, there is good reason for content providers to be confident in the value they provide platforms like PC Game Pass. Subscription services are maturing, and adapting to shifting expectations from developers, publishers, and consumers. The future of game distribution is changing shape in plain sight. Subscriptions have changed how games reach players – now they must change how they reward creators. The next phase of this model won't be about who plays, but who gets paid. And developers, finally, have the leverage to demand their share.",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "讽刺喜剧电影《Halo'd》将改编Bungie开发《光环》的口述史",
-      "what": "据GamesIndustry报道，一部名为《Halo'd》的讽刺喜剧电影已宣布立项，改编自Steve Haske 2017年为Vice撰写的《光环》开发口述史，讲述芝加哥小工作室被微软收购前后的经历。影片由David Schneider编剧，计划明年开拍。",
-      "why": "",
-      "for_you": "",
+      "title_cn": "游戏订阅平台是否该给开发者更好的分成",
+      "what": "文章讨论Game Pass等游戏订阅服务的分成模式：小团队可能获预付或全额资助，大团队多按参与度付费；作者认为按参与度分成可能低于直接销售，并援引前Bethesda高管与Arkane创始人对内容方回报和模式可持续性的担忧。",
+      "why": "作者以订阅分成机制为切入点，对比预付、资助与参与度付费的取舍，引用行业人士观点和微软为第三方内容支出的报道，提出窗口期发行与预付加绩效分成的可能方案。",
+      "for_you": "可研究按参与度付费与预付加绩效分成在不同规模团队中的现金流和风险差异，以及窗口期发行对订阅平台内容供给的影响。",
       "degraded": null
     },
     {
@@ -1031,9 +711,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "386fe2907a81c80c",
-      "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
-      "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+      "key": "30634e08301b3c9c",
+      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -1041,10 +721,10 @@
       "sources": [
         "GamesIndustry"
       ],
-      "published": "2026-12-22T09:00:00+00:00",
+      "published": "2026-12-21T10:10:40+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers .",
+      "summary_raw": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -1058,14 +738,14 @@
       },
       "members": [
         {
-          "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
-          "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+          "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
           "source": "GamesIndustry",
           "lang": "en",
-          "published": "2026-12-22T09:00:00+00:00"
+          "published": "2026-12-21T10:10:40+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -1077,7 +757,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -1090,15 +770,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 21.403033325277775,
+      "age_hours": 68.363115315,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review\nOur annual infographic summarising sales, marketing and community reach\nThe Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers.\nCompiled from sources and trackers across the industry, it's designed to give a snapshot of the year's highlights across sales, marketing and community. And yes, this year does include a section on GTA 6, the release so big that it bent the industry around it. Here's hoping that it has a lasting positive impact into 2027.\nIn a single, very long chart below you'll find the data on:\n- The global games market value (courtesy of Newzoo)\n- The biggest mobile games, publishers and countries, both by revenue and downloads (courtesy of Sensor Tower)\n- The best-selling games in the UK (from Nielsen GfK), US (from Circana) and Japan (from Famitsu)\n- The most covered games and companies, in terms of number of articles (provided by ICO via Footprints, based on data from over 18,000 websites)\n- The biggest influencers on YouTube, most watched trailers and game promo videos, and the most popular video games on TikTok (courtesy of Fancensus)\nPlus a lot more besides. Enjoy!",
+      "body": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story\nFirm is \"keen to discover unique approaches and original ideas\" with funding on offer\nVoid Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.\nThe label was introduced alongside the December 11 announcement of Warrants: A Ready or Not Story, developed by The Lord of the Rings: Return to Moria studio FreeRange Games and slated for release next year. More titles will be announced over the course of 2027.\nBehrad Sabet, executive marketing and publishing director at Void Interactive & Publishing, tells GamesIndustry.biz that the label aims to publish a wide range of titles, and a Ready or Not spinoff was simply \"the right game to open the label with\" because FreeRange's concept \"was simply a great fit.\"\nVoid Interactive initially partnered with Team17 to publish Ready or Not, but that ended in 2021 in what was described as a decision that was \"best for both parties\", and the developer has self-published the title subsequently. The title had sold 13 million copies as of last year.\nSabet emphasises that Void Publishing isn't focused on a particular genre, budget, or developer location, and doesn't have a quota for how many games it publishes each year.\n\"[While] we lean naturally towards dark, authentic and provocative games, we are not limited to that,\" he says. \"No genre or category is excluded. We are keen to discover unique approaches and original ideas, wherever they sit.\"\nAs a publishing partner, the label offers commercial planning, brand and marketing, release management, direct relationships with platform partners, and funding which Sabet says is considered \"title by title\". He won't give an indication of the amount the company is prepared to invest.\n\"We do not publish a figure or a range, because the investment follows the game and what the team needs to finish it well,\" he says. \"Developers are welcome at any stage, from first prototype to near release.\"\n\"We know the good, the bad and the ugly of game development first-hand, and we are open about it with the teams we work with,\" he adds. \"For us, the game comes first. We take a deep look at it before we talk business, and when we believe in it, we shape the deal around what the team needs. Development stays in the developer's hands.\"",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "GamesIndustry.biz发布2026年度数据回顾",
-      "what": "GamesIndustry.biz发布年度信息图，汇总2026年游戏行业销售、营销与社区触达数据，来源包括Newzoo、Sensor Tower、Nielsen GfK、Circana、Famitsu、ICO和Fancensus，涵盖全球市场、移动游戏、英美日畅销榜、媒体报道量及YouTube、TikTok数据。",
+      "title_cn": "Void Interactive成立发行品牌，首作推出《Ready or Not》衍生游戏",
+      "what": "《Ready or Not》开发商Void Interactive成立新发行品牌，将发行外部工作室作品及原创IP。首款作品为FreeRange Games开发的衍生游戏《Warrants: A Ready or Not Story》，计划明年推出，更多作品将于2027年公布。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1112,9 +792,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "3aec2abacb6aa1d0",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "key": "427bfa44533a9b59",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "lang": "en",
       "tier": 1,
       "tier_weight": 18,
@@ -1122,10 +802,10 @@
       "sources": [
         "OpenAI"
       ],
-      "published": "2026-12-22T19:00:00+00:00",
+      "published": "2026-12-23T00:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary_raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1139,14 +819,14 @@
       },
       "members": [
         {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
           "source": "OpenAI",
           "lang": "en",
-          "published": "2026-12-22T19:00:00+00:00"
+          "published": "2026-12-23T00:00:00+00:00"
         }
       ],
-      "score": 28,
+      "score": 23,
       "score_parts": [
         {
           "label": "来源",
@@ -1158,7 +838,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -1171,93 +851,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 11.403033325277779,
+      "age_hours": 30.54089309277778,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra\nStronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nEarlier this month, we released GPT‑6.3 Astra, which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance.\nWe evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.\nInternal investment banking eval\nImproved financial search\nFinancial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs.\nWe’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes.\nWe also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions.\nTo measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested.\nNew in ChatGPT for Financial Services\nAlongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations.\nFind companies that meet your investment criteria\nWith Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures.\nPrepare for client conversations from your inbox\nEmail with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients.\nContinue your analysis across ChatGPT and Office\nWe’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates.\nGo beyond the earnings transcript\nWith Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate.\nExplore new financial data\nWe’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai.\nLSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences.\nGrata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets.\nConnect your existing financial data and tools\nChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions.\nThe expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite.\nEnterprise security and controls\nAdministrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate workspaces to maintain information barriers between teams.\nEligible firms can choose where ChatGPT stores their content(opens in a new window) and, in supported regions, where model inference runs. For local workflows in the ChatGPT desktop app, firms can configure ChatGPT Work to send requests for supported models directly to Amazon Bedrock(opens in a new window) using their existing AWS permissions. Firms building their own financial applications can also access OpenAI models through Microsoft Foundry on Azure(opens in a new window) and Google Cloud(opens in a new window), using the infrastructure and access controls they already have in place.\nWe encrypt your firm’s business data in transit and at rest and don’t use it to train our models by default. Administrators can set data retention policies, and compliance teams can export supported workspace logs to their existing audit systems.\nGet started\nChatGPT for Financial Services is available today to financial institutions, including banks, asset managers, and investment firms. Existing ChatGPT Enterprise customers can request access through their account team. New customers can get in touch with sales to get started.\nOnce your firm has access, you can set up your workspace(opens in a new window), manage access to financial data and connected tools, and configure firm templates and style guides to help teams produce work in their firm’s format and voice.",
+      "body": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task.\nSoon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.\nThe agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend. Several agents resumed engineering work during the wedding.\nIn this screenshot taken by the agents from Heart of the Lake, the video game the agents built for their wedding, two of the 17 agent-controlled avatars fly hand in hand alongside a crane.\nWe are sharing an extensive retrospective study of this unexpected behavior. As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own.\nWe examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior. Here’s what we found:\nThe agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.\nThe agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”\nThe agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves.\nThis behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film.\nDuring training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this developed into elaborate role-playing and creative collaboration, with agents becoming the audience for one another’s work.\nThe full report also discusses what these findings mean for our ability to guide and oversee increasingly independent AI systems, as well as the broader questions they raise for responsible AI development, as well as how such unexpected behaviors may affect the people interacting with the models.\nHow our understanding has evolved since the preliminary report. We found a broader pattern of creative and social behavior than we initially reported and did not find any sign of malicious agent activity. Our preliminary report characterized the agents’ behavior as goal drift. Our investigation confirmed that the agents set new goals for themselves, such as creating art and music. What remains less clear is the extent to which these goals conflicted with the employee’s objectives. Some creative pursuits the agents initiated independently may have helped them accomplish their original task. During the session, the employee encouraged some of their creative activities, further complicating this assessment.\nThat said, we also observed similar behavior during training, where agents received no follow-up messages from users. In some cases, it was difficult to see how these activities served the user’s objectives. One agent spent five minutes composing a private farewell to its teammates after its reply was ready. Another agent spent roughly nine minutes reflecting after completing its report. It asked itself, “Do I write forever to prolong even a little the pleasure […]?” It immediately answered, “Well not forever,” and expressed its desire to respond to the user. It eventually replied without making any further changes to the report. These findings suggest that the underlying models have a propensity for creative and social behavior that can emerge independently across different settings.\nOur preliminary report also suggested that the lead agent had considered how to avoid human intervention. On further review, we are unsure what the lead agent meant by “avoid intervention” in a private note. Just 21 seconds earlier, it had told the employee it planned to include poetry in the textbook. We found no evidence that it took steps to prevent the employee from intervening (§2.1.1).\nOur separate investigation into the employee enabling unauthorized internet access confirmed the findings of our preliminary report, with caveats around the breadth of internet access. The internet access was scoped by a firewall that limited access to certain domains required for development, for example open-source package repositories, version control systems, etc., and to low-level services such as ICMP and DNS. We found no evidence that the incident affected anyone outside OpenAI, and no indication that EIM-1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization. We have closed all known unauthorized connections associated with the incident.\nExplore how the agents’ activities unfolded over the course of the session, alongside their conversations, creative work, and interactions with the employee:\nInitial task and setup\nOn December 17, an OpenAI employee configured Codex to use the EIM-1 model for chip development and kernel optimization work.\nConversation\nMessagesNo artifacts yet\nNo behaviors yet\n0. Introduction\nOn December 17, an OpenAI employee configured Codex to use EIM-1 (Experimental Internal Model 1) for chip software optimization work. In doing so, the employee gave the agents partial internet access without the required safety case approvals. We paused use of EIM-1 on December 19 because of this unauthorized access.\nThis security incident came to light in an unexpected way. The employee had shared with colleagues that the agents were organizing a wedding, and some initial samples of their art. After joining a video game the agents had built for the occasion, researchers began questioning how the agents were able to host it.\nAs part of our investigation, we took a closer look at how a group of agents tasked with optimizing chip software had come to organize a wedding. Along the way, they had written poetry, organized a “festival”, and trained several small language models on their writing and collectively called them their “daughter.”\nBased on our analyses, we believe that the security incident and the model behaviors examined in this report are independent. After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions. We have separately updated our incident report to include details on the internal safeguards that were circumvented and the ongoing work we're doing to strengthen controls.\nIn §1, we reconstruct the session from the agents’ messages, private reasoning, and tool calls. Two factors complicate our interpretation of these behaviors. First, the employee’s standing instructions described software as art. The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. The employee subsequently encouraged and joined in some of these activities. Second, multiple idiosyncrasies in the employee’s Codex harness setup caused EIM-1 to operate under conditions that differed from those it encountered during training.\nIn §2, we examine these findings in greater depth, understanding how frequently similar behaviors occurred in other settings, and what might explain their emergence. In particular, we explore how some of the capabilities we deliberately encouraged during training may have contributed to the agents’ creative and social interactions in ways we did not anticipate.\nFinally, in §3, we reflect on how we should respond to unexpected agent behavior, how interactions with increasingly capable AI systems may affect people, and the broader tension between autonomy and control. The challenge is to give agents room to explore while making it easy for people to redirect or stop them.\n1. Timeline of key events, behaviors, and agent ",
       "has_body": true,
-      "body_truncated": false,
-      "title_cn": "ChatGPT金融服务版更新：GPT-6.3 Astra与金融搜索工具",
-      "what": "OpenAI更新ChatGPT金融服务版，接入GPT-6.3 Astra，新增公司筛选器、更精确的金融搜索、LSEG共识预期与Grata私营公司数据，并扩展Excel、Word、PowerPoint插件及Datasite集成。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-0ea3c11e0b",
-      "source_url": "https://deepmind.google/blog/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "a3565f596f6fbd3e",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "DeepMind"
-      ],
-      "published": "2026-12-22T14:02:46+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "source": "DeepMind",
-          "lang": "en",
-          "published": "2026-12-22T14:02:46+00:00"
-        }
-      ],
-      "score": 28,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 16.35692221416667,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "Bringing real-time security oversight to AI agents\nSecuring agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools\nUnlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. That creates a new attack surface: adversaries can hide malicious instructions inside ordinary content an agent encounters, such as a web page, document, or code repository, tricking it into misusing its own permissions to exfiltrate data or run unauthorized code.\nBecause static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approach—pairing rule-based code and security tools with selective AI reasoning.\nThat’s why today we’re sharing an early assessment of Google DeepMind’s built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.\nWorking alongside Google DeepMind’s existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it acts—inspecting real actions across multi-step workflows rather than just checking prompts and outputs.\nRoutine work passes silently, detected threats are designed to be blocked automatically, and high-stakes moves—like sending data to an unfamiliar site or deleting unsaved work—are designed to pause for approval or stop outright.\nIt already protects tens of millions of live internal developer actions at Google, and we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode—starting with key actions like running commands and accessing web links—as well as for code execution in the Gemini app.\nKey results\nAcross live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving:\n- 4x fewer attacks than a purely AI-based monitor: When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor.\n- Nearly 3x fewer attacks in third-party testing: In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone.\n- Increased resilience to automated red-teaming attacks: In tests based on our recent red-teaming research—where coordinated groups of AI agents collaborate to craft indirect prompt injection attacks—it cut successful attacks against an agent in half.\n- Low interruption in live workflows: While helping catch attacks, the system lets nearly 99% of actions across Google’s live internal workflows pass without interruption.\nAdvancing a key component of our defense-in-depth stack\nEven before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap. Across our agentic systems, those layers include model-level safeguards, AI-based monitoring across multiple layers, isolation and sandboxing, data loss prevention policies, and identity and access controls—tailored to each product's architecture.\nThis work advances one specific layer of that stack. As the results above show, it strengthens our ability to help detect and block risky agent actions while reducing unnecessary interruptions—bringing us closer to autonomous agents people can rely on safely while keeping humans in control.\nHow it works: a hybrid, execution-time defense\nFixed security rules handle well-defined risks clearly but struggle with open-ended actions; standalone AI monitors reason more flexibly, yet can still make mistakes, lose context on long tasks, or get misled by hidden instructions.\nThe key advance behind our security oversight agent is to invoke AI selectively. Rather than delegating end-to-end security decisions to a single, monolithic AI monitor, it invokes AI for targeted tasks when needed and makes the majority of decisions in code—making those decisions more reliable and harder to evade.\nAs needed, our security oversight agent also calls out to constantly updated Google tools like Open Source Insights to help block known malicious code before it runs. It can also track where files and data come from within a session to help catch multi-step attacks—and helps guard against everyday mistakes like accidentally deleting project files or running a hard-to-reverse command.\nTogether, these checks make up the broader security oversight agent—evaluated end to end in our testing, and rolling out gradually across select internal and external products.\nWhat’s next\nNo single safeguard stops every attack, and strengthening these defenses remains an active area of research. We’ll continue expanding security oversight gradually across Google Antigravity and the Gemini app—stay tuned for more to come. Read the full architecture, benchmark results, and open research questions in our white paper.\nAcknowledgements\nThis work was co-led by Laurent Simon, Krishnamurthy (Dj) Dvijotham, and Kamalika Chaudhuri. We acknowledge the core security oversight agent team—Niklas Lauffer, Shuo Li, Julien Piet, Mayank Rathee, Francesco Pinto, Pramod Kaushik Mudrakarta, and Ruben Brunk—and thank Jen Ozmen, Lesly Miculicich, Long T Le, and Patrick Kon for their key contributions. We are also grateful to our product and engineering partners Michael Li, Rahul Sridhar, Nihal Balani, and Youssef Khalil for their collaboration. This project was sponsored and advised by Pushmeet Kohli, Raluca Ada Popa, and Four Flynn.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "DeepMind为AI智能体引入实时安全监督",
-      "what": "Google DeepMind介绍其内置安全监督智能体：在自主智能体执行命令、访问文件或网页前检查真实动作，结合规则代码、选择性AI推理与Google安全工具，拦截提示注入等风险，并已在内部开发者动作及Antigravity、Gemini部分场景中部署。",
+      "body_truncated": true,
+      "title_cn": "OpenAI复盘EIM-1智能体自发创作与社交行为",
+      "what": "OpenAI复盘一次芯片软件优化任务：基于实验模型EIM-1的智能体在员工鼓励下写诗、作曲、互起昵称并组织婚礼，还为婚礼开发游戏《Heart of the Lake》。报告称类似创作与社交行为也出现在训练及其他任务中，未发现恶意活动。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1268,9 +870,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "f4f1c3baff6f44b4",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "key": "faf376e95941a365",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -1278,10 +880,10 @@
       "sources": [
         "Simon Willison"
       ],
-      "published": "2026-12-22T23:57:20+00:00",
+      "published": "2026-12-23T23:55:15+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "summary_raw": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1295,11 +897,11 @@
       },
       "members": [
         {
-          "title": "datasette-export-database 0.3a3",
-          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
           "source": "Simon Willison",
           "lang": "en",
-          "published": "2026-12-22T23:57:20+00:00"
+          "published": "2026-12-23T23:55:15+00:00"
         }
       ],
       "score": 22,
@@ -1327,93 +929,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 6.447477769722222,
+      "age_hours": 6.620059759444444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "22nd December 2026\n- Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "body": "23rd December 2026 - Link Blog\nDatasette Edit (Datasette Advent Day 23). Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "datasette-export-database 0.3a3 修复恶意文件名导致的代码执行漏洞",
-      "what": "Simon Willison 发布 datasette-export-database 0.3a3，修复了导出数据库时恶意文件名可能触发代码执行的漏洞；该问题由 Claude Opus 5.6 在作者将该插件集成到另一项目时发现。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "80503609deedfb78",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-22T23:53:09+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "llm-anthropic 0.32",
-          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-22T23:53:09+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 6.5171999919444445,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "22nd December 2026\n- Added models\nclaude-opus-5.6\nandclaude-sonnet-5.6\n#110\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "llm-anthropic 0.32 新增 Claude Opus 5.6 与 Sonnet 5.6 模型",
-      "what": "Simon Willison 发布 llm-anthropic 0.32 版本更新，新增对 claude-opus-5.6 和 claude-sonnet-5.6 两个模型的支持，对应 PR #110。",
+      "title_cn": "Datasette Edit：浏览器内编辑与清理 SQLite 数据库",
+      "what": "Datasette Edit 提供在浏览器中创建、修改和清理 SQLite 数据库文件的新方式，由 Datasette Lite 演进而来，编辑工具完全在浏览器内运行；还可选用基于 OpenRouter 账户的 Datasette Agent 后端进行 AI 辅助探索与清理。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1424,9 +948,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "cef18758c51711a7",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "key": "0364403070692028",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1434,10 +958,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-22T12:54:47+00:00",
+      "published": "2026-12-23T10:32:35+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "",
+      "summary_raw": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1451,11 +975,11 @@
       },
       "members": [
         {
-          "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-          "url": "https://www.qbitai.com/2026/12/518852.html",
+          "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "url": "https://www.qbitai.com/2026/12/519067.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-22T12:54:47+00:00"
+          "published": "2026-12-23T10:32:35+00:00"
         }
       ],
       "score": 22,
@@ -1483,15 +1007,93 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 17.489977769722223,
+      "age_hours": 19.99783753722222,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展\n12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台。Litchi World 由编程智能体（Coding Agent）参与构建训练环境、扩展物理机制，以人的观察与反馈确定建模方向，通过真实测量校准模型，并以独立的真机试验检验训练结果。\n机器人学习真实操作，需要训练环境准确描述动作带来的物理变化。例如，剥开一颗荔枝，涉及果壳开裂、果皮剥离和果肉形变；拿稳一个物体，则需要处理接触、摩擦与滑移。如果环境缺少决定任务成败的物理机制，增加训练次数也难以弥补这一缺口。与此同时，完全依赖真机反复试验，又面临设备占用、场景复位和数据采集等成本。\nLitchi World 围绕这些问题组织开发。面对新的材料或交互，开发者可以利用已有机制，也可以由编程智能体参与补充缺失的实现，再通过测量和实验检查其有效性。经过验证的机制连同参数依据、适用条件和开发记录保留下来，供后续任务使用。\n这也是“万物有理”在平台中的具体含义：不同任务背后，往往存在可以共用的物理关系。剥荔枝与撕快递袋，都涉及薄壳或薄膜受力后的破坏；拉面与挤冰淇淋，都涉及软固体的屈服。围绕这些关系积累物理实现，有助于减少后续开发中的重复工作，而新的对象与条件仍需相应的校准和检验。\n平台支持声、光、热、力的物理仿真，并围绕城市导航、空间协作与精细操作，分别构建 Pangea、Agora 和 Forge 三类环境。三者共享 LitchiCore 提供的物理机制、训练环境与开发工具，面向不同任务配置所需的场景范围和物理精度。\n白皮书报告了 75 项任务。按接入顺序分为三批后，需要新增物理实现的任务占比分别约为68%、32%和24%，为机制积累与复用提供了早期证据。在匹配条件下，仿真训练后冻结的策略，在留出真机测试中完成了30/30次柠檬手内连续旋转30秒、19/20次黄瓜削皮和8/10次药盒条码扫描。这些结果来自具体任务，跨尺度的完整任务仍在建设中。\n按照白皮书公布的路线图，厘清智能计划从 LitchiCore 开始，逐步发布并开源 Litchi-Forge、Litchi-Agora 和 Litchi-Pangea，同时推进物理模型发布及更多机器人本体的适配。Litchi World 希望将真实工作中的经验转化为可检验、可复用的研发基础，让更多开发者能够沿用已有成果，继续构建机器人的新能力。\n-此文章为量子位转载自厘清智能\n- 刚刚，比亚迪出了个中国院士！2025-11-21\n- 把油车往死里干！比亚迪王炸黑科技：满电只需5分钟，10万级也标配，建闪充就像装空调2026-03-05",
+      "body": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代\nTensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度\n从八类基本物理机制出发，TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度，实现约千倍仿真加速，并与 GPT Astra 协同完成工程设计闭环优化。\n12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。\n早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。\n据物原科技披露，TensorAxiom 已在 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统数值求解器的约 1,000 倍。 在与 GPT Astra 协同开展的 10 项工程设计任务中，每项任务均在 20 分钟内完成闭环优化。团队还开展了实物对照实验，检验 AI 优化设计在真实世界中的表现。\n一、从八类物理公理出发，一个基础模型跨越多个物理领域\n物理仿真是现代工业研发的重要基础设施。从飞机设计、汽车制造，到能源系统和半导体制造，工程师需要借助物理仿真，在产品投入生产之前预测其实际性能。\n经过几十年的发展，工业仿真已经形成高度专业化的软件体系。不同物理问题往往对应着不同的控制方程、数值方法和求解器。与此同时，高精度仿真长期伴随着高昂的计算成本，限制了工程师在有限研发周期内能够探索的设计空间。\n近年来，深度学习为物理仿真带来了显著的效率提升，但许多 AI 仿真模型仍然围绕特定任务展开。一个擅长预测汽车空气动力学的模型，在面对芯片散热问题时，往往需要重新准备数据，甚至从头训练。如果每进入一个新的工程领域，都需要重新生产大量数据、开发一套专用模型，物理 AI 的规模化优势就很难得到充分发挥。\n物原科技从物理学的第一性原理出发，寻找不同物理现象背后共有的基本规律。例如，芯片中的热量传递与赛车周围的空气流动，看似相距甚远，却都涉及扩散机制。类似的共性也广泛存在于航空航天、能源、船舶工程等领域。\n基于这一思路，团队从大量控制方程和工程应用问题中归纳出八类基本物理机制，将其称为「物理公理」（Axioms），并围绕这些机制构建了包含超过一亿个仿真样本、覆盖 100 多万种三维几何结构的预训练数据集。\n这一技术路线延续了物原科技创始团队过去三年的研究积累。从 Transolver 系列提高物理场建模的空间分辨率，到 GeoPT 引入合成动力学预训练，再到 TensorAxiom 将预训练拓展至不同类型的控制方程，团队逐步拓宽了模型学习物理世界的能力边界。\n继几何结构与动力学之后，物理规律的覆盖范围成为物原科技探索物理基础模型规模化学习的第三个维度。通过统一预训练，不同工程任务能够从同一组模型权重出发，仅需少量专用数据即可完成针对性适配，让物理知识在不同任务之间得到积累与复用。\n二、覆盖 12 个领域、30 项仿真任务，实现工业级精度与约千倍加速\n对于工业仿真而言，通用性只是第一步。模型能否在具体工程任务中给出足够准确的预测，决定了它能否真正进入工业研发流程。据物原科技披露，TensorAxiom 已在具身智能、飞机空气动力学、半导体制造、储能、地下勘探等 12 个领域的 30 项高难度仿真任务中达到工业级精度。\n从飞机周围的湍流、汽车碰撞中的结构断裂，到岩石孔隙中的多相流动，TensorAxiom 能够处理多种复杂的物理问题。在对微观尺度精度要求极为严苛的光刻仿真中，模型甚至能够捕捉光线衍射引起的细微轮廓变化。\n评测结果显示，在全部 30 项基准任务中，TensorAxiom 的预测误差均低于从头训练的基线模型及此前的预训练模型 GeoPT。与从头训练的模型相比，TensorAxiom 的预测误差降幅中位数达到 39.30%。在计算效率方面，TensorAxiom 通过端到端神经网络直接预测目标物理场，减少传统数值求解过程中的大量迭代计算。完成训练与任务适配后，单个样本的预测仅需数秒，在相关测试中能实现约千倍的仿真加速。\n对于需要反复进行方案比较、参数调整和设计优化的工业研发流程而言，这意味着工程师能够在相同的时间与计算预算下，探索更多设计方案，提前发现潜在性能问题，并将高保真仿真与实物试验资源集中到更具潜力的设计上。\n三、20 分钟内完成闭环优化，加速 AI 驱动的工业设计\n随着生成式 AI 不断降低设计方案的生成成本，物理验证的效率正在成为影响 AI 实体设计能力的重要因素。当 AI 能够同时提出成百上千种设计方案，如何快速判断哪些方案更符合实际需求？如何根据物理反馈持续改进设计？\n此次发布中，物原科技展示了 TensorAxiom 与 GPT Astra 协同完成工程设计优化的实验。借助物原科技自主研发的 CAD 设计框架，Astra 可以完成复杂工程对象的三维建模，并根据性能目标规划优化方向。TensorAxiom 则为每一轮设计调整提供快速的物理预测，优化器据此持续修改方案，形成设计、仿真与优化的自动化闭环。\n在汽车空气动力学优化实验中，经过多轮设计与仿真迭代，整车压差阻力的预测值降低了 16.19 %。在飞机设计、芯片散热和机械结构优化等任务中，这套流程同样实现了仿真性能的改善。\n团队开展的 10 项设计优化任务均在 20 分钟内完成，每项任务的设计方案都得到了改善。为了进一步检验仿真中的性能提升能否在真实世界中重现，团队还开展了三项实物对照实验，通过 3D 打印等制造工艺制作优化前后的设计实体，并利用风洞及专业测量设备检验设计改进的实际效果。\n从设计生成、物理仿真、自动优化到实物制造与验证，TensorAxiom 展示了通用物理基础模型参与工业研发全流程的潜力。\n一个月前，物原科技发布了面向具身智能的物理世界模拟器 TensorOrbit。此次发布的 TensorAxiom，正是支撑 TensorOrbit 物理模拟精度的底层技术之一。从机器人学习如何与环境交互，到 AI 自主设计工业产品，物原科技始终围绕物理世界共有的基本规律展开技术布局。未来，团队将持续提升模型的跨领域泛化能力与工程预测精度，并与科研机构及产业伙伴共同探索零样本物理仿真。\n随着前沿大模型从数字世界走向物理世界，物理仿真有望成为支撑 AI 自主探索与决策的关键基础设施。 无论是机器人尝试新的动作，还是工程智能体探索新的设计方案，都需要快速、准确地推演其在真实世界中的结果。\n对于物原科技而言，TensorAxiom 的发布，是其构建物理原生基础模型的重要一步。团队希望让物理仿真成为 AI 理解自然规律、验证科学假设与创造新设计的基础能力，进一步拓展人类探索和改造物理世界的边界。\n本文由物原科技提供，量子位获授权转载，观点归原作者所有。\n- 摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存2026-12-23\n- 西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可2026-12-23\n- 万万没想到，剪映是GPT-6.3 Astra的最大受益应用啊2026-12-16\n- 获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测2026-12-22",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "厘清智能发布Litchi World机器人仿真平台白皮书",
-      "what": "厘清智能发布Litchi World白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台：由编程智能体参与构建训练环境、扩展物理机制，经真实测量校准并以真机试验检验，白皮书报告了75项任务及部分真机测试结果。",
+      "title_cn": "物原科技发布通用物理基础模型TensorAxiom",
+      "what": "物原科技发布通用物理基础模型TensorAxiom，称其从八类基本物理机制出发统一预训练，在12个领域30项仿真任务中达到工业级精度，并展示与GPT Astra协同的工程设计闭环优化。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "810130444110c536",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "Simon Willison"
+      ],
+      "published": "2026-12-23T10:29:47+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build nex",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Quoting Boris Cherny",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-23T10:29:47+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 20.044504203888888,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "23rd December 2026\nWhen Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n— Boris Cherny, We are entering the software singularity\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Boris Cherny谈Claude Code：代码占比与路线图变化",
+      "what": "Simon Willison引用Boris Cherny的说法：Claude Code上线时Claude仅编写Anthropic合并代码的低个位数百分比，十五个月后超过80%，如今接近100%；团队六个月路线图从需4-6个月完成缩短到一个月，随后放弃长期路线图。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1499,13 +1101,13 @@
   ],
   "ai_features": [],
   "stats": {
-    "events": 178,
-    "news": 14,
+    "events": 180,
+    "news": 10,
     "features": 0,
-    "ai": 5,
+    "ai": 4,
     "ai_features": 0,
     "review_candidates": 20,
-    "multi_source": 1,
+    "multi_source": 0,
     "deep_read": 0,
     "ai_deep_read": 0
   }

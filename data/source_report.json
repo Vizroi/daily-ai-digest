@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T06:23:13.990064+00:00",
+  "checked_at": "2026-12-24T06:32:11.954752+00:00",
   "sources": [
     {
       "id": "youtube-gmtk",
@@ -168,9 +168,9 @@
       "name": "Steam · No Man's Sky",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/275850/",
-      "state": "empty",
-      "count": 0,
-      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-11-25（北京时间）"
+      "state": "ok",
+      "count": 1,
+      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-23（北京时间）"
     },
     {
       "id": "factorio-friday-facts",
@@ -232,8 +232,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamesindustry.biz/feed",
       "state": "ok",
-      "count": 7,
-      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 7 条候选"
+      "count": 9,
+      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 9 条候选"
     },
     {
       "id": "web-9667abeb70",
@@ -259,8 +259,8 @@
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
       "state": "ok",
-      "count": 2,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
+      "count": 1,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
     },
     {
       "id": "web-70e4da96dc",
@@ -269,7 +269,7 @@
       "url": "https://www.gameres.com/rss.xml",
       "state": "error",
       "count": 0,
-      "detail": "网络请求超时；重试后仍失败"
+      "detail": "读取异常（ConnectionError）"
     },
     {
       "id": "web-be9919cef9",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 7,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 7 条候选"
+      "count": 8,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 8 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -314,7 +314,7 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 20,
-      "detail": "读取 1490 条订阅记录；720 小时时间窗内取得 20 条候选"
+      "detail": "读取 1492 条订阅记录；720 小时时间窗内取得 20 条候选"
     },
     {
       "id": "web-0ea3c11e0b",
@@ -322,8 +322,8 @@
       "platform": "网站 / RSS",
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
-      "count": 15,
-      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 15 条候选"
+      "count": 14,
+      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 14 条候选"
     },
     {
       "id": "web-33e649875b",
@@ -358,8 +358,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/list/25",
       "state": "ok",
-      "count": 5,
-      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 5 条候选"
+      "count": 4,
+      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 4 条候选"
     },
     {
       "id": "web-2c4b61fbd7",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 176,
-    "deduplicated": 176,
-    "retained": 176,
+    "raw": 177,
+    "deduplicated": 177,
+    "retained": 177,
     "restricted_withheld": 0
   }
 }
