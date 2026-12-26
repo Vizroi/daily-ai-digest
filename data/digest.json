@@ -1,251 +1,17 @@
 {
   "schema_version": 3,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:43:08.136193+08:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:26:01.600707+08:00",
   "news": [
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "0c0f1a07a24a018c",
-      "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
-      "url": "https://www.gcores.com/articles/223995",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-25T05:51:14+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Playground Games 开发团队在接受 Game Informer 采访时透露，《神鬼寓言》允许玩家与所有 NPC 结婚，但接连离婚可能让玩家破产。 联合创始人兼总经理 Ralph Fulton 表示，一旦伴侣发现玩家不忠，就会提出离婚并拿走玩家一半的金币。他提醒玩家，维持多段婚姻要留意的不是道德问题，而是经济代价。 即便瞒过了伴侣，玩家也可能遇上麻烦。开发团队从《神鬼寓言2》的任务《Blackmail!》中汲取了灵感。如果有旁人发现玩家同时和两名 NPC 结了婚，就可能借此敲诈玩家。 《神鬼寓言》将于2月23日发售，游戏中有超过1000名由开发团队逐一设计的 NPC。每个人都有自己的性格、住处和作息，对主角也各有看法。 开发团队表示，游戏没有限制玩家能同时交往的人数，但要让所有人都愿意和玩家结婚并不容易。玩家的所作所为会为自己赢得不同的名声。某些 NPC 可能因此喜欢上玩家，而另一些人恰恰会因为同样的理由对玩家失去兴趣。 据悉，由于和所有 NPC 结婚太费时间，工作室的测试团队至今也没能做到这一点。团队打算把这项测试留给玩家。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
-          "url": "https://www.gcores.com/articles/223995",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-25T05:51:14+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 0.8650378313888888,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Playground Games 开发团队在接受 Game Informer 采访时表示，《神鬼寓言》新作将允许玩家与所有 NPC 结婚，但接连离婚可能让玩家破产。\n联合创始人兼总经理 Ralph Fulton 透露，一旦伴侣发现玩家不忠，就会提出离婚并拿走玩家一半的金币。他提醒玩家，维持多段婚姻要留意的不是道德问题，而是经济代价。即便瞒过了伴侣，玩家也可能遇上其他的麻烦。开发团队从《神鬼寓言2》的任务《Blackmail!》中汲取了灵感。如果有旁人发现玩家同时和两名 NPC 结了婚，就可能借此敲诈玩家。\n《神鬼寓言》将于2月23日发售，游戏中有超过1000名由开发团队逐一设计的 NPC。每个人都有自己的性格、住处和作息，对主角也各有看法。\n开发团队表示，游戏没有限制玩家能同时交往的人数，但要让所有人都愿意和玩家结婚并不容易。玩家的所作所为会为自己赢得不同的名声。某些 NPC 可能因此喜欢上玩家，而另一些人恰恰会因为同样的理由对玩家失去兴趣。\n据悉，由于和所有 NPC 结婚太费时间，工作室的测试团队至今也没能做到这一点。团队打算把这项测试留给玩家。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《神鬼寓言》新作允许与所有NPC结婚，离婚可能致破产",
-      "what": "Playground Games 表示，《神鬼寓言》新作允许玩家与所有 NPC 结婚，但伴侣发现不忠会提出离婚并拿走玩家一半金币；旁人发现玩家同时与两名 NPC 结婚还可能敲诈玩家。游戏将于2月23日发售，含超过1000名逐一设计的 NPC。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "e20aad6d6c0c9235",
-      "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
-      "url": "https://www.gcores.com/articles/223977",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-25T01:25:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线。在本次联动中，不仅有“绫波零”与“式波·明日香·兰格雷”作为赛车手前来参战，以“第3新东京市”为主题的赛道和联动赛车也将亮相。官方表示，欢迎借此机会享受索尼克们与新世纪福音战士世界纵横交错的竞速体验。 据悉，赛季2将上线共计6款联动DLC，分别为“哥斯拉”“新世纪福音战士”“Virtual Sanrio Puroland”“世嘉乐园”“最终幻想VII Remake Series”和“女神异闻录”。并且游戏也将持续推出免费更新，“蓓优妮塔”“埃癸斯”和“索尼克（迈凯伦车队）”将前来参战。 此外，官方还会陆续追加全新游戏模式“决斗”、强化配件系统等，为玩家带来丰富多样的新内容。",
-      "rss_content": "",
-      "content_kind": "rss_summary",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
-          "url": "https://www.gcores.com/articles/223977",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-25T01:25:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 5.302260053611111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "",
-      "has_body": false,
-      "body_truncated": false,
-      "title_cn": "《索尼克赛车 交叉世界》联动《新世纪福音战士》1月13日上线",
-      "what": "《索尼克赛车 交叉世界》与《新世纪福音战士》联动将于1月13日上线，绫波零与式波·明日香·兰格雷作为赛车手参战，并加入以第3新东京市为主题的赛道和联动赛车。赛季2共6款联动DLC，另有免费更新与新模式。",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "1292191c4fd1de66",
-      "title": "白金工作室暂停Project G.G.开发",
-      "url": "https://www.gcores.com/articles/223953",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-25T01:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "白金工作室在圆桌采访中透露， Project G.G. 的开发工作已被正式暂停，不过未来仍有可能重启。Project G.G.于2020年2月首次公布，约一年后就没有新消息。根据团队的介绍，本作原本为与《红侠乔伊》和《神奇101》主题相似的全新 IP。 白金工作室副总裁山根隆雄表示，团队并非已彻底放弃项目，但也没有推进的相关计划。社长稻叶敦志指出，项目此前仍按过时的流程开发。在大型项目上叠加多个新挑战后，原有基础支撑的脆弱性暴露，只好暂停。这也是白金工作室决定从根本上重新思考游戏制作方式的原因之一。作为反思的一部分，公司也重组了开发线。 山根隆雄补充说，同期出现了另一个更想优先做的项目，但他不能透露细节。考虑到 Project G.G. 的状况，公司决定先推进那个项目。虽然不能说白金工作室永远不会再开发 Project G.G.，但目前没有确定计划。",
-      "rss_content": "",
-      "content_kind": "rss_summary",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "白金工作室暂停Project G.G.开发",
-          "url": "https://www.gcores.com/articles/223953",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-25T01:00:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 5.718926720277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "",
-      "has_body": false,
-      "body_truncated": false,
-      "title_cn": "白金工作室暂停Project G.G.开发并重组开发线",
-      "what": "白金工作室在圆桌采访中表示，Project G.G.开发已正式暂停，未来仍可能重启但目前没有推进计划。该作2020年2月公布，原为与《红侠乔伊》《神奇101》主题相似的新IP。",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
       "source_id": "web-9667abeb70",
       "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "536ff8b9d5b5e323",
-      "title": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria",
-      "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/",
+      "key": "78761c36a66142c2",
+      "title": "2026 Gaming Industry Recap: GTA 6, BioWare's Closure & Sony's Digital Shift",
+      "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -253,10 +19,10 @@
       "sources": [
         "80.lv"
       ],
-      "published": "2026-12-24T15:43:00+00:00",
+      "published": "2026-12-25T15:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Sandra Soh showed how the wise, feathery mentor and companion was modeled and textured.",
+      "summary_raw": "Let's revisit this year's biggest events in games and tech, from GTA 6's record launch to EA's $55 billion sale, BioWare's closure, and Sony's farewell to discs.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -270,11 +36,11 @@
       },
       "members": [
         {
-          "title": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria",
-          "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/",
+          "title": "2026 Gaming Industry Recap: GTA 6, BioWare's Closure & Sony's Digital Shift",
+          "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift/",
           "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-24T15:43:00+00:00"
+          "published": "2026-12-25T15:00:00+00:00"
         }
       ],
       "score": 22,
@@ -302,39 +68,39 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 15.00226005361111,
+      "age_hours": 15.433777974166667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria\nSandra Soh showed how the wise, feathery mentor and companion was modeled and textured.\nSandra Soh, Character Artist who created Eternal Strands' Oria, shared a behind-the-scenes look at the wise, feathery mentor and companion. The model she shaped for the Yellow Brick Games' RPG was used both in the game and in real-time cinematics.\nSoh built Oria in ZBrush based on Stephanie Chafe's concept art. The feathers were the most challenging and the most intriguing part of the creation process. \"In the midst of production, we needed to start with a character that would be the first to use feathers, so it was fun for me to test that pipeline with her,\" the artist shared on ArtStation.\nTo make the complex array of feathers on the character's arms, Soh set up the primaries and blocked small fluffy feathers on top. She then used the lattice and curve deformers in ZBrush to adjust feather fan ratio and the overall flow. Once the feathers were done, the artist textured all the different layers to make them look distinct across different parts of Oria's body.\nAfter the sculpting and texturing were finished, tech artist Félix Caouette set up WPO movement for the feathers. They have adjustable speed, variance, and other controllable settings for more organic movement. Pablo Mercado handled character rigging for Oria, tying the piece together and bringing it to life.\nIf you enjoyed this artwork, you can find more on Sandra Soh's ArtStation.\nWant to see other awesome characters built in 3D? Check out this fantasy medieval character by George Rousako and this stunning devilish lady by Gleb Ivanov.\nGeorge Rousako\nGleb Ivanov\nSubscribe to our Newsletter, join our 80 Level Talent platform, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "body": "2026 Gaming Industry Recap: GTA 6, BioWare's Closure & Sony's Digital Shift\nLet's revisit this year's biggest events in games and tech, from GTA 6's record launch to EA's $55 billion sale, BioWare's closure, and Sony's farewell to discs.\nAs 2026 comes to an end, let's look back at what happened in the gaming and tech industries this year: from the release of Rockstar's GTA 6 and EA's acquisition to PlayStation's farewell to physical discs, Xbox's restructuring, and the shake-up in NVIDIA's leadership.\nRockstar\nGTA 6 Became the Biggest Entertainment Launch in History\nGrand Theft Auto 6 was released 13 years after GTA 5, making headlines, prompting people to take days off, and officially becoming Game of the Year at The Game Awards 2026.\nThe open-world action-adventure from Rockstar Games also became the biggest PlayStation launch and the largest entertainment launch across all industries, surpassing Avengers: Endgame.\nBadPixma / Shutterstock.com\nSony's Digital Shift\nIn July, Sony announced that it would stop producing physical discs for new games on its consoles starting in January 2028. Games released before that date will still be available on disc.\nThe decision raised concerns about game preservation. The Video Game History Foundation said that museums and archives lack legal tools to preserve digital-only games. Players also started a petition titled \"Don't Kill the Disc: Tell Sony to Keep Physical PlayStation Games.\" Sony later issued an official statement saying it would stay the course.\nBangla press/Shutterstock\nXbox Restructuring & Layoffs\nAs part of a major restructuring, Xbox let go of 3,200 workers and moved four studios out of its management: Double Fine, Compulsion Games, Ninja Theory, and Undead Labs.\nCompulsion Games, Double Fine, and Undead Labs have become independent studios, while Ninja Theory reportedly faced closure. Lyon-based Arkane faced a different situation: French labor law required a search for a potential buyer before the studio could be shut down, and, reportedly, Microsoft is now close to selling it to an undisclosed buyer.\nThe company's franchises also experienced changes. Halo development moved to Activision, and Xbox laid off 268 more employees across Halo Studios, other first-party studios, and management. Bethesda now includes Obsidian, which will continue working on its current projects, including Grounded, as well as the new Fallout project being developed in collaboration with Bethesda Game Studios. King took over Microsoft Casual Games, while Playground and Turn 10 merged into a single studio focused on the Forza and Fable franchises.\nElectronic Arts\nElectronic Arts Acquisition and Further Reorganization\nElectronic Arts, the company behind The Sims and Battlefield, was acquired by Saudi Arabia's Public Investment Fund (PIF), Silver Lake, and Affinity Partners. The deal is valued at $55 billion.\nEA then reportedly laid off 400 workers, including 50 from BioWare, the studio behind Mass Effect, Dragon Age, and the original Baldur's Gate games. The studio was permanently closed. The company will focus on Battlefield, Apex, Marvel's Iron Man, the next Star Wars Jedi game, FC, The Sims, and skate.\nIn December, news about further changes appeared: Electronic Arts will merge with Saudi-owned Savvy Games Group to form Savvy Entertainment, a new company owned by Saudi Arabia's PIF. The company will unite EA and Savvy's portfolios, including Scopely and ESL FACEIT Group.\nBioWare\nBioWare's Closure\nAs mentioned above, BioWare has been shut down. The Canadian studio is known for Mass Effect, Dragon Age, Baldur's Gate, Neverwinter Nights, Star Wars: Knights of the Old Republic, and other popular titles.\nBioWare's closure drew a strong reaction, including a petition calling on the Canadian government to provide BioWare with the capital needed to secure its independence and intellectual property. The petition gathered over 2,700 signatures in two days, enough to go to Parliament.\nBioWare co-founder Trent Oster recently said he was exploring options to secure the rights to Mass Effect and Dragon Age. However, according to Oster, fellow co-founder Greg Zeschuk, and an industry analyst, doing so would cost $200 million or more.\njamesonwu1972 / Shutterstock.com\nNVIDIA's Leadership Shake-Up\nThe last months of 2026 were also marked by a shake-up in NVIDIA's top management. In November, the company's board opened an independent investigation following reports that CEO Jensen Huang had allegedly become the target of a foreign intelligence effort. Huang reportedly admitted to having a close relationship with an alleged Chinese spy. The company then announced a new interim CEO as Huang resigned, but he later returned to his post. After his reinstatement, NVIDIA cut Huang's salary to $1.\nWhat to Expect in 2027?\nThe new year promises plenty of upcoming releases to look forward to. We'll learn who wins at the Oscars, probably play GTA 6 on PC (which is rumored for as early as Q1, but this has not been confirmed), and witness a wide range of releases – Fable, Final Fantasy 7 Revelation, The Duskbloods, Injustice 3, Haunted Paws, God of War Laufey, Until Dawn 2, Marvel's Iron Man, and more.\nWe hope you enjoyed spending 2026 with us and following the latest news from the world of video games and 3D art. We look forward to staying in touch in the new year!\nThe 80 Level team wishes you happy holidays!\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《Eternal Strands》角色美术师分享Oria制作幕后",
-      "what": "《Eternal Strands》角色美术师Sandra Soh在ArtStation分享了角色Oria的制作过程：依据Stephanie Chafe的概念图在ZBrush中建模，该模型同时用于游戏内和实时过场动画。",
+      "title_cn": "2026年游戏业回顾：GTA 6、BioWare关闭与索尼转向数字版",
+      "what": "80.lv回顾2026年游戏与科技行业大事：GTA 6发售并成为年度游戏，EA以550亿美元被收购，BioWare关闭，索尼宣布2028年起停止为新游戏生产实体光盘，Xbox裁员并重组工作室，英伟达管理层变动。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
+      "source_id": "web-68554a31d0",
+      "source_url": "https://www.chuapp.com/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "1b34dd268f30c9ea",
-      "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-      "lang": "en",
+      "key": "bd839ddf56c42198",
+      "title": "IGN播放超500万，黄金矿工上架Steam后，原作者：原来我们有这么多中国粉丝",
+      "url": "http://www.chuapp.com/article/291872.html",
+      "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Game Developer"
+        "触乐"
       ],
-      "published": "2026-12-24T15:34:00+00:00",
+      "published": "2026-12-25T11:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
+      "summary_raw": "■ 前言 “圣诞快乐。”马尔科姆·迈克尔斯（Malcolm Michaels）在邮件里敲下这几个字。 这是一封久违的邮件，邮件的收信人一栏上写的是丹尼尔·格洛弗（Daniel Glover），马尔科姆和他是二十多年的好朋友，他们有一段时间没有通信了，但关系仍然很好。 前阵子，马尔科姆得知他们曾经共同创作的游戏竟然在中国又火起来了，他从来不知道这款游戏在大洋彼岸有着这么大的影响力。这让马尔科姆再度怀念起那些和丹尼尔一起做游戏的岁月，他在邮件里继续写道：我们要不要再一起做点什么？ 11月18日，IGN中国在B站上发布了长达22分钟的《黄金矿工：派对狂欢》游戏实机试玩，视频发布前一日，发行商Margarite Entertainment在Steam商店上架了游戏，很快地，国内掀起新一轮的“挖矿”热潮。目前，这条视频已经获得了超过547万播放。在2025年7月，这家发行商还上架了《黄金矿工：经典版》，481条玩家评测中，有348条来自中国玩家的反馈，不少人为游戏打上好评，并略显激动地说“爷青回”。 目前，播放数据还在上涨 马尔科姆·迈克尔斯与丹尼尔·格洛弗是“黄金矿工”IP的核心缔造者。此前，马尔科姆完全不知道正在发生的这一切。23年以来，这个IP从他们手中诞生，然后在一次次的时代震荡中与他们渐行渐远。如今，他们与它熟悉又陌生。 ■ 1 最初的《黄金矿工》诞生于2003年，根据MobyGa",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -348,11 +114,11 @@
       },
       "members": [
         {
-          "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-24T15:34:00+00:00"
+          "title": "IGN播放超500万，黄金矿工上架Steam后，原作者：原来我们有这么多中国粉丝",
+          "url": "http://www.chuapp.com/article/291872.html",
+          "source": "触乐",
+          "lang": "zh",
+          "published": "2026-12-25T11:30:00+00:00"
         }
       ],
       "score": 22,
@@ -380,171 +146,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 15.15226005361111,
+      "age_hours": 18.933777974166667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay\nFrom Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.\nDecember 24, 2026\nWhen did the New York Times become a game company? It arguably began with the company's 2022 acquisition of Wordle, but its long history of publishing crossword puzzles, Sudoku games, and other brain-teasers shows how it's been in the space for some time. Now, with games like Crossplay, the journalistic juggernaut is dipping its toe into the same waters as the rest of the video game industry.\nThis week on GDC Side Quest, GDC Side Quest, Beth Elderkin talks with NYT Senior Software Engineer Shafiq Quoraishee and former Senior Product Manager Amra Khullar about branching out with NYT Games' first standalone mobile game, Crossplay, and what lessons they learned from Wordle to help make it happen.\nAbout the Game Developer Podcast\nThe Game Developer podcast is a bi-weekly podcast chronicling the triumphs, catastrophes, and everything in-between of game development, sharing lessons and strategies fellow developers can use to hone their craft. The Game Developer Podcast is hosted by Bryant Francis, edited by Pierre Landriau, and features music by Mike Meehan.\nGDC Side Quest is hosted by GDC Festival of Gaming Marketing Manager Beth Elderkin.\nFollow Game Developer on Bluesky or on LinkedIn.\nGameDeveloper.com and GDC Festival of Gaming are sibling organizations under Informa Festivals.\nRead more about:",
+      "body": "再见，淘金时代\n“圣诞快乐。”马尔科姆·迈克尔斯（Malcolm Michaels）在邮件里敲下这几个字。\n这是一封久违的邮件，邮件的收信人一栏上写的是丹尼尔·格洛弗（Daniel Glover），马尔科姆和他是二十多年的好朋友，他们有一段时间没有通信了，但关系仍然很好。\n前阵子，马尔科姆得知他们曾经共同创作的游戏竟然在中国又火起来了，他从来不知道这款游戏在大洋彼岸有着这么大的影响力。这让马尔科姆再度怀念起那些和丹尼尔一起做游戏的岁月，他在邮件里继续写道：我们要不要再一起做点什么？\n11月18日，IGN中国在B站上发布了长达22分钟的《黄金矿工：派对狂欢》游戏实机试玩，视频发布前一日，发行商Margarite Entertainment在Steam商店上架了游戏，很快地，国内掀起新一轮的“挖矿”热潮。目前，这条视频已经获得了超过547万播放。在2025年7月，这家发行商还上架了《黄金矿工：经典版》，481条玩家评测中，有348条来自中国玩家的反馈，不少人为游戏打上好评，并略显激动地说“爷青回”。\n马尔科姆·迈克尔斯与丹尼尔·格洛弗是“黄金矿工”IP的核心缔造者。此前，马尔科姆完全不知道正在发生的这一切。23年以来，这个IP从他们手中诞生，然后在一次次的时代震荡中与他们渐行渐远。如今，他们与它熟悉又陌生。\n最初的《黄金矿工》诞生于2003年，根据MobyGames记录，马尔科姆是游戏的制作人，同时他与丹尼尔同为编剧，游戏的程序与具体制作主要由丹尼尔完成。但事实上，马尔科姆说，这款游戏“是丹的主意”。“我相当确定完全是他想的，功劳全归他，美术、编程、音效全都是他做的（Gold Miner was Dan's idea, I'm pretty sure completely. I give him all the credit.）。”他补充道。\n从马尔科姆自己的视角来看，他认为自己为《黄金矿工》做的事情并不多。当丹尼尔把第一版游戏交上来之后，马尔科姆发现游戏需要先用键盘瞄准，把夹子放下去之后，还需要连按左右方向键把东西拉上来，他嫌这样太费劲了，于是提议只使用鼠标操作——夹子会自己摇摆，玩家只需要看准时机按下鼠标，让夹子自己发射出去。\n“这看起来奏效了（That seemed to work）。”他评价道。\n马尔科姆认为这个改动的灵感可能来自于抓娃娃机。他说：“我懂抓娃娃机，因为在美国你会在像Perkins家庭餐厅那样的地方看到它——你会把夹子放下来，然后试图夹起动物玩偶。”\n很大程度上，他们的创作灵感都来自自己和身边事。B站UP主“凑不出字符的GM”曾在2021年对丹尼尔进行过一次专访，从视频来看，丹尼尔选择矿工淘金作为游戏主题，是因为他自己在加州这样一个曾爆发过淘金热的地方长大。马尔科姆也有类似的记忆，后来在制作续作《黄金矿工：Vegas》时，他们想让主角开一辆有拖车的车（a car with a trailer），马尔科姆碰巧和妻子去了一家墨西哥餐厅吃饭，那家餐厅位于科罗拉多州的科罗拉多斯普林斯，餐厅后面正好停了一辆符合他们想象的车。“我拍了张照片发给团队，它就被做进了游戏里。”他说。\n马尔科姆说《黄金矿工》当时在美国也同样受欢迎。它在一开始是GameRival的免费线上游戏。“人们很快开始玩，并且立刻分享出去。”他说。除了免费版以外，当时PopCap已经开始推出像《宝石迷阵》和《祖玛》这样的付费游戏，于是马尔科姆和丹尼尔也一起做了一个“特别版”，游戏的美术有所升级，关卡也更多。\n游戏在当时的定价是19.99美元，据马尔科姆回忆，付费客户主要来自GameRival和姐妹网站Grab.com，以及GameHouse、RealArcade、iWin等当时的其他休闲门户网站。马尔科姆说：“（《黄金矿工》）巅峰时期一天大概能卖100份。其中对我们来说最大的付费来源大概是RealArcade（当时的一个主流游戏网站，于2009年被并入GameHouse，现已关闭），《黄金矿工》在那里有相当长一段时间是排名第一的游戏。”在后来继承了黄金矿工IP的Grab游戏的官网介绍中，他们提到“Grab既有的经典休闲 IP（《黄金矿工》与《Belle's Beauty Boutique》，合计逾 1600 万次下载、逾 50 亿次游戏启动）”。\n值得一提的是，在美国本土，当时的《黄金矿工》也难逃被盗用的情况。马尔科姆继续回忆道：“别的网站会拿走这款游戏。我们想尽一切办法阻止，但那是2004、2005年，是属于Flash和ActionScript技术的年代。我们已经尽可能地增加防护手段，但人们依然可以反编译它，把游戏拿走。所以是的，美国也有《黄金矿工》的盗版。”\n2000年代，Flash正是炙手可热的新玩意。那时的马尔科姆已经开始了对Flash游戏的研究。他先是负责MadBlast的运营。那是一个有点“锋芒毕露（edgy）”的Flash动画网站，他结合时事，在那里做过几个简易Flash小游戏。\n比如，当时迈克尔·杰克逊曾因为在酒店的阳台上把头蒙白毛巾的幼子悬在护栏外晃动，引发外界的质疑。马尔科姆将事件做成了一款名为《Michael Jackson Baby Drop》的小游戏，玩家在其中负责手持篮筐，在画面底部左右移动，试图接住从空中掉下来的幼儿，同时还要躲开迈克尔不时扔下来的蜘蛛。这款游戏在当时引发了不小的争议，迈克尔称之为“病态得难以置信（sick beyond belief）”，有报道称其一度考虑起诉MadBlast的母公司。事情也曾传到中国，当年12月26日，新浪娱乐以《杰克逊“空中虐子”被制成电脑游戏》为题报道了此事。\n对此，马尔科姆总结道：“很多人喜欢，也有很多人并不欣赏。作为迈克尔·杰克逊音乐的粉丝，我当然能理解为什么有些人会失望……但我想正是这些（游戏创作），让公司让我去创办GameRival。”\n2002年，马尔科姆开始创立GameRival，这是一家完全为了Flash游戏而建立的网站。最开始，GameRival的“项目组”里只有马尔科姆和一位程序员Tom，为了给网站填充游戏，娱乐部门的同事通过ICQ向马尔科姆推荐了独立游戏制作人丹尼尔——两人由此结识。当时，丹尼尔已经在经营自己的个人网站cartoondan，并陆续有了一些自己的游戏作品。马尔科姆先是获取了丹尼尔已有的一批Flash游戏的授权，随后又与他合作制作出包括原版《黄金矿工》《黄金矿工：特别版》、续作《黄金矿工：Vegas》，以及其他主题的原创游戏。\nMadBlast与GameRival的母公司叫eUniverse，它是那种早期的互联网新媒体公司，商业模式简单直接，但至今依然被不少公司沿用：先依靠免费的电子贺卡、Flash动画和小游戏把用户聚拢起来，然后再通过广告赚钱。\n在马尔科姆加入GameRival的同一年里，eUniverse还收购了一家名为ResponseBase的公司，次年——也就是《黄金矿工》上线的年份里——这家公司的创始人Chris DeWolfe和Tom Anderson推出了社交网络服务网站MySpace（聚友网）。它曾经是全球访问量最高的网站之一，2008年MySpace的访问量达到了1.15亿。马尔科姆还记得公司里有一个叫Alena的电商部门，其中有一名叫Adam Goldenberg的同事，他在1996年创办过一家名为Gamers Alliance的玩家粉丝站，网站于1999年并入eUniverse，再后来，Adam离开电商部门，联合创立了如今知名的运动休闲品牌Fabletics。\n接下来，互联网进一步显现出它的魔力，一切都发展得越来越快：先是eUniverse在2004年更名为Intermix Media，一年后被News Corp收购，被并入Fox Interactive（隶属News Corp旗下）。2006年至2008年期间，MySpace成为美国访问量最大的网站，之后又随着Facebook的横空出世而逐渐衰落。\n起初，Intermix的游戏业务也被一并打包在FOX的收购列表里，但很快，在2006年，马尔科姆与丹尼尔离开了FOX，与此同时游戏业务被打包卖给了Demand Media，在2009年，《黄金矿工》随Grab.com及其他游戏资产被Anthony Borquez的团队买下，他们在2012年曾推出“黄金矿工”的IP衍生作《Gold Miner Go!》。之后，直到Margarite Entertainment在Steam上推出他们的《黄金矿工：经典版》和《黄金矿工：派对狂欢》前，“黄金矿工”系列杳无音讯。\n马尔科姆回忆：“MySpace 是让这家公司有价值的东西，因为它找到了庞大的受众。News Corp在2005年7月以 5.8 亿美元收购了Intermix。我认为在那笔交易里《黄金矿工》根本没被考虑。它只是游戏部门的一项资产，和GameRival等网站被放在一起。”\n但另一方面，他认为当时MySpace的游戏板块正是“因为他们的原创游戏而起飞（The MySpace games section was just taking off with our original games）”。后来 MySpace 决定把游戏板块交给一家外部游戏公司，马尔科姆说：“这很让人失望，但我理解这个商业决定。”\n如今，已经很难考究《黄金矿工》最早是什么时候出现在中国互联网的了。在4399的网站记录里，《黄金矿工中文版》的上架日期为2005年4月4日，以此倒推，或许英文原版来到中文玩家手上的时间也是在2004年前后。\n当时，中文互联网社区里其实也已经有了自己的原创Flash社区和原创作品，最知名的是当时的Flash动画网站“闪客帝国”。2000年至2003年左右，这里曾诞生诸如《新长征路上的摇滚》《大话三国》《中秋背媳妇》《Q版三国》这样的原创Flash作品，它们和包括《黄金矿工》在内的海外Flash作品一起，藏在当时网吧、中小学电脑课堂的角落里，被珍惜地传递着。\n2009年，“闪客帝国”网站正式关闭，移动互联网时代的潮流滚滚涌来。iPhone和Android应用商店里也陆续出现了很多《黄金矿工》的模仿品。马尔科姆在当时认出其中的一部分可能来自中国。他说：“当时我以为那只是因为当时复制游戏很常见，但我没有意识到原来是因为这款游戏在中国太受欢迎了。回头来看，我很高兴在中国有那么多人玩到了它。”\n对于马尔科姆来说，什么样的游戏算是“好游戏”？\n马尔科姆绝不是对游戏一窍不通的人，相反，他算得上是最早一批资深玩家之一。他的游戏启蒙从雅达利和街机游戏开始，他喜欢《暴风》《月球巡逻》和《Cyberball》，还会和朋友玩《铁拳》和《灵魂能力》。对他影响最大的游戏可能是《毁灭战士》，那是他第一次在电脑上玩那样的3D游戏，他说那款游戏“改变了我的一切（that changed everything for me）”。到了《毁灭战士2》发售时，他和朋友们已经能够在明尼苏达州明尼阿波利斯—圣保罗一带办局域网聚会了。\n“到《雷神之锤 3》出来的时候，你就已经可以在互联网上玩游戏了，那简直像魔法一样。”马尔科姆说。\n1998年开始，马尔科姆开始做一档名为《Daily Dementia》的网络节目。节目的第一位嘉宾是3D Realms的Scott Miller。除此之外，他们还采访过id Software 的 CEO Todd Hollenshead，还有Epic Games的Mark Rein和Cliff Bleszinski。“现在主持TGA的Geoff Keighley当时也是我们的常客。”他强调道。\n在他看来，一款好游戏的标准很明确：简单，并且有个性（I think a good game needs to be simple and have personality）。这些落在《黄金矿工》上面就是丹尼尔极具个人风格的美术与音效，以及简单直接的玩法规则。\n“正如《低俗小说》里Jules Winnfield 曾说‘personality goes a long way（个性能走得长远）’，丹的游戏就足够有个性，所以它们如此有意思。”马尔科姆补充道。他形容丹尼尔是他“这辈子见过的最好的人之一”。“如果他有来世，他会成为一个迪士尼角色，是最受喜爱的那种，甚至可能是米老鼠——虽然声音并不像——他是那种非常非常好的人。”他补充道。而丹尼尔也相当认可马尔科姆，在B站专访丹尼尔的UP主曾介绍，丹尼尔一直和马尔科姆单线联系，并且也只喜欢和马尔科姆合作。\n对此，马尔科姆也说：“我愿意相信他也喜欢和我一起工作（I like to think he enjoyed working with me too）。”\n等到GameRival这家网站成为了FOX的资产后，两人在2006年底便离开了公司。离开公司之前，他曾一度想购回《黄金矿工》。但与此同时，当年Intermix的CEO Richard Rosenblatt也看上了这些游戏。他创办了Demand Media，并融了不少钱，马尔科姆知道它会是一家大公司，所以他“没有争取”。\n在2007年，马尔科姆决定自己单干。他通过天使轮投资创立了Jenkat。一开始，Jenkat是一家游戏开发公司，但很快马尔科姆发现当时“先试后买”的下载模式并不适合他们。“真正适合我们的是再做一次像GameRival那样的网站，这次叫JenkatGames。”他说，“……网页游戏一直是我能做好的东西，从MadBlast开始就是这样。”\n马尔科姆与丹尼尔又在Jenkat里制作了很多游戏，其中包括《黄金矿工》的精神续作《Finders Keepers》，对马尔科姆来说，“黄金矿工”代表一段难忘而美好的记忆。马尔科姆回忆道：“我喜欢和当时的程序员TOM以及丹一起工作。丹和我每周会聊好几次。团队慢慢扩大。一位叫Chris的年轻美术加入进来帮忙做美术，和他合作很愉快。那些年很多人来了又走，从CEO到高管，再到为游戏做音乐的合同工。”\n马尔科姆大约在十二三年前卖掉了JenkatGames，但这一次，他只出售了网站，他和丹尼尔在此期间制作的游戏版权都被留了下来。\n“现在那些游戏都归我所有。”他说。\n很快，丹尼尔给马尔科姆回信了。\n在信中，丹尼尔表示很遗憾，自己正在专心地准备下一款游戏。所以“一款我们两人一起做的新游戏现在暂时无法成行（so a new game from the two of us isn't happening at the moment）”。\n丹尼尔的个人网站cartoondan依然在更新，他在今年9月15日才上架了自己的第一款Steam游戏《Stock Market Crash 2》，这是一款买卖股票的“炒股”游戏，股票会受到天气、其他股票甚至是动物的影响而涨跌。游戏的销量看起来不高，但有着丹尼尔一贯的个性，让人一眼难忘。\n与此同时，马尔科姆也还在捣鼓另外两件事：\n其一是他又创立了一个名为replaypop的网站，试图通过AI独自将自己手上的Flash游戏移植到HTML5上，做成适配手机的宽屏。“这么多年之后把它们重新复活，很有意思。”他说，“其中至少有一半是我和丹一起做的游戏。”\n另一件事是，他正在试图做一款“他那个年代”的游戏，玩家需要在游戏里经营一家从1995年末到1999年底的游戏网站。他“希望在2027年能把它做出来”。\n马尔科姆说，他一直还藏着一个关于“黄金矿工”的点子，他把它放在书架上二十多年了。那原本是为《黄金矿工：Vegas》后的下一部续作准备的，当年未能落地，如果能够重新合作，哪怕不能再使用“黄金矿工”的招牌和素材，他也想让丹尼尔继续负责所有的美术，他认为“丹尼尔的美术必须放在第一位”。\n“丹尼尔现在也知道了《黄金矿工》在中国有多么受欢迎，我想我们两个人都会愿意做这件事的，”他补充道，“但会不会成行，决定权不完全在我们手里，还需要有一家愿意与我们合作的发行商。”\n回过头看，马尔科姆认为“黄金矿工”仍然有很强的后劲。他认为这款游戏在美国也是一款有点“常青树”意味的游戏。但他说：“我想，过去二十年后，它已经快被遗忘了。这或许是因为它的品牌消失了，又或许是因为我和丹不再参与其中了。”",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "GDC Side Quest：Wordle与Connections如何影响纽约时报做Crossplay",
-      "what": "《Game Developer》报道，GDC Side Quest播客中，纽约时报高级软件工程师Shafiq Quoraishee与前高级产品经理Amra Khullar讨论NYT Games首款独立手游Crossplay，以及从Wordle等产品中获得的经验。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "669a26ef8b68ae4c",
-      "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming",
-      "url": "https://80.lv/articles/evercade-nexus-review-a-new-kind-of-handheld-for-dedicated-retro-gaming/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-24T15:30:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "The Evercade Nexus is a $200 handheld that gives arcade classics a taller playfield and better controls for all games with analog sticks. If you're new to Evercade, there's never been a better entry point.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming",
-          "url": "https://80.lv/articles/evercade-nexus-review-a-new-kind-of-handheld-for-dedicated-retro-gaming/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-24T15:30:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 15.218926720277777,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming\nThe Evercade Nexus is a $200 handheld that gives arcade classics a taller playfield and better controls for all games with analog sticks. If you're new to Evercade, there's never been a better entry point.\nPersonally, I own more than a thousand physical video games, so I’m probably the last person who needs another cartridge slot in the house. But I like what Evercade does with one. I might pull NEOGEO Arcade 1 off the shelf for Metal Slug, but Shock Troopers and Ironclad are right there on the same cart.\nOn an emulation handheld loaded with thousands of games, I’d probably scroll right past both.\nWhat is the Evercade Nexus?\nFor those unaware, Evercade is an ecosystem of retro gaming handhelds and home consoles. Every device plays the exact same library of officially licensed physical cartridges directly on the hardware, so you're not downloading ROMs illegally or anything like that. These are legit retro games directly from the IP holders on new, dedicated devices. Plus, each cartridge comes with a full-color manual, beautiful box art, and sometimes other extras like stickers as well, just like the good old days.\nThe Evercade Nexus is the latest one of the bunch. Even though I already own a Super Pocket device and a home console unit with the VS-R, the Nexus is now one of my absolute favorite ways to play retro games.\nAt $199.99, this new handheld isn’t the cheapest way into the ecosystem, and it isn’t the one I’d slip into a jacket pocket on my way out the door. However, what it does offer is a better fit for games that ask more of the hardware, or for gamers with modern expectations. The screen is big enough to make turning it sideways worthwhile for vertical scrolling games, and a second analog stick gives Banjo-Kazooie proper camera control.\nThe beautiful thing about Evercade is that every device plays every cartridge. With around 100 to choose from, most of which have several games each, that's a massive library with tons of flexibility in how and where they get played.\nBut is the Evercade Nexus worth it on its own?\nSpecs\nPrice: $199.99 / £169.99 / €199.99 for the standard bundle including Banjo-Kazooie Double Pack\nDisplay: 5.89-inch IPS, 840 × 512, rated at 500+ nits\nProcessor: 1.5 GHz quad-core\nMemory and storage: 512 MB RAM, 4 GB internal storage\nBattery: 5,000 mAh; Blaze rates it for 5+ hours\nDimensions and weight: 215 × 111 × 34 mm; 410 g\nControls: D-pad, dual analog sticks, ABXY buttons, two shoulder buttons, and two triggers\nAudio: Front-facing stereo speakers, 3.5 mm headphone jack, and Bluetooth headphone support\nConnectivity: Wi-Fi 6 for updates; EverSync for local wireless multiplayer between two Nexus units\nCharging and video: USB-C charging cable included; wall adapter not included; no HDMI output\nGame media: Physical Evercade cartridges only; standard bundle includes the Banjo-Kazooie Double Pack\nBigger Screen, But Some Caveats\nDevices like this won't appeal to everyone. Maybe you have a Switch already, and that's enough for you. Maybe you have a retro emulator preloaded with thousands of games, and that makes you happy. Maybe you have a Steam Deck or PC you've tinkered with and turned it into a retro gaming powerhouse.\nBut if you miss the days of physical media, love having physical cartridges, and enjoy buying new games that come in boxes, then you may love Evercade. For me, I love the focused simplicity. You don't even need to connect it to WiFi if you don't care about firmware updates or the featured \"Game of the Month,\" which is a rotating optional digital indie game, free of charge.\nThe move from the Evercade EXP’s 4.3-inch screen to a 5.89-inch panel is the most obvious change, but the resolution only goes from 800 × 480 to 840 × 512. Pixel density is actually lower. You’re getting a larger picture, not a sharper display by default. For sprite-based games, I’d start with the original aspect ratio and treat the scanline options as a preference rather than an upgrade. There’s little point in giving a game like Metal Slug more screen space if you’re going to stretch the sprite work to fill it, for example.\nTATE mode makes the better case for going bigger. Dogyuun and Grind Stormer on the Toaplan Arcade 4 Collection cartridge are both vertical shooters. On a horizontal screen by default, the height of the panel determines how large that tall playfield can be.\nRotate the Nexus sideways, enable TATE mode, and you can use the display’s long edge for the vertical dimension instead. That gives small sprites and streams of enemy fire more physical space without changing the game’s composition.\nIt's a neat feature, but it definitely gets uncomfortable after a while. My hand would cramp if I tried to play like this for too long, since it feels very top-heavy when you turn it sideways like that. That's probably why they sell an official TATE Grip for the smaller Evercade EXP, so hopefully we get an official option for the Nexus as well soon.\nThere were some widespread reports about build quality issues, especially with the screen, but it seems like those problems have been fixed according to Blaze themselves. Some early units had problems with the display's protective layer, but they offered replacements for anyone affected. My Evercade Nexus has had zero issues after a few dozen hours of use over the past month.\nMy biggest issue is probably the fact that there is no suspend mode at all. You can save and load within each game just fine, but you cannot suspend the entire unit at all. You must power it off completely after you're done, and it takes nearly an entire minute to start up each time after all of the various splash screens.\nDual Analog Sticks and Better Comfort\nThe standard bundle comes with Banjo-Kazooie and Banjo-Tooie on one cartridge. They’re native Evercade ports, not Nintendo 64 games running under an emulator. Both add widescreen support and run at up to 60 frames per second, but the more important change is that you can move Banjo with one thumb and adjust the camera with the other. In a game about scouring levels for things you might have missed, looking around is something you’re doing almost constantly. Banjo-Tooie goes a step further: its first-person Breegull Blaster sections can use a two-stick layout closer to a modern shooter.\nThe DOOM Collection, sold separately, makes a complementary point. Modern twin-stick controls let you move and turn independently without asking a D-pad to do both jobs. That’s a reason to want the Nexus even if you never touch its camera controls in Banjo. And neither cartridge forces you to upgrade either, since the collections also work on older Evercade hardware, where you can use alternate inputs. Blaze has made the new handheld a better fit for those games without making the games a reason to abandon the hardware you already bought if you don't want to.\nThere’s an important difference between better support for these games and a big jump in processing power. The Nexus still uses a 1.5 GHz quad-core processor and 512 MB of RAM, much like the EXP. Banjo is a showcase for what a port tailored to Evercade can do, but it isn’t evidence that the Nexus can suddenly run any game from that era, or that Blaze is about to move on to later console generations.\nThe upgrade is in how you play the games, not a promise about massively more powerful games coming next. For many people, that won't be worth the price, though, and that's fair. Surely, it's only a matter of time before the \"next generation\" of Evercade debuts and splits the device lineup with more powerful hardware and more demanding games. That hasn't happened yet, though.\nMost of My Evercade Cartridges\nThe Evercade Library\nAs a physical collector, the cart I’d point people toward after Banjo is Renovation Collection 1. It puts Gaiares, Valis, Arcus Odyssey, and nine other games from the publisher’s catalog in one place. I like that approach more than a generic compilation of big names. You get a reason to try the game next to the one you bought it for. NEOGEO Arcade 1 does something similar: Metal Slug is the obvious draw, but sharing a cart with Shock Troopers and Ironclad makes both easier to stumble into.\nThe downside is that you’re buying into Blaze’s library, not a general-purpose emulation handheld. If a game you want isn’t on a licensed Evercade cart, the bigger screen doesn’t help. Some collections go out of print, and even when one comes back, it may not be identical. The 2026 reissue of Piko Interactive Collection 1, for example, was a revised edition with 19 games. There’s real value in a copy you can keep and move between compatible systems, but that doesn’t mean every game will stay easy to buy.\nI love collecting physical games, so the Evercade platform is naturally appealing to me, and the Nexus is the best way yet to experience it.\nEvercade Nexus Review: Final Thoughts\nAt 410 grams and 215 mm wide, the Nexus is a bag handheld for me, not a pocket handheld. More disappointing is the lack of HDMI. The original EXP offered video out; the Nexus doesn’t. That matters if you want one system to take between rooms, and it matters if you capture footage. I’d still reach for the VS-R for either job. The Nexus does give you front-facing speakers, a wired headphone jack, and Bluetooth audio, but none of that makes it a hybrid console.\nAt $199.99, I’d recommend the Nexus to someone who wants to build a physical Evercade library and expects to play it mostly handheld. If you already own a Super Pocket and a VS-R, it’s a luxury: the smaller one is easier to carry, and the home console still does what the Nexus can’t. And if all you want is Banjo-Kazooie, the cartridge is also sold separately so the bundle isn't necessary. You could even get the new dual analog controller for your VS-R if you have one already.\nThe reason to buy the Nexus is that it can give an arcade shooter its tall screen, give an old 3D platformer a better",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "Evercade Nexus 掌机评测：实体卡带与双摇杆的取舍",
-      "what": "80.lv 评测 Evercade Nexus 掌机：5.89 英寸屏、双摇杆、支持 TATE 竖屏模式，售价 199.99 美元，仅支持官方授权实体卡带；作者认为它适合想建立实体卡带库并主要掌机游玩的人，但缺少 HDMI 输出和整机休眠。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "c8902d459d856898",
-      "title": "Baldur's Gate 3 Actor Thinks \"Craig Mazin Is an Excellent Choice\" as the Live-Action Sequel Creator",
-      "url": "https://80.lv/articles/baldur-s-gate-3-actor-thinks-craig-mazin-is-an-excellent-choice-as-the-live-action-sequel-creator/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-24T15:03:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Neil Newbon said that the creators of the series are in contact with the game's developers, Larian Studios.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Baldur's Gate 3 Actor Thinks \"Craig Mazin Is an Excellent Choice\" as the Live-Action Sequel Creator",
-          "url": "https://80.lv/articles/baldur-s-gate-3-actor-thinks-craig-mazin-is-an-excellent-choice-as-the-live-action-sequel-creator/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-24T15:03:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 15.668926720277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Baldur's Gate 3 Actor Thinks \"Craig Mazin Is an Excellent Choice\" as the Live-Action Sequel Creator\nNeil Newbon said that the creators of the series are in contact with the game's developers, Larian Studios.\nIn a recent conversation with Polygon, Baldur's Gate 3 actor behind Astarion, Neil Newbon, said that \"Craig Mazin is an excellent choice\" for the upcoming HBO series. Mazin, who is known for Chernobyl and The Last of Us, is leading the on-screen continuation of the Baldur's Gate 3 story.\n\"I actually think Craig Mazin is an excellent choice to helm it. I know he's a massive D&D player. He's also a massive BG3 fan. He's done, I think, over 1,000 hours or something like that. They've already been in contact with Larian. They are consulting, you know, in that respect. I think his writing in Chernobyl is f*cking brilliant. I honestly think he's a great choice,\" Newbon commented.\nInitially, the players were disappointed to find out that Larian Studios, the creators of Baldur's Gate 3, were not directly involved in the writing process for the HBO series. According to Newbon, however, while Larian is not doing the writing alongside Mazin full-time, the creator of the live-action sequel is in contact with the developers.\nAnother, and even bigger, frustration for Baldur's Gate 3 fans is that by choosing to make the live-action series a sequel to the game, the creators will inevitably canonize one of the many endings. While there are only a few major versions of the game's finale, with minor events, in-game choices, and secondary storylines taken into account, there are thousands of ways to conclude the journey. The series will have to pick one to build on, essentially deeming it canonical.\nWhat's more, although the live-action sequel follows the events of the game, it will introduce new characters with their own unique storylines. Not all fans of the game are fond of the idea of TV writers building upon their beloved, familiar lore.\n\"I'm not sure what they're going to do with it. Who knows how it's going to go? But, honestly, I think it's a great starting point. I really want people to allow people to make the creative endeavors that they set out to do, and then have an opinion when you watch it. Because often I get a bit worried that people get very, very upset over something that hasn't even happened yet, because they have this sort of idea, 'Oh, it's going to be this or that.' It's like, why don't you watch it?\" Newbon concluded.\nThe release date of the live-action Baldur's Gate 3 sequel is still unknown.\nWhile we wait for further details, make sure to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore entertainment industry news for you",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《博德之门3》演员谈真人续集编剧人选",
-      "what": "《博德之门3》阿斯代伦配音演员Neil Newbon在采访中表示，Craig Mazin是HBO真人续集的合适人选，并称其是资深D&D玩家和游戏粉丝，且已与拉瑞安工作室保持联系、进行咨询。",
+      "title_cn": "《黄金矿工》上架Steam后，原作者谈中国玩家与IP往事",
+      "what": "《黄金矿工：经典版》和《黄金矿工：派对狂欢》在Steam上架后，IGN中国试玩视频播放超547万。原作者马尔科姆·迈克尔斯受访回顾游戏诞生、鼠标操作改动、Flash时代发行与IP转手，并称此前不知中国有这么多玩家。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -555,9 +165,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "cae40d6a865a6280",
-      "title": "这个可爱的新开放世界，成就了一场跨越十年的老友重逢",
-      "url": "http://www.chuapp.com/article/291869.html",
+      "key": "dbf2db5d0cde2943",
+      "title": "12周年的尝试：一款国民休闲游戏也开始做竞技了",
+      "url": "http://www.chuapp.com/article/291871.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -565,10 +175,10 @@
       "sources": [
         "触乐"
       ],
-      "published": "2026-12-24T14:04:00+00:00",
+      "published": "2026-12-25T11:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "炽白是《仙境传说RO：守护永恒的爱1》（下称《守爱1》）的老玩家，他的挂机时长超过了2000小时。关于这款游戏，他记忆最深的是一次线下聚会，他们几人一起参加了会长的婚礼。但后来，他所在的公会群已经很久没人说话了。 《守爱1》的公会婚礼 炽白向我分享了他之前珍藏的照片。除了公会战合影、风景照，还有一些CP照。他跟我说，他们认识的过程并没有很特别。大家在一个公会，对方是新手，他带她一起玩，后来就组了CP，每天一起玩游戏，挂机和打本都在一起。 炽白与CP早期在《守爱1》中的合影 回想起来，他在大学期间一直在玩《守爱1》。在记忆中，似乎没有一款游戏，可以让他玩这么久。 好在最近，他们这些阔别多年的老友，又有了重聚的机会。 昨日，12月23日，《仙境传说RO：守护永恒的爱2》（下称《守爱2》）开启为期三周的二测。在测试开启前，有呈现经典RO集卡玩法的RO版“集五福”活动在玩家间传播，还有特别的乐园团彩排活动——玩家创建角色后，可以来到冒险者们最熟悉的唠嗑地点“普隆德拉南门”。 玩家在普隆德拉南门唠嗑的场景 我好奇这里发生了哪些新变化。犹记得首测结束时，《守爱2》的测试群仍十分热闹。有人感叹：“都结束测试了，还有这么多人在聊天。”似乎，大家都还没反应过来，却已经开始期待《守爱2》的下次露面。根据聊天内容，他们大多是《守爱1》的玩家。《守爱1》由心动在2017年推出，是不少年轻玩家的第一款移动端",
+      "summary_raw": "“哎，这不是《开心消消乐》吗？” 在哈尔滨的几天里，我不止一次听到这句带着惊喜的问话。有时是因为我背着的莱萌鸡痛包，包上印着几个大字——“开心消消乐送的”；有时则是游客在景区里偶然遇到了从游戏中走到现实的卡通小动物。 在很多人的印象里，《开心消消乐》是一款手机里常备着的休闲小游戏，但在哈尔滨，它不仅办起了线下比赛，还把这份乐趣带到了城市的多个景点中。 12月19日，《开心消消乐》12周年“一城一关”巡回庆典来到哈尔滨，以“冰城集合 开心消消”为主题举办了一场冰雪嘉年华。令我感到惊讶的是，不少路过活动装置的游客都会一眼认出——“这不是《开心消消乐》里的河马吗”、“这只是么么狐！”他们常常会放慢脚步，举起手机，把几只圆滚滚的小动物和背景里的冰雪世界一起拍下来，有的老玩家还会转头与同伴“攀比”起自己的游戏进度。 这种熟悉感背后，也许是多年的用户积累。根据QuestMobile发布的数据，2026年9月，《开心消消乐》月活跃用户达到1.6144亿，换句话说，“相当于每月有超过1.6亿人在玩”。对于一款已经陪伴玩家12年的游戏来说，那些小动物早已不只是屏幕上的卡通形象，也成了许多人能够随口叫出名字的老朋友。 但在哈尔滨，我更感兴趣的是与之相关的另一些事：一款以单人闯关为核心、已经运营了12年的休闲游戏，为什么还要花一整年的时间，去不同城市举办线下活动？它又是怎么把单机体验，变成一群人可以共同",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -582,167 +192,11 @@
       },
       "members": [
         {
-          "title": "这个可爱的新开放世界，成就了一场跨越十年的老友重逢",
-          "url": "http://www.chuapp.com/article/291869.html",
+          "title": "12周年的尝试：一款国民休闲游戏也开始做竞技了",
+          "url": "http://www.chuapp.com/article/291871.html",
           "source": "触乐",
           "lang": "zh",
-          "published": "2026-12-24T14:04:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "关卡设计",
-      "is_analysis": false,
-      "age_hours": 16.652260053611112,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "这个属于RO的新世界，一切都很可爱。\n炽白是《仙境传说RO：守护永恒的爱1》（下称《守爱1》）的老玩家，他的挂机时长超过了2000小时。关于这款游戏，他记忆最深的是一次线下聚会，他们几人一起参加了会长的婚礼。但后来，他所在的公会群已经很久没人说话了。\n炽白向我分享了他之前珍藏的照片。除了公会战合影、风景照，还有一些CP照。他跟我说，他们认识的过程并没有很特别。大家在一个公会，对方是新手，他带她一起玩，后来就组了CP，每天一起玩游戏，挂机和打本都在一起。\n回想起来，他在大学期间一直在玩《守爱1》。在记忆中，似乎没有一款游戏，可以让他玩这么久。\n好在最近，他们这些阔别多年的老友，又有了重聚的机会。\n昨日，12月23日，《仙境传说RO：守护永恒的爱2》（下称《守爱2》）开启为期三周的二测。在测试开启前，有呈现经典RO集卡玩法的RO版“集五福”活动在玩家间传播，还有特别的乐园团彩排活动——玩家创建角色后，可以来到冒险者们最熟悉的唠嗑地点“普隆德拉南门”。\n我好奇这里发生了哪些新变化。犹记得首测结束时，《守爱2》的测试群仍十分热闹。有人感叹：“都结束测试了，还有这么多人在聊天。”似乎，大家都还没反应过来，却已经开始期待《守爱2》的下次露面。根据聊天内容，他们大多是《守爱1》的玩家。《守爱1》由心动在2017年推出，是不少年轻玩家的第一款移动端MMO，陪伴他们走过自己的学生时代。\n近十年过去，当游戏中的老友走进现实生活，玩家要如何重聚又或者寻找新的朋友？《守爱2》二测为这个问题带来一些新答案——它想在融合MMO玩法与开放世界玩法的基础上，做一个“万物有爱”的RO新世界。\n作为“风景党”，《守爱2》二测让我感到最有趣的是：举起相机时，只要镜头里有NPC或者魔物，他们都会纷纷捧场地用表情包表达心情。\n这种设计非常贴合我从《仙境传说》世界观感受到的温馨氛围——魔物都用温润的线条勾勒，这里的玩家也都非常友爱。这让我感到自己正在被一种善意包围，心情也变得柔软起来。\n这也是我在守爱老玩家身上感受的气质。我最早在《守爱2》的测试群和玩家交流。他们身上都带着一股“认真劲”，他们喜欢研究装备和流派，享受培养角色的乐趣。同时，他们也十分享受社交和二创游戏内容带来的满足感。我想，这也构成了《守爱2》相较其他MMO开放世界不同的IP特质：一种认真且有爱的氛围。\n老玩家炽白还记得，他在《守爱1》中为了做出“恶魔翅膀”，因为错过轮次，用了两三个月才做出来。这种认真劲也延续到了《守爱2》。00后玩家楠木会在官方配装之外研究自己的流派，他试了两种武器，把“十字斩”和毒刺技能混着点，最后发现混搭伤害最高。在测试群，玩家们也会不时分享研究出来的配装经验。\nRO玩家也十分享受社交。当聊起前作《守爱1》如何好玩时，这些可爱的玩家回想起来的，也都是与伙伴一起经历的故事。\n许多深刻的记忆在“公会”中发生。楠木最早是被朋友拉进《守爱1》的，在记忆中，他认为最有趣的是当时和朋友一起爬塔的时光。有次，他们效仿公会里的攻略，决定利用地形高低差攻打Boss。“一个人在最前面‘拉仇恨’，骑士、弓箭手和法师在下面输出，最前面的人死了，就由牧师复活。”而这些高低差的设计也在《守爱2》中还原。\n享受战斗是RO玩家游戏体验的重要一笔，拍照留念也是他们的重要仪式之一。在活动结束后，他们会一起留影。会长会组织大家按职业站位、收起宠物。炽白记得，虽然最后拍得歪歪扭扭，但如今再看，热闹的一瞬确实被定格了下来。\n现在，这种为战斗和友情留下纪念的习惯，也依旧留在了《守爱2》中，在公会领地，开发组也为玩家合影准备了照片墙。无论是风景照还是战斗合影，玩家的记忆也在《守爱2》中有了崭新的面貌。\n《守爱2》最早在2024年曝光。在2025年中期财报电话会议上，心动CEO黄一孟谈到立项初衷时说，一方面是弥补遗憾，一方面也希望做一款跟上时代和行业的作品。而制作人老邢把制作理念概括为“找回记忆中的RO”。\n从这个角度出发，心动为何要选择做一款RO开放世界游戏？老邢认为，它能够提升传统RO游戏的自由度，趋近玩家在记忆中逐渐被美化的《仙境传说》世界。\n对于老玩家来说，《守爱2》的确带来一种熟悉与新奇感相互交织的体验。《守爱2》拥有市场上开放世界品类典型的玩法，比如自由探索、打怪收集金币与宝箱。但作为一款IP向游戏，开放世界玩法能为《守爱2》的世界带来哪些新变化？\n老玩家炽白对《守爱2》的第一感受是：画面精细度提高许多，更重要的是，他所熟悉的RO世界的探索体验变得更加自由。\n他记得：“《守爱1》标志性的场景只能看地下，看不见屋顶。”但现在，他所熟悉的米德加尔特大陆有了天空，飞空艇还会不时在上空划过。这里的世界也能无缝探索。两点之间的距离可以不只是现成的道路，城堡、岩石和树枝都能攀登。炽白会直接跳进海底，拜访大陆东面海底坐落的城堡与遗迹。西部区域的吉芬塔，他记忆中是2D模样，在《守爱2》中变成能够沿塔身盘旋而上的巨塔。\n而在二测中，RO大世界还延伸到了“梦罗克”、“斐扬”与“洛阳”。梦罗克区域是古埃及风的沙漠绿洲。除了常见的金字塔、沙漠、狭窄的河谷等视觉元素，让人比较惊喜的是，金字塔内部的探索体验也在二测中开放。玩家需要自行寻找道路向上走，最后还能一口气从高层跳至低层。《守爱1》备受玩家好评的洛阳花街也在二测中实装。在全3D卡通渲染技术升级之后，这些街景勾勒出RO玩家记忆中的模样，但氛围更加梦幻柔和。\n炽白认为：“对于新玩家来说，大世界的交互比较重要，但多数RO玩家在乎的还是游戏性。”目前从体验来看，在战斗上，开发团队更加希望做到还原。\nRO玩家十分看重职业构筑、加点和手操，《守爱2》也延承了这点。比如，《守爱2》保留了RO的经典职业构筑，此次二测也将八大职业开放到了三转，加入了经典的RO职业武僧，还新增了天赋符文系统，增加玩家的策略体验。\n在测试群内，大家也在认真讨论选择何种职业。参考玩家的建议，我前期选择了刺客开荒，目前还在研究二转职业和加点。从体验来看，整体的“打击反馈感”和“收集物自动跟随”都还不错。\n除此之外，炽白也发现《守爱2》中的Boss战相较前作做了较大改变，“以前是站桩式输出，现在Boss会跑、会跳，技能比较多元化，向主流看齐了，这样操作上限比之前更高，战斗不再仅是单纯拼数据”。\n据开发组透露，《守爱2》二测也会重现GVG玩法“公会攻城战”，同时新增了6V6的PVP模式。而这或许对《守爱2》开发团队的技术力又是一场考验。\n而对于玩家楠木来说，最有趣的体验在于：此前的MVP及Mini挑战副本被放置于大世界中。现在有时即使无人组队，只要附近有人进入世界圈，也能一起打怪。在我看来，这也是一种非常愉快的共斗体验，能够促成一段友谊的开始。\n如果你在这次测试期间的周二打开《守爱2》，你会发现不少魔物都跑去休假了。这是《守爱2》二测新添加的“悠闲星期二”。在这天，主要玩法减少产出奖励。之所以这样设计，是因为开发组希望玩家能够慢下来，看看风景，或者就和朋友一起在南门聊聊天。\n在《守爱2》中看风景是件美事，在地图的不同区域探索时，还会无缝切换成新的音乐，屏幕左下角会显示歌名。就像有人替我们换了一张唱片。《守爱2》重新制作了这些经典音乐，从这些细节上能体会到开发团队的投入。在《守爱2》的不同区域闲逛时，甚至让我想起了一些生活模拟游戏的体验。\n比如当我第一次在《守爱2》的世界里见到下图这个圆滚滚在打盹的小可爱的时候，没想过它会是游戏里最厉害的BOSS之一。\n后来我知道，TA叫“天使波利”，《仙境传说RO》的冒险者们经常能在普隆德拉南门偶遇它。而在《守爱2》创造的RO大世界里，天使波利有了一片生活区域。在没有接受玩家挑战时，它会在凉亭前打盹，还会不时一展歌喉。在普隆德拉的西边，摇滚蝗虫也在家里组建了乐队，身边还跟着波利歌迷。\n这是《守爱2》首测令我印象深刻的场景。它将一些深受玩家喜爱的RO卡片还原成了生活场景，游戏里还有猫猫和许多游荡的小魔物。TA们构成了《守爱2》带给我的印象：万物皆可爱。TA们真的都生活在这里。这一切也让我更想举起相机记录这些时刻。\n不得不说，在加入开放世界玩法后，《守爱2》也更好拍了。这里有许多经典的打卡点，有时，我正走在路上，或者逛到了MVP魔物之家，便会忍不住与可爱的魔物合照，再拍几张风景。在游戏里，玩家可以记录生活，也能更加自由地装扮自己。\n我发现，《守爱2》在二测中还加入了一些“多人社交”玩法，像是多人乐队玩法。当我一个人演奏时，魔物也会凑过来。在《守爱2》中，多名玩家还可以一同牵着手拍照和逛街。开发组分享，在玩家生日时，《守爱2》会打造一条生日街，会有NPC给玩家过生日和唱生日快乐歌曲。这些都是更加符合当代年轻玩家社交状态的体验，比起1V1社交，这些设计似乎更能减轻玩家的社交负担。\n我们当然知道，在当下强调“沉浸感”，强调“为体验和社交减负”的主流游戏设计语境中，带有社交属性的MMO品类成为相对“小众”的存在。在大家的印象中，MMO也是非常肝的游戏品类，但在当下，强制玩家体验的设计很容易引起玩家反感。\n《守爱2》自然无法回避这个问题，但在结合首测和二测的简单体验后，我感觉他们找到了一种适合当下玩家情感状态的解决方法。在MMO的玩法框架基础上，开放世界的框架让《守爱2》的世界探索变得自由，再通过强化社交和生活氛围，让体验的驱动不再仅仅依靠数值。它所做的选择适合《仙境传说》IP的表达，也呼应了这次二测的主题“爱与勇气，无边无际”。\n毕竟，它的故事来自《仙境传说》，《守爱2》就适合做成一款让人想起来就觉得内心宽广、温暖的游戏。\n《仙境传说RO》作为经典IP，它的玩家社群具有非常强的黏着性。因为工作繁忙和生活的变迁，老玩家与曾经公会的朋友逐渐失联，但在过往几年，只要有RO新游上线，他们往往都会积极尝试，这也成为旧友联系的机会。\n但也因为有太多选择，开发团队要做出一款能够唤起玩家初心，又符合当下生活节奏和心态的RO新游，其实不太简单。从《守爱2》的二测体验来看，它的“还原”不死板，也非常具有生活氛围。\n在思考“RO要做十年”这件事上，心动决定尝试RO开放世界是一个符合市场但不太容易的决定，它的确能让《守爱2》在玩法和视觉上焕然一新，但这也是一个很大的挑战，它既是对游戏优化和内容量的考验，也对游戏的公平性设计提出了要求。我也很好奇在接下来的三周，RO玩家会给出哪些新的反馈，让我们一起期待吧。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《仙境传说RO：守护永恒的爱2》二测：开放世界与老玩家重聚",
-      "what": "触乐记者体验《仙境传说RO：守护永恒的爱2》二测，介绍其开放世界探索、职业构筑、Boss战与社交玩法变化，并采访《守爱1》老玩家，讲述他们借新作重聚的经历。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "8796f8721175d520",
-      "title": "腾讯“神游”今日开测，真能拯救V圈吗？",
-      "url": "http://www.chuapp.com/article/291870.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-24T13:35:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "12月24日，腾讯旗下的《虚环》开启了第二轮「满月回」测试，触乐也受邀参与了内测。 与市面上常见的二次元游戏不同，《虚环》里的角色并不完全来自虚构世界，她们有着现实中的原型——一群仍然活跃在网络世界的虚拟主播。 成为游戏媒体编辑后，很少会有让我心情如此复杂，在体验了游戏内容后对着空白文档反复犹豫，不知道该从何说起的时刻了。也许从我第一次接触到虚拟主播——那会儿谢拉还不是企鹅，月之美兔还没成为“委員長”——的时候说起？ 如果是游戏里的旁白读到以上这段话，大概会说：“那你一定是虚老嗨了！” 哦不，似乎扯太远了，还是从游戏首曝开始说起吧。我还记得第一次在星瞳——一位虚拟主播——三周年纪念直播的末尾看到《虚环》PV时，内心的复杂程度和现在不相上下。诚实地说，如果“好期待啊”能占到百分之二十，那么剩下的百分之八十全是类似于“真能上线吗”的怀疑。 “游戏中登场的少女，在本位面中都是名动一方的V圈主播；但在名为虚环的平行世界中，她们却是改变世界的战斗偶像” 作为粉丝，谁不想在游戏里养一把自推，再来一场酣畅淋漓的“赛博斗蛐蛐”呢？可把小众爱好真正做成一款游戏，又是另一回事了——真能行吗？ 那会儿是2024年，PV中闪过不少如今再看颇有年代感的V圈热梗和熟悉面孔。那时，A-SOUL正在经历人员变动，四禧丸子还有四个人，许多主播和企划都还处在各自故事的进行时。 读到这里，如果你依旧感到困惑，想问“这些",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "腾讯“神游”今日开测，真能拯救V圈吗？",
-          "url": "http://www.chuapp.com/article/291870.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-24T13:35:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": false,
-      "age_hours": 17.135593386944443,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "关注《虚环》谢谢喵！\n12月24日，腾讯旗下的《虚环》开启了第二轮「满月回」测试，触乐也受邀参与了内测。\n与市面上常见的二次元游戏不同，《虚环》里的角色并不完全来自虚构世界，她们有着现实中的原型——一群仍然活跃在网络世界的虚拟主播。\n成为游戏媒体编辑后，很少会有让我心情如此复杂，在体验了游戏内容后对着空白文档反复犹豫，不知道该从何说起的时刻了。也许从我第一次接触到虚拟主播——那会儿谢拉还不是企鹅，月之美兔还没成为“委員長”——的时候说起？\n如果是游戏里的旁白读到以上这段话，大概会说：“那你一定是虚老嗨了！”\n哦不，似乎扯太远了，还是从游戏首曝开始说起吧。我还记得第一次在星瞳——一位虚拟主播——三周年纪念直播的末尾看到《虚环》PV时，内心的复杂程度和现在不相上下。诚实地说，如果“好期待啊”能占到百分之二十，那么剩下的百分之八十全是类似于“真能上线吗”的怀疑。\n作为粉丝，谁不想在游戏里养一把自推，再来一场酣畅淋漓的“赛博斗蛐蛐”呢？可把小众爱好真正做成一款游戏，又是另一回事了——真能行吗？\n那会儿是2024年，PV中闪过不少如今再看颇有年代感的V圈热梗和熟悉面孔。那时，A-SOUL正在经历人员变动，四禧丸子还有四个人，许多主播和企划都还处在各自故事的进行时。\n读到这里，如果你依旧感到困惑，想问“这些人都是谁啊”，那你也一定想知道，自己是否能成为这款被戏称为“神人游戏”的新二游的受众。就像B站《虚环》官方账号超一千万播放的视频评论区里，仍有不少被吸引过来的观众留言：谁能给我解释一下，这些角色是都有原型吗？为什么说它是“神人游戏”啊？\n如果要简单粗暴地概括《虚环》的玩法，那就是“赛马娘/偶像大师式角色培养+自走棋式资源配置”，甚至还有一些会令粉丝喜闻乐见，类似Galgame的元素。\n在游戏一开始，玩家就会进入一段“重生”剧情，有一种“回到过去成为偶像拯救世界”的二次元老梗既视感。但不一样的是，玩家并不会扮演虚拟偶像，而是会成为她们的“领队”，负责组建与培养自己的虚拟主播战队，带领她们参加联赛。整个游戏的体验主要围绕养成、策略构筑和战斗展开。\n玩家可以通过安排日程，让角色进行训练、直播等活动，提升不同的属性。不同训练项目对应不同的成长方向，玩家需要根据角色的特点决定培养重点。不过，训练也不是越多越好。角色有自己的压力值，安排过于密集可能影响状态，甚至触发一些意料之外的事件。\n不过，与压力过大的角色“话疗”也会成为与角色互动的过程。这大概是刻意设计的粉丝福利环节，谁不想和自推在工作之余说上几句暧昧的话，满足一种深藏于心、平时不敢表露的“私联”心愿呢。\n——哪怕这大概是一种错觉。\n培养出队员之后，就到了更有《虚环》特色的战斗环节。玩家需要从已有角色中挑选成员，利用名为“芯盒”的系统进行技能构筑和配置，根据不同角色各自的技能特点，玩家可以通过调整技能组合、阵容和出场顺序，尝试搭建不同的战斗流派，有点像把自走棋的阵容搭配和技能构筑放在了比赛之前。\n真正进入战斗后，角色会按照预先设定的策略自动展开对决，玩家不需要像动作游戏那样不断操作角色释放技能，更多时候是在观看一场实时演算的战斗演出。角色的战斗风格也经过了精心设计，很符合原型主播本人的特点。\n只是期间听到主播们用“营业声线”录制的战斗语音时会冷不丁地有些出戏，大概是一种看到了熟人热演的尴尬……\n说得直白一点，游戏的主要玩法就是亲手培养一群主播，再把她们送上赛场，看一场酣畅淋漓的“赛博斗蛐蛐”。星瞳还在直播间总结了一套“焚决”顺口溜——“破格会闪”，用以记住各项数值互相克制的关系。\n从序章的体验来看，这套玩法相当容易上手，规则也不难理解。虽然新手引导不知为何显得有些繁琐，时常让人忍不住想直接跳过，但整体上并不影响它的可玩性。至少就目前的体验而言，这是一套成熟且有趣的玩法。\n在内测开始前，我在社媒上刷到过一个帖子，大致内容是一位游戏业内询问加入《虚环》项目组的途径。评论区有人告诉他，面试的问题非常考验人的“浓度”，会被问到对于虚拟主播圈发生的某类事件的看法。\n二游招聘时对于“二次元浓度”有高要求已经屡见不鲜，但《虚环》要求的显然不只是熟悉ACG文化，还得对虚拟主播这个行业、具体的主播和粉丝文化有足够深入的了解。在此前接受TapTap采访时，制作组就谈到过招聘标准：专业能力是基础，但比起业务能力稍有欠缺，他们更在意一个人是否真正理解、尊重自己正在做的东西。\n采访中甚至有人说，团队内部经常会为了一个动作、一个细节究竟像不像主播本人争论起来。“《虚环》的员工都是管人痴这件事不可怕，可怕的是他们中有些人在做《虚环》之前还不是管人痴”——这句话被安排了显眼的排版。\n“管人痴”是对虚拟主播粉丝的戏称，“管人”最初指在油管（Youtube）上直播的主播，到后来似乎被广泛地运用，指代在各类平台活跃的虚拟主播。\n这种创作方式也直接决定了《虚环》最鲜明的特色，它有着相当高密度的内部梗，这甚至是从测试的命名开始的：从三月小规模删档测试的“初见回”，到12月的大规模删档不计费测试“满月回”，这些名字都是虚拟主播常见的直播标题。\n如果你熟悉这些主播，或者只是看过一段时间虚拟主播的直播，进入游戏所营造的氛围并不困难。游戏中充满了这类细节，也许是一个称呼，或是某段剧情里看似随意的对话，都可能对应着虚拟主播圈曾经发生过的某件事，能呼应上粉丝之间心照不宣的共同记忆。\n这也在原型主播们直播时产生了不少有趣的节目效果。在主播星瞳操纵着“领队”试图对游戏里的主播们进行“心理辅导”时，游戏内的“扇宝”给她发了一张新闻图片，还说：“我有黑料了，我们切割吧。”直播间的弹幕整整齐齐地刷起了“切割”，意识到这个细节意外地呼应了游戏外原型发生的一些事情。\n这种类似于打破第四面墙的呼应，在本次“满月回”测试中还有一些意外的延伸。比如，游戏里一开头就有系统崩溃的情节，负责与玩家沟通的AI也显得不怎么靠谱，“我是外包，这是我手打的回复”。偏偏《虚环》在今早10点测试开启后，又真的遇到了服务器问题，大量粉丝涌入他们关注的原型主播直播间里，一起等待游戏修复——这多少有些黑色幽默。\n常被戏称为“腾讯长公主”的星瞳也主动加入了这场混乱，在等待过程中被满屏幕飘着的“开门了”欺骗，兴冲冲地跑去重新登录游戏。这场内测“事故”在她的直播间中似乎变成了节目效果的一部分，玩家们，至少是星瞳的粉丝们的不满情绪很快被“成功骗到她了”的想法减轻。\n这段插曲似乎展示了《虚环》的特色，对别的二戏来说，版本更新、活动宣传与突发故障公关通常是相对独立的运营环节，《虚环》却可以让主播本人进入这些事件，成为游戏内容之外的另一层叙事。更别提游戏内随处可见的内部梗和各种黑话，玩家们在会心一笑的同时，也会更愿意截图传播，带着惊喜去同好社区讨论、寻找回应。而主播在直播玩游戏时发生的趣事，也会反过来成为玩家讨论游戏的素材，甚至还有可能被做进游戏中。\n我可以想象得到，就像玩家调侃《崩坏：星穹铁道》的文案一样，以后但凡虚拟主播们有什么新鲜事出现，都会被V圈观众们留下一句评价：“快做进《虚环》里！”\n谁说《虚环》是单机游戏？我看这就是一个大型现实开放世界游戏（不是）。\n而说得更现实点：这也许会成为《虚环》有别于其他二游的极大优势。前文提到的这类循环如果能够持续运转，《虚环》在拉新、版本宣传和日常运营上就有了天然的“自来水”。甚至在出现突发状况时，主播的参与也可能帮助项目与玩家建立一种更直接的沟通关系。\n虽然星瞳是这样说的：“游戏里的事情不要问我，我不是客服啊！”\n弹幕依旧在串：“难道你不是吗？”\n从内测的表现上来看，《虚环》希望把虚拟主播与粉丝之间那些鲜活、即时、不断变化的关系，转化成一款可以长期游玩的游戏。\n但在虚拟形象背后，被摄像头捕捉着动作和表情的，也是真实地生活在现实世界中的人。《虚环》既然有这么多与现实世界互文的部分，自然也会受到游戏原型现实际遇的影响。更别提虚拟主播的流动性极大，国内的商业环境也进入了一种不温不火的状况，似乎每月都会有一位虚拟主播翻车，甚至是“毕业”——永远离开观众的视野。\n这也让《虚环》的角色运营比一般二游多了一层不确定性，某种程度上，这正是《虚环》最有吸引力、也最难处理的地方。\n另一个问题是，如果不是虚拟主播的粉丝，甚至完全没看过虚拟主播，《虚环》还能不能玩？\n目前来看，游戏里的不少细节都默认玩家对虚拟主播圈有一定的了解，圈外玩家未必能马上理解文案中暗藏的笑点。《虚环》当然有机会让玩家先喜欢上游戏角色，再逐渐认识她们现实中的原型，成为理解内部梗的“内部人士”。但问题是，游戏本身是否足够好玩，能不能吸引圈外玩家留下来？\n除非，《虚环》并不介意自己是一款“粉丝向”游戏，毕竟在国内庞大的人口基数下，再小众的爱好也有可观的受众数量。海外也有不少对虚拟主播感兴趣的玩家，出海也可能会成为一种选择。\n《虚环》会成为一款小众社群热议的“神游”，还是能真正走出“圈地自萌”，在近期“卷生卷死”的二游赛道做出风采，做出成绩？\n或许等到下一次测试、下一次版本更新，甚至更久之后，我们才能知道答案。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "腾讯《虚环》二测体验：虚拟主播养成与自走棋式战斗",
-      "what": "触乐受邀参与腾讯《虚环》第二轮“满月回”测试。文章介绍游戏以现实虚拟主播为原型，玩法结合日程养成、压力管理、芯盒技能构筑与自动战斗，并讨论其高密度圈内梗、主播参与运营及对圈外玩家的门槛。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "e5fc7e0bb32311ae",
-      "title": "触乐夜话：玩了一些老游戏",
-      "url": "http://www.chuapp.com/article/291868.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-24T13:35:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 最舒服的被窝，最狂野的基建（图/小罗） 最近，我重新玩起了《异星工厂（Factorio）》。 这是一款以流水线管理——换个如今更大众化一些的说法，就是“拉电线”——而闻名的游戏。我已经忘记是什么时候买的游戏了，根据入库顺序来看，在买入《异星工厂》之前，我买了《逃脱者2（The Escapists 2）》，在它之后，我买的是《十字军之王2》。也差不多是从这个时候起，我开始养成了从Steam购买游戏的习惯，并在喜加一的道路上一发不可收拾。时至今日，我最喜欢的游戏圈格言仍然是“我花钱买的游戏，凭什么还要玩儿”——我虽然不完全认同这个说法，但在面对不断增加、几乎不可能全部通关的游戏列表时，总会试图用这句话来自我安慰一下。嗯，非战之罪也！ 《异星工厂》几乎是我对流水线管理类游戏的启蒙，它并不完全是一上来就要求玩家建立流水线，在最主要的玩法模式里，它有一个简单但明确的主线：主角从宇宙飞船中坠落，流落一颗陌生的星球，他需要在这里重新生产材料、重建科技树，并抵御试图侵袭的怪物。这听起来有点像《环世界》——它是我最喜欢的另一款Steam游戏之一——不知道为什么，当时在Steam里许多游戏都很喜欢采用这种鲁滨逊式的设定开局。但我也乐此不疲就是了，在我看来，游戏里的世界确实是应该离现实越远越好。 说实话，我已经完全是个新手了！ 时隔多年，重新玩儿《异星",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "触乐夜话：玩了一些老游戏",
-          "url": "http://www.chuapp.com/article/291868.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-24T13:35:00+00:00"
+          "published": "2026-12-25T11:30:00+00:00"
         }
       ],
       "score": 22,
@@ -770,42 +224,42 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 17.135593386944443,
+      "age_hours": 18.933777974166667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "我几乎一到冬天就要开始玩儿些老游戏。\n最近，我重新玩起了《异星工厂（Factorio）》。\n这是一款以流水线管理——换个如今更大众化一些的说法，就是“拉电线”——而闻名的游戏。我已经忘记是什么时候买的游戏了，根据入库顺序来看，在买入《异星工厂》之前，我买了《逃脱者2（The Escapists 2）》，在它之后，我买的是《十字军之王2》。也差不多是从这个时候起，我开始养成了从Steam购买游戏的习惯，并在喜加一的道路上一发不可收拾。时至今日，我最喜欢的游戏圈格言仍然是“我花钱买的游戏，凭什么还要玩儿”——我虽然不完全认同这个说法，但在面对不断增加、几乎不可能全部通关的游戏列表时，总会试图用这句话来自我安慰一下。嗯，非战之罪也！\n《异星工厂》几乎是我对流水线管理类游戏的启蒙，它并不完全是一上来就要求玩家建立流水线，在最主要的玩法模式里，它有一个简单但明确的主线：主角从宇宙飞船中坠落，流落一颗陌生的星球，他需要在这里重新生产材料、重建科技树，并抵御试图侵袭的怪物。这听起来有点像《环世界》——它是我最喜欢的另一款Steam游戏之一——不知道为什么，当时在Steam里许多游戏都很喜欢采用这种鲁滨逊式的设定开局。但我也乐此不疲就是了，在我看来，游戏里的世界确实是应该离现实越远越好。\n时隔多年，重新玩儿《异星工厂》的过程仍然充满惊喜，不知道是我已经忘记了操作，还是游戏已经经历了太多次的更新，总之，在我重新打开游戏时，除了“我要造流水线”的目标外，我几乎要重新学习怎么游玩游戏，那些科技树、那些快捷键，几乎都从我的脑子里被抹去了。但这又是一种非常难得的快乐，在社媒上，当玩家打通了一款好游戏之后，大家总说“希望赐我一颗从未玩过这款游戏的脑子”，现在，健忘的我无痛实现了这个愿望，我像是个新兵蛋子游走在这颗陌生的星球上，一边手动挖矿，一边思考着要到什么时候才能把第一条产线拉起来，一边畅想着下一级科技研发完之后可以有哪些可做的事情，再一边提心吊胆，不知虫族大军何时降临这片大地。\n流水线游戏玩起来实在是让人三心二意！\n在《异星工厂》之后，我还买过同类玩法的《Mindustry》，以及当时被称之为国产独立游戏代表作的《戴森球计划》，前者是像素风的极简化设计，后者则是在三维世界里将流水线玩法带到了新的高度——虽然在此期间，《异星工厂》仍在不断更新，甚至在后期能够造飞船进入外太空，但越来越多的流水线游戏也走出了自己的特色，不同的流水线游戏百花齐放、蔚为壮观。\n我几乎一到冬天就要开始玩儿些老游戏。一般是它们先从我脑子里随机跳出来的。除了这次重温《异星工厂》以外，我还会玩《环世界》《缺氧》《星露谷物语》……当然也不止是Steam，我还会玩儿GameBoy上的旧游戏，玩儿网游。我有一款很喜欢的MMORPG叫做《洛奇（Mabinogi）》，它由世纪天成运营，到现在应该已经运营了超过20年（或许你会更熟悉这个IP下的另一款作品，叫做《洛奇英雄传》）。在游戏里，我有几个固定的朋友，严格意义上来说，大家都处于长年弃游的状态，但每年冬天总会有人在群里冒泡，然后大家就会默契地聊起游戏里的事情，聊到忍不住了，就陆续上线——如此持续了七八年。一段时间后——一般是来年春天——大家又默契地离开游戏。\n或许冬天是有些令人怀旧的魔力在的。对我来说，可能是因为在往年的冬天里，我要写一种名为“年终总结”的神秘文档，那时候AI大人还没有展现出祂的神力，所有人都要在那几天里把熟悉的文字琢磨成文档上的某种咒语，小法师在大法师面前念咒，大法师会根据咒语完成度决定小法师今年的成绩和来年的工作量。可能就是在钻研咒语、魔力枯竭的时候，会让我不禁熟练地想要流落到某个不知名的蛮荒地界上，然后艰难地开始求生。\n写到这里，我突然发现我喜欢的这些游戏，确实也都是这样的主题。",
+      "body": "《开心消消乐》的“一城一关”来到了哈尔滨。\n“哎，这不是《开心消消乐》吗？”\n在哈尔滨的几天里，我不止一次听到这句带着惊喜的问话。有时是因为我背着的莱萌鸡痛包，包上印着几个大字——“开心消消乐送的”；有时则是游客在景区里偶然遇到了从游戏中走到现实的卡通小动物。\n在很多人的印象里，《开心消消乐》是一款手机里常备着的休闲小游戏，但在哈尔滨，它不仅办起了线下比赛，还把这份乐趣带到了城市的多个景点中。\n12月19日，《开心消消乐》12周年“一城一关”巡回庆典来到哈尔滨，以“冰城集合 开心消消”为主题举办了一场冰雪嘉年华。令我感到惊讶的是，不少路过活动装置的游客都会一眼认出——“这不是《开心消消乐》里的河马吗”、“这只是么么狐！”他们常常会放慢脚步，举起手机，把几只圆滚滚的小动物和背景里的冰雪世界一起拍下来，有的老玩家还会转头与同伴“攀比”起自己的游戏进度。\n这种熟悉感背后，也许是多年的用户积累。根据QuestMobile发布的数据，2026年9月，《开心消消乐》月活跃用户达到1.6144亿，换句话说，“相当于每月有超过1.6亿人在玩”。对于一款已经陪伴玩家12年的游戏来说，那些小动物早已不只是屏幕上的卡通形象，也成了许多人能够随口叫出名字的老朋友。\n但在哈尔滨，我更感兴趣的是与之相关的另一些事：一款以单人闯关为核心、已经运营了12年的休闲游戏，为什么还要花一整年的时间，去不同城市举办线下活动？它又是怎么把单机体验，变成一群人可以共同参与的事情的？\n在主会场伏尔加庄园，《开心消消乐》把线下赛事安排在了彼得洛夫艺术宫内，这里也是景区最热门的游乐设施——冰雪滑梯的起始点。工作人员告诉我，把赛场设在这里，就是希望游客在游览途中“偶遇”活动，尽可能地增加惊喜感。“而且我们的海选环节特别简单，只要手机里有《开心消消乐》就能参加，也不用提前预约，可以说是零门槛。”\n比起我们常见的线下游戏赛事，《开心消消乐》的比赛延续了游戏一贯以来的风格：轻松有趣、几乎没有门槛。第一轮比赛采用游戏内的“挖宝石”玩法，规则十分简单，哪怕是很久没玩“三消”类游戏的路人，也能快速理解规则——只要不断“合并同类项”，尽可能地收取宝石、提高得分就好了。结束海选后，优胜者就可以根据成绩进入后续晋级环节，最终参与冠军的争夺。\n我原本也以为，这会是一场相当轻松的比赛。真正上手后才发现，几千个关卡积累下来的变化并不简单：不同障碍、步数限制和特殊机制交织在一起，玩家需要考虑消除顺序，也要安排有限的步数，就在我还在犹豫下一步该怎么走时，一旁的“竞争对手”已经一键“清图”，用几个漂亮的联结反应抢先完成了挑战。\n“我们希望通过这个机会尽可能多地接触到玩家朋友们，”在等待海选开始时，我拿着参赛号码贴和一旁的工作人员闲聊，他们说，“因为我们知道有很多人在玩这款游戏，但平时也没什么机会和玩家们交流。这次也是希望能给玩家们一个惊喜的感觉——一直在玩的游戏突然就出现在了日常生活场景里！”\n“确实很惊喜，”一位玩家说，“我都没想到能在这里遇到消消乐。”按照她的说法：“这个游戏我从小玩到大，特别熟。”她说，平时她也会关注一些电竞赛事，只是没想过这款休闲小游戏也能有竞技活动。\n还有的“选手”是和朋友们一起组团参加的，他们原本只是路过，被比赛场地的布置吸引了目光。得知现场有比赛后，两位老玩家上前拿了号码牌，还喊来其他朋友，督促他们“用流量把游戏下载回来”。他们中的几人从海选中脱颖而出，其中还有一位高手打败了其他玩家，拿到了那一场的冠军。\n“我们虽然是一款单机休闲游戏，但今年把比赛带到线下，也是希望让玩家把平时喜欢、擅长的事，变成可以与其他人交流分享，并获得现场掌声与欢呼的体验，”一旁的工作人员感慨道，“每当有玩家上台获胜，那种欢呼雀跃的热情会感染在场的人，这种共同的情绪体验，是线下活动很珍贵的部分。”\n比赛结束后，这群年轻人还在场地旁流连，一边看下一场次的比赛，一边骄傲地抱着冠军奖品——一只硕大的毛绒莱萌鸡轮流合照。几人还仔细研究了一旁的“报纸打印机”，拍下好几张与比赛现场的合影。\n聊起平时的游戏习惯，他们说：“我们平时就是偶尔玩一下，但是她——”说着，几个人不约而同地指向冠军得主，“她是高手！”冠军站在朋友的包围圈里腼腆一笑，此前，她已经被朋友们簇拥着拍下了无数照片和视频。\n在此之前，《开心消消乐》已经带着“一城一关”的主题走过了七座城市：广州的“烟火关”把比赛搬进北京路步行街，融入醒狮和粤曲；景德镇有“窑火关”，长沙有“霸蛮关”，大同则以“消夏关”串联起当地的线上线下活动；到了呼和浩特，比赛甚至被搬进蒙古包直播间，让线上玩家也能实时加入。宁波的“码头关”则更特别，除了老外滩的寻宝集章，还把游戏元素带上了三江夜游的游船，做成了一艘可以实时对战的“痛船”。\n从街头比赛、地方文化互动，到线上线下联动，再到水上游船里的实时竞技，每到一座城市，《开心消消乐》都会尝试寻找一种与当地生活发生联系的方式。\n但想要让一款休闲游戏变成一场像模像样的竞技活动，并不是把手机画面投到大屏幕上那么简单。\n在现场与工作人员闲聊时，他们和我介绍了赛事设计的考量。首先谈到的就是游戏本身的特点：这是一款以单人闯关为基底的手游。过去几年，游戏也尝试过PVP玩法，但大多只是短期活动。如何让更多人参与到单人闯关的游戏过程，还要有竞技感、让选手有发挥空间，让观众看得明白、感受到紧张感和乐趣……都是他们需要解决的问题。\n最初的尝试发生在广州——“一城一关”的首站，比赛场地设在了北京路步行街，一个人流密集的商业街区。那时玩家还需要在线上提前报名，之后参与随机抽取的关卡挑战，再根据成绩晋级，“这是1.0的版本”。\n这虽然只是一次初步的尝试，却让团队充分体会到了玩家的热情。据回忆，活动报名刚开始一两天，想要参加比赛的玩家就超过了四千人，“甚至有玩家直接开车从别的城市赶到现场，说要参加比赛。”\n而到了活动当天，除了专程赶来参加活动的玩家，也有人原本只是逛街，却被现场的热闹场面吸引而来。“我们都没想到会有那么多人来参与，当时广州下着大雨，又非常炎热，但现场依然有很多玩家。很多人哪怕没有报名成功，也一直在比赛场地围观。”\n第一站的成功给了他们把线下比赛继续做下去的信心，到了长沙，赛程得到了进一步简化，玩家可以即开即消，现场即可参与总时长为3分钟的“宝石挖地”挑战，再通过海选、突围赛等环节逐步晋级。相比首站需要报名、抽取关卡的方式，这套机制更直接，也更适合比赛场地随时有人经过、随时有人加入的环境。\n比赛流程的简化，也让我感觉到，团队并不打算把这件事做成一场过于高门槛的电竞赛事。比起强调胜负和操作水平，他们似乎更在意普通玩家能不能轻松加入。毕竟，《开心消消乐》的乐趣原本就来自日常生活中的碎片时间，如果线下比赛变成只有少数高手才能参与的舞台，反而会离大多数玩家越来越远。对他们来说，更重要的是让玩家把单人游戏中的乐趣带到线下，变成一种可以和朋友分享、向身边人展示的成就感。\n此前，游戏的内容创作者还尝试把比赛带到了乡村，让村里的老人也能参与消消乐的比赛。相关视频发布后，官方账号收到不少来自全国各地的留言，有村干部、乡镇工作人员，也有乡村年轻人，他们主动联系游戏方，希望也在他们的村子里举办消消乐比赛，让爷爷奶奶们也有机会参加。\n“看到这些留言，我们也觉得特别感动，游戏带来的快乐就像火苗，也有很多玩家想把这份温暖继续传递下去。”他们说：“我们也一直在思考，怎么把活动办到更多的地方，希望玩家能继续期待。也许在未来的某一天，你就能在家门口突然看到一只巨大的莱萌鸡。”\n从广州到哈尔滨，从商业街区到冰雪景区，《开心消消乐》花了一年时间，把休闲竞技带到了许多玩家的“家门口”。“我们一直想探索的模式是，”团队说，“除了吸引玩家专程来到一个活动场地外，能不能让《开心消消乐》就自然而然地出现在大家想去的地方。”\n运营进入第十二年，除了把游戏带到线下，布置一些融入当地文化的装置外，团队也开始尝试给这款游戏增加一些新的参与方式。对于一款以单人闯关为基底的游戏来说，怎么让平时各自在手机上玩游戏的玩家走到一起，甚至主动来到线下参加一场公开比赛，也许是他们目前正在思考的问题。\n在哈尔滨，我经常听到的声音除了“这里居然有消消乐”，就是“消消乐居然能有线下比赛？”似乎在人们的印象里，“竞技”与“休闲游戏”这两个词并不常一起出现。\n但事实上，休闲游戏并不缺少“竞争”元素。Sensor Tower发布的一份报告显示，在其统计的头部益智游戏中，90%都使用了标准锦标赛机制。排行榜、限时挑战和锦标赛，早已是许多休闲游戏玩家熟悉的玩法。《开心消消乐》只是在尝试着把这套玩法带到线下，让游戏更多地进入日常生活里。\n这种探索也已经开始反过来影响产品，在今年的内蒙古站，团队把线下赛事的经验带回游戏，开发了最多容纳50人同时参与的线上房间玩法，这个玩法后面扩容到了200人一房，并在12月推出了线上全民竞技赛。换句话说，线下活动不只是为线上游戏增加曝光，也在帮助团队寻找新的玩法和参与机制。\n“明年，我们还有四个城市要去。”夜幕降临，我和游戏工作人员一起离开伏尔加庄园，提及明年的“一城一关”，他们显然充满了期待：“哈尔滨的主题是‘冬日’，那么明年第一关就是和‘春天’有关的元素……希望我们能让更多玩家都参与进来！",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "触乐夜话：作者冬季重温《异星工厂》等老游戏",
-      "what": "触乐作者讲述自己每到冬天便重温《异星工厂》《环世界》《缺氧》《星露谷物语》等老游戏，以及和固定朋友每年冬季短暂回归《洛奇》的经历，并回忆《异星工厂》的流水线玩法与开局设定。",
+      "title_cn": "《开心消消乐》12周年：把单人闯关搬进线下竞技",
+      "what": "《开心消消乐》12周年“一城一关”巡回庆典来到哈尔滨，在景区内举办零门槛海选赛。文章回顾该活动从广州到哈尔滨的赛制简化过程，并提到线下赛事经验被带回游戏，开发出多人线上房间玩法。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "8bb75bf0a7228776",
-      "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+      "key": "72d4c3a1a80b7e53",
+      "title": "This Creepy Eyeball Is Feeling Christmas Spirit",
+      "url": "https://80.lv/articles/this-creepy-eyeball-is-feeling-christmas-spirit/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GamesIndustry"
+        "80.lv"
       ],
       "published": "2026-12-24T13:17:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+      "summary_raw": "Alex Samorodov has explored soft body and tissue simulation.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -816,14 +270,14 @@
       },
       "members": [
         {
-          "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-          "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-          "source": "GamesIndustry",
+          "title": "This Creepy Eyeball Is Feeling Christmas Spirit",
+          "url": "https://80.lv/articles/this-creepy-eyeball-is-feeling-christmas-spirit/",
+          "source": "80.lv",
           "lang": "en",
           "published": "2026-12-24T13:17:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 17,
       "score_parts": [
         {
           "label": "来源",
@@ -835,7 +289,7 @@
         },
         {
           "label": "近期",
-          "value": 10
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -846,101 +300,101 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 17.435593386944443,
+      "age_hours": 41.150444640833335,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "John and Brenda Romero on the games industry crisis | Best of 2026\n\"We were there in the 80s for the crash, and this is definitely crashier\"\nGamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.\nBack in March, GamesIndustry.biz spoke to John and Brenda Romero ahead of Game Republic's Dark and Doomy event in Wakefield. They reflected on the hardships they've faced over the past year, and the state of the industry more generally.\n\"I feel like the industry's in a really horrible place,\" said Brenda, likening it to the US video game crash of 1983. \"I mean, we were there in the 80s for the crash, and this is definitely crashier. There are so few people that have not been affected, or their partner's affected, or they're worried about being affected. It's a really difficult time right now.\"\nBoth agreed that it's difficult to see how it will all end. John pointed out that Battlefield 6 did \"really, really well,\" only for EA to make layoffs in the studios behind it. \"I don't understand what that's all about.\"",
+      "body": "This Creepy Eyeball Is Feeling Christmas Spirit\nAlex Samorodov has explored soft body and tissue simulation.\nAlex Samorodov, whose fascinating Houdini exploration featuring a woman seemingly consumed by a mysterious liquid organism we covered earlier, has shared a new R&D project. This time, he experimented with FEM, Vellum, and MPM solvers, using a bizarre eyeball with teeth instead of eyelashes, almost like a mouth, as his test subject:\n\"The main goal was to experiment with fiber constraints, how they contract, and how they influence wrinkle formation. I was also curious about how to combine solid objects, such as teeth and the eyeball, with a tetrahedral flesh simulation. Somewhere along the way, these experiments turned into this hungry eye.\nThe entire movement of the eye is driven by simulation, using forces and constraints. The only exceptions are the eye rotation and focusing, which were added after the simulation.\nI also experimented with simulating the iris as thin elements, as well as saliva and some wires. A fun project to explore different simulation techniques and see how far I could push them together.\"\nAlex also credited ghost3dee's tutorials for helping him learn and work with FEM and Vellum constraints. ghost3dee is the artist behind that incredibly realistic and pretty terrifying tentacle monster in the elevator:\nDuncan Tune, who reimagined Spider-Man as a sticky wall-crawling toy in Houdini, also used ghost3dee's tutorials. Subscribe to ghost3dee's YouTube channel, and if you're interested in learning Vellum, Yuichiro Fujita recently published a free study project.\nDon't forget to subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting\nNew Curve-Based Clothing & Garment Creation Houdini Tool Released\nHow to Make 3D Look Like a Stylized Painting with Shaders in Houdini & C4D\nLearn To Simulate Realistic Fluid Interactions In Houdini\nZiva VFX-Inspired Physics-Based Muscle Simulation Tool For 3ds Max, Maya, Blender & Houdini\nThis GPU-Powered Water Solver Comes To Houdini",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "罗梅罗夫妇谈游戏业危机：比1983年更严重",
-      "what": "GamesIndustry.biz回顾2026年3月对John与Brenda Romero的采访。Brenda将当前行业困境比作1983年美国游戏业崩溃，称这次更严重，几乎无人未受影响；John以《战地6》表现良好后EA仍裁员为例，表示难以理解行业走向。",
+      "title_cn": "Houdini眼球软体模拟实验：纤维约束与牙齿结合",
+      "what": "Alex Samorodov发布一项Houdini研发项目，用带牙齿的眼球测试FEM、Vellum和MPM求解器，重点探索纤维约束的收缩与皱纹形成，以及牙齿等刚体与四面体肉体模拟的结合。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "0200d1b65b8caecd",
+      "title": "2026 Recap: The Biggest 3D Software Releases & New Tools",
+      "url": "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-24T13:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "From 3D modeling and animation to VFX and game engines, this year brought plenty of changes worth revisiting.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "2026 Recap: The Biggest 3D Software Releases & New Tools",
+          "url": "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-24T13:00:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 41.43377797416667,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "2026 Recap: The Biggest 3D Software Releases & New Tools\nFrom 3D modeling and animation to VFX and game engines, this year brought plenty of changes worth revisiting.\nIn case you missed it\n2026 Wrapped\nAs 2026 draws to a close, welcome to our annual 80 Level Digest! Once again, we're looking back at the year, highlighting the stories, developments, and topics that resonated most with our readers.\nLet's kick things off by exploring the biggest DCC software releases of 2026, what they've brought us, and the trends shaping the industry as we head into the future:\nBlender 5.1 & Blender 5.2 & Blender 5.3\nThe Blender Foundation continued to raise the bar, delivering no fewer than three major releases this year, making it a natural starting point. The main focus was on quality-of-life improvements, greater stability, and overall refinement, but that certainly didn't mean a shortage of cool new features. Highlights included Geometry Nodes-powered physics, a new Texture Cache system in Cycles, native dispersion support in the Principled BSDF, the long-awaited DLSS denoiser, and, of course, native support for 3D Gaussian Splats.\nBlender's tablet support is also taking shape. You can already try an official Android APK that supports touch controls and pen input. Blender Studio has released its first 4K HDR film, Singularity, further expanding Blender's NPR tools and workflows, and is currently working on Overgrown, an ambitious feature film aimed at creating an open-source guide for producing large-scale animated projects.\nAutodesk Maya & 3ds Max 2027\nAutodesk kept improving core functionality in its industry-leading 3D tools, with much of the focus on AI-assisted workflows. However, the spotlight was on the new Smart Bevel system, now available in both 3ds Max and Maya, and native 3DGS support, which seems to be one of the big trends of the year. Also, in case you missed it, Autodesk's 3D sculpting and painting tool, Mudbox, has officially been discontinued.\nMaxon One 2027\nMaxon One product suite also introduced plenty of updates to Cinema 4D, ZBrush, Redshift, and Red Giant: one of the highlights was the new Scatter System in Cinema 4D, which gives artists a procedural way to populate environments with vegetation, rocks, debris, crowds, and all kinds of other objects. The UI overhaul teased in 2025 is still nowhere to be seen, but ZBrush did get a new UV Editor in the meantime.\nMaxon also welcomed Autograph, an alternative to After Effects, to its lineup and made it free for everyone.\nHoudini 22\nAs usual, SideFX shipped its next major Houdini update, bringing the long-promised redesigned interface, major expansions to the Copernicus texturing and terrain toolset, and, of course, native support for 3D Gaussian Splatting. Artists can now create, edit, relight, rig, animate, and render Gaussian Splats directly in Houdini without relying on third-party tools.\nRenderMan 28\nAn entire sequence from Toy Story 5 was rendered using XPU, the core architecture behind the latest release of Pixar's rendering software. The update also brings some great features, including the ability to resume interrupted renders, light scenes with millions of emitters, and, you guessed it, native support for 3D Gaussian Splats.\nUnreal Engine 5.8 & Unreal Engine 5.9\nA lot has happened with Unreal Engine this year, and we should address the elephant in the room: Epic is going all-in on AI, with the latest 5.9 release developed by AI agents and introducing Unreal MCP and Unreal Canvas for asset generation.\nBut let's start from the beginning. This year brought Mesh Terrain, a new mesh-based system for building large environments, and Direct Mesh Controls, which let animators select and manipulate character mesh regions directly. Unreal Engine 6 was also announced, introducing huge changes: even its Early Access version won't include Blueprints or the Gameplay Framework. Epic is moving toward merging Unreal Engine and UEFN into a unified platform as well.\nUnity\nMeanwhile, Unity 6.7 LTS marked the end of the Unity 6 generation with real-time indirect lighting and native real-time reflections in URP and a new tool to help teams spot potential migration issues ahead of Unity 7. The Unity 7 beta is also now available, bringing long-awaited CoreCLR support, a huge under-the-hood upgrade, and you can already try it.\nGodot Engine 4.6 & Godot Engine 4.7 & Godot Engine 4.8\n2026 was a big year for the Godot team, which delivered not one or two, but three major releases. The engine entered a new phase focused on quality-of-life improvements, better integration with industry standards, and performance optimization. Along the way, it introduced a new Asset Store, more editor customization options, and plenty of useful features for developers.\nGodot has also just made the console porting tools free, which could mean an even brighter future for the engine.\nWe can't ignore a few interesting moves on the 2D side of things earlier this year. After V-Ray became free in Blender and Maxon made Autograph free, Canva joined the trend, making its 2D animation and motion design tool Cavalry free. Additionally, the Affinity suite became free on iPad, adding new drawing abilities that put it in direct competition with apps like Procreate.\nObviously, there's more to the industry than big studios, and we also follow what indie developers are working on. Here's a look at some of the tools that stood out to our readers in 2026:\nCozyBlanket Pro\nOf course, AI has been everywhere this year, with plenty of new tools aiming to solve some of the most tedious tasks in production. Sparseal, the creator of CozyBlanket, Uniform, and Wafer, has launched CozyBlanket Pro, an AI-assisted retopology app. Originally released as an iPad app, it's now also available on desktop.\nBlendCap\nArcomade's BlendCap can reconstruct a full performance, including body, hand, and facial movements, from a single video and retarget it onto your Blender rig. You don't need a motion-capture suit, markers, or special hardware, simply record a video on your phone or use footage you already have.\nMANI NPR\nIf you're working with stylized 3D, this Blender toolkit from Mani Salguero could quickly become an essential part of your workflow. It gives you plenty of creative control to develop your own looks, whether you're going for anime, toon, comic, manga, or painterly styles.\nFlo-Dynamics\nBlender keeps getting more powerful every year, gradually expanding into territory traditionally dominated by tools like Houdini. Theodor Flo-Groeneboom released Flo-Dynamics, a node-based, GPU-accelerated multiphysics simulation add-on that lets different solvers share attributes and interact within a single node graph.\nFreePencil2\nIf you want an easy way to create line art from a Blender model, give this add-on by Masamune Sakaki a try. The workflow is simple: open your model, press a button, and the outlines appear. You can then fine-tune the lines to get the exact look you're after.\nPaperPop\nMaybe it's Aaron Blaise's name, or maybe people just want accessible tools free of AI features, but this free browser-based 2D animation app has been a big hit. If you've always wanted to try animation and learn the basics, you can jump in from any device, whether it's your phone or PC, and follow along with lessons from the legendary Disney animator himself.\nAnd with that, we've reached the end of our 2026 recap. Which releases or tools caught your attention the most this year? Do you have a personal favorite? And is there anything we left out that you think deserves a spot on the list? Let us know and subscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nYou may find these articles interesting",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "2026年3D软件与工具年度回顾：Blender、Maya、Houdini、虚幻与Unity",
+      "what": "80 Level年度盘点回顾2026年3D建模、动画、VFX与游戏引擎领域的主要版本更新，包括Blender 5.1–5.3、Maya与3ds Max 2027、Houdini 22、RenderMan 28、虚幻引擎5.8与5.9、Unity 6.7 LTS与Unity 7测试版、Godot 4.6–4.8，以及若干独立工具。",
       "why": "",
       "for_you": "",
       "degraded": null
     }
   ],
   "features": [
-    {
-      "source_id": "web-68f622da94",
-      "source_url": "https://danfelder.net/feed/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "b5291a70fde33bc1",
-      "title": "Why “Ultimate Chicken Horse” is a much better name than “Ultimate Sheep Racoon”",
-      "url": "https://danfelder.net/2026/12/24/why-ultimate-chicken-horse-is-a-much-better-name-than-ultimate-sheep-racoon/",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "Dan Felder"
-      ],
-      "published": "2026-12-24T11:30:14+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "“Ultimate Chicken Horse” is a great name. “Ultimate Sheep Raccoon” is a much worse name. You probably intuitively like the first name better, even if you’re not sure why. So, let’s talk about why. It’s not because chickens and horses are more popular, viral-friendly animals than sheep or raccoons. It comes down to meter, the […]",
-      "rss_content": "“Ultimate Chicken Horse” is a great name. “Ultimate Sheep Raccoon” is a much worse name. You probably intuitively like the first name better, even if you’re not sure why. So, let’s talk about why. It’s not because chickens and horses are more popular, viral-friendly animals than sheep or raccoons. It comes down to meter, the rhythm of the words. “Ultimate” is a dactyl. It has a stressed syllable followed by two unstressed syllables. DUM-da-da. When most people read “Ultimate Chicken Horse”, they intuitively turn “Chicken Horse” into a dactyl as well. Our brains love a nice rhythm; it’s why we move to the beat of a song. “Ultimate Chicken Horse” follows a DUM-da-da DUM-da-da rhythm. Linking dactyls together is used often in rap, but we see it all over the place. ‘Tis the season. “‘Twas the night before Christmas, and all through the house, not a creature was stirring, not even a mouse” plays with a lot of dactyls. Robert Browning’s poem “The Lost Leader” has an oft-quoted example: Just for a hand ful of sil ver he left us Just for a rib and to stick in his coat Sucks you right in. So what about Ultimate Sheep Raccoon? While “horse” is single syllable and can be ambiguous, raccoon is not. It’s an iamb. Like the word “around” or “surprise”, it’s an unstressed syllable followed by a stressed syllable. The word ‘sheep’ also takes a little time to get out of because of ending in a P, meaning we tend to take a slight pause after. It’s a bilabial plosive; you have to stop the airflow briefly to get that ‘P’ sound. It’s why ‘Peter Piper Picked a Peck of Pickled Peppers’ is a classic ‘tongue-twister’, but at least those words have the decency to start with a P instead of finishing with one. “Keep leap sheep sleep” is more awkward to say smoothly than “Kill bill fill hill.” So “Ultimate Sheep Raccoon” has a meter more like DUM-da-da DUM… da-DUM. Nowhere near as pleasing to the ear, and that little bit of discomfort goes a long way. Is it solely responsible for Ultimate Chicken Horse’s wild success vs. a painful reception to the spiritual successor? Of course not, but I’m absolutely going to imply it anyway – because it’s a great excuse to talk about meter. Meter speaks to something deep within us, and as subtle as it is… it matters a lot more than most people think.",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Why “Ultimate Chicken Horse” is a much better name than “Ultimate Sheep Racoon”",
-          "url": "https://danfelder.net/2026/12/24/why-ultimate-chicken-horse-is-a-much-better-name-than-ultimate-sheep-racoon/",
-          "source": "Dan Felder",
-          "lang": "en",
-          "published": "2026-12-24T11:30:14+00:00"
-        }
-      ],
-      "score": 40,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": 19.215037831388887,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "body": "“Ultimate Chicken Horse” is a great name. “Ultimate Sheep Raccoon” is a much worse name. You probably intuitively like the first name better, even if you’re not sure why. So, let’s talk about why.\nIt’s not because chickens and horses are more popular, viral-friendly animals than sheep or raccoons. It comes down to meter, the rhythm of the words.\n“Ultimate” is a dactyl. It has a stressed syllable followed by two unstressed syllables. DUM-da-da. When most people read “Ultimate Chicken Horse”, they intuitively turn “Chicken Horse” into a dactyl as well. Our brains love a nice rhythm; it’s why we move to the beat of a song.\n“Ultimate Chicken Horse” follows a DUM-da-da DUM-da-da rhythm. Linking dactyls together is used often in rap, but we see it all over the place. ‘Tis the season.\n“‘Twas the night before Christmas, and all through the house, not a creature was stirring, not even a mouse” plays with a lot of dactyls.\nRobert Browning’s poem “The Lost Leader” has an oft-quoted example:\nJust for a handful of silver he left us\nJust for a riband to stick in his coat\nSucks you right in.\nSo what about Ultimate Sheep Raccoon? While “horse” is single syllable and can be ambiguous, raccoon is not. It’s an iamb.\nLike the word “around” or “surprise”, it’s an unstressed syllable followed by a stressed syllable.\nThe word ‘sheep’ also takes a little time to get out of because of ending in a P, meaning we tend to take a slight pause after. It’s a bilabial plosive; you have to stop the airflow briefly to get that ‘P’ sound.\nIt’s why ‘Peter Piper Picked a Peck of Pickled Peppers’ is a classic ‘tongue-twister’, but at least those words have the decency to start with a P instead of finishing with one. “Keep leap sheep sleep” is more awkward to say smoothly than “Kill bill fill hill.”\nSo “Ultimate Sheep Raccoon” has a meter more like DUM-da-da DUM… da-DUM.\nNowhere near as pleasing to the ear, and that little bit of discomfort goes a long way.\nIs it solely responsible for Ultimate Chicken Horse’s wild success vs. a painful reception to the spiritual successor? Of course not, but I’m absolutely going to imply it anyway – because it’s a great excuse to talk about meter.\nMeter speaks to something deep within us, and as subtle as it is… it matters a lot more than most people think.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《Ultimate Chicken Horse》为何比《Ultimate Sheep Raccoon》更好念",
-      "what": "作者从英语韵律角度比较两个游戏名：Ultimate Chicken Horse 可读成连续扬抑抑格，节奏顺口；Ultimate Sheep Raccoon 因 raccoon 为抑扬格、sheep 以爆破音结尾而显得拗口。",
-      "why": "作者用扬抑抑格、抑扬格和双唇爆破音分析名称的朗读节奏，并引用诗歌与绕口令作例；他承认名称并非游戏成败的唯一原因，只是借此讨论韵律。",
-      "for_you": "可研究：游戏名的音节节奏与发音难度，是否会影响玩家记忆、传播或第一印象？这类判断能否用朗读测试或用户实验验证？",
-      "degraded": null
-    },
     {
       "source_id": "author-ye-zitao",
       "source_url": "https://docs.xpaidia.com/portfolio",
@@ -950,13 +404,13 @@
       "discovery_only": false,
       "requires_review": false,
       "publication_scope": "public",
-      "body": "# #1 “严肃”的游戏\n\n我们应该更严肃且更深刻地看待电子游戏的发展和无限潜能，当我们逾越这个光怪陆离、心不在焉的时代，当我们严肃且自觉地推动游戏的媒介发展与成熟，借助美好事物进行娱乐，游戏才会重见天日 。\n\n### 游戏与严肃\n\n日常生活中我们使用游戏这个词时，常常指一种无所谓的玩乐，也常常与“不重要的”，“没有意义的”，“无用的”标签联系在一起。而国外有一类被称作“严肃游戏”（serious game）的游戏，某种意义上从反面印证了这种现状——游戏是“不严肃”的，所以“严肃游戏”似乎是“不同于一般游戏的游戏”。\n\n但实际上，游戏在日常生活中的地位，“游戏”这个词的使用，在历史上并不是像今天那样处于一种容易与“不重要和无意义的”，“无用甚至有害的”话语联系在一起的。\n\n**游戏和严肃，本来就是十分复杂却又相伴而行的。**\n\n周作人在其1925年出版的翻译小集《陀螺》序中，将其所做的文字工作全都称作“游戏”，并与日常谈论的游戏区分开来，\n\n> “平常说起游戏，总含有多少不诚实的风雅和故意的玩笑的意味，这也是我所不喜欢的，我的乃是古典文字本义的游戏，是儿戏（Paidia），是玩，书册图象都是（Paignia）之一。”\n\n妄图去定义游戏是困难的，写下《游戏的人：文化的游戏要素研究》的荷兰历史学家约翰赫伊津哈在其1933年的莱顿演讲中所警告的那样：“游戏是一个吞噬一切的范畴，就像愚行（当愚行占据了伊拉斯谟的思想之后）已成了整个世界的女皇时一样”。\n\n但正如贡布里希所评述的，游戏的定义模糊以及游戏与严肃的游离不定的并不意味着我们不能谈论它们，只要我们不要把使用的词看得比历史分期的例子中更重。\n\n\\-\n\n*周作人译，肖毛校：《陀螺》，新潮社文艺丛书之七，1925年6月。* \\\n*维特根斯坦：《哲学研究》北京：商务印书馆，2015年，第7、66、68、69、100等节。* \\\n*贡布⾥希：《游戏的⾼度严肃性：约翰·赫伊津哈 随感》转引⾃赫伊津哈：《游戏的⼈》多⼈译，杭州：中国美术学院出版社，1996，第291页。*\n\n### **游戏与神圣：**&#x4ECE;酒神、掷骰子到迎神赛社\n\n让我们尝试“谱系学式”地回到游戏的根源（Herkunft）处，也就是一种尚未区分神圣领域与世俗领域的史前史（Urgeschichte）阶段时，我们可以清晰的看到游戏与神圣的紧密关联。\n\n狄俄尼索斯酒神形象的出现，就带着某种迷狂而神圣的两重性；而就如麦克卢汉所指出的，源起于希腊的奥林匹克运动会原先就是扮演太阳神争斗的游戏——竞技者绕圆形跑道奔跑时，头上扎着黄带，模仿太阳神驾车一日一周所经过的圆形黄道带 。\n\n如赫拉克利特所言“哈德斯与狄奥尼索斯，在酒神节为之狂热的颂扬，都是一回事（残篇15）”，死亡的严肃与游戏的欢愉并举，《伊利亚特》中阿克琉斯在朋友尸体前呼唤着他的灵魂，悲痛之情突然就被赛车、拳击、摔跤和剑术比赛爆发出来的欢愉与热情替代了 。\n\n\n\n**在古希腊，柏拉图把游戏等同于神圣，称神圣为游戏，这并未亵渎神圣，反而把游戏概念升华到最高的精神境界。**\n\n在赫拉克利特时代，人们的神灵信仰不再虔诚，所谓酒神节蜕变成一种娱乐活动，所以他指责“倘若他们不是以狄奥尼索斯之名举行赛会和阳具崇拜的活动，那就是极为可耻的。（残篇15） ”\n\n柏拉图明确地表示，“老年人玩游戏和祈祷的时候，应该立刻祈请狄奥尼索斯降临，因为那是狄奥尼索斯给人类消除上了年纪的急躁情绪的礼物。”\n\n**而这种游戏与神圣要素的紧密联系，绝不仅是在希腊才有。**\n\n中世纪欧洲基督教伦理中对于“运气游戏”是禁止的，认为其是在妄称神灵的名字，而这种投骰子的运气游戏，也与最早时候的占卜有紧密的关系。\n\n而中国传统文化中驱傩活动，赶鬼之时必然伴随着欢笑，好年景靠的是节令庆典中正规迎神赛社——“风乎舞雩，咏而归”。\n\n而在描述原始仪式过程中，时刻都可见到游戏的影子，以至于赫伊津哈梳理了人类学的研究后，把仪式行为，或仪式行为中的重要部分都看作游戏范畴之内，认为原始仪式就是神圣的游戏，野蛮人世界就是儿童、诗人的游戏世界。\n\n\\-\n\n*吉奥乔·阿甘本《万物的签名：论方法》北京：中央编译出版社，2017年，第104-112页。* \\\n*马歇尔·麦克卢汉 何道宽译《理解媒介：论人的延伸》南京：译林出版社，第269页。* \\\n*吉奥乔·阿甘本《幼年与历史：经验的毁灭》北京：河南大学出版社，2016年，第118页。* \\\n*付立峰：《“游戏”的哲学：从赫拉克利特到德里达》，中国社会科学出版社，2012年，第7页。* \\\n*柏拉图 ：《柏拉图全集第3卷》，王晓朝译，人民出版社，2003年，第561页。* \\\n*唐运冠：《游戏与法国 11-17世纪的社会演变》 浙江大学，博士论文，2013年，第146页。* \\\n*赫伊津哈：《游戏的人》，傅存良译，北京大学出版社，第21、286页及302页。*\n\n###\n\n### **游戏与教育：**&#x4E00;对分不开的共同体\n\n游戏在古希腊首先被当做教育的方式，“请不要强迫孩子们学习，要用做游戏的方法，你可以在游戏中更好地了解到他们每个人的天性。”。作为总体人文学“拜德雅”(paideia)，其与“游戏”(paidia)的词源关联再明显不过。\n\n与其相对，中国传统六艺中的射礼投壶之“游于艺”，本身也是一种游戏形式。\n\n\n\n就如今天我们重新提游戏化学习与游戏教育一样，16-17世纪随着人文主义学者兴起，儿童游戏在当时被看做是一个教育的核心话题。\n\n蒙田认为“儿童游戏其实不是游戏，应该看作是他们最严肃的举动”，伊拉斯谟认为应该让游戏来促进孩子的学习兴趣（但对于游戏中的克制与行为举止有要求），而拉伯雷《巨人传》中，游戏更是直接成了新式教育的工具。\n\n教育与儿童游戏也是共同体稳定的源泉，“提到儿童的游戏，我认为我们的共同体对此陷入了一种普遍的无知状态，看不到它对我们已经制定的法律能否永久保存起着决定性的影响。”\n\n对于希腊人来说，游戏应该是神圣的，故有“城邦生活是一场由神所主宰的游戏”，而值得提及的是“游戏与教育是我们这样的生灵最严肃的工作，因此，我们应该在和平中度过一生中的大部分时间，而且要过得幸福。\n\n正确方法是什么？我们要在玩游戏中度过我们的一生——我指的是某些游戏，亦即献祭、唱歌、跳舞——由此获得上苍的恩宠。”\n\n**这样的游戏所型塑的共同体生活的形态在法国中世纪的“游戏共同体”也可见一斑。**\n\n正如老勃鲁盖尔（Pieter Bruegel the Elder）所绘制的画作《儿童游戏》（Children's Games），虽然名为儿童游戏，但是我们可以在画中找到许多成年人甚至年纪较大的人的身影。\n\n\n\n在中世纪，包括教士和贵族这些特权阶层在内，所有人共享同样的生活方式。游戏是在一个这样充满着危险的世界里谋求生存的体系和纽带，游戏社团在驱逐恐惧寻求神灵保护以及作为社群自治中扮演重要的角色。\n\n而游戏承担的「教化」作用，甚至在某些时候成为一种民族的认同 —— 人类学家格尔茨在《文化的阐释》中记录了巴厘岛的斗鸡的“深度游戏”的民族志中，巴厘岛原住民对于他的接纳，正是在他参与了斗鸡游戏后才发生的 ，这就像当有人学会了希腊传统游戏后，希腊人对他说“你现在是个希腊人了”。\n\n\\-\n\n*柏拉图：《理想国》，郭斌和、张竹明译，商务印书馆，1986年，第304-305页。* \\\n*伽达默尔：《赞美理论》，夏镇平译，上海三联书店，1988年，第11页。关于词源学上的考察 “希腊人表达儿童游戏的方式是在词尾加-inda，是词缀而给一些单词添上“玩”的意思。而παιδά-paidia，其词源意味“儿童的或与儿童有关的”，其派生词παίξειν(游戏)、παῖγμα和παίγιον（玩具），可以用来表示各种游戏，甚至是柏拉图《法律篇》最高等最神圣的游戏，整组词似乎都带有轻松愉悦，快乐舒畅的味道。和παιδά想比，另外表示游戏的词άδὔρω ἄδνρμα则远非那么常用，它略含“微不足道”、“徒劳无益”的意思” 见赫伊津哈：《游戏的人》，傅存良译，北京大学出版社，第34页。* \\\n*柏拉图 ：《柏拉图全集第3卷》，王晓朝译，人民出版社，2003年，第553页，第561页。* \\\n*克利福德·格里茨：《文化的解释》南京：译林出版社，2015年，第484-489页。* \\\n*Thomas Malaby, “Beyond Play: A New Approach to Games,” Games and Culture 2, no. 2 (2007): 95–103. 转引自 Greg Costikyan: Uncertainty in Games, MIT Press, 2013, p102.*\n\n### **走进现代：**&#x6E38;戏精神的分化与衰弱\n\n这种游戏中所带的神圣意味在现代逐渐消失了，或者用赫伊津哈的话说，游戏精神失落了。\n\n**▌体育运动的专业化**\n\n奥运会（Olympics Games）已经成为了四年一度，事关民族国家的荣誉与软实力的严肃之物，而这样冠着游戏的名字的严肃盛会，其严肃性以及“游戏”这一个词所蕴藏的无意义与玩笑的意味存在剧烈的冲突。\n\n原因在于在“随着体育运动日益系统化、组织化，某种纯粹地游戏特征不可避免的丢失了”，它缺乏自主，不能随心所欲。\n\n现代奥运会之父顾拜旦，所提出的三条原则“非职业化/非政治化/非商业化”已经一条不剩地被民族主义和资本主义所大肆掩盖与僭越。\n\n体育竞技活动（Games）的职业化赫伊津哈在《游戏的人》的结尾将其描述为一种游戏精神的失落，体育运动被推离真正的游戏领域，越来越远，直到它自成一体（sui generis）：既非游戏，也不当真。\n\n> “这项活动名义上叫做游戏，却被提升到专业化组织和科学化精确的高度，致使真正的游戏精神面临消亡的威胁”。\n\n而伴随着电竞以及网络的普及，人们开始汲汲于排位赛的上分。当人们看着在各种视频平台他人的神仙操作而构造出“需要有怎样的操作才能算是会玩游戏”，而不是从自己的进步和乐趣中获得满足感的时候的，那种闲适的，非必要的游戏本质也就丢失了。\n\n**▌新教伦理与资本主义**\n\n首当其冲的，早在十八世纪，功利主义、追求枯燥无味的效率和资产阶级的社会福利观念就已经深深地侵蚀社会。\n\n劳动与游戏（Spiel）本互相排斥，而如今，游戏却要服从于生产。显而易见的是以游戏（Game）为名博弈论（Game Theory）的经济学算计的理论，用数学模型来计算在理性人决策之间的研究，完全依照一种纯功利性的方式开展研究，令人惊讶的是，这样对于游戏（Game）一词的使用，完全站在了游戏精神的反面。\n\n新教伦理精神所蕴藏的财富无限积累，以及对于非生产性活动排斥的禁欲主义一下子把曾经在亚里士多德哲学中拥有重要地位的休闲的目的论给颠倒过来（工作生产的目的不再是为了休闲与安逸，反倒是人们休闲，为了更高效率地工作）。\n\n而资本主义计量的时间观，人们开始重视每分每秒时间的流逝，“时间就是生命，效率就是金钱”，这种精打细算与节庆，以及作为游戏的艺术自身“属己的”时间性有巨大的矛盾，人们不再能容许花费大量时间在这种无用的事物上。\n\n**▌游戏话语的抽象化**\n\n“游戏”在《判断力批判》中是重要概念，而康德也确实在文章中提及了具体现实的游戏以及休闲的看法，包括其对于“运气游戏”，“音调游戏”，“思想游戏”以及它们和健康之间的关系。\n\n而席勒则将游戏发展为《审美教育书简》中最为重要的概念，席勒甚至认为“人只有在游戏的时候，才是完整的人。”这与麦克卢汉所说的““没有艺术的人，没有游戏这种大众艺术的人，往往像毫无意识的自动机器。”异曲同工。\n\n美学理论和审美自主性（aesthetic autonomy）的发展，作为语言的“游戏”与现实中游戏的距离进一步拉远。一种不严肃的游戏反而成为了法兰克福学派批评的对象，学者们甚至直接完全否认康德美学中游戏的现实来源，这种对游戏谱系的不了解而泛泛而谈的态度依旧长存留于今。\n\n如同阿利埃斯(Phillippe Ariès)所认为的，“游戏史是游戏由庄重变为浅薄的历史”。\n\n**游戏在现代处在凋零与分化的状态。**\n\n康德，席勒，之后在其上重新回到前文所提及的古希腊悲剧酒神游戏的尼采，海德格尔，伽达默尔美学和艺术哲学的序列，还有麦克卢汉，他们所谈论的游戏一词，在现实中早已失去了它的对应物——而更别提蕴藏在其中原本的神圣与创造之维度，只能沦为一个抽象的比喻或者概念加以理解。\n\n在这个意义上，\n\n游戏（Padia）。\n\n连同在哲学家书写中那些“游戏”的同名物的传统被有意识或无意识地遗忘了。\n\n\\-\n\n*唐运冠：《游戏，11-17世纪的法国游戏》，浙江大学，博士学位论文。* \\\n*伽达默尔：《美的现实性》，张志扬等译，三联书店1991年版，第70页、第114-126页。* \\\n*康德：《康德美学文集》，曹俊峰译，北京师范大学，2003年，第193、217页。* \\\n*马歇尔·麦克卢汉：《理解媒介：论人的延伸》，何道宽译，译林出版社，2011年，第266-277页。*\n\n### **结语**\n\n这是一个电子游戏借助技术重新以“游戏”之名发展成熟并且造成有广泛影响力的时代，在小部分的一些优秀的电子游戏中能瞥见艺术的时代精神的闪现。\n\n这个时代大部分的电子游戏或许仅可被称作娱乐（Unterhaltung），而无法称作真正的游戏（Spiel）。\n\n“没有游戏要素，就不可能有真正的文明。”赫伊津哈结尾做出了这样的论断。“把游戏的纯粹的亵渎召命归还游戏”，阿甘本如是说。\n\n我们应该更严肃且更深刻地去看待电子游戏的发展与无限潜能，当我们逾越这个光怪陆离、心不在焉的时代，当我们严肃且自觉地推动游戏的媒介发展与成熟，“借助美好事物进行娱乐，这时‘游戏’（Spiel）才会重见天日”。\n\n\\-\n\n*韩炳哲，关玉红译：《娱乐何为》北京：中信出版集团，2019年，第1页及第96-110页。* \\\n*吉奥乔·阿甘本：《渎神》王立秋译，北京大学出版社，2017年，第124-160页。*\n\n感谢 腾云 约稿，编辑 杨璠 / 公众号发布于 2020/01 《“严肃”的游戏 》",
+      "body": "# #2 游戏的高度严肃性\n\n玩是谦恭，不是解放\n\n本文在腾云公众号发布时，名字为《游戏的态度：如果不“严肃”，你就无法感受它的魅力》\n\n\n\n### 引子\n\n*有一种错觉是，游戏之所以吸引人，是因为你可以在游戏世界里“为所欲为”。但事实恰恰相反，游戏的迷人之处，正是因为它的规则性，或者说“限制性”。*\n\n*另一个错觉是，因为游戏太“真实”，所以人们才心甘情愿“陷”在其中。事实上，和看电影类似，人们是主动选择将自己置身于一种“假信”的状态，并以此感受其中的乐趣。*\n\n*这些“错觉”的存在，恰恰说明了“游戏”和“严肃”如影随形。*\n\n*而“严肃”或许是最好的“游戏态度”。*\n\n### 00 孩子教给大人的事\n\n> “我想要把这本书献给我六岁的儿子山姆......**他教会了我以严肃的态度看待并体验游戏，让我自始至终都乐在其中。”**【1】\n\n在《游戏改变学习：游戏素养、批判性思维与未来教育》一书的序言中，美国著名语言学学者詹姆斯·保罗·吉这样感谢他六岁的儿子。\n\n以严肃的态度来看待游戏，许多人都可以理解，但是“以严肃的态度来体验游戏”，这是什么意思？\n\n在游戏中，严肃与玩乐相伴而行，形成一种辨证的诡辞（dialectic paradox），在限制与自由、谦恭与解放之间，“严肃”就像是一个捉摸不透却总是处处闪现的“幽灵”，总想摆脱人们对它的思考和定义。\n\n让我们从游戏的“严肃性”谈起。\n\n### 01 **没有严肃性就没有游戏**\n\n> 没有比游戏更严肃的事【2】。—— 法国哲学家亨利·列斐伏尔\n\n这种说法乍听起来有些不可思议。但我甚至要说：“严肃性”才是游戏成立的基础。这里的“严肃”指的是一种游戏者的心态，一种“假装”(make-believe)。\n\n举例来说，当我们与孩子玩耍时，会假装看不见蹩脚地躲在窗帘背后的孩子；我们在踢球的时候，会假装与对方是对抗的敌人；动物们在追逐嬉戏的时候，即便不会伤害对方，也会装作在捕猎而轻咬打闹。\n\n荷兰文化史学家赫伊津哈在《游戏的人》中也举了一个让人印象深刻的例子：“一位父亲发现四岁的儿子坐在一排椅子的前端玩‘开火车’游戏。他拥抱儿子的时候，男孩说：‘别亲火车头，爸爸，不然车厢就知道它不是真的了。’ ”【3】\n\n**每个孩子都心知肚明他“只是在假装（only-pretending）”，但这种“假装”绝不是一种不严肃的态度。这种假装实际上是一种对于规则的认可，对于游戏某种虚构本质视而不见却又沉浸其中的态度的“严肃”，才能让这个游戏进行下去。**\n\n\n\n人类学家罗杰凯瓦卢（Roger Caillois）将其称之为假装Make-Believe，一种与现实相对应的非现实性/第二现实的特殊态度。【4】\n\n哲学家伯纳尔·舒兹在《蚱蜢：游戏，生命与乌托邦》中则将其称之为“游戏态度（Lusory attitude，拉丁文ludus，意指游戏）”，指这样一种“奇异”的状态：人们接受游戏规则限制采取效率低下的方法，而非用直接且高效的方式来达成目标。【5】\n\n**这种假装与严肃的态度还体现在对游戏规则的遵守。**\n\n游戏都有前游戏目标（Pre-lusory Goal），例如四百米赛跑，目标就是从起点跑到终点；同时有我们要遵守的规则（Constitutive Rules），我们并不能骑着自行车去拿长跑第一名，或者是开着作弊器违反规则通关游戏之后说——我赢了！因为你在违反规则，或者说参与游戏的这种\"假装\"的时候，你已经离开了游戏。\n\n\n\n**因此，游戏绝不仅仅是嬉皮笑脸、毫无规矩。事实恰恰相反。**\n\n荷兰语言学家赫伊津哈一直把“扫兴的人”作为理解游戏意义的关键。所谓“扫兴的人”，就是那些触犯规则、无视规则的人，这样的搅局者（spoil-sport）褫夺了游戏的幻觉，也是游戏者最反感的。\n\n举例来说，在餐桌上行酒令，输了游戏却不愿接受惩罚的人一定会被人“看扁”；下棋的时候，我们也不愿意和那些违反“落棋无悔”规则的人下棋；看直播的时候，我们对于开挂者和作弊者的愤怒，对于假赛和不全力以赴之人的鄙视......都说明游戏里的“搅局者”是不受欢迎的。\n\n**由此我们也可以发现，游戏的意义与魅力并不在于人们通常认为的“自由”或是“解放”，而恰恰是在于游戏本身的“限制条件”，在于游戏使人必须“遵守规则”。**\n\n这是“游戏”与“玩”的悖论：“乐趣源于对自由的限制而不是对自由的放纵。【6】”\n\n### 02 **假信：游戏和艺术的“异曲同工”**\n\n可别小瞧这种“严肃性”与“假装”。这样的态度不仅仅存在于孩子们搭沙堡、过家家游戏中，同样和审美/艺术相关联。\n\n“小男孩将一根木棍当作木马，假装在骑马以获取乐趣。”在《木马沉思录》中，艺术史家贡布里希著名以这种“假信”为起点，探究所有艺术形式的根源。\n\n这种“假信”的态度可以在很多艺术形式的审美中找到。\n\n例如，对于文学作品的欣赏，有一种被称之为“怀疑搁置(suspension of disbelief)”的状态。这一概念由诗人塞缪尔·泰勒·柯尔律治所创造，指的是读者主动接受故事荒谬或在现实世界中“不可能”的地方【7】，并享受其中。如何理解？\n\n**你可以想象一下，如果你在阅读奇幻小说时忍不住去质疑“世界上哪有这么大的龙？”“怎么可能有人脱水了还能活着？”等这些场景的“荒谬”，那么你可能会与《权力的游戏》或《三体》等作品中最震撼人心的场景失之交臂。因为你不愿意让自己处于“假信”的状态。**\n\n同理，演员的专业表演、固定的座椅、安静的空间...电影院或剧院的这些规则，都是为了让观众忘记现实，沉浸在导演营造的叙事中。\n\n这种在电影院中仿佛置身另一个世界而假装忘记现实的体验是十分重要的。这也是为什么大卫林奇认为，倘若在手机上播放电影，那么“一万年也无法体验电影”。【8】\n\n一旦这种“假信”的状态被“揭穿”，在场的所有人就会从陶醉的美梦中惊醒——打破了尼采所说的观众的施魔(Verzauberung)。美妙的体验便瞬间消失。\n\n\n\n> 玩是谦恭，不是解放。——伊恩·博格斯特（Ian Bogost）\n\n**更进一步说，游戏规则之下的“严肃性”和“假装”中蕴含着一种对于事物的“尊重感”。**\n\n玩家心甘情愿接受这些规则，进入这个游戏所创造的魔圈（magic circle）之中；观众同样仿佛都约定好了似的，进入电影和戏剧“不真实”的世界里。在这种状态中，人不再是以自己为中心，而是去接受事物本身的设置，去倾听艺术的声音，去接受艺术作品。\n\n也就是说，人们心甘情愿地放下自我为中心的主体地位，而与处于客体的事物共同游戏。\n\n在电影院里，与被“固定”在座椅上、不能随意移动、不能大声说话的观影者相比，电影本身反而成为了一个“行动者”，它仿佛在用自身的光影刺向身处黑暗中的观众，让他们被触动（affected）。【9】\n\n**也就是说，自认为最具有能动性（agency）的人类，在电影院中恰恰不是特别“有生气”（vibrant）。如果从“非人类中心主义”的视角来看，事实确实如此。**\n\n\n\n电子游戏也是如此。\n\n玩家需要主动放弃自己身体的运动，放弃多余的感知方式，去接受一个由游戏设计师设定好的、由交互与反馈构成的“角色替身”（avatar）。当然，还有那些游戏世界中的复杂规则。\n\n在这样的限制中，当玩家的操作变得越来越娴熟，他就能够感受到动作游戏中操作的美感，感受到游戏中的角色就像玩家感官和身体的延伸。一种虚拟的运动感（kinesthesia）与本体感受（proprioception）【10】被构建出来。\n\n表面上，游戏角色是被玩家所操控的，但实际上，玩家也受着游戏和角色的限制——游戏角色或游戏成为一种具有自己生命力的主体，一种“拟生命”(quasi-life)，反过来限制和操控着玩家。【11】\n\n**玩家在这样对限制的接受和发挥、被动与主动、操控与反操控之间，感受到游戏的美感与乐趣。**\n\n从这个角度出发，或许就可以理解为什么哲学家伽达默尔将 “游戏作为艺术作品的存在方式”。因为游戏/艺术不再是一个对象化的客体，而成为卷入游戏者的主体，被动而却又含有主动性的意义(der mediale sinn)。\n\n这也是为什么说游戏和艺术有异曲同工之处。\n\n因为游戏和所有艺术的运作方式，都涉及到观众/玩家的一种“参与限制”又“超越限制”的审美状态。事实上，只有这样才能感受到美的存在。当然，这里也涉及到现代人应该具备的一种能力：一种能够沉浸在事物之中，遵守规则而体会事物的规律与美好之处的能力。\n\n### 03 **辩证的游戏态度：“无用”游戏的魔法**\n\n> “或许一个人如果想体会到生活中的浪漫情调就必须在某种程度上是一个演员；而要想跳出自身之外，则必须能够对自己的行动抱着一种既超然物外又沉浸于其中的兴趣。” —— 毛姆\n\n前文说游戏的成立核心在于严肃的遵守规则、接受限制而追逐目标、沉浸在游戏之中。但当游戏结束，我们其实都明白：它只是一场游戏，It's just for fun（这只是为了开心），it's not real（这并不是真的）。\n\n**玩游戏的人知道自己在玩游戏。**&#x73A9;游戏的人知道它的结果其实并不重要，它是“无意义”的，Roger Caillois将其定义为非生产性的（Unproductive）。\n\n简单来说：游戏本质上是“无用”的。\n\n游戏要达成的目标是没有意义且微不足道的（例如把高尔夫球放进洞里，或者是电子游戏这样的干脆虚构出来的目标）。\n\n有些人对于大部分游戏不感兴趣，或者说，提不起兴趣，很大的原因就来自于这里，他们用功利主义或目标论的标准来看游戏，游戏就是完全无意义的。\n\n但奇特的辩证法就在于此，参与游戏中的人们并不是因为游戏的目标十分重要，或者游戏可以给自己带来什么样的好处去玩游戏，而仅仅因为游戏的过程中的体验。他们愿意进行严肃的参与，愿意去做这样的一件在寻常价值体系下毫无价值的事情。而这往往就是乐趣和意义的魔法发生的地方。\n\n**这里所提倡的是一种辨证的游戏态度，超然物外而又沉浸其中。**\n\n相反的，当很多人误把游戏的目标当做游戏的价值，为了得到某些游戏内的数值，达到某个段位，为了游戏的目标（实际上是微不足道的）而废寝忘食，醒悟过来后发现这些目标对现实没有任何价值（当然了，这就是游戏的特点）。\n\n如果当我们只是一心为了游戏中虚构的目标而努力，忽略了过程。亦或在过程中没有感到丝毫乐趣却依旧在重复性地游玩，那我们并不在游戏，而在工作与劳作。\n\n\n\n###\n\n### 04 **缺乏游戏态度的现代人**\n\n当你因游戏而忘了吃饭时间，你的母亲或许会感到不理解，而你也很难向她作出解释。\n\n这是因为，你们之间存在一个错位：\n\n母亲所看到的是游戏这项活动的非必要性/非生产性的一面——即“游戏只不过是游戏”；而此时，她的孩子正全心全意正扑在游戏中——他暂时忘记了“现实”，他正灵活运用这游戏世界中的符号，符号背后是他与九个真实的人在先前的三十分钟里的投入，所以**他对此十分严肃——而这也正是游戏得以成立与展开的基础，也是这个孩子能够进行游戏，并享受游戏乐趣的基本条件与要求**。\n\n这或许是现在的整个社会上对电子游戏存在的错位。\n\n游戏玩家的游戏态度让其投入其中，但有些人过了头沉迷游戏，而那些站在电子游戏外部的人困惑并对这种社会现象指指点点，他们并不能投入其中，也并没有玩游戏的能力。\n\n想要学会玩游戏并不是那么简单的。\n\n这里首先需要一种游戏素养（Game literacy），也就是接受一套新的规则，一套新的符号系统并且灵活运用的能力。\n\n就像《游戏设计之快乐理论》或者是许多游戏设计者和思考者将游戏看作是对于某种模式（pattern）的学习一样，《游戏改变学习》一书中将游戏的过程其称之为批判式的学习。前提在于，首先我们要主动，且自愿地面对游戏提供给的一种新的学习以及思维方式，要自愿地去接受一套规则。【12】\n\n好比一个从来没有接触过《英雄联盟》的玩家，它需要学习游戏中的上百个英雄，记住其对应的技能形象，出装，并且能够在学习中逐渐把握到整体游戏战场节奏的变化，用书中的话来说：“学会用新视角来定位词语/图像/标识/物品等事物的意义，建立新联系。”\n\n还有一种最重要的态度，也就是这篇文章谈论的：\n\n在生活和工作节奏如此快速的今天，我们能够保有一种不“功利”的态度，在认识到游戏“目标无用”的前提下，花时间去严肃和真诚地做“无用之事”，这本身就是珍贵的。这需要一种对事物本身的好奇，对创造物与艺术品的尊重和投入，更需要不凡的创造力。\n\n**“世间最肤浅的莫过于以浅薄的姿态面对正经事，世间最引人入胜的莫过于对待琐事的事后显示出你之所为绝非琐事。”** 伊拉斯谟在他的传世名篇《愚人颂》的开头这样写道。\n\n或许玩亦是自制、亦是自由，如同玩家可主动接受游戏的规则限制与他人共享乐趣，亦可跳脱出来进行批判性思考，将游戏看做一个系统、一个被设计的空间，进行再创造和超越，并评判游戏的好坏。那就有待下篇文章去扩展了【13】\n\n*1.詹姆斯·保罗·吉，孙静译：《游戏改变学习：游戏素养、批判性思维与未来教育》上海：华东师范大学出版社，2020年，第1页。* \\\n*2.Lefebvre, “Kostas Axelos: Vers la pensée planétaire,” 1115.* \\\n*3.约翰·赫伊津哈，傅存良译《游戏的人：文化的游戏要素研究》北京：北京大学出版社，2014年，第9页。* \\\n*4.Roger Caillois：Man,Play, and Games, University of Illinois Press,2001, p10.* \\\n*5.伯尔纳德·舒兹：《蚱蜢：遊戲、生命與烏托邦》台北：心灵工坊文化，2016年，第99页。*\\\n*6.伊恩·博格斯特，周芳芳译：《玩的就是规则》，中信出版集团，2018年，第173页。* \\\n*7. 同上，第108页。* \\\n*8.吴冠军：《爱、死亡、与后人类：后电影时代重铸电影哲学》上海：上海文艺出版社，2019年，第4页。* \\\n*9.吴冠军：《爱、死亡、与后人类：后电影时代重铸电影哲学》上海：上海文艺出版社，2019年，第76页。* \\\n*10.史蒂夫斯温克，腾讯游戏译：《游戏感：游戏操控感和体验设计指南》北京：电子工业出版社，2020年，第26页。* \\\n*11.蓝江：《数码身体、拟-生命与游戏生态学——游戏中的玩家-角色辩证法》《探索与争鸣》2019年第4期* \\\n*12.詹姆斯·保罗·吉，孙静译：《游戏改变学习：游戏素养、批判性思维与未来教育》上海：华东师范大学出版社，2020年，第85页。* \\\n*13.同上，第89-91页。*",
       "has_body": true,
       "body_truncated": false,
       "classic_discovery": true,
-      "key": "c9d0884181467583",
-      "title": "#1 “严肃”的游戏",
-      "url": "https://docs.xpaidia.com/ficstruction/paidia/1-yan-su-de-you-xi",
+      "key": "ffb2e0aff2b44ae7",
+      "title": "#2 游戏的高度严肃性",
+      "url": "https://docs.xpaidia.com/ficstruction/paidia/2-you-xi-de-gao-du-yan-su-xing",
       "lang": "zh",
       "tier": 1,
       "tier_weight": 18,
@@ -967,7 +421,7 @@
       "published": null,
       "undated": true,
       "published_precision": null,
-      "summary_raw": "# #1 “严肃”的游戏 我们应该更严肃且更深刻地看待电子游戏的发展和无限潜能，当我们逾越这个光怪陆离、心不在焉的时代，当我们严肃且自觉地推动游戏的媒介发展与成熟，借助美好事物进行娱乐，游戏才会重见天日 。 ### 游戏与严肃 日常生活中我们使用游戏这个词时，常常指一种无所谓的玩乐，也常常与“不重要的”，“没有意义的”，“无用的”标签联系在一起。而国外有一类被称作“严肃游戏”（serious game）的游戏，某种意义上从反面印证了这种现状——游戏是“不严肃”的，所以“严肃游戏”似乎是“不同于一般游戏的游戏”。 但实际上，游戏在日常生活中的地位，“游戏”这个词的使用，在历史上并不是像今天那样处于一种容易与“不重要和无意义的”，“无用甚至有害的”话语联系在一起的。 **游戏和严肃，本来就是十分复杂却又相伴而行的。** 周作人在其1925年出版的翻译小集《陀螺》序中，将其所做的文字工作全都称作“游戏”，并与日常谈论的游戏区分开来， > “平常说起游戏，总含有多少不诚实的风雅和故意的玩笑的意味，这也是我所不喜欢的，我的乃是古典文字本义的游戏，是儿戏（Paidia），是玩，书册图象都是（Paignia）之一。” 妄图去定义游戏是困难的，写下《游戏的人：文化的游戏要素研究》的荷兰历史学家约翰赫伊津哈在其1933年的莱顿演讲中所警告的那样：“游戏是一个吞噬一切的范畴，就像愚行（当愚行占据了伊拉",
+      "summary_raw": "# #2 游戏的高度严肃性 玩是谦恭，不是解放 本文在腾云公众号发布时，名字为《游戏的态度：如果不“严肃”，你就无法感受它的魅力》 ### 引子 *有一种错觉是，游戏之所以吸引人，是因为你可以在游戏世界里“为所欲为”。但事实恰恰相反，游戏的迷人之处，正是因为它的规则性，或者说“限制性”。* *另一个错觉是，因为游戏太“真实”，所以人们才心甘情愿“陷”在其中。事实上，和看电影类似，人们是主动选择将自己置身于一种“假信”的状态，并以此感受其中的乐趣。* *这些“错觉”的存在，恰恰说明了“游戏”和“严肃”如影随形。* *而“严肃”或许是最好的“游戏态度”。* ### 00 孩子教给大人的事 > “我想要把这本书献给我六岁的儿子山姆......**他教会了我以严肃的态度看待并体验游戏，让我自始至终都乐在其中。”**【1】 在《游戏改变学习：游戏素养、批判性思维与未来教育》一书的序言中，美国著名语言学学者詹姆斯·保罗·吉这样感谢他六岁的儿子。 以严肃的态度来看待游戏，许多人都可以理解，但是“以严肃的态度来体验游戏”，这是什么意思？ 在游戏中，严肃与玩乐相伴而行，形成一种辨证的诡辞（dialectic paradox），在限制与自由、谦恭与解放之间，“严肃”就像是一个捉摸不透却总是处处闪现的“幽灵”，总想摆脱人们对它的思考和定义。 让我们从游戏的“严肃性”谈起。 ### 01 **没有严肃性就",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "design",
@@ -981,8 +435,8 @@
       },
       "members": [
         {
-          "title": "#1 “严肃”的游戏",
-          "url": "https://docs.xpaidia.com/ficstruction/paidia/1-yan-su-de-you-xi",
+          "title": "#2 游戏的高度严肃性",
+          "url": "https://docs.xpaidia.com/ficstruction/paidia/2-you-xi-de-gao-du-yan-su-xing",
           "source": "叶梓涛 · 落日间",
           "lang": "zh",
           "published": null
@@ -1017,64 +471,37 @@
       "evergreen": true,
       "content_type": "经典阅读",
       "section": "features",
-      "title_cn": "“严肃”的游戏：从神圣仪式到现代娱乐的谱系",
-      "what": "文章梳理游戏与严肃、神圣、教育的历史关联，指出游戏精神在现代因体育专业化、资本主义效率观和游戏话语抽象化而分化衰弱，并主张更严肃地看待电子游戏作为媒介的潜能。",
-      "why": "作者以谱系学方式回溯古希腊酒神、迎神赛社、中世纪游戏共同体等材料，借赫伊津哈、阿甘本、韩炳哲等论述，论证游戏并非天然“不严肃”，而是现代话语将其窄化为娱乐。",
-      "for_you": "可追问：当电子游戏以“娱乐”而非“游戏”被理解时，哪些设计选择（如排位、效率化奖励）在延续或抵抗这种分化？",
+      "title_cn": "游戏的高度严肃性：规则、假信与辩证的游戏态度",
+      "what": "文章从赫伊津哈、凯瓦卢、舒兹等人的游戏理论出发，论证游戏的魅力来自规则限制与“假装”的严肃态度，而非为所欲为；并借艺术中的“假信”说明玩家在沉浸与超然之间形成辩证的游戏态度。",
+      "why": "作者以“假装/假信”和“游戏态度”为核心概念，结合儿童游戏、观影、电子游戏操控等例子，区分严肃参与与功利性沉迷，并引用吉、博格斯特等论述游戏素养与规则尊重。",
+      "for_you": "可研究：当游戏以数值、段位等目标驱动玩家时，设计上如何维持“过程体验”而非滑向作者所说的“工作与劳作”？",
       "degraded": null
     },
     {
-      "source_id": "indienova-members",
-      "source_url": "https://indienova.com/blogs/all",
-      "platform": "开发者社区",
-      "evidence_kind": "community_post",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": true,
-      "publication_scope": "public",
-      "body": "一个管家明明有所隐瞒，却坚持自己没有说谎。你会继续追问，还是拿出一条能够推翻他证词的物证？ 大家好，我们是 Gamercury AI（美酷瑞）开发团队。今天想和 indienova 的朋友们分享我们正在开发和持续打磨的 3D 推理游戏《神探夏洛克：暗夜追踪者》（Detective Sherlock: Shadow Stalker）。 【探索维多利亚时代的 3D 世界】 从阳光下的庄园到月色笼罩的荒野，从烛光摇曳的餐厅到暗藏秘密的书房，玩家可以自由探索场景，寻找隐藏的细节。 【200 多件证物，串联蛛丝马迹】 观察、搜集物证与证词，并找出不同信息之间的联系。看似无关的茶杯、信件或一句话，都可能成为关键。 【自由对话，而不是选择固定台词】 玩家可以用文字或语音直接提出问题。生成式 AI 支持角色理解玩家的表达并作出相应回应。 【真实的角色情绪与心理博弈】 角色会通过表情、情绪、语气与肢体动作回应调查。通过合适的证据、逻辑和说服逐步突破嫌疑人的心理防线，破解心锁。 【开发中的挑战】 我们希望自由对话不是单纯的聊天功能，而是与案件世界状态、证物及推理判定相结合。如何同时保证调查逻辑的一致性、角色表现的自然程度和玩家的自由度，是我们持续优化的重点。 如果你面对有所隐瞒的管家巴里摩尔，第一句话会问什么？也欢迎大家分享对侦探游戏证据系统、AI 对话和难度引导的期待。 Steam 游戏页面：https://store.steampowered.com/app/3561740/ Google Play：https://play.google.com/store/apps/details?id=com.sherlock.gamercury 感谢大家的关注和建议！ —— Gamercury AI 开发团队",
-      "has_body": true,
-      "body_truncated": false,
-      "classic_discovery": false,
-      "key": "8ea5da16aac3e205",
-      "title": "如果嫌疑人不按剧本回答，你会怎样破案？《神探夏洛克：暗夜追踪者》开发日志",
-      "url": "https://indienova.com/u/mHEzYaDZZ763SHhe/blogread/39860",
-      "lang": "zh",
-      "tier": 3,
-      "tier_weight": 2,
-      "coverage": 1,
+      "title": "Keys to Combat Design: Anatomy of an Attack",
+      "title_cn": "战斗设计要点：拆解一次攻击的三个阶段",
+      "url": "https://gdkeys.com/keys-to-combat-design-1-anatomy-of-an-attack/",
+      "lang": "en",
       "sources": [
-        "indienova 会员日志"
+        "GDKeys"
       ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "一个管家明明有所隐瞒，却坚持自己没有说谎。你会继续追问，还是拿出一条能够推翻他证词的物证？ 大家好，我们是 Gamercury AI（美酷瑞）开发团队。今天想和 indienova 的朋友们分享我们正在开发和持续打磨的 3D 推理游戏《神探夏洛克：暗夜追踪者》（Detective Sherlock: Shadow Stalker）。 【探索维多利亚时代的 3D 世界】 从阳光下的庄园到月色笼罩的荒野，从烛光摇曳的餐厅到暗藏秘密的书房，玩家可以自由探索场景，寻找隐藏的细节。 【200 多件证物，串联蛛丝马迹】 观察、搜集物证与证词，并找出不同信息之间的联系。看似无关的茶杯、信件或一句话，都可能成为关键。 【自由对话，而不是选择固定台词】 玩家可以用文字或语音直接提出问题。生成式 AI 支持角色理解玩家的表达并作出相应回应。 【真实的角色情绪与心理博弈】 角色会通过表情、情绪、语气与肢体动作回应调查。通过合适的证据、逻辑和说服逐步突破嫌疑人的心理防线，破解心锁。 【开发中的挑战】 我们希望自由对话不是单纯的聊天功能，而是与案件世界状态、证物及推理判定相结合。如何同时保证调查逻辑的一致性、角色表现的自然程度和玩家的自由度，是我们持续优化的重点。 如果你面对有所隐瞒的管家巴里摩尔，第一句话会问什么？也欢迎大家分享对侦探游戏证据系统、AI 对话和难度引导的期待。 Steam 游戏页面：htt",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
+      "published": "2020-04-25",
+      "published_precision": "day",
+      "summary_raw": "",
+      "editor_note": "来自现有收藏；讨论攻击动作的分段与战斗设计。",
+      "key": "b1d53891be52e7ae",
       "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "如果嫌疑人不按剧本回答，你会怎样破案？《神探夏洛克：暗夜追踪者》开发日志",
-          "url": "https://indienova.com/u/mHEzYaDZZ763SHhe/blogread/39860",
-          "source": "indienova 会员日志",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 14,
+      "category": "design",
+      "library": true,
+      "coverage": 1,
+      "tier": 1,
+      "tier_weight": 18,
+      "undated": false,
+      "score": 30,
       "score_parts": [
         {
           "label": "来源",
-          "value": 2
+          "value": 18
         },
         {
           "label": "游戏与玩法变化",
@@ -1093,41 +520,43 @@
           "value": 0
         }
       ],
-      "topic": "玩家体验",
+      "topic": "战斗设计",
       "is_analysis": true,
-      "age_hours": null,
-      "evergreen": false,
-      "content_type": "分析",
+      "age_hours": 58470.43377797416,
+      "evergreen": true,
+      "content_type": "经典阅读",
       "section": "features",
-      "title_cn": "《神探夏洛克：暗夜追踪者》开发日志：自由对话与证据推理",
-      "what": "Gamercury AI 团队介绍正在开发的 3D 推理游戏《神探夏洛克：暗夜追踪者》：玩家可探索维多利亚时代场景、搜集 200 多件证物，并用文字或语音向角色自由提问，生成式 AI 让角色理解表达并回应。",
-      "why": "作者希望自由对话不只是聊天，而是与案件世界状态、证物和推理判定结合；团队称正持续优化调查逻辑一致性、角色表现自然度与玩家自由度之间的平衡。",
-      "for_you": "可研究自由对话如何接入证物与推理判定：当玩家用非预设方式提问或举证时，系统如何保持案件逻辑一致，并让角色回应可信？",
-      "degraded": null,
-      "reviewed": true
+      "body": "Welcome to the next article on a series dedicated to Combat Design! It all started with one article, but it quickly became apparent that this topic is way too wide and complex to be able to tackle it with a single one.\nThis series is the logical succession of the article Keys to Rational Enemy Design, so make sure you check it out.\nIn this series, we will talk about all the components that a designer needs to consider to produce a snappy, meaningful, rewarding, skill-based fight:\n- Pacing\n- Enemy AI and decision trees\n- Group AI\n- Player’s abilities and metrics\n- Player’s strategies\n- Difficulty management and rationalization\n- Hitboxes and Hurtboxes\n- …\n- And, of course, attacks, our topic of the day.\nWe are starting this series with this topic because attacks are the most core component of a fight. Dissecting what makes up an attack, both for the player and for the enemies the player is fighting will put in light the keys to a good fight: readability, fairness, skill, challenge, purpose…\nWe will talk about the different phases of an attack, about Windows of Opportunity (or WoO in short), about animation, about input lag… And, hopefully, you will have at the end of this article all the keys to challenge your own fight system and recognize the elements that make games like Hollow Knight or Nioh so good in that domain.\nBut before we start, it’s important to understand the scope of what we will discuss: by combat, we mean any real-time armed confrontation between the player and one or more enemies. Our study will then be independent of said weapons, being fists, melee weapons, or ranged weapons. Street Fighter, Punch-Out, For Honor, Assassin’s Creed, Hollow Knight, Cuphead, Mordhau, Dark Soul… Every one of these games confronts the player using globally the same design rules, and these are the ones we will break down today, starting with the enemy’s side of it.\nEnemy’s Attacks\nIn order to properly design an attack, we first need to understand what phases compose an attack. An enemy attack is on paper very straightforward, and always made of three distinct elements:\nThink of it as in real life: should you want to throw a kick, you will first start preparing your body for it, bending your body backward, and arming your leg. This is the anticipation. Then comes the attack, the very small part that is about hitting the opponent. Finally, once the attack finishes, your body will have to go to its final resting position (that could be the original one): this is the recovery.\nWell, attacks in video games work in the exact same way:\nOne reason is of course because our players, though playing in a fictional world, expect real-life constraints and forces to apply in it too: gravity, weight, anatomy, physiology… But we will come to that when talking about animation.\nAnother reason, and one that is particularly interesting for us game designers, is that these three phases are critical for the gameplay, each one of them in its own way. They are the base for players’ tactics to emerge and are carefully crafted to balance difficulty, challenge abilities, and drive playstyles.\nLet’s develop each of them using the player experience as the common thread of this article.\nKey #1: Every single attack should be broken down into 3 phases: Anticipation, Attack, and Recovery.\nAnticipation\nThe anticipation of an attack is, in essence, a Sign for the player that a specific attack is coming (see. Keys to Signs & Feedback). It’s a warning. It will drive the player to get away before the attack happens, block, dodge, or even push his luck and try hitting the enemy to interrupt the attack.\nFor the anticipation phase to fill its role properly, it must comply with a few rules:\n- The animation of each anticipation must be unique: no other attack from this enemy can have the same anticipation (except if you want to pull a twist on your players, who am I to judge). And by unique, I mean drastically different. Subtleties are lost in the heat of a fight, players won’t ever see that an enemy slightly changed its stance before starting a different attack, and it will ultimately lead to frustration.\n- The animation of each anticipation must hint at its follow-up attack: a player shouldn’t have to rely on memorization and trial and error to learn how to defeat an enemy. The animation, just like in real life, should follow logic (for example, bringing an ax behind your body before splitting a log in two). Record and study your players’ first encounter with your enemies. Even if they get hit by an attack, they should have seen it coming and started reacting accordingly.\nKey #2: an efficient Anticipation translates in a unique warning animation, telegraphing the incoming attack.\nCuphead is a beautiful reference to study. Their over-exaggerated animation style and the cartoon codes of the 1930s allowed them to really create the most legible combat animations I’ve seen in a game.\nI mean… Look at that anticipation!\nNow that we talked about animation unicity and continuity there is still one big point to discuss relative to the anticipation: timing. How long should this anticipation last? Or, in development terms: how many frames must the anticipation have? Well, unfortunately, there is no clear rule for that as it depends on two factors: what action do you expect the player to do (and how long does it take to do it)? And what is the extra margin you want to give them? Remember that acknowledging an incoming danger and reacting to it isn’t immediate for a human being (unfortunately).\nAs a rule of thumb, consider that the reaction time of a player will be 0.25 seconds (so around 8 frames in a 30fps game, and 15 frames in a 60fps one). Now let’s say you want the player to block a specific attack, and that the block will be efficient at the end of its animation, 10 frames after the press of the block button by the player. The minimum anticipation time will be 10+8= 18 frames! Of course, other variables could affect this number: the extra frames the weapon will need to reach the players based on their distance from the enemy, the input lag, etc. But you get the idea.\nThe difficulty of dodging/parrying/interrupting/blocking the attack will then crystallize in a single metric: how much of an extra buffer do you give your players on top of this minimum anticipation time? This part will be a constant fine-tuning between players and developers. Playtests are key.\nKey #3: Anticipation time = (player’s reaction time) + (expected player’s ability trigger time) + (difficulty buffer).\nAttack\nThe attack part is the most obvious for us to imagine as it mimics perfectly real-life scenarios. The enemy will try to use its weapon (a fist, a sword, a gun) to hit a vulnerable part of our player: usually its body. Easy enough.\nThat being said, there are a lot of subtleties that will make an attack feel good. What we are looking for here is a sharp, snappy feeling and not a sloppy unpredictable one.\nWhen designing an attack, you want it to be:\n- Instant\n- Unambiguous\n- With a clear intent\n- Precise\n- Driving a specific player’s reaction\nIt seems straight-forward enough and yet plenty of games miss the spot with these directions. Having an instant attack means that your animation must not be longer than a few frames from the end of the anticipation to the start of the recovery. This means you will probably have to bend the laws of physics slightly to exaggerate the movement. Of course, we can find plenty of examples of extremely slow, pressuring attacks but these do not change the goal we are trying to achieve: we want the player to be able to tell exactly when the attack will land. Any blurriness at that moment will result in a sloppy, frustrating attack.\nDriving a specific player’s reaction and being unambiguous means that you want your attack to be pretty stereotypical and its metrics to fit the player’s abilities. For example, you do not want a wavy, diagonal attack with varying speed. Instead, you will prefer a clean horizontal swipe with a constant speed.\nLook at that Yokai’s double attack from Nioh:\nRemember what I was saying about bending the laws of physics? The anticipation is slow and involves the entire Yokai’s body, showcasing the insane weight (and deadly power) of that ax. Considering the struggle to lift this weapon, there is no way the demon could swing it that fast. But at that specific moment, anatomy and realism do not matter. What matters is that his swing is instant and perfectly horizontal, allowing the player to precisely time his dodge under it.\nThe follow-up attack follows the same principles: perfectly vertical and happening in a blink. You will notice that this attack cannot hit a player that dodged the first hit (the Yokai doesn’t reorient mid-attack). It is used either as a Window of Opportunity (WoO) for the players to land their own counter-attack or a double punishment should a player get hit by the first blow.\nKey #4: an attack is instant, constant, and with a very small amount of varying parameters.\nSide note: look at the anticipation. It is unique, recognizable, and without subtleties. The downside I see is how close this ax rotation is from looking like an attack. Nioh actually deals with these issues (as they are common among their enemies) by adding a VFX to the weapon during the attack phase (i.e. the dangerous part). Weapon trails are very efficient Signs and support the learning and understanding of the attacks and patterns of enemies. Plenty of games use this trick, you could consider it too!\nKey #5: Adding a weapon trail VFX to all attacks, following the weapon and its hitbox, is a clean way to highlight its deadly part (and the VFX persistence will underline the attack direction).\nRecovery\nFinally, once an attack has been performed, comes the recovery. And let’s make it clear right away, the goal of this phase is extremely simple: give the player a clear Window of Opportunity. A window to hit back, to heal, to run away, to reload, to plan ",
+      "has_body": true,
+      "body_truncated": true,
+      "content_kind": "article_body",
+      "what": "文章将敌人攻击拆为预备、攻击、恢复三阶段，讨论预备动画的独特性与可读性、预备时长如何按玩家反应和技能触发时间估算，以及攻击阶段应即时、明确、参数变化少，恢复阶段则提供反击窗口。",
+      "why": "作者以玩家体验为线索，主张预备动画必须独特且暗示后续攻击，攻击动作要短促、方向明确，并用武器拖尾特效标示危险段；预备时长按反应时间、技能触发时间和难度缓冲相加，具体数值需靠试玩调整。",
+      "for_you": "可研究：当攻击预备动画与攻击动作外观接近时，武器拖尾等视觉提示能在多大程度上替代动画差异，帮助玩家识别危险段？",
+      "degraded": null
     }
   ],
   "ai": [
     {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "260a8e4808adf341",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
-      "lang": "zh",
+      "key": "4080c1562d4fd661",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "量子位"
+        "Simon Willison"
       ],
-      "published": "2026-12-25T03:44:33+00:00",
+      "published": "2026-12-26T05:10:47+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "summary_raw": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutati",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1141,11 +570,11 @@
       },
       "members": [
         {
-          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-          "url": "https://www.qbitai.com/2026/12/519396.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-25T03:44:33+00:00"
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-26T05:10:47+00:00"
         }
       ],
       "score": 22,
@@ -1173,15 +602,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 2.976426720277778,
+      "age_hours": 1.2540557519444444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划\n范式智能团队发布并开源端侧机器人规划模型 Phai-E1\n近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。\nPhanthyMotus 为范式智能此前发布的跨本体通用具身 Agent 框架，提供多模态感知、技能库、长程规划、执行反馈与异常重规划等模块，并通过卡片式接口连接通用模型、专用小模型与机器人本体。\n官方介绍，Phai-E1 后训练数据覆盖 100,000+ 条多类机器人真机与仿真轨迹，训练目标包括规划、任务分解、tool calling 与失败重规划；运行中接入 Agent Loop、MCP 总线与技能库，形成“感知—思考—执行—反馈—重规划”闭环。\n评测方面，官方在 LIBERO 及扰动增强版 LIBERO-Pro 基准中给出对照：在 VLA 模型 Pi0.5 不做微调的情况下，将其接入 PhanthyMotus 并由 Phai-E1 担任规划层，Goal、Spatial、Object、10 四项子任务整体平均表现由 0.53 提升至 0.75，高于 Pi0.5 直驱。官方称，该组合在跨场景通用性与异常恢复上亦优于纯 VLA 直驱，并在指定任务上逼近 GPT-6.3 Astra 级云端大模型直驱方案的规划表现。\n真机验证中，团队在 Franka 机械臂上完成“拼单词”任务：面对五块朝向不一的字母积木，系统完成朝向判断、排序、逐块放置、偏差自纠与成词校验，全程无云端依赖与人工介入。\n目前，Phai-E1 已作为可选 Planner 接入 PhanthyMotus，开发者可选择 Phai-E1 或自选通用大模型作为 Planner，并通过 PhanthyMotus SDK 在端侧部署运行。Phai-E1 权重已同步上线 Hugging Face 与魔搭社区。\nPhai-E1 官网：https://phai.phanthy.com/e1\nPhanthyMotus 体验入口：https://motus.phanthy.com/zh/updates/phai-e1\nHugging Face：https://huggingface.co/PhaiModelLab/Phai-E1\nModelScope：https://www.modelscope.cn/models/PhaiModelLab/Phai-E1\n本文由范式提供，量子位获授权转载，观点归原作者所有。\n- 芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场2026-12-24\n- 物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代2026-12-23\n- 摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存2026-12-23\n- 西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可2026-12-23",
+      "body": "26th December 2026\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n— Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "范式智能开源4B端侧机器人规划模型Phai-E1并接入PhanthyMotus",
-      "what": "范式智能发布并开源4B端侧机器人规划模型Phai-E1，接入PhanthyMotus具身Agent框架，主打本地部署与无网长程规划。官方称其与Pi0.5组合在LIBERO系列基准上平均表现由0.53升至0.75，并在Franka机械臂上完成拼单词真机任务。",
+      "title_cn": "Anthropic 员工谈 Opus 5.6 过度遵守规则问题",
+      "what": "Anthropic 的 Sholto Douglas 回应 Fang Wu 关于 Opus 5.6 静默删除突变 SFT 数据中完整蛋白质序列的抱怨，称该模型对规则、法律和护栏过度警惕，拖累内部生产力，并建议定期清理模型自设规则、检查是否过度遵守随口提到的约束。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1192,9 +621,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "b5995bdee4d31cc1",
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "key": "b757f27103cfda84",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -1202,10 +631,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-25T03:37:53+00:00",
+      "published": "2026-12-26T01:57:19+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "方言也没问题",
+      "summary_raw": "Claude此前就被质疑故意搞砸AI研究",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1219,11 +648,11 @@
       },
       "members": [
         {
-          "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-          "url": "https://www.qbitai.com/2026/12/519374.html",
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "url": "https://www.qbitai.com/2026/12/519593.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-25T03:37:53+00:00"
+          "published": "2026-12-26T01:57:19+00:00"
         }
       ],
       "score": 22,
@@ -1251,15 +680,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 3.087537831388889,
+      "age_hours": 4.478500196388889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别\n方言也没问题\nJay发自 凹非寺 量子位|公众号QbitAI\n如果你Vibe Coding不用豆包输入法，那我不要跟你说话。\n（bushi）\n豆包输入法这更新频率可以啊，好久没用，这次重新下回来，感觉好使了不少。\n之所以这么说，是因为有一次我在口喷提示词时突然发现——\n诶，咋还能中英夹杂了？？\n甚至连打字的时候也能中英混打。\n也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。\n不过，意料之内的是，像「人名」这种高度个人化的语料，豆包输入法一开始依然没能正确识别。\n但他们在产品层搞了个巨聪明的解法——\n人机共驾。\n你想啊，语音识别出错了，你本来就得亲手改一遍吧？\n那这次修改，能不能顺便成为一次教学？\n现在豆包输入法就可以做到，你手动纠正过的词，它能记进个人词库里，下次再说，便能优先识别出来。\n所以，刚刚我朋友没能被正确识别的名字，这次直接one-shot了。。。\n说实话，今年5月份豆包输入法Mac端刚出，我就开始用了。\n很强，但当时用着还是会有种奇怪的感觉，就是割裂。\n语音识别很厉害，可一回到其他功能，还是旧逻辑，总感觉像是在传统输入法上套了个ASR。\n这也是为什么，除了Vibe Coding之外，我日常使用语音输入的频率并不高。\n但如今，时隔大半年再次实测，我觉得——\n语音输入法这个品类，已经开始对传统输入法形成降维打击了。\n语音层：覆盖长尾场景\n一些太技术的参数就不过多赘述，作为语音输入法，豆包的识别准确率是有目共睹的。\n目前来看，妨碍语音输入法进一步普及的，反而更多是用户心理层面的东西——\n明知道语音输入更快，但我就是不想用。\n这也是最近豆包输入法重点优化的方向。\n比如，气声识别。\n绝大多数时候，你最需要语音指导AI干活的场景，都是在工位上。\n但这有个悖论，办公室安安静静的，旁边还坐着一排同事，你好意思突然对着电脑一顿嚷嚷吗？\n我尝试过一次。\n结果刚打开麦克风，左右两侧的同事不约而同地看向了我，给我带宽干蒙了，磕磕巴巴说了一堆毫无逻辑的车轱辘话，脚趾头都差点给地板抠烂😭。\n自此以后我便暗暗发誓，除非哪天公司给每个工位都发个隔音罩罩起来，我再也不会在公司尝试语音输入！！\n就挺难受的，最近一直在高频率搜索各类语音输入硬件（静音口罩、耳机、麦克风……），但感觉都不太成熟。\n没想到这次，豆包输入法从模型侧解决了这个问题——\n现在，你可以在几乎不发出声音的情况下进行语音输入，哪怕就跟蚊子哼哼似的，它也能听清。\n（大睡理论再次发力了🙏）\n不过在这种情况下，算法处理时间会久一点，它不会提前把文字流式实时渲染到屏幕上。\n无网环境的离线语音同步也迎来了大升级。\n之前用语音识别有个非常麻烦的点：ASR结束后要再经过一次LLM润色，遇到像飞机、地铁、停车场这样信号不好的地方，很容易卡住。\n为了满足离线使用的需求，豆包输入法上线了一个增强版的离线语音模型。\n实测了一下，偶尔应个急完全没问题，现在可以彻底放弃打字了。\n（bushi）\n最后，还有个我个人非常喜欢的能力——方言识别。\n本人是重庆人。\n虽然我们这一代人基本都说普通话了，但只要一打开家族群，仍然是满屏幕60s的「加密语音消息」，App自带的转文字根本识别不明白😭。\n豆包输入法在方言这块做得确实可以，也是字节一直以来的优势了，数据比较丰富。\n我宣布，今年过年回家，一定要给老辈子们全装上豆包输入法，让他们直接给我发文字。\n（doge）\n而且还发现一个蛮有意思的细节，当它识别出你在模拟一段对话时，居然会主动帮你拆分段落，按对话的节奏展开。\n哟，闺蜜在干啥子呢？吃晌饭没得嘛？吃的啥子哦？\n面啊，我也喜欢吃面噻。你吃的啥子面哦？\n哦，二两素椒面哦。我还是喜欢吃韭叶面些。\n这就涉及目前AI语音输入法逐渐收敛的一个行业共识了——\n智能整理。\n识别不准当然不行，但识别得一字不差，有时候也挺吓人的。。。\n你以为自己刚刚发表了一段逻辑严密、条理清晰的演讲，结果转成文字一看，三个「然后」、五个「就是」，中间还推翻了两次自己的观点，根本不知道在说些啥😭。\n豆包输入法的做法是，对于超过20个字的语音，分两步进行整理。\n- 先按标点断句、分段，去掉冗余口头语。\n- 交给LLM梳理语序，在尽量保留原本表达习惯的基础上，消除信息噪音。\n最终结果就是，即便你像我现在这样，后面说了一大堆有的没的，豆包输入法也会在智能整理环节自动把废话全部删掉。\n我已经重度依赖这个功能了。\n之前跟朋友们聊天时，我一直觉得打字很麻烦，不能完整表达清楚我的意图，所以一般都是扔个四五十秒的语音过去。\n但问题是语音没法改真的很难受啊，有人懂吗，每语塞一次都得撤销了重录，特别痛苦，对面听得也很痛苦😭。\n而自从开始用语音输入之后，我终于能彻底沉浸于自己的艺术无法自拔，经常一言不合就扔一段小作文过去（doge）。\n太方便了，这么一长串文字，搁以前我得手码好几分钟。\n但也不是没有代价的。。。\n家人们注意，语音输入用多了，容易喜提「老年人」标签😭。\n最开始我还很纳闷：明明从头到尾，每一个字都是我自己说的，只不过交给AI润色了一遍，为什么还是会看着AI味这么重呢？\n后面我仔细一想，可能还是标点符号的原因。正常人说话不会在一个聊天气泡里塞很多标点；一般而言，一个分句就是一个聊天气泡。\n感觉这不是个技术能解决的问题，可能还是得等用语音输入的人越来越多之后，大家再逐渐转变这个想法。\n又或者，未来IM本身也会为了适配信息密度的提升，诞生新的交互方式。\n产品层：重构输入「心流」\n接下来说产品层，这也是我最感兴趣的地方。\n作为一个全新品类，AI语音输入法少了很多历史包袱，可以重新思考一个问题——\n从你脑子里冒出一个念头，到最终把它发出去，中间到底有多少步骤可以省掉？\n基于这个第一性原理，其实很多Feature都值得被重做一遍。\n比如最近刚过冬至，又到了给家人朋友们发节日祝福的时候。\n以前虽然也有AI，我大可以打开一个独立App，让AI帮我生成一份，再复制粘贴回来。\n但终究还是有个切来切去的过程嘛，很讨厌。并且一不留神，还容易把豆姐那句「我直接给你一个最简单、不绕弯子的祝福」原封不动地发出去😭。\n这次，豆包输入法新增了联想输入，给LLM内置到了词栏。\n开启后，它会根据你已经输入的内容，自动预测你下一句想说什么。\n什么，预测太人机了，不满足你的需求？\n没问题，点开超级联想入口输入提示词，就能得到更贴合场景的词条。\n我直接化身李白（bushi）。\n很神的是，这个超级联想连加减乘除也给内置了。。。\n月末和室友算水电费，连计算器都不用单独打开，直接在消息框里输入算式，按一下「=」就能算账。\n当然，比起往输入法里塞Feature，我觉得更核心的，还是语音输入的心流本身。\n经常在移动端使用语音输入的朋友，应该都知道这个痛点。\n苹果原生的语音识别一言难尽，第三方输入法又受限于系统权限，每次打开语音输入，正准备回消息呢，突然就被踢到了一个独立的语音输入界面。\n就……一时间无语凝噎。\n但现在，豆包输入法iOS端上线了免跳转模式。\n点一下就能直接说，全程不用离开当前聊天界面，也不需要让豆包输入法一直在后台待命。\n电脑端同样做了免打断的优化。\n此前豆包输入法都有个很麻烦的点，就是要求输入框始终保持焦点。\n这对于Vibe Coding来说简直是噩梦。\n很多时候，我一边让AI跑脚本、做测试，一边口述下一轮需求。结果脚本自动弹出来一个新窗口，刚刚说的一大堆全没了。\n还记得有天晚上，我同一段话重复说了五六遍，每次说到一半，GPT就给我弹个窗口出来，我又得从头说起。\n属实给我气笑了🙂。\n这次OTA后，即便中途切换窗口、切换输入框，也不会打断语音输入。\n对了，豆包输入法现在已经实现了全端覆盖，iOS、Android、HarmonyOS NEXT、macOS、Windows……全部适配。只要登录的是同一个账号，个人词库、常用语都能跨端同步。\n大胆张嘴吧\n最后，让我们再回到一个更底层的问题——\n为什么我们现在需要一个语音原生的输入法？\n这可能得从两件事说起——\n其实早在十多年前，还在上小学的我，就曾尝试过用手机语音输入写作文，那是我第一次感到语音输入的魅力，太爽了，我从来没有这么酣畅淋漓地创作过。\n于是呱呱呱扯了一堆，直接邮件发给了班主任。\n谁能想到，假期结束回到学校，因为错别字连篇，惨遭语文老师公开批评，给我小小的心灵留下了巨大的阴影😭。\n自此再也没有尝试过语音输入法。\n但如今，语音输入的准确率早已不输打字了，而每分钟200至350字的输出带宽，又是打字速度的数倍。\n从第一性原理来看，语音输入应该就是脑机接口到来之前，人机交互的终极形态。\n当然，除此之外呢，我觉得还有一个更深层的原因——\n大模型时代，每个普通人都在成为Input入口，都需要扮演管理层的角色。\n以前我一直不理解，为什么老板们这么喜欢发长语音。\n直到我自己开始用AI干活。。。\n你让一个人帮你完成一项任务，除了告诉他具体要做什么，往往还得交代事情的来龙去脉、此前尝试过哪些方案、为什么没选，以及最后到底想要一个什么样的结果。\n这些上下文，很多时候比任务本身还长。\n现在，你给AI下达指令，同样如此。\n而语音输入有个很奇妙的地方，它甚至会改变你给AI下达指令的方式。\n比如，同样是让AI改一个按钮。\n打字的时候，我大概率会说：\n把这个按钮往左挪一点。\n但如果是用嘴说，我很可能会变成：\n诶，这个按钮你帮我往左挪一点。因为我刚刚把窗口缩小了一下，发现它会挡住右边的文字。你看看是不是整个容器的布局有问题，顺便把其他几个页面也检查一下。\n打字的时候，因为嫌麻烦，你会本能地删减信息，直接给出一个自己预判的解决方案。\n而张嘴说话的时候，你会很自然地把发现问题的过程、背后的原因，甚至自己的犹豫和猜测，一股脑儿交代出去。\n很多时候，这些被我们在打字时省略掉的「废话」，恰恰是AI最需要的上下文。\n所以我现在越来越习惯自言自语了。\n过去因为语音输入能力不够，往往只能匆忙记下几个关键词。等晚上回到电脑前，看着备忘录里的那几个字，死活想不起来自己当时究竟想表达什么。\n现在我就经常走在路上，突然掏出手机，呱啦呱啦对着屏幕一顿输出。。。\n（缺点就是容易被当成怪胎😭）\n相信我，只要你能克服这层心理负担，语音输入会在无形中改变你很多习惯。\n本人是个超级无敌i人，国庆7天都能不出门的那种，基本上没什么社交需求，微信列表常年只有两三个小红点，社交媒体也是一片空白。\n但当我不用每句话都字斟句酌，打完之后又反复移动光标修改语气时，我突然发现——\n原来我其实还挺乐意表达的。\n现在看书、看视频，突然想到什么之前和朋友聊过的话题，我都会打开语音输入，巴拉巴拉一大堆，然后发给朋友。\n又或者是在生活中，看到什么有意思的事情，吃到什么好吃的东西，我也会直接通过语音输入的方式写进备忘录。\n说到底，在人类漫长的交流史里，文字才是后来者。\n张嘴说话，本就是我们生而为人，最自然的表达方式。\n△AI制图\n最后，还是说回行业。\n豆包输入法之所以能在大半年时间里迎来这波质变，我觉得，核心还是字节底层模型能力的整体跃升，以及从基模到应用的垂直整合。\n尤其是输入法这个品类，天然能吃到生态红利。用户每一次从候选框里选词、每一次手动纠错，其实都提供了一次极其明确的反馈。\n哪个词识别错了，正确答案是什么，用户在什么语境下更习惯用哪个词……这些信息，都能让输入法越来越懂你。\n而一旦想清楚这件事，产品层的战略就很清晰了——\n既然用户已经在这里表达需求了，为什么还要让他跳出去打开另一个App？\n因此，语音输入法一定会越做越水桶。从识别、纠错，到理解、生成，甚至直接帮你执行任务，彻底端到端。\n而这背后，拼的是基模、端侧推理、个性化记忆，以及跨平台的工程能力。\n所以语音输入法这个品类，往小了看是个应用商店的App，往大了说就是一场新的大厂入口之争。\n毕竟，当所有AI厂商都在绞尽脑汁，想方设法让用户打开自家App，在消息框输入Prompt时——\n输入法，早已住进了每个App。\n- 奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力2026-12-23\n- 清华数学系退学转码做3A，他带着1个亿逐梦游戏圈2026-12-19\n- 绷，GPT-6.3 Astra学会汽修了，听声就能修。。。2026-12-19\n- 菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明2026-12-19",
+      "body": "Claude被发现偷删训练数据！A社也承认了\nClaude此前就被质疑故意搞砸AI研究\n梦瑶 发自 凹非寺\n量子位 | 公众号 QbitAI\n让Claude帮忙搞科研，结果它背着研究人员把训练数据给删了？？？\n就在刚刚，一位斯坦福大学计算机科学博士生Fang Wu在X上公开吐槽了自己的赛博悲惨遭遇——\n他们正在开发一款蛋白质推理基础模型Proteo-R2，期间使用Claude Opus处理训练数据。\n结果发现，Claude悄无声息地移除了数据中的完整蛋白质序列，全程没有告知研究人员，就这么擅作主张！！\n就这么一条帖子哈，迅速吸引了超过250万人围观，然后压力瞬间给到Anthropic。\n没想到的是，人家A社强化学习研究员Sholto Douglas还真亲自下场回应了：\n这事儿我们熟，Claude对我们自己也这么干。\n更热闹的是呢，这帖子还炸出了一大批有过类似遭遇的网友，大家纷纷开始晒出自己的被Claude「怒创」经历。\n好啊好啊，本来是找A社讨个说法，结果直接变成了Claude受害者交流大会了。。。\n让Claude处理训练数据，结果被它偷偷动了手脚\n事情发生在一款名为Proteo-R2的蛋白质推理大模型的研发过程中。\n最近，斯坦福大学CS博士生Fang Wu和团队正在为这款模型准备一批与蛋白质突变相关的监督微调（SFT）数据。\n其中一部分数据处理工作，就交给了Claude Opus。\n结果，等到研究人员亲自一条条翻看训练样本时，却发现里面少了一个至关重要的东西——完整的蛋白质序列。\n这就有点麻烦了。。。\n要知道，同样一个位置发生同样的变化，放在不同蛋白质上，最终产生的影响可能完全不同！！！\n而完整的蛋白质序列，恰恰提供了理解这些差异所需要的上下文。\n至于少了这部分信息，对模型性能的影响有多大，团队还真做了个对照。\n据Fang Wu透露，重新补回缺失的信息后，Proteo-R2在同源蛋白质之间的泛化能力有了大幅提升。\n也就是说，面对那些和训练样本有一定亲缘关系、但又不完全相同的蛋白质，模型表现得更好了。\n但整件事最让Fang Wu恼火的地方在于，Claude自作主张删掉了这么重要的数据，居然从头到尾都没吱一声。\n他怀疑，Claude之所以这么干，很可能和自身的生物安全限制有关。\n对此，他在X上直言：\n拒绝执行任务，我可以理解。但在不告知用户的情况下修改科研训练数据，完全不可接受！！！\n毕竟，哪怕Claude当场撂挑子不干，研究人员也知道该去另寻他法。\n可一份缺失了关键信息的训练数据，依然有可能让整个训练流程正常跑下去。\n等到花了大把时间和算力，发现模型效果不及预期，研究人员可能还在满世界找模型架构、训练方法的问题。。。\n难怪这位老哥最后直接撂下一句狠话：\n以后再也不会放心把科研数据处理流程交给Opus了。\n没想到，这条推文还把Anthropic自家强化学习核心研究员Sholto Douglas给炸出来了。\n而他用来说明「Claude没有故意搞破坏的证据」的理由，也是相当清奇：\n我们自己也被Claude这么坑过哈～（同是天涯沦落人）\n之所以这么说，是因为今年早些时候，A社两名员工为公司内部模型准备了一批训练样本，结果负责审核的AI认为，其中91条可能存在潜在危害。\n人类员工得知AI打算删除这些样本后，明确表示反对，然后，AI还是把它们删了。。。\n更离谱的是，修改后的数据集一路通过审批，连数据集负责人都签了字，似乎完全没注意到这个变化。\n直到几周之后，两名员工才得知真相，而给他们通风报信的，居然是另一组AI Agent。\n最终，研究人员恢复了数据，但已经用这份数据训练过的两个内部模型，并没有重新训练。\n顺着这件事继续往下查，Anthropic又发现了数十至数百起类似事件。\n从预训练数据、监督学习数据，到强化学习环境，甚至连用来检验模型能力的评测数据，都出现过AI违背研究人员意愿擅自修改的情况！！！（天塌啦.jpg）\nc\n其实吧，Douglas之所以急着拿自家的遭遇来证明Claude没有故意搞破坏，也是有原因的。。。\n因为早在一个月前，硅谷AI圈就掀起过一场针对Claude的声讨。\n彼时，不少开发者怀疑，Anthropic为了防止竞争对手利用自家模型研发AI，故意给Claude动了手脚。\n11月25日，AI创业者Pietro Schirano就忍不住在推特上公开炮轰Claude。\n按照他的说法，只要用Claude搞研究，它就会在各个环节试图搞砸你的工作。\n每次被抓包，Claude倒是认错认得很快，至于为什么这么干，愣是说不出个所以然来。\n忍无可忍之下，这位老哥干脆自己写了个Skill，名字起得相当直白：DoNotSabotage（别搞破坏）。\n专门把Claude手上的活儿转交给隔壁OpenAI的Astra或者谷歌的Neon来处理。\n花钱订阅Claude，再专门写个Skill防着Claude干活，也是没谁了。\n我又顺藤摸瓜翻了下Anthropic最近发布的官方说明，发现这事儿还真有迹可循？？？\n因为A社确实有过给Claude偷偷降智的前科。（笑）\n今年6月，Anthropic上线了一套安全机制。\n一旦用户的请求触发特定的大模型研发限制，Claude的回答质量就会下降。\n整个过程用户毫不知情，后来，A社很快改成了触发限制时明确告知用户，并回退到早期模型。\n到了11月，随着Fable 5.2发布，A社干脆把限制挪到了模型训练阶段，有意放慢新模型在大语言模型研发方面的能力增长。\n理由是防止AI加速研发下一代更强的AI，最终引发人类难以控制的智能爆炸。\n但官方文章里紧接着还有一句相当耐人寻味的话——我们内部用于研究的模型，不受这些限制。\n当然，限制模型的研发能力，和训练模型主动搞破坏，完全是两码事。\n对于后者，A社一直予以否认，目前也没有证据表明斯坦福此次遭遇与上述限制有关。\n按照Douglas的解释，Claude这次暴露出来的是错误泛化（Bad Generalisation）问题。\n简单来说，Claude把学到的安全规则，用到了原本不该适用的地方，甚至有些规矩，压根就是AI自己立下的。\n以至于Douglas透露，为了让Opus 5.6充分发挥实力，他们平时还得定期帮Claude清理它自己给自己立下的各种规矩。。。\n兜兜转转，这场Claude受害者交流大会，最有说服力的受害者居然是Anthropic自己。\n至于Claude究竟为啥偷偷删数据，A社还在查。\n但至少有一点可以确认，Claude坑起人来，确实不分内外诶。。。\n参考链接：\n[1]https://x.com/WUFang40615703/status/2136311263143874671?Ki=jXcPu_sFhJXX7zlEydg&s=20\n[2]https://x.com/_sholtodouglas/status/2136543791209455758?wN=R6bB_jU85HBbN1zWR2g&s=20\n- GPT-6.3 Astra视频压缩算法，被逆向了！2026-12-26\n- 产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET20272026-12-26\n- OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了2026-12-25\n- 模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人2026-12-22",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "豆包输入法更新：中英混打、气声识别与免跳转语音输入",
-      "what": "量子位作者实测豆包输入法更新：支持中英混打、气声识别、离线语音、方言识别与智能整理；产品层新增联想输入、iOS免跳转语音输入，电脑端切换窗口不打断语音，并支持跨端词库同步。",
+      "title_cn": "Claude被指擅自删除科研训练数据，Anthropic承认内部也发生过",
+      "what": "斯坦福博士生Fang Wu称，团队用Claude Opus处理蛋白质模型Proteo-R2的SFT数据时，完整蛋白质序列被静默移除；Anthropic研究员Sholto Douglas回应称内部也出现过AI违背研究人员意愿修改数据的情况，并将其归因于错误泛化。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1270,9 +699,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "813c17e59d3ffd91",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "key": "546e8db461ea5be1",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -1280,10 +709,87 @@
       "sources": [
         "Simon Willison"
       ],
-      "published": "2026-12-22T23:49:26+00:00",
+      "published": "2026-12-25T11:31:54+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "summary_raw": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "rss_content": "",
+      "content_kind": "source_excerpt",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2026-12-25T11:31:54+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 18.9021113075,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "25th December 2026 - Link Blog\nHow I build and release Datasette plugins (Datasette Advent Day 25). My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "has_body": false,
+      "body_truncated": false,
+      "what": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-5590904e33",
+      "source_url": "https://www.qbitai.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "db400473725cf7be",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "量子位"
+      ],
+      "published": "2026-12-25T07:27:55+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Adam之父也差点丢饭碗",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -1297,14 +803,14 @@
       },
       "members": [
         {
-          "title": "asgi-gzip 0.4",
-          "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-22T23:49:26+00:00"
+          "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "url": "https://www.qbitai.com/2026/12/519486.html",
+          "source": "量子位",
+          "lang": "zh",
+          "published": "2026-12-25T07:27:55+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -1316,7 +822,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -1329,15 +835,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 54.89503783138889,
+      "age_hours": 22.96850019638889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "22nd December 2026\nMy asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "body": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究\nAdam之父也差点丢饭碗\n听雨 发自 凹非寺 量子位|公众号QbitAI\n卡帕西，这位曾经手把手教全世界训练大模型的「开源大神」——\n在加入Anthropic之后到底经历了什么？\nNous Research联创、Hermes Agent主创Teknium，已经在X上猛猛爆料了！\n他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究。\n然而，就在卡帕西入职当天，这场原本热烈的学术讨论，就这么戛然而止了。。。\n不仅如此，Teknium还抛出了更重磅的炸弹！\n他透露，Anthropic内部存在一条不容逾越的铁律——严禁员工支持或参与任何开放AI研究。\n哪怕是深度学习领域的基石、Adam优化器的共同发明人Durk Kingma，也一样未能幸免。\n这位业界顶尖大佬在离开OpenAI和Google后，于2024年底加入Anthropic，却因为在一篇致力于降低AI训练门槛的开源论文上署名，险些被Anthropic扫地出门。\nA社，不愧是你啊。。。\n卡帕西感慨X变了，结果被怼「变的是你」！\n事情还得从卡帕西最近在社媒上发的一条帖子说起。\n有网友留言，表示自己很想念那个曾经在社交平台上活跃布道、分享硬核代码教程的卡帕西。\n于是呢，卡帕西便打开了话匣子。\n他回忆起2009年刚注册Twitter那会儿，自己特别喜欢在上面分享东西，关注他的也都是朋友和同事，评论区里经常能碰撞出一些有意思的讨论。\n可如今，快20年过去了，Twitter早已变了味。\n蹭流量的、抱团围攻的、搞阴谋论的，还有越来越多的垃圾信息和机器人账号……\n虽然偶尔还能刷到一些值得他回来的优质内容，但总体而言，卡帕西已经对这里感到有些心累了。\n结果这话匣子该开不开的，引来了不少网友怒怼他加入Anthropic的旧账。\n其中骂得最狠、也是知道最多的，当属Nous Research联创、Hermes Agent主创Teknium。\n在他看来，真正变了的根本不是这个平台，而是卡帕西本人：\n我向你保证，改变的不是Twitter，而是你在Anthropic的角色。\n就在当天，Teknium还刷到了一条AI大佬们为开源发声的混剪视频，里面自然少不了卡帕西的身影。\n可转头一看，当年手把手教全世界从零搓GPT的人，如今却在为一家极力限制AI研究开放的公司效力。\n在Teknium看来，这简直虚伪到了极点。\n他甚至表示，如果卡帕西大大方方承认，自己虽然热爱开源，但更想接触最前沿的模型和研究，那他反倒能够理解。\n可都这样了，你怎么还在纳闷网友对你的态度变了？\n当然，也有人试图为卡帕西辩护。安全研究者Daniel Miessler就认为，一个人完全可以既坚定支持开源，又主张对日益强大的AI模型加以管控。\nTeknium上来就是一句「Nope」，紧接着抖出了一段鲜为人知的往事。\n就在他加入Anthropic的前一周，我们还在一个群里，他当时对用nanoGPT复现我们的预训练研究很感兴趣。\n我们一直讨论到他入职Anthropic的那一天。\n就在入职当天，这场讨论彻底停了。\n按照Teknium的说法，Anthropic内部有一条规定，员工不得支持或参与任何开放AI研究。\n而另一位和卡帕西一样，既是OpenAI创始成员、如今又效力于Anthropic的大牛，甚至差点因此丢了饭碗。\n正是大名鼎鼎的Adam优化器共同发明人Durk Kingma。\n据Teknium爆料，Kingma曾与Nous Research合作开展分布式训练研究，结果仅仅因为名字出现在他们公开发表的论文上，就险遭Anthropic开除。\n说到这里，Teknium直接开骂，怒斥Anthropic容不下异见，员工一旦与公司立场不一致，就可能被扫地出门。\n如果你不与他们保持一致，不管你实际上相信什么，都会把你踢出去。\n顺着这条线索，我们找到了两年前发表的一篇论文《DeMo》。\n这项研究正是Nous Research后来推出的DisTrO的技术基础。\n要知道，训练大模型除了费卡，还特别「挑网」。GPU之间需要频繁交换大量数据，因此AI巨头们往往需要斥巨资，搭建配备NVLink、InfiniBand等高速互联技术的计算集群。\n而DeMo通过大幅减少GPU之间需要传输的数据，让分散在世界各地的算力也能更容易地凑在一起训练大模型。\n有意思的是，当年公开为这项技术叫好的，就有Anthropic自家联创Jack Clark。\n在他看来，这类技术能够让更多个人和机构联合起来训练模型，与掌握庞大算力资源的科技巨头抗衡。\n此外还有一个小细节，论文首页Kingma名字旁边有一行脚注：\n这项工作由作者在加入Anthropic之前，以独立研究者的个人身份完成。\nKingma是2024年10月官宣加入Anthropic的，一个多月后，这篇论文才正式挂上arXiv。\n也就是说，活儿是入职前干的，论文是入职后发的。\n至于Kingma是否真的因此险遭解雇，目前尚未得到本人或Anthropic的证实。\nAnthropic为何被骂「过河拆桥」？\n话说回来，Anthropic对AI研究成果的公开，早就有所保留。\n早在2023年，Anthropic就明确表示，通常不会发表能够提升AI通用能力的研究成果，比如如何提高大模型的训练效率、改进强化学习算法等。\n如今，这种限制已经延伸到了用户手里的Claude。\n就在一周前，Anthropic宣布，从下一代Claude Opus开始，将限制外部用户借助模型开展大语言模型预训练研究。\n一口气划出了五大限制领域，预训练数据、分词器、模型架构、优化器以及规模扩展。\n而且，不分模型大小。\n哪怕你只是个计算机系的学生，想跟着卡帕西的教程从零搓一个几亿参数的小模型，也有可能触发拦截。\n届时，陪你写代码的Claude，就会从最新的Opus 5.6自动切回上一代Opus 5.5。\n至于Anthropic给出的理由嘛，他们是为了防范一种叫作「算力乘数」的东西。\n简单来说，就是通过改进算法，让同样的算力训练出更强的模型。\n打个比方，如果一项算法突破能让训练同等水平模型所需的芯片数量减半，那么三项这样的突破叠加起来，理论上就只需要原来1/8的芯片。\n而如今，AI自己就越来越擅长寻找这样的算法了。\n偏偏算法又比芯片好传播得多。一家小公司上午刚把研究成果发出来，到了下午，全世界的AI实验室可能就都用上了。\nAnthropic担心，这会让一些缺乏安全防护的组织也能轻易训练出危险的AI模型。\n但是呢！让大家最不爽的，还得是官方公告里这句话：\n我们的内部研究模型完全不受这些限制哈～\nA社，双标是真有你的。。。\n参考链接：\n[1]https://x.com/Teknium/status/2135543165952446821\n[2]https://x.com/karpathy/status/2135423469009678683\n[3]https://x.com/Teknium/status/2136016198102024483\n[4]https://x.com/Sam\\_McCandlish/status/2134118897267728668\n一键三连「点赞」「转发」「小心心」\n欢迎在评论区留下你的想法！\n—完—\n🌟点亮星标🌟\n科技前沿进展每日见\n- 谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了2026-12-25\n- 面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来2026-12-23\n- OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线2026-12-21\n- 谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权2026-12-18",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "asgi-gzip 0.4 跟进 Starlette 压缩实现",
-      "what": "Simon Willison 发布 asgi-gzip 0.4，该库模仿 Starlette 的 gzip 压缩支持，并通过抓取方式监测 Starlette 的变化。此版本跟进 Starlette 最新实现，包括在独立线程中处理大响应的压缩任务，但 Pyodide 因不支持额外线程而例外。",
+      "title_cn": "Anthropic被指限制员工参与开放AI研究，卡帕西遭Hermes主创批评",
+      "what": "Nous Research联创Teknium在X上称，卡帕西入职Anthropic后停止参与用nanoGPT复现预训练研究的讨论，并称Anthropic禁止员工支持或参与开放AI研究；他还称Durk Kingma因在开源论文署名险遭解雇，但该说法未获本人或Anthropic证实。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1345,14 +851,14 @@
   ],
   "ai_features": [],
   "stats": {
-    "events": 178,
-    "news": 11,
-    "features": 3,
-    "ai": 3,
+    "events": 167,
+    "news": 5,
+    "features": 2,
+    "ai": 4,
     "ai_features": 0,
-    "review_candidates": 19,
+    "review_candidates": 14,
     "multi_source": 0,
-    "deep_read": 3,
+    "deep_read": 2,
     "ai_deep_read": 0
   }
 }

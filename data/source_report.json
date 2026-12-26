@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T06:42:14.025281+00:00",
+  "checked_at": "2026-12-26T06:25:06.707731+00:00",
   "sources": [
     {
       "id": "youtube-gmtk",
@@ -15,18 +15,18 @@
       "name": "GDC",
       "platform": "YouTube",
       "url": "https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ",
-      "state": "degraded",
-      "count": 5,
-      "detail": "公开入口返回 HTTP 503；使用公开频道页标题候选，精确发布日期未知，未获取字幕"
+      "state": "error",
+      "count": 0,
+      "detail": "公开视频页未返回可识别的视频列表"
     },
     {
       "id": "youtube-sakurai",
       "name": "Masahiro Sakurai on Creating Games",
       "platform": "YouTube",
       "url": "https://www.youtube.com/@sora_sakurai_en",
-      "state": "degraded",
+      "state": "ok",
       "count": 4,
-      "detail": "公开入口返回 HTTP 503；使用公开频道页标题候选，精确发布日期未知，未获取字幕"
+      "detail": "官方 Atom 元数据；未获取字幕，需观看后再编入精选"
     },
     {
       "id": "website-tencent-institute",
@@ -114,9 +114,9 @@
       "name": "Steam · Slay the Spire",
       "platform": "steam",
       "url": "https://store.steampowered.com/news/app/646570/",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取正常，共检查 20 条，收录 1 条；早于最近 72 小时 19 条；本轮最新原文日期 2026-12-23（北京时间）"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取正常，共检查 20 条，收录 0 条；早于最近 72 小时 20 条；本轮最新原文日期 2026-12-23（北京时间）"
     },
     {
       "id": "steam-dead-cells",
@@ -223,8 +223,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "state": "ok",
-      "count": 3,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 3 条候选"
+      "count": 1,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -232,8 +232,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamesindustry.biz/feed",
       "state": "ok",
-      "count": 6,
-      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 6 条候选"
+      "count": 3,
+      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 3 条候选"
     },
     {
       "id": "web-9667abeb70",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 174,
-    "deduplicated": 174,
-    "retained": 174,
+    "raw": 163,
+    "deduplicated": 163,
+    "retained": 163,
     "restricted_withheld": 0
   }
 }
