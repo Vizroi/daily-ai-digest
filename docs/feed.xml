@@ -4,88 +4,110 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 7 条，策划精选 1 篇，AI 快讯 2 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 6 条，策划精选 3 篇，AI 快讯 3 条，AI 精选 1 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 14:16:59 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:11:10 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>《逃离塔科夫》第二赛季“UNTAR”之手上线，竞技场0.7.0同步更新</title>
-  <link>https://www.gcores.com/articles/224044</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5588f0f46e85b762b9ae27a7</guid>
-  <pubDate>Sat, 26 Dec 2026 11:12:53 +0000</pubDate>
+  <title>肉鸽机制与中小团队内容产能：模块化复用及设计陷阱</title>
+  <link>https://www.gameres.com/901204050.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-851516b6c5f298b717f910e5</guid>
+  <pubDate>Mon, 28 Dec 2026 06:02:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Battlestate Games发布《逃离塔科夫》大型更新，开启第二赛季“UNTAR”之手，新增地图“尽头”、Boss“Povodyr”、FAMAS与G3等武器及GPS定位、弹匣动画等机制；《竞技场》0.7.0新增两张地图、光照优化与武器任务。</p><p><small>来源：<a href="https://www.gcores.com/articles/224044">机核</a></small></p><p><small>原文发布：2026-12-26 19:12（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>文章摘要指出，中小游戏团队面临内容消耗与产能之间的剪刀差，肉鸽机制可通过模块化复用提升内容利用率，同时需要规避设计陷阱，走差异化路径。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gameres.com/901204050.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-28 14:02（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《碧蓝航线》2026港区冬日快闪收官，年末版本同步上线</title>
-  <link>https://www.gcores.com/articles/224049</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ed2aec420f9199c23e87854a</guid>
-  <pubDate>Sun, 27 Dec 2026 02:00:00 +0000</pubDate>
+  <title>合作增量游戏《给地球剥皮》推出试玩Demo</title>
+  <link>https://www.gcores.com/articles/224104</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7523a998584dfb62b086ddc5</guid>
+  <pubDate>Mon, 28 Dec 2026 05:48:20 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《碧蓝航线》2026港区冬日快闪上海站（12月18日至20日）与广州站（12月25日至27日）已结束，现场设互动打卡、舰船建造小游戏、COSER互动与周边首发；线上年末版本第一弹于12月16日上线，第二弹与「宿舍计划」新成员约克城Ⅱ于12月24日维护后加入。</p><p><small>来源：<a href="https://www.gcores.com/articles/224049">机核</a></small></p><p><small>原文发布：2026-12-27 10:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>由kohlgames开发的合作增量游戏《给地球剥皮》现已推出试玩Demo。玩家以第一人称从徒手剥草皮起步，逐步购买更大工具，最终剥下整颗星球；支持1-4人在线合作与语音聊天，剥过的地方不会重置。</p><p><small>来源：<a href="https://www.gcores.com/articles/224104">机核</a></small></p><p><small>原文发布：2026-12-28 13:48（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>机核核周报：游戏产业报告与多款游戏动态</title>
-  <link>https://www.gcores.com/radios/223718</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-4ca0bdd1db7f6ce52b680a28</guid>
-  <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+  <title>索尼更新PlayStation隐私政策，确认可能用玩家信息训练AI</title>
+  <link>https://www.gcores.com/articles/224079</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b69f932cd4d8cc9332d9f873</guid>
+  <pubDate>Mon, 28 Dec 2026 01:10:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核《核周报》12月26日一期汇总本周游戏要闻，包括《2026年中国游戏产业报告》发布、《命运：群星》将于2027年2月22日停服、《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」官宣、Xbox与Skydance扩大合作、《塞尔达传说》真人电影预告公开及白金工作室Project G.G.开发暂停等。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/radios/223718">机核</a></small></p><p><small>原文发布：2026-12-26 23:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>索尼互动娱乐更新PlayStation全球隐私政策，明确可能使用用户个人信息开发与训练人工智能和机器学习模型。新版政策于2026年9月29日生效，但索尼直到本月下旬才邮件通知玩家。政策未说明具体哪些数据用于训练，也未提供退出AI训练的专门选项。</p><p><small>来源：<a href="https://www.gcores.com/articles/224079">机核</a></small></p><p><small>原文发布：2026-12-28 09:10（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Bulkhead CEO谈脱离腾讯独立后的开发取舍</title>
-  <link>https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-55fc9fdcbde95272d90daa41</guid>
-  <pubDate>Sat, 26 Dec 2026 11:55:00 +0000</pubDate>
+  <title>《Hollow Mire》公布：1950年代英格兰黑色悬疑游戏</title>
+  <link>https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f167107a2443e9a2e55b5a81</guid>
+  <pubDate>Mon, 28 Dec 2026 07:10:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026</small></p><p>GamesIndustry.biz回顾2026年3月对《Wardogs》开发商Bulkhead CEO Joe Brammer的采访。他表示脱离腾讯独立后，团队可以按现实规模设定目标，不必为他人拉动增长，而是以玩家为评判者、所有者和投资者，专注产品与用户。</p><p><small>来源：<a href="https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026">GamesIndustry</a></small></p><p><small>原文发布：2026-12-26 19:55（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Solve Mysteries in a World Inspired by 1950s England in This Heavy Rain-Like Noir Thriller</small></p><p>80.lv 介绍 Mowlo Games 的黑色悬疑游戏《Hollow Mire》：玩家扮演战地记者 John Rowe，在1950年代英格兰西部乡间庄园寻找失踪妻女，并调查精神病院失踪病人案；游戏含手绘场景、黑色配乐、战争闪回与8种结局，现已提供试玩。</p><p><small>来源：<a href="https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/">80.lv</a></small></p><p><small>原文发布：2026-12-28 15:10（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>2026全球游戏市场达2169亿美元，GTA 6领跑美国销量</title>
-  <link>https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-aefca5b6c38a85d17a74c1b3</guid>
-  <pubDate>Thu, 24 Dec 2026 12:47:00 +0000</pubDate>
+  <title>《剑隐侠踪录》定档2027年1月20日公测，三端互通</title>
+  <link>https://www.gcores.com/articles/224103</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6fb6fe53f6ca070caabd744d</guid>
+  <pubDate>Mon, 28 Dec 2026 05:41:13 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Global Games Market Value Stands at $216.9B, GTA 6 Is the Biggest Title of 2026 &amp; More</small></p><p>80.lv援引GamesIndustry.biz年度信息图：2026年全球游戏市场价值2169亿美元，移动端占56%，PC与主机各占22%；美国销量榜由GTA 6居首，Steam销量榜与好评榜则多为独立或小众作品。</p><p><small>来源：<a href="https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more/">80.lv</a></small></p><p><small>原文发布：2026-12-24 20:47（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>快哉风工作室宣布武侠RPG《剑隐侠踪录》将于2027年1月20日开启安卓、iOS、PC三端互通公测，开放四大门派、策略回合制战斗、新侠客与新区副本，并下调战令价格与战斗难度。</p><p><small>来源：<a href="https://www.gcores.com/articles/224103">机核</a></small></p><p><small>原文发布：2026-12-28 13:41（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Blender贴花工具Decal Control发布，改善曲面投影拉伸</title>
-  <link>https://80.lv/articles/handy-blender-tool-for-better-surface-decals/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a5ee48ee71597098047d5dbb</guid>
-  <pubDate>Thu, 24 Dec 2026 12:39:00 +0000</pubDate>
+  <title>GamesIndustry回顾2026：年长玩家市场增长与行业忽视</title>
+  <link>https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-bd61a009972336efebd84604</guid>
+  <pubDate>Sun, 27 Dec 2026 16:12:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Handy Blender Tool For Better Surface Decals</small></p><p>Jesse Miettinen发布Blender工具Decal Control，在着色器层面处理贴花投影拉伸与变形问题。贴花无需UV、投影几何体或修改器，可像贴纸一样拖拽放置并自动贴合表面，支持旋转缩放、节点组管理与移除。</p><p><small>来源：<a href="https://80.lv/articles/handy-blender-tool-for-better-surface-decals/">80.lv</a></small></p><p><small>原文发布：2026-12-24 20:39（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：The rise of the grey gamers | Best of 2026</small></p><p>GamesIndustry.biz回顾2026年6月关于年长玩家的报道：Newzoo市场情报总监Emmanuel Rosier在Nordic Game会议指出，40至60岁玩家增多，退休者更有钱，却少有人为他们做游戏；分析师Joost van Dreunen称行业长期追逐年轻男性受众，并引用美国40岁以上游戏市场从2022年190亿美元增至2030年430亿美元的预测。</p><p><small>来源：<a href="https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026">GamesIndustry</a></small></p><p><small>原文发布：2026-12-28 00:12（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>开放世界农场生存游戏《Echoranch》公布</title>
-  <link>https://80.lv/articles/this-open-world-farming-sim-looks-a-bit-like-arc-raiders/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-80280157b6a36de20742476d</guid>
-  <pubDate>Thu, 24 Dec 2026 12:14:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Open-World Farming Sim Looks a Bit Like ARC Raiders</small></p><p>WILDERTEK开发、XD发行的单人开放世界农场生存游戏《Echoranch》在PC Gaming Show: Most Wanted 2026亮相。玩家在地表猎取变异动物基因、培育产出稀有资源的生物，并在能量护盾下建农场、防御巡逻机器人，计划2027年进入抢先体验。</p><p><small>来源：<a href="https://80.lv/articles/this-open-world-farming-sim-looks-a-bit-like-arc-raiders/">80.lv</a></small></p><p><small>原文发布：2026-12-24 20:14（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>中国当代艺术场域中的电子游戏：1990—2020年作品梳理</title>
-  <link>https://docs.xpaidia.com/ficstruction/undo/contemporaryart</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2fc64225d170896623898ef9</guid>
+  <title>游戏设计中的时间：从时间感到时间循环</title>
+  <link>https://docs.xpaidia.com/ficstruction/undo/timeingamedesign</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c1140c9950dac4e9a406ff4a</guid>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong> · 常青阅读</p><p>叶梓涛梳理1990至2020年中国当代艺术中与电子游戏相关的作品，从冯梦波、郑国谷、曹斐到陆扬、佩恩恩、关子维、田晓磊，并尝试按游戏在作品中的角色分类，与西方同类实践对照。</p><p><strong>设计选择</strong><br>作者以艺术家访谈、网络资料和作品文本分析为方法，按2010年前后分两段，归纳游戏作为文化符号、材料、空间、容器等处理方式；正文为节选，分类与结语未完整呈现。</p><p><strong>策划视角</strong><br>可对照冯梦波用Mod介入引擎与关子维将作品直接上架Steam两种路径，考察艺术场域与游戏发行、玩家社群之间的边界如何变化。</p><p><small>来源：<a href="https://docs.xpaidia.com/ficstruction/undo/contemporaryart">叶梓涛 · 落日间</a></small></p><p><small>原文日期未标</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong> · 常青阅读</p><p>作者梳理游戏如何运用时间：时间感与沉浸、被规定的机制时间、暂停与菜单时间、由事件触发的世界时间，并分类讨论自我流逝、时间循环、时间轴回溯、与现实同步、交互驱动、倒流、平行宇宙、拉伸压缩和蒙太奇等时间玩法。</p><p><strong>设计选择</strong><br>作者以艺术史和电影中的时间处理为参照，区分游戏内时间、现实时间与时间感，再按时间机制类型列举作品，比较其设计取舍与体验问题。</p><p><strong>策划视角</strong><br>可研究：当游戏世界时间独立于玩家行动时，内容量与循环结构如何平衡？时间轴回溯类玩法为何容易退化为机关解谜？</p><p><small>来源：<a href="https://docs.xpaidia.com/ficstruction/undo/timeingamedesign">叶梓涛 · 落日间</a></small></p><p><small>原文日期未标</small></p>]]></description>
 </item>
 <item>
-  <title>北坡颜航谈AI芯片设计：2027年爆发预测与全链路方法</title>
-  <link>https://www.qbitai.com/2026/12/519644.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b7602dccf10d3eb4019f61d2</guid>
-  <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位对话北坡CEO颜航，介绍其开源Nex-IC系列半导体模型、覆盖芯片设计多环节的智能体任务验证，以及用公开说明书加专家规则和沙盒试错构建训练数据、本地化部署的做法。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519644.html">量子位</a></small></p><p><small>原文发布：2026-12-26 14:25（北京时间）</small></p>]]></description>
+  <title>从《黑神话：悟空》棍法与《CHEMISTRIS》算法看游戏特异性难题</title>
+  <link>https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a75a869ca0f7ebd1f1ae74bf</guid>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>作者以《黑神话：悟空》的劈棍、戳棍、立棍和《CHEMISTRIS》的化学反应消除规则为例，提出“特异性难题”与“特异性里程碑”，并归纳继承、借鉴、创造三条路径及灵感、取舍、苦工三个阶段。</p><p><strong>设计选择</strong><br>作者认为应把资源留给定义游戏身份的问题：继承成熟动作语法，借鉴相邻领域结构，创造新规则；《CHEMISTRIS》则坚持方程式定性定量准确，但为可玩性放弃原子排布与化学键模拟。</p><p><strong>策划视角</strong><br>可研究：如何判断一个开发难题属于游戏身份核心而非可舍弃的“漂亮废物”，以及“继承—借鉴—创造”的划分在具体项目中是否可操作。</p><p><small>来源：<a href="https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/">indienova 开发</a></small></p><p><small>原文发布：2026-12-25</small></p>]]></description>
 </item>
 <item>
-  <title>DeepSeek开放图片搜索API，支持局部区域检索</title>
-  <link>https://www.qbitai.com/2026/12/519626.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-fbbe0d255c7c51e64dfb4e81</guid>
-  <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
+  <title>如何制作关卡：游戏关卡设计的通用流程与取舍</title>
+  <link>https://book.leveldesignbook.com/process/overview</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-31e16bb3f9db1023808d52a1</guid>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong> · 常青阅读</p><p><small>原标题：How to make a level</small></p><p>《The Level Design Book》概述3D关卡设计的通用流程：前期规划、战斗设计（可选）、2D布局、3D白盒、脚本、灯光、环境美术与发布，并说明各阶段可按项目需求调整。</p><p><strong>设计选择</strong><br>作者主张按项目类型调整流程：多人或战斗地图需更多白盒与试玩，叙事关卡需更多脚本与美术迭代；并强调过早进入美术阶段会锁定设计错误。</p><p><strong>策划视角</strong><br>可研究：在小型独立项目中，哪些阶段可以合并或跳过，以及如何用试玩结果判断白盒阶段是否该结束。</p><p><small>来源：<a href="https://book.leveldesignbook.com/process/overview">The Level Design Book</a></small></p><p><small>原文日期未标</small></p>]]></description>
+</item>
+<item>
+  <title>Simon Willison 评 Armin Ronacher 的智能体工程年终回顾</title>
+  <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8853dfc9749f89af8a734a1b</guid>
+  <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图和指定局部区域搜图，并可按需返回来源网页图文内容。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519626.html">量子位</a></small></p><p><small>原文发布：2026-12-26 14:14（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Endings and Beginnings</small></p><p>Simon Willison 在链接博客中推荐 Armin Ronacher 的年终回顾，该文讨论智能体工程现状与下一步方向，并呼吁开源社区中退出讨论的人参与其中。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">Simon Willison</a></small></p><p><small>原文发布：2026-12-27 19:54（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Claude Code负责人谈AI编程：精简Harness、多Agent与RAG取舍</title>
+  <link>https://www.qbitai.com/2026/12/519770.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-22be8709dec6400342c3d88a</guid>
+  <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位整理Lex Fridman访谈，Claude Code负责人Boris Cherny与Claude平台工程负责人Katelyn Lesse谈AI编程实践：Claude Code代码已几乎全由AI编写，团队持续删减提示词、工具和RAG，改用纯文本与grep，并讨论多Agent的并行价值与上下文隔离。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519770.html">量子位</a></small></p><p><small>原文发布：2026-12-27 10:20（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>蚂蚁百灵开源Ling-3.3-flash：参数不变，智能指数升至41分</title>
+  <link>https://www.qbitai.com/2026/12/519715.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0895fc85773298741dd53f5d</guid>
+  <pubDate>Sat, 26 Dec 2026 11:41:30 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>蚂蚁百灵发布并开源Ling-3.3-flash，延续560B总参数、25B激活参数，支持1M Token上下文。据Artificial Analysis智能指数，其得分从30升至41，位列开源模型第二、开源Flash模型首位；定价为每百万Token输入2.2元、输出8.8元。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519715.html">量子位</a></small></p><p><small>原文发布：2026-12-26 19:41（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>用编码代理处理技术债：Simon Willison 的实践观察</title>
+  <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-766e88443003849dd9b9e6f9</guid>
+  <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+  <category>AI 精选</category>
+  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</small></p><p>Simon Willison 表示，自大量使用编码代理后，他对技术债的容忍度明显下降：过去积累技术债是换取短期开发速度的取舍，如今重构方法、更新测试与文档可交给代理作为并行任务，几分钟后审阅结果。</p><p><strong>背景与变化</strong><br>作者以自身工作流为例：把重构、测试和文档更新写成提示词，让代理作为旁支任务运行，再由人审阅产出，从而降低偿还技术债的时间成本。</p><p><strong>阅读问题</strong><br>可研究：代理生成的重构与测试更新在多大程度上可靠，人工审阅成本如何影响“技术债容忍度下降”这一判断？</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">Simon Willison</a></small></p><p><small>原文发布：2026-12-27 18:05（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>

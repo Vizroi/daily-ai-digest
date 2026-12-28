@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T06:16:04.907924+00:00",
+  "checked_at": "2026-12-28T07:10:14.168511+00:00",
   "sources": [
     {
       "id": "steam-factorio",
@@ -222,9 +222,9 @@
       "name": "Game Developer",
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 0 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -241,8 +241,8 @@
       "platform": "网站 / RSS",
       "url": "https://80.lv/feed",
       "state": "ok",
-      "count": 10,
-      "detail": "读取 10 条订阅记录；72 小时时间窗内取得 10 条候选"
+      "count": 2,
+      "detail": "读取 10 条订阅记录；72 小时时间窗内取得 2 条候选"
     },
     {
       "id": "web-bddf7f0158",
@@ -277,8 +277,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gcores.com/rss",
       "state": "ok",
-      "count": 18,
-      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 18 条候选"
+      "count": 19,
+      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 19 条候选"
     },
     {
       "id": "web-68554a31d0",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 7,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 7 条候选"
+      "count": 4,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 4 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -322,8 +322,8 @@
       "platform": "网站 / RSS",
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
-      "count": 13,
-      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 13 条候选"
+      "count": 14,
+      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 14 条候选"
     },
     {
       "id": "web-33e649875b",
@@ -358,8 +358,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gameres.com/list/25",
       "state": "ok",
-      "count": 4,
-      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 4 条候选"
+      "count": 5,
+      "detail": "读取 11 篇文章页面；720 小时时间窗内取得 5 条候选"
     },
     {
       "id": "web-2c4b61fbd7",
@@ -376,8 +376,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-news/",
       "state": "ok",
-      "count": 4,
-      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 4 条候选"
+      "count": 5,
+      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 5 条候选"
     },
     {
       "id": "manual-inbox",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 163,
-    "deduplicated": 163,
-    "retained": 163,
+    "raw": 155,
+    "deduplicated": 155,
+    "retained": 155,
     "restricted_withheld": 0
   }
 }
