@@ -4,110 +4,97 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 6 条，策划精选 3 篇，AI 快讯 3 条，AI 精选 1 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 8 条，策划精选 2 篇，AI 快讯 1 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:11:10 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:52:13 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>肉鸽机制与中小团队内容产能：模块化复用及设计陷阱</title>
-  <link>https://www.gameres.com/901204050.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-851516b6c5f298b717f910e5</guid>
-  <pubDate>Mon, 28 Dec 2026 06:02:00 +0000</pubDate>
+  <title>《叫魂》公开Demo上线Steam，回到1999年最后一夜</title>
+  <link>https://www.gcores.com/articles/224146</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-4378baa56c72e43923f5e1e1</guid>
+  <pubDate>Tue, 29 Dec 2026 03:00:43 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>文章摘要指出，中小游戏团队面临内容消耗与产能之间的剪刀差，肉鸽机制可通过模块化复用提升内容利用率，同时需要规避设计陷阱，走差异化路径。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gameres.com/901204050.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-28 14:02（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>独立团队子时熄灯工作室宣布，第一人称心理恐怖游戏《叫魂》公开Demo已在Steam免费上线，内容节选自「兴荣」篇，玩家可进入翡翠宾馆体验叙事与氛围；游戏预计2027年内登陆PC与PS5。</p><p><small>来源：<a href="https://www.gcores.com/articles/224146">机核</a></small></p><p><small>原文发布：2026-12-29 11:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>合作增量游戏《给地球剥皮》推出试玩Demo</title>
-  <link>https://www.gcores.com/articles/224104</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7523a998584dfb62b086ddc5</guid>
-  <pubDate>Mon, 28 Dec 2026 05:48:20 +0000</pubDate>
+  <title>《虚空潜者：逃出深渊》新试玩版上线，开放更多战役与联机</title>
+  <link>https://www.gcores.com/articles/224145</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-fa442d527d37481ce17f2be3</guid>
+  <pubDate>Tue, 29 Dec 2026 02:59:15 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>由kohlgames开发的合作增量游戏《给地球剥皮》现已推出试玩Demo。玩家以第一人称从徒手剥草皮起步，逐步购买更大工具，最终剥下整颗星球；支持1-4人在线合作与语音聊天，剥过的地方不会重置。</p><p><small>来源：<a href="https://www.gcores.com/articles/224104">机核</a></small></p><p><small>原文发布：2026-12-28 13:48（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>《虚空潜者：逃出深渊》最新试玩版于2026年12月28日上线，开放至第1章最终战役「灵魂收集者」、声望等级最高7级及最多3人联机；旧存档可继续使用并继承至正式版。游戏将于2027年1月20日登陆Steam。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/articles/224145">机核</a></small></p><p><small>原文发布：2026-12-29 10:59（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>索尼更新PlayStation隐私政策，确认可能用玩家信息训练AI</title>
-  <link>https://www.gcores.com/articles/224079</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b69f932cd4d8cc9332d9f873</guid>
-  <pubDate>Mon, 28 Dec 2026 01:10:00 +0000</pubDate>
+  <title>名越稔洋称《龙帮》已完成alpha版本，工作室已解散</title>
+  <link>https://www.gcores.com/articles/224110</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ea8b08721e3c0ffa4e2f05e9</guid>
+  <pubDate>Tue, 29 Dec 2026 01:30:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>索尼互动娱乐更新PlayStation全球隐私政策，明确可能使用用户个人信息开发与训练人工智能和机器学习模型。新版政策于2026年9月29日生效，但索尼直到本月下旬才邮件通知玩家。政策未说明具体哪些数据用于训练，也未提供退出AI训练的专门选项。</p><p><small>来源：<a href="https://www.gcores.com/articles/224079">机核</a></small></p><p><small>原文发布：2026-12-28 09:10（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>名越稔洋在Fami通年末座谈会上透露，名越工作室关闭前团队用约4年半做出了《龙帮》的alpha版本，但最终只在2025年12月TGA公开了一支预告片。他为未能如约推出游戏致歉，并表示未详谈工作室关闭经过与游戏去向。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/articles/224110">机核</a></small></p><p><small>原文发布：2026-12-29 09:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《Hollow Mire》公布：1950年代英格兰黑色悬疑游戏</title>
-  <link>https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f167107a2443e9a2e55b5a81</guid>
-  <pubDate>Mon, 28 Dec 2026 07:10:00 +0000</pubDate>
+  <title>Unity Spark游戏发布至Google Playground与Unity Play指南</title>
+  <link>https://unity.com/blog/publish-unity-spark-game</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-95fd3123a905b6cf80258f49</guid>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Solve Mysteries in a World Inspired by 1950s England in This Heavy Rain-Like Noir Thriller</small></p><p>80.lv 介绍 Mowlo Games 的黑色悬疑游戏《Hollow Mire》：玩家扮演战地记者 John Rowe，在1950年代英格兰西部乡间庄园寻找失踪妻女，并调查精神病院失踪病人案；游戏含手绘场景、黑色配乐、战争闪回与8种结局，现已提供试玩。</p><p><small>来源：<a href="https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/">80.lv</a></small></p><p><small>原文发布：2026-12-28 15:10（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How to publish your Unity Spark game to Google Playground and Unity Play</small></p><p>Unity官方文章介绍如何通过Unity Spark工具栏的Publish按钮，将游戏构建为网页版并发布到Google Playground或Unity Play，涵盖账号连接、标题与封面设置、可见性选择、审核流程、发布状态及更新方式。</p><p><small>来源：<a href="https://unity.com/blog/publish-unity-spark-game">Unity</a></small></p><p><small>原文发布：2026-12-28 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《剑隐侠踪录》定档2027年1月20日公测，三端互通</title>
-  <link>https://www.gcores.com/articles/224103</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-6fb6fe53f6ca070caabd744d</guid>
-  <pubDate>Mon, 28 Dec 2026 05:41:13 +0000</pubDate>
+  <title>2026年度3D角色制作解析精选回顾</title>
+  <link>https://80.lv/articles/2026-recap-the-best-3d-character-breakdowns-of-the-year/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-eb8e1f19c2c43cbd1818d5d1</guid>
+  <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>快哉风工作室宣布武侠RPG《剑隐侠踪录》将于2027年1月20日开启安卓、iOS、PC三端互通公测，开放四大门派、策略回合制战斗、新侠客与新区副本，并下调战令价格与战斗难度。</p><p><small>来源：<a href="https://www.gcores.com/articles/224103">机核</a></small></p><p><small>原文发布：2026-12-28 13:41（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：2026 Recap: The Best 3D Character Breakdowns of the Year</small></p><p>80.lv 回顾2026年发布的3D角色制作解析，涵盖风格化游戏同人、写实肖像与生物角色，涉及ZBrush、Maya、Marvelous Designer、Substance、MetaHuman等工具的具体流程。</p><p><small>来源：<a href="https://80.lv/articles/2026-recap-the-best-3d-character-breakdowns-of-the-year/">80.lv</a></small></p><p><small>原文发布：2026-12-29 13:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>GamesIndustry回顾2026：年长玩家市场增长与行业忽视</title>
-  <link>https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-bd61a009972336efebd84604</guid>
-  <pubDate>Sun, 27 Dec 2026 16:12:00 +0000</pubDate>
+  <title>Candletales：桌面肉鸽游戏的无尽程序化废墟世界</title>
+  <link>https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0e03605b6574ea4c92698fbd</guid>
+  <pubDate>Tue, 29 Dec 2026 03:55:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：The rise of the grey gamers | Best of 2026</small></p><p>GamesIndustry.biz回顾2026年6月关于年长玩家的报道：Newzoo市场情报总监Emmanuel Rosier在Nordic Game会议指出，40至60岁玩家增多，退休者更有钱，却少有人为他们做游戏；分析师Joost van Dreunen称行业长期追逐年轻男性受众，并引用美国40岁以上游戏市场从2022年190亿美元增至2030年430亿美元的预测。</p><p><small>来源：<a href="https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026">GamesIndustry</a></small></p><p><small>原文发布：2026-12-28 00:12（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Explore Endless Procedural World in This Tabletop Roguelike</small></p><p>80.lv报道Desalichao Studio的桌面肉鸽游戏Candletales：不同尺寸的模块组合生成废墟城市，棋盘随游玩无加载扩展，出现河流、商人与篝火；战斗为接近敌人后实时进行，掷骰时暂停时间。</p><p><small>来源：<a href="https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/">80.lv</a></small></p><p><small>原文发布：2026-12-29 11:55（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>游戏设计中的时间：从时间感到时间循环</title>
-  <link>https://docs.xpaidia.com/ficstruction/undo/timeingamedesign</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c1140c9950dac4e9a406ff4a</guid>
+  <title>《Catomino》：把挑剔的猫拼进凌乱房间的3D解谜游戏</title>
+  <link>https://80.lv/articles/fit-picky-cats-into-a-messy-house-in-this-cozy-puzzle-game/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ff2bc3a8c05eafa7e6b91e17</guid>
+  <pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Fit Picky Cats Into a Messy House in This Cozy Puzzle Game</small></p><p>80.lv介绍DrikoStuff开发的3D解谜游戏《Catomino》：玩家需将猫像多格骨牌一样拼入网格，同时满足猫对阳光、地毯、玩具等偏好及相邻猫的相处要求，并清理房间杂物、躲避扫地机器人。游戏含40多只猫和80多个手工关卡，发售日未公布。</p><p><small>来源：<a href="https://80.lv/articles/fit-picky-cats-into-a-messy-house-in-this-cozy-puzzle-game/">80.lv</a></small></p><p><small>原文发布：2026-12-29 05:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Fuse Games谈《星球大战：银河赛车》的分布式开发</title>
+  <link>https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5375c8563e72a591903d3963</guid>
+  <pubDate>Mon, 28 Dec 2026 11:01:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026</small></p><p>Fuse Games负责人Matt Webster介绍，《星球大战：银河赛车》采用分布式开发：核心团队约75人，开发期间平均更小，通过外部供应商扩展产能，并将合作分为传统外包、外部开发和共同开发三个层级。</p><p><small>来源：<a href="https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026">GamesIndustry</a></small></p><p><small>原文发布：2026-12-28 19:01（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>战斗锁敌镜头再思考：从构图到运镜的取舍</title>
+  <link>https://www.gameres.com/901204056.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-53b40ecd3ae3d0bace69ee51</guid>
+  <pubDate>Tue, 29 Dec 2026 01:26:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong> · 常青阅读</p><p>作者梳理游戏如何运用时间：时间感与沉浸、被规定的机制时间、暂停与菜单时间、由事件触发的世界时间，并分类讨论自我流逝、时间循环、时间轴回溯、与现实同步、交互驱动、倒流、平行宇宙、拉伸压缩和蒙太奇等时间玩法。</p><p><strong>设计选择</strong><br>作者以艺术史和电影中的时间处理为参照，区分游戏内时间、现实时间与时间感，再按时间机制类型列举作品，比较其设计取舍与体验问题。</p><p><strong>策划视角</strong><br>可研究：当游戏世界时间独立于玩家行动时，内容量与循环结构如何平衡？时间轴回溯类玩法为何容易退化为机关解谜？</p><p><small>来源：<a href="https://docs.xpaidia.com/ficstruction/undo/timeingamedesign">叶梓涛 · 落日间</a></small></p><p><small>原文日期未标</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>作者复盘个人项目中第三人称战斗锁敌镜头的迭代：取消敌人越过三分线后的额外加速，改为先确定角色与锁定点在画面中的位置，再换算肩位、俯仰和旋转，并处理绕敌、折返、墙体遮挡与换肩问题。</p><p><strong>设计选择</strong><br>作者以示意图对比不同机位与跟随方式，指出构图与运镜相互影响：越线既可能来自跟随滞后，也可能是为减少遮挡而调整；因此按当前构图需求决定镜头朝向，再分别平滑水平与俯仰旋转。</p><p><strong>策划视角</strong><br>可研究：当角色移动速度与起止构图固定时，镜头跟随时机和旋转方向判断如何改变玩家对位移、速度感与折返拖拽的感知？</p><p><small>来源：<a href="https://www.gameres.com/901204056.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-29 09:26（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>从《黑神话：悟空》棍法与《CHEMISTRIS》算法看游戏特异性难题</title>
-  <link>https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a75a869ca0f7ebd1f1ae74bf</guid>
+  <title>如何将职业安全培训游戏化：哈萨克斯坦电网VR案例</title>
+  <link>https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9effc0cba51a8d4136ff9e76</guid>
+  <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>作者以《黑神话：悟空》的劈棍、戳棍、立棍和《CHEMISTRIS》的化学反应消除规则为例，提出“特异性难题”与“特异性里程碑”，并归纳继承、借鉴、创造三条路径及灵感、取舍、苦工三个阶段。</p><p><strong>设计选择</strong><br>作者认为应把资源留给定义游戏身份的问题：继承成熟动作语法，借鉴相邻领域结构，创造新规则；《CHEMISTRIS》则坚持方程式定性定量准确，但为可玩性放弃原子排布与化学键模拟。</p><p><strong>策划视角</strong><br>可研究：如何判断一个开发难题属于游戏身份核心而非可舍弃的“漂亮废物”，以及“继承—借鉴—创造”的划分在具体项目中是否可操作。</p><p><small>来源：<a href="https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/">indienova 开发</a></small></p><p><small>原文发布：2026-12-25</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p><small>原标题：How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid</small></p><p>Big Dream Lab为哈萨克斯坦国家电网运营商KEGOC制作VR安全培训系统，将书面安全规程转化为带目标、错误判定和后果反馈的任务，并介绍变电站建模、Quest 3性能优化及教程与考试模式。</p><p><strong>设计选择</strong><br>作者主张游戏化应绑定真实操作步骤，先列错误再写成功路径；当真实感与规程冲突时以规程优先，并用现场照片、专家描述和头显评审替代无法拍摄的故障状态。</p><p><strong>策划视角</strong><br>可研究：把安全规程拆成动作、前置条件、错误和后果四要素后，如何设计失败反馈，使受训者在压力下仍能执行关键步骤？</p><p><small>来源：<a href="https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/">80.lv</a></small></p><p><small>原文发布：2026-12-29 02:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>如何制作关卡：游戏关卡设计的通用流程与取舍</title>
-  <link>https://book.leveldesignbook.com/process/overview</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-31e16bb3f9db1023808d52a1</guid>
-  <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong> · 常青阅读</p><p><small>原标题：How to make a level</small></p><p>《The Level Design Book》概述3D关卡设计的通用流程：前期规划、战斗设计（可选）、2D布局、3D白盒、脚本、灯光、环境美术与发布，并说明各阶段可按项目需求调整。</p><p><strong>设计选择</strong><br>作者主张按项目类型调整流程：多人或战斗地图需更多白盒与试玩，叙事关卡需更多脚本与美术迭代；并强调过早进入美术阶段会锁定设计错误。</p><p><strong>策划视角</strong><br>可研究：在小型独立项目中，哪些阶段可以合并或跳过，以及如何用试玩结果判断白盒阶段是否该结束。</p><p><small>来源：<a href="https://book.leveldesignbook.com/process/overview">The Level Design Book</a></small></p><p><small>原文日期未标</small></p>]]></description>
-</item>
-<item>
-  <title>Simon Willison 评 Armin Ronacher 的智能体工程年终回顾</title>
-  <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-8853dfc9749f89af8a734a1b</guid>
-  <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+  <title>360披露AI“打金”攻击链路并发布金融AI安全方案</title>
+  <link>https://www.qbitai.com/2026/12/519893.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e56d177cb3d9ffd48da2edda</guid>
+  <pubDate>Mon, 28 Dec 2026 03:59:39 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Endings and Beginnings</small></p><p>Simon Willison 在链接博客中推荐 Armin Ronacher 的年终回顾，该文讨论智能体工程现状与下一步方向，并呼吁开源社区中退出讨论的人参与其中。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">Simon Willison</a></small></p><p><small>原文发布：2026-12-27 19:54（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>Claude Code负责人谈AI编程：精简Harness、多Agent与RAG取舍</title>
-  <link>https://www.qbitai.com/2026/12/519770.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-22be8709dec6400342c3d88a</guid>
-  <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>量子位整理Lex Fridman访谈，Claude Code负责人Boris Cherny与Claude平台工程负责人Katelyn Lesse谈AI编程实践：Claude Code代码已几乎全由AI编写，团队持续删减提示词、工具和RAG，改用纯文本与grep，并讨论多Agent的并行价值与上下文隔离。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519770.html">量子位</a></small></p><p><small>原文发布：2026-12-27 10:20（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>蚂蚁百灵开源Ling-3.3-flash：参数不变，智能指数升至41分</title>
-  <link>https://www.qbitai.com/2026/12/519715.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0895fc85773298741dd53f5d</guid>
-  <pubDate>Sat, 26 Dec 2026 11:41:30 +0000</pubDate>
-  <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>蚂蚁百灵发布并开源Ling-3.3-flash，延续560B总参数、25B激活参数，支持1M Token上下文。据Artificial Analysis智能指数，其得分从30升至41，位列开源模型第二、开源Flash模型首位；定价为每百万Token输入2.2元、输出8.8元。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519715.html">量子位</a></small></p><p><small>原文发布：2026-12-26 19:41（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>用编码代理处理技术债：Simon Willison 的实践观察</title>
-  <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-766e88443003849dd9b9e6f9</guid>
-  <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
-  <category>AI 精选</category>
-  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</small></p><p>Simon Willison 表示，自大量使用编码代理后，他对技术债的容忍度明显下降：过去积累技术债是换取短期开发速度的取舍，如今重构方法、更新测试与文档可交给代理作为并行任务，几分钟后审阅结果。</p><p><strong>背景与变化</strong><br>作者以自身工作流为例：把重构、测试和文档更新写成提示词，让代理作为旁支任务运行，再由人审阅产出，从而降低偿还技术债的时间成本。</p><p><strong>阅读问题</strong><br>可研究：代理生成的重构与测试更新在多大程度上可靠，人工审阅成本如何影响“技术债容忍度下降”这一判断？</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">Simon Willison</a></small></p><p><small>原文发布：2026-12-27 18:05（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>360称，50余家第三方支付机构的银企直连系统遭黑客借助AI工具攻击，个别企业账户被盗划数百万元。360通过AI蜜罐捕获攻击活动，追踪到攻击者使用的AI自动化渗透平台，并发布面向金融机构的专项AI安全方案。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519893.html">量子位</a></small></p><p><small>原文发布：2026-12-28 11:59（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>

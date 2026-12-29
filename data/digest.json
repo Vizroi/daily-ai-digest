@@ -1,95 +1,17 @@
 {
   "schema_version": 3,
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T15:11:10.264821+08:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:52:13.492549+08:00",
   "news": [
     {
-      "source_id": "web-a8c0ed683c",
-      "source_url": "https://www.gameres.com/list/25",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "829fea642bdd120a",
-      "title": "告别线性消耗：肉鸽机制为何成了中小团队的产能解药？",
-      "url": "https://www.gameres.com/901204050.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes 策划"
-      ],
-      "published": "2026-12-28T06:02:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "中小游戏团队面临内容消耗的产能剪刀差，肉鸽机制可通过模块化复用提升内容利用率，需规避设计陷阱，走差异化路径突围。",
-      "rss_content": "",
-      "content_kind": "page_excerpt",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "告别线性消耗：肉鸽机制为何成了中小团队的产能解药？",
-          "url": "https://www.gameres.com/901204050.html",
-          "source": "GameRes 策划",
-          "lang": "zh",
-          "published": "2026-12-28T06:02:00+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "系统设计",
-      "is_analysis": true,
-      "age_hours": 1.1528513391666666,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "news",
-      "body": "",
-      "has_body": false,
-      "body_truncated": false,
-      "title_cn": "肉鸽机制与中小团队内容产能：模块化复用及设计陷阱",
-      "what": "文章摘要指出，中小游戏团队面临内容消耗与产能之间的剪刀差，肉鸽机制可通过模块化复用提升内容利用率，同时需要规避设计陷阱，走差异化路径。",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
       "source_id": "web-be9919cef9",
       "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "388b3977657fbd92",
-      "title": "合作增量游戏《给地球剥皮》现已推出试玩Demo",
-      "url": "https://www.gcores.com/articles/224104",
+      "key": "c7a22d652908228c",
+      "title": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜",
+      "url": "https://www.gcores.com/articles/224146",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -97,10 +19,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-28T05:48:20+00:00",
+      "published": "2026-12-29T03:00:43+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "由 kohlgames 打造的合作增量游戏《给地球剥皮》现已推出试玩 Demo 。本作中，玩家将从徒手剥一小块草皮起步，购买越来越大的工具，最终剥下与整个国家一样大的地块，直到把整颗星球剥个精光。 和最多三位好友联机游玩，一起挑战这颗星球上最荒诞的活儿。比比谁剥下的那块最大，隔着草地互相喊话，辛苦干了一小时却发现地球才剥掉那么一丁点，一起哈哈大笑。当你们剥下第一个完整的国家时，一起欢呼吧。游戏特色包括： 以第一人称视角，剥掉整个巨大的地球 1-4人在线合作，支持语音聊天 从徒手剥草皮，到几秒内剥下一整个国家 森林等你清理，水等你抽起来铺到地图上 没有重置：剥过的地方永远保持剥开",
+      "summary_raw": "2026 年 12 月 29 日，由独立游戏团队子时熄灯工作室开发，电影化叙事第一人称心理恐怖游戏《叫魂》（JIAOHUN）公开 Demo 正式在 Steam 上线，玩家现可免费下载体验。本次 Demo 节选自「兴荣」篇，邀请玩家回到千禧年前夜的白水县仙女镇，走进翡翠宾馆，探寻尘封已久的秘密往事。 <内嵌内容，请前往机核查看> 《叫魂》预计于 2027 年内正式发售，登陆 PC（Steam）与 PlayStation 5 平台。 回到仙女镇，走进翡翠宾馆 1999 年的最后一夜，白水县仙女镇仍挂着“喜迎新世纪”的标语。这座名不见经传的小镇曾试图追赶时代的脚步，却在一次次求变中走向衰败。家家户户的挂历停在千禧年前夜，迎接未来的愿望与未能放下的过去交织在一起。 《叫魂》此次上线的公开 Demo 以「兴荣」篇的部分内容为切入点，让玩家亲自踏入翡翠宾馆，初步体验游戏的叙事与氛围。 以世纪末的中国小镇为舞台 《叫魂》融合解谜与步行模拟玩法，侧重环境探索和氛围叙事。砖瓦房、筒子楼、影剧院与小卖部共同构成千禧年前夜的中国小镇风貌。斑驳的居民楼、吱呀作响的木门与巷尾传来的雨声，让熟悉的生活场景逐渐显露出令人不安的一面。 游戏以“执念”为贯穿始终的核心主题，从中国本土生活与时代记忆中寻找恐怖的根源，聚焦世纪交替之际，人们面对变化时的迷茫与挣扎。当所欲所求逐渐将人推向极端，未能放下的执念也随之化作心魔",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -114,11 +36,11 @@
       },
       "members": [
         {
-          "title": "合作增量游戏《给地球剥皮》现已推出试玩Demo",
-          "url": "https://www.gcores.com/articles/224104",
+          "title": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜",
+          "url": "https://www.gcores.com/articles/224146",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-28T05:48:20+00:00"
+          "published": "2026-12-29T03:00:43+00:00"
         }
       ],
       "score": 30,
@@ -146,15 +68,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 1.3806291169444445,
+      "age_hours": 4.8584701525,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\n收藏\n历史\n消息\n合作增量游戏《给地球剥皮》现已推出试玩Demo\n剥掉整个地球\nYT17\n1 小时前\n发布于\n资讯\n由 kohlgames 打造的合作增量游戏《给地球剥皮》现已推出试玩 Demo 。本作中，玩家将从徒手剥一小块草皮起步，购买越来越大的工具，最终剥下与整个国家一样大的地块，直到把整颗星球剥个精光。\n和最多三位好友联机游玩，一起挑战这颗星球上最荒诞的活儿。比比谁剥下的那块最大，隔着草地互相喊话，辛苦干了一小时却发现地球才剥掉那么一丁点，一起哈哈大笑。当你们剥下第一个完整的国家时，一起欢呼吧。游戏特色包括：\n以第一人称视角，剥掉整个巨大的地球\n1-4人在线合作，支持语音聊天\n从徒手剥草皮，到几秒内剥下一整个国家\n森林等你清理，水等你抽起来铺到地图上\n没有重置：剥过的地方永远保持剥开\n游戏\n给地球剥皮\n1\n0\n最热资讯\n文章精选\n安卓、iOS、PC三端互通，不卖武学不抽卡\n资讯\n高自由度情怀武侠RPG《剑隐侠踪录》公测定档2027年1月20日，吕颂贤邀你共闯江湖\nYT17\n1 小时前\n2\n2\n22年历史告一段落\n资讯\n电视频道“游戏风云”将于本周二下线\nYT17\n4 小时前\n54\n50\n将作品的未来交给社区\n资讯\n已停止开发的潜行动作游戏《面面俱盗》在GitHub公开源代码\nYT17\n5 小时前\n18\n5\n评论区\n发送\n共 4 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
+      "body": "2026 年 12 月 29 日，由独立游戏团队子时熄灯工作室开发，电影化叙事第一人称心理恐怖游戏《叫魂》（JIAOHUN）公开 Demo 正式在 Steam 上线，玩家现可免费下载体验。本次 Demo 节选自「兴荣」篇，邀请玩家回到千禧年前夜的白水县仙女镇，走进翡翠宾馆，探寻尘封已久的秘密往事。\n《叫魂》预计于 2027 年内正式发售，登陆 PC（Steam）与 PlayStation 5 平台。\n1999 年的最后一夜，白水县仙女镇仍挂着“喜迎新世纪”的标语。这座名不见经传的小镇曾试图追赶时代的脚步，却在一次次求变中走向衰败。家家户户的挂历停在千禧年前夜，迎接未来的愿望与未能放下的过去交织在一起。\n《叫魂》此次上线的公开 Demo 以「兴荣」篇的部分内容为切入点，让玩家亲自踏入翡翠宾馆，初步体验游戏的叙事与氛围。\n《叫魂》融合解谜与步行模拟玩法，侧重环境探索和氛围叙事。砖瓦房、筒子楼、影剧院与小卖部共同构成千禧年前夜的中国小镇风貌。斑驳的居民楼、吱呀作响的木门与巷尾传来的雨声，让熟悉的生活场景逐渐显露出令人不安的一面。\n游戏以“执念”为贯穿始终的核心主题，从中国本土生活与时代记忆中寻找恐怖的根源，聚焦世纪交替之际，人们面对变化时的迷茫与挣扎。当所欲所求逐渐将人推向极端，未能放下的执念也随之化作心魔。\n《叫魂》采用虚幻引擎 5 开发，将全程第一人称演出、电影化镜头语言与沉浸式声音设计融入叙事。游戏通过 4:3 与 2.39:1 双画幅切换，结合胶片与录像带质感，呈现如同尘封旧影像般的视觉风格，带领玩家进入世纪末的故事现场。\n《叫魂》公开 Demo 现已在 Steam 免费开放体验。玩家可前往商店页面下载试玩，并将游戏加入愿望单，关注后续开发与发售消息。\n子时熄灯工作室（12AM BLACKOUT）是一支来自中国上海的游戏开发团队。工作室希望玩家能在夜晚关灯后的安静环境中，沉浸感受其创造的游戏世界。首部作品《叫魂》源于团队对中国大陆怀旧文化的喜爱，项目历经前期筹备与打磨后，团队正式成立工作室并投入全职开发。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "合作增量游戏《给地球剥皮》推出试玩Demo",
-      "what": "由kohlgames开发的合作增量游戏《给地球剥皮》现已推出试玩Demo。玩家以第一人称从徒手剥草皮起步，逐步购买更大工具，最终剥下整颗星球；支持1-4人在线合作与语音聊天，剥过的地方不会重置。",
+      "title_cn": "《叫魂》公开Demo上线Steam，回到1999年最后一夜",
+      "what": "独立团队子时熄灯工作室宣布，第一人称心理恐怖游戏《叫魂》公开Demo已在Steam免费上线，内容节选自「兴荣」篇，玩家可进入翡翠宾馆体验叙事与氛围；游戏预计2027年内登陆PC与PS5。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -165,9 +87,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "5ebaddd5b59e1d04",
-      "title": "索尼更新PlayStation隐私政策，确认使用玩家个人信息训练AI",
-      "url": "https://www.gcores.com/articles/224079",
+      "key": "629ee47fb66be219",
+      "title": "《虚空潜者：逃出深渊》最新试玩版 12 月 28 日正式上线",
+      "url": "https://www.gcores.com/articles/224145",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -175,12 +97,12 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-28T01:10:00+00:00",
+      "published": "2026-12-29T02:59:15+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。 新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。 新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。 截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。",
+      "summary_raw": "《虚空潜者：逃出深渊》最新试玩版将于2026年 12 月 28 日正式上线。本次试玩版将开放更多剧情战役与成长内容，玩家可以深入探索游戏世界，体验战斗与冒险的乐趣，也可以邀请好友一同联机探索。本作是一款支持最多 3 人联机的克苏鲁风搜打撤动作 RPG，玩家将深入被侵蚀的异界都市地牢，突破怪物与陷阱，搜寻奇异遗物并成功撤离。 本次试玩版开放内容 剧情战役： 可游玩至第 1 章最终战役「灵魂收集者」，进一步体验游戏剧情。 声望等级： 最高可提升至 7 级。 多人联机： 支持联机游玩，邀请好友共同开启冒险。 此前存档依然有效 如果你此前已经体验过《虚空潜者：逃出深渊》的试玩版，无需重新开始，可以直接读取原有存档，继续此前的冒险进度。无论是此前还是本次试玩版的游戏进度，都将保留并继承至正式版。 游戏发售日期 《虚空潜者：逃出深渊》将于 2027 年 1 月 20 日正式登陆 Steam 平台。欢迎玩家将游戏加入Steam愿望单，并通过发行商 Boltray Games 官方渠道获取后续更新与发售信息，",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -192,11 +114,11 @@
       },
       "members": [
         {
-          "title": "索尼更新PlayStation隐私政策，确认使用玩家个人信息训练AI",
-          "url": "https://www.gcores.com/articles/224079",
+          "title": "《虚空潜者：逃出深渊》最新试玩版 12 月 28 日正式上线",
+          "url": "https://www.gcores.com/articles/224145",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-28T01:10:00+00:00"
+          "published": "2026-12-29T02:59:15+00:00"
         }
       ],
       "score": 30,
@@ -208,162 +130,6 @@
         {
           "label": "游戏与玩法变化",
           "value": 8
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 6.0195180058333335,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。\n新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。\n新条款没有具体说明哪些玩家数据会被用于训练，只泛指个人信息。根据隐私政策，个人信息涵盖语音和文字消息及其内容、客服通话录音、用户生成内容、游戏录像、游戏内操作以及报错截图或视频。游戏主机还会在本地保存离线会话数据，并在下次联网时上传。玩家的隐私设置目前只能限制个性化广告和购买推荐、部分设备数据、营销邮件、社交与内容分享，以及用于聊天转录功能的语音数据。\n截至发稿前，索尼尚未确认是否已经在用玩家数据训练人工智能模型，也没有解释通知邮件为何延迟数月，以及该条款具体针对哪些功能与工具。同时，PlayStation 官方也没有提供专门选项让玩家退出人工智能训练。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "索尼更新PlayStation隐私政策，确认可能用玩家信息训练AI",
-      "what": "索尼互动娱乐更新PlayStation全球隐私政策，明确可能使用用户个人信息开发与训练人工智能和机器学习模型。新版政策于2026年9月29日生效，但索尼直到本月下旬才邮件通知玩家。政策未说明具体哪些数据用于训练，也未提供退出AI训练的专门选项。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "2a1dfd2ff85e2a2d",
-      "title": "Solve Mysteries in a World Inspired by 1950s England in This Heavy Rain-Like Noir Thriller",
-      "url": "https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-28T07:10:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "In Hollow Mire, you'll wander the gloomy streets framed by Victorian and Edwardian buildings searching for a missing family.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Solve Mysteries in a World Inspired by 1950s England in This Heavy Rain-Like Noir Thriller",
-          "url": "https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-28T07:10:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 0.019518005833333334,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Solve Mysteries in a World Inspired by 1950s England in This Heavy Rain-Like Noir Thriller\nIn Hollow Mire, you'll wander the gloomy streets framed by Victorian and Edwardian buildings searching for a missing family.\nThis stylishly moody noir thriller reminiscent of Heavy Rain will have you searching the streets of 1950s England to find the protagonist's missing family. You play as a war hero turned journalist, John Rowe, who arrives at a remote estate in the West Country and finds himself in the middle of a chilling mystery when his wife and daughter disappear.\nYou have to search every corner of the desolate house, open every drawer, read every document, and inspect every object carefully to make sure you don't miss a single clue. While you investigate the estate, local detective Gwen Porter works on a missing-patient case at Falstow's asylum. You will soon discover these aren't exactly two isolated stories.\nHollow Mire is hypnotically atmospheric, thanks to hand-painted environments based on Victorian and Edwardian architecture in England. What's more, it features a haunting noir soundtrack inspired by 1950s films, with orchestral arrangements.\nMowlo Games\nMowlo Games\nMowlo Games\nAs you try to unravel the twisted mystery John's life has spiraled into, you will also find the protagonist struggling through the painful flashbacks of D-Day and other horrors of war. Amid the traumatic battle against these scarring memories, you will have to make choices that will change the trajectory of the whole investigation. Some of those can't be undone.\nThere are 8 different endings depending on where your findings, instincts, and decisions take you. You can download the game demo now or wishlist Hollow Mire on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《Hollow Mire》公布：1950年代英格兰黑色悬疑游戏",
-      "what": "80.lv 介绍 Mowlo Games 的黑色悬疑游戏《Hollow Mire》：玩家扮演战地记者 John Rowe，在1950年代英格兰西部乡间庄园寻找失踪妻女，并调查精神病院失踪病人案；游戏含手绘场景、黑色配乐、战争闪回与8种结局，现已提供试玩。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "4e84cccbf14e9275",
-      "title": "高自由度情怀武侠RPG《剑隐侠踪录》公测定档2027年1月20日，吕颂贤邀你共闯江湖",
-      "url": "https://www.gcores.com/articles/224103",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2026-12-28T05:41:13+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "2026年12月26日，快哉风工作室在《剑隐侠踪录》公测前瞻直播中正式宣布，高自由度情怀武侠RPG《剑隐侠踪录》将于2027年1月20日开启公测，安卓、iOS及PC三端互通。游戏以写意水墨勾勒江湖万象，少侠可遍访名山大川，习得百家武学，与一路结识的侠客并肩闯荡，亦可在一招一式的攻守变化间，体会策略回合制战斗的乐趣。 此次，游戏特邀知名演员吕颂贤担任代言人，并公开由音乐制作人陈致逸创作游戏主题曲。目前，《剑隐侠踪录》公测预约人数已突破50万，更多公测预约活动也已上线（ https://jyxzlyuyue.kuangshigame.com/ ），各位少侠可前往游戏官网、TapTap及App Store预约游戏，在公测开启后免费获得吕颂贤同款纪念外观，更有元宝、限定饰品、限定服饰等丰厚预约奖励等待各位少侠领取。 《剑隐侠踪录》以北宋为背景，三十年前，六位武林高手为争夺武林至宝“八脉天书”齐聚蜀地，一场“夺天之战”后各自销声匿迹。三十年后，你在破庙中救下一名身受重伤的红衣琴客，由此卷入当年那场未了的纷争。 《剑隐侠踪录》公测前瞻节目 <内嵌内容，请前往机核查看> 四大门派各承绝学，百家武学尽显锋芒 公测版本将开放华山、少林、当阳、灵缨四大门派。四大门派各有山门风物与武学传承，为玩家提供不同的入门选择。游戏采用策略回合制战斗，玩家可以根据敌方招式与阵容，自由组合外功、内功与轻功，调整出战伙",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "高自由度情怀武侠RPG《剑隐侠踪录》公测定档2027年1月20日，吕颂贤邀你共闯江湖",
-          "url": "https://www.gcores.com/articles/224103",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2026-12-28T05:41:13+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
         },
         {
           "label": "近期",
@@ -380,41 +146,41 @@
       ],
       "topic": "战斗设计",
       "is_analysis": false,
-      "age_hours": 1.4992402280555555,
+      "age_hours": 4.8829145969444445,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "2026年12月26日，快哉风工作室在《剑隐侠踪录》公测前瞻直播中正式宣布，高自由度情怀武侠RPG《剑隐侠踪录》将于2027年1月20日开启公测，安卓、iOS及PC三端互通。游戏以写意水墨勾勒江湖万象，少侠可遍访名山大川，习得百家武学，与一路结识的侠客并肩闯荡，亦可在一招一式的攻守变化间，体会策略回合制战斗的乐趣。\n《剑隐侠踪录》以北宋为背景，三十年前，六位武林高手为争夺武林至宝“八脉天书”齐聚蜀地，一场“夺天之战”后各自销声匿迹。三十年后，你在破庙中救下一名身受重伤的红衣琴客，由此卷入当年那场未了的纷争。\n公测版本将开放华山、少林、当阳、灵缨四大门派。四大门派各有山门风物与武学传承，为玩家提供不同的入门选择。游戏采用策略回合制战斗，玩家可以根据敌方招式与阵容，自由组合外功、内功与轻功，调整出战伙伴和阵法。外功与内功的多样组合，亦可产生雷、寒、炎、毒效果，带来丰富的策略乐趣与战斗体验。\n本次公测前瞻中，陆璃、杨宝存、龙毅三位全新侠客正式亮相。公测版本还将新增主线章节及多条支线故事，开放琼州港、西宁城两处新区。隐于大漠深处的全新副本“黄金城”也等待少侠们前来挑战。\n在城中擂台处，少侠可与他人较量切磋。各地武馆将提供传功功能，方便少侠重新安排伙伴们的武学。行走江湖不只有刀光剑影，押镖、烹饪、音律、医术、炼丹、丹青和垂钓等百业玩法，让少侠在习武之外，也能体验江湖生活的闲情逸趣。\n针对“濯缨测试”期间各位少侠提出的反馈与建议，公测版本对付费、战斗及养成等内容进行调整。两档战令价格由98元、128元分别下调至68元、98元，所含资源保持不变。同时，自动采集功能的解锁门槛也将同步下调。\n战斗方面，公测版本将加强部分入门及进阶武学，降低身法武学的内功消耗，进一步下调主线及野外战斗难度，并增加洗髓丹、银两和实战经验的投放。此外，少侠达成相应副本成就后即可解锁速刷功能，玩家对战、野外战斗及武馆请教也将支持战斗倍速。\n一袭布衣，一柄长剑，吕颂贤在电视剧《笑傲江湖》中饰演的令狐冲，以率性洒脱、重情重义的侠客形象深入人心，成为众多武侠迷心中的经典记忆。此次，吕颂贤再度以一身熟悉的侠客装束亮相，邀各位少侠共赴《剑隐侠踪录》的江湖之约。预约游戏的少侠可在上线后领取同款纪念外观及其他丰厚奖励。\n《剑隐侠踪录》还特别邀请音乐制作人陈致逸创作游戏主题曲。公测当日，三张游戏音乐专辑，共收录约60首曲目，也将在各大音乐平台同步上线。\n《剑隐侠踪录》将于2027年1月20日在正式开启全平台公测。自今年3月首曝以来，快哉风工作室持续听取各位少侠的意见与建议，不断打磨游戏内容、优化游玩体验。感谢每一位少侠一路以来的陪伴与支持。1月20日，让我们在《剑隐侠踪录》的江湖中相见。想要了解更多内容的少侠，可通过以下途径关注游戏，第一时间获取后续消息。",
-      "has_body": true,
+      "body": "",
+      "has_body": false,
       "body_truncated": false,
-      "title_cn": "《剑隐侠踪录》定档2027年1月20日公测，三端互通",
-      "what": "快哉风工作室宣布武侠RPG《剑隐侠踪录》将于2027年1月20日开启安卓、iOS、PC三端互通公测，开放四大门派、策略回合制战斗、新侠客与新区副本，并下调战令价格与战斗难度。",
+      "title_cn": "《虚空潜者：逃出深渊》新试玩版上线，开放更多战役与联机",
+      "what": "《虚空潜者：逃出深渊》最新试玩版于2026年12月28日上线，开放至第1章最终战役「灵魂收集者」、声望等级最高7级及最多3人联机；旧存档可继续使用并继承至正式版。游戏将于2027年1月20日登陆Steam。",
       "why": "",
       "for_you": "",
-      "degraded": null
+      "degraded": "source_excerpt"
     },
     {
-      "source_id": "web-15489e2ed4",
-      "source_url": "https://www.gamesindustry.biz/feed",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "25336117e96ab045",
-      "title": "The rise of the grey gamers | Best of 2026",
-      "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-      "lang": "en",
+      "key": "675cfdcf177fe081",
+      "title": "名越稔洋在工作室关闭后首次发声，表示《龙帮》已做完alpha版本",
+      "url": "https://www.gcores.com/articles/224110",
+      "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "GamesIndustry"
+        "机核"
       ],
-      "published": "2026-12-27T16:12:00+00:00",
+      "published": "2026-12-29T01:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+      "summary_raw": "《如龙》系列创始人名越稔洋近日在 Fami 通的年末座谈会上透露，名越工作室关闭前团队已花了约4年半时间做出了《龙帮》的 alpha 版本。 名越稔洋表示，团队最终只在2025年12月的 TGA 颁奖典礼上公开了一支预告片。他为没能如约推出《龙帮》向玩家致歉，并坦言：「说心里话，我真的很想把《龙帮》做完。」 名越工作室于2026年10月正式解散。名越稔洋没有详谈工作室关闭的经过和《龙帮》的去向，但表示今后有机会或许会聊聊这段经历。他透露，自己目前做着类似自由职业的工作，也在为下一个目标努力。 据悉，名越稔洋将「回归初心」选为自己2027年的关键词。他解释说，这并不意味着一切从头开始，而是希望重新审视过去积累的经验，「用真正属于自己的方式，做出能给别人带来快乐的作品」。 名越稔洋还计划尝试游戏创作以外的工作，包括培养年轻人才。他表示，距离公布或推出新作可能还需要一段时间。",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -426,14 +192,14 @@
       },
       "members": [
         {
-          "title": "The rise of the grey gamers | Best of 2026",
-          "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-          "source": "GamesIndustry",
-          "lang": "en",
-          "published": "2026-12-27T16:12:00+00:00"
+          "title": "名越稔洋在工作室关闭后首次发声，表示《龙帮》已做完alpha版本",
+          "url": "https://www.gcores.com/articles/224110",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-29T01:30:00+00:00"
         }
       ],
-      "score": 22,
+      "score": 30,
       "score_parts": [
         {
           "label": "来源",
@@ -441,7 +207,7 @@
         },
         {
           "label": "游戏与玩法变化",
-          "value": 0
+          "value": 8
         },
         {
           "label": "近期",
@@ -458,263 +224,120 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 14.986184672499999,
+      "age_hours": 6.370414596944444,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "The rise of the grey gamers | Best of 2026\n\"Nobody's making games for the retired people\"\nGamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.\nIn June, GamesIndustry.biz looked at the growing yet underserved market of grey gamers.\n\"You have more and more players that are older… maybe 40, 50, 60 years old,\" said Emmanuel Rosier, director of market intelligence at Newzoo, in the \"State of the Industry 2026\" talk at this year's Nordic Game conference. \"And if they are retired, they have even more money – but nobody's making games for the retired people.\"\nAnalyst Joost van Dreunen, the CEO of Aldora and former head of SuperData, told GamesIndustry.biz that developers need to change their thinking to focus on an older audience.\n\"Developers have been ignoring older gamers for the same reason it took them decades to discover women,\" he said. \"The industry has spent 40 years chasing the same narrowly defined audience because it was the safest bet, until everyone was chasing it. Imagine if Hollywood only made movies for 18-year-old men. That's roughly the bet games have been making.\n\"The opportunity is substantial. The 40+ segment in the US is on track to grow from $19 billion in 2022 to $43 billion by 2030, a 132% expansion at a moment when the rest of the industry is shrinking. These are players with the most disposable income, the longest gaming literacy, and the highest brand loyalty. They are also the least visible in the industry's dashboards because the metrics were built around younger players who compete frequently. Older lifelong gamers don't, but they keep playing, and they keep spending.\n\"What needs to change is the industry's mindset. An entire generation has now grown up playing video games and is ageing into a life stage where they have time, money, and the desire to keep playing. The first publishers to actually see this player will capture a structural advantage. The rest will arrive 10 years late, exactly like they did with women.\"",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "名越稔洋称《龙帮》已完成alpha版本，工作室已解散",
+      "what": "名越稔洋在Fami通年末座谈会上透露，名越工作室关闭前团队用约4年半做出了《龙帮》的alpha版本，但最终只在2025年12月TGA公开了一支预告片。他为未能如约推出游戏致歉，并表示未详谈工作室关闭经过与游戏去向。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-531f01f744",
+      "source_url": "https://unity.com/blog/rss",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "83ca82872c297a0a",
+      "title": "How to publish your Unity Spark game to Google Playground and Unity Play",
+      "url": "https://unity.com/blog/publish-unity-spark-game",
+      "lang": "en",
+      "tier": 1,
+      "tier_weight": 18,
+      "coverage": 1,
+      "sources": [
+        "Unity"
+      ],
+      "published": "2026-12-28T00:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "How to publish your Unity Spark game to Google Playground and Unity Play: what each one needs, the steps for both, who can play it, and how to update it.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "How to publish your Unity Spark game to Google Playground and Unity Play",
+          "url": "https://unity.com/blog/publish-unity-spark-game",
+          "source": "Unity",
+          "lang": "en",
+          "published": "2026-12-28T00:00:00+00:00"
+        }
+      ],
+      "score": 23,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 18
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 31.870414596944446,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "How to publish your Unity Spark game to Google Playground and Unity Play\nUnity Team - Unity Technologies\nKey takeaways\n• Unity Spark allows you to publish your game for the web, so people can play it in a browser on a computer, phone, or tablet.\n• You may be able to publish to Google Playground, Unity Play, or both, from the “Publish” button in the Unity Spark toolbar, depending on the publishing guidelines of each platform.\n• Unity Play uses your Unity ID.\n• Playground uses the Google account linked Play Games profile. By logging in, Playground can show you your activity on Playground, such as games you liked, games you created, and your Gamer Name on global game leaderboards.\n• Each publish is a snapshot of your game, so you publish an update whenever you want players to get your latest changes.\nPublishing a Unity Spark game turns the video game you’ve been building into something other people can actually play. When you publish, Unity Spark builds your game for the web and sends it to Google Playground, Unity Play, or both, where players open it in a browser on a computer, phone, or tablet.\nIf you’ve made your first game in Unity Spark, you’ve probably spent most of your time in the chat and in playtest mode. Publishing asks for different things: a title, a cover, and a choice about who can play your game.\nIf you’re not sure your game is ready, the pre-release checklist for first games is a good place to start.\nGoogle Playground or Unity Play: what’s the difference?\nGoogle Playground and Unity Play are two separate places to share your game, and you don’t have to choose just one. Here’s how they compare.\nA few rules apply to both. Only the person who created a project can publish it, so collaborators can keep building but can’t publish. Only one publish runs at a time, so to reach both places, let the first publish finish before you start the second.\nHow do you publish your game to Google Playground?\nPlayground publishing happens in two parts. Unity Spark sends your game to your Playground profile as a private project, and then you publish it from Playground itself, where you also decide who can view it.\nYou’ll need a Google account with a Playground profile. If you don’t have a profile yet, Unity Spark helps you make one the first time you send the game for publishing. Playground is open only in some countries; if it isn’t available where you are, the Playground option in the Publish dialog lists the countries where it is.\nTo fill in your game’s details:\n- Select Publish in the toolbar, then select Playground in the Publish dialog.\n- Enter a Title, up to 50 characters.\n- Check the covers under Preview on Playground. Playground shows four versions of your cover (square, 16:9, 4:3, and tall), and Unity Spark frames all four from one image. To change them, select Edit covers.\n- If you’d like, add a Description and choose a Genre. Both are optional.\n- If your game has a leaderboard, turn on Leaderboard under Gameplay. If it doesn’t have one, or doesn’t send its score to Playground yet, the link next to the message opens a new chat where the assistant can add or finish it.\n- Review the Touch controls setting.\nThat last setting is worth a second look. Unity Spark turns on Touch controls when it finds touch controls in your scripts, and marks the setting Found in game. Without touch controls, people on phones and tablets might not be able to play your game at all.\nTo edit your covers, select Edit covers, choose Project images, Upload image, or Use game capture, and drag the crosshair onto your subject. Each cover shows a status, such as Subject near the edge. You can send it with a cover that needs attention, but it’s worth a minute to fix.\nWhen the details look right, select Send to Playground. Unity Spark shows you what it shares with Google so that Google can review your game. Read it, then select Share and send.\nThe first time you send, you’ll also connect your Google account. Select Connect Google Account, choose your account in the window Google opens, and allow Unity Spark to manage your Playground games. If that account has no Playground profile yet, select Create Playground profile, create the profile in Playground with the same Google account, then select Send.\nGoogle reviews every game against the Playground trust and safety policies before it appears there. Meanwhile, you can close the dialog and keep editing; the toolbar shows how the send is going.\nWhen the send finishes, there’s one more step. Until you do it, your game stays a private project on your profile:\n- Select Open Playground.\n- Find your game under your Playground profile.\n- Publish it in Playground, and choose who can view it there.\nHow do you publish your game to Unity Play?\nUnity Play gives your game its own page with a link you can share, and you decide who can view it as you publish.\n- Select Publish in the toolbar, and make sure Unity Play is selected.\n- Under Details, enter a Title (up to 35 characters) and a Description (up to 200 characters).\n- Under Access, choose a Visibility: Public, Unlisted, or Private.\n- Under Gameplay, review the Touch controls setting, just as you would for Playground.\n- Check the cover under Preview on Unity Play. It’s your game’s 16:9 cover by default. To reframe it or use another image, select Edit cover, or drop an image onto the cover.\n- Optional: to add a gameplay video, select Add video or drop a video onto the cover. It has to be an MP4 or MPEG file, up to 50 MB.\n- Select the checkbox to confirm that you have the rights to publish your game, and that it follows the Unity Website and Community Terms and the Unity Community Services Content Policy.\n- Select Publish to Unity Play.\nThe title limit is shorter than Playground’s, so if you plan to publish in both places, a title of 35 characters or fewer saves you rewriting it.\nVisibility is the choice that matters most. Public is the default the first time, and anyone can find and play your game. To share it with a few friends first, choose Unlisted: only people with the link can play, and you can add a password. Private keeps it to yourself.\nIf a required field is empty or the checkbox isn’t selected, Unity Spark won’t publish and will highlight what’s missing. Unity may review every submission against our policies before it appears on Unity Play. When the publish finishes, the dialog shows Published on Unity Play, with a link to your game page, Copy link, and a QR code that opens the game on a phone. The QR code is a handy way to try your game on a real phone before you send the link to anyone.\nWhat happens while your game publishes?\nUnity Spark prepares and optimizes your game, then sends it to Playground or Unity Play, which process it before players can open it. You can keep editing during a publish, but anything you change after it starts won’t be in this version.\nEarly on, the status in the toolbar shows Keep tab open. Leave the Unity Spark tab open until it changes to Safe to close tab; after that, publishing finishes on its own.\nSelect the status to check the current step, such as Uploading your game, and how far along it is. If a publish fails, or Playground or Unity Play turns your game down, the status names the step where it stopped and gives the reason. For Unity Play, the reason includes a link to the content policy and how to appeal. To publish again, select Try again.\nPhones are the other thing to watch. If your game might use more memory than some phones can handle, the Publish dialog warns that it might not run on certain mobile devices and lists your largest assets. The Unity Spark guide to reducing memory use explains what to do about it. On phones and tablets with 4 GB of memory or less, your published game also turns off some visual effects, such as Bloom, Ambient Occlusion, and Motion Blur, so it keeps running smoothly.\nHow do you publish an update to a Unity Spark game?\nEditing your project doesn't change the game players get. When you've made changes since your last publish, the status shows Changes not live. That's your cue to publish an update. Select Edit in Publish panel to get there, then follow the steps based on where your game is published:\nUpdate a game on Playground\n- Select Publish.\n- Select Playground.\n- Select Update project.\nUnity Spark replaces your project in Playground, and its visibility settings stay as they are.\nUpdate a game on Unity Play\n- Select Publish.\n- To replace your video, add it again. A changed cover goes up automatically.\n- Check Visibility. It starts on your last choice in that browser, or on Unlisted if the browser has no record of it, so an update from another browser could change who can view your game.\n- Select the checkbox to confirm the terms again.\n- Select Update on Unity Play.\nPlayers get the new version on the same game page, and your description and Touch controls setting stay as you last set them.\nWhy publish before your game feels finished?\nBecause each publish is a snapshot you can replace, publishing doesn’t have to wait for a perfect game. Put it on Unity Play as Unlisted, send the link to a few people, watch them play, and publish an update with what you learn. A rough game other people have played will teach you more than a polished one only you have played.\nIf you’re still getting to know Unity Spark, the beginner’s guide covers everything that comes before the Publish button.\nUnity Spark is a browser-based AI game creation tool from Unity: you describe your game in the chat, shape it with your own changes, and publish it for other people to play.\nPublishing a game on Playground or Unity Play is subject to the terms of each publishing platform.\nUnity Spark is in closed beta (18+, select regions).",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "GamesIndustry回顾2026：年长玩家市场增长与行业忽视",
-      "what": "GamesIndustry.biz回顾2026年6月关于年长玩家的报道：Newzoo市场情报总监Emmanuel Rosier在Nordic Game会议指出，40至60岁玩家增多，退休者更有钱，却少有人为他们做游戏；分析师Joost van Dreunen称行业长期追逐年轻男性受众，并引用美国40岁以上游戏市场从2022年190亿美元增至2030年430亿美元的预测。",
+      "title_cn": "Unity Spark游戏发布至Google Playground与Unity Play指南",
+      "what": "Unity官方文章介绍如何通过Unity Spark工具栏的Publish按钮，将游戏构建为网页版并发布到Google Playground或Unity Play，涵盖账号连接、标题与封面设置、可见性选择、审核流程、发布状态及更新方式。",
       "why": "",
       "for_you": "",
       "degraded": null
-    }
-  ],
-  "features": [
-    {
-      "source_id": "author-ye-zitao",
-      "source_url": "https://docs.xpaidia.com/portfolio",
-      "platform": "作者网站",
-      "evidence_kind": "developer_article",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": false,
-      "publication_scope": "public",
-      "body": "# 游戏设计中的时间\n\n我感觉自己必须向后回溯，越过帕特农神庙的石马，回到我童年的木马。Paul Gauguin\n\n本文写作于2020/09，发布于公众号，非学术文章，仅提供相关游戏的浏览\n\n> 然而，只有在时间内部，\\\n> 那玫瑰园中的一瞬，那凉亭下雨点急速拍打的一瞬， \\\n> 那微风习习的教堂中烟雾降临的一瞬， \\\n> 才能够被记起；交缠在过去和未来之间， \\\n> 只有在时间之中，才能征服时间。 \\\n> \\\n> —— T·S Eliot\n\n\n\n## **时间漫游**\n\n在各个艺术形式中，关于时间的那部分是最令我着迷的。\n\n与时间有关的艺术在六十年代忽然大规模地爆发出来：大地艺术，过程艺术，偶发艺术，激浪派，摄影和录像也被冠以 “ 时基媒体 ” 的大名：以时间为基础的媒体。到了新媒体网络化时期，时间在作品呈现的过程中更加必不可少。\n\n在作品中表现时间，这是很多不同媒介不同形式的作品都尝试过的。意识流的小说暂且不论，杜尚的未来主义尝试，《下楼梯的裸女》在早期的各种作品中都尝试着捕捉时间在同一画面上的展示。\n\n\n\n葛哈·李希特（Gerhard Richter）的摄影作品的某种奇特的虚幻感和布列松（Henri Cartier-Bresson），所寻找的“决定性瞬间”——寻找瞬间中美丽的偶然(en quête du bel hasard de l’instant “involontaire”)，并使得他可以到达某些永恒的必然性(atteindre à la nécessité immuable “éternel”) 之间恰好形成了某种对应的美妙关系。\n\n\n\n艺术家邱志杰将现代艺术归出的四条线索，其中一条便是“过程的体验”。在古典主义的艺术中的“时间”是全然不均等的，只有决定性、史诗性的瞬间才有意义，而期间的大段空白毫无意义。到了印象派，则转变为某种机械式的时间，每一瞬间可以不完美，但是并不真的缺乏魅力。在这样的瞬息的变化之中，塞尚试图捕捉关系的永恒，而未来主义则走向了狂欢，甚至发展为“让作品自身成为一种能生长的有机物，让时间的属性成为作品的一部分”，如同Yves Klein以及R.Smithson的作品一般。最终发展的技术的发展让人们越来越能够将这样的过程来体验，一切都被储存，一切都可被重演，重新体验。\n\n> *时间变成每秒二十四帧的胶片之后就变得可以剪裁，倒转，延长。比尔 · 维奥拉的慢镜头就像放大镜一样把时间中微小的细节都变成了庄重的仪式。而重复的镜头则使轮回的观念复活，使线性的时间感崩溃。*\n\n安德烈·巴赞（André Bazin）在《绘画与时间》中提及阿伦·雷乃的《梵·高》也涉及了不同媒介的呈现。“通过蒙太奇让绘画的时间性如地质学一般往纵深发展”，最特别的便是其打开了绘画自身的空间，通过荧幕和镜头的反打自由地穿梭，瓦解了画框带来的异质性和绘画自身的方位和界限（空间性为主的第一次革命）。\n\n而在后文谈及乔治·克鲁佐的《毕加索的秘密》的时候，更是指出了其带来的第二次的革命，绘画作为时间性的存在，时间延续可以成为作品的一部分，而绘画过程中的生成、修改、变异，甚至“死亡”都有其自身的延续——柏格森式的影片。\n\n\n\n电影可以通过蒙太奇或者镜头的时间来加速和慢放时间，也能像是沃霍尔的《帝国大厦》一样，纪实式地将物理时间与电影时间严整对齐。阿涅斯·瓦尔达（Agnès Varda）作为新浪潮祖母级的人物，大概她也热爱着时间吧，《五至七时的奇奥 (Cléo de 5 à 7)》是“实时电影”的独特代表作，而《尤利西斯 Ulysse（1982）》则将回忆中虚幻的时间，微小的个人与时代的全球的时间所联系在一起，交相缠绕出一张独特的网；而从电影的本体论角度，塔可夫斯基称电影的创作过程为“雕刻时光”是颇有道理的。\n\n而无论何种艺术，在与观者相遇的时候，总是在时间中展开自身的，从斯蒂格勒意义上，这都是一个第三存留（tertiary retention），通过它们，我们才能找回第二存留(记忆和想象)，而后到达第一存留。\n\n而游戏又是怎么一个独特的方式来运用和表达时间的呢？\n\n## **游戏中的时间**\n\n### **时间感（时间知觉 Time Perception ）**\n\n在大多数的游戏中，我们不怎么会感受到“时间”的概念。\n\n因为首先游戏中的时间的“感觉”，大部分与现实中物理时间的流逝是一样的，并不是真的存在游戏的“时间”，而是游戏借用动画的播放速度，与现实相仿的感官印象和节奏来带来的“相似”，以此方式来带给玩家更强的“真实感”（与现实世界的相似感）。\n\n所以在这个意义上，“时间”在游戏中并没有被独立出来，而是作为一种辅助手段来强调游戏的沉浸和游戏的真实，似乎可以先以“时间感”来称呼（被独立出来的下文会讨论），而这实际上只是动画速度带来的幻觉。\n\n游戏可以很轻易地营造出一种独特的时间感的“场”，带给玩家完完全全地时间感的真切体验。能够想象《GTA5》的世界中，你开着车到海边，下车，看着太阳一点点地下沉，世界的光影在一点点地变化，你此刻处在的状态或许完全就沉浸在了游戏时空的场中，你的感官、现象世界是被游戏中的时空元素所充斥，就好像为什么玩起游戏来，很容易忘记现实中的时间，大概是因为玩游戏过程中的你的主观时间，或者是时间知觉( Time Perception ) 几乎完全是与游戏中的时间感相符合的，所以当你玩游戏突然被现实中的事物打扰，意向转回现实世界，那么往往会有种“脱出感”，恍然如梦。\n\n当然游戏中对时间感的营造往往是有错位的，并不是完全以现实世界为参照的。诸如很多游戏中的昼夜交替额外地快，例如《对马岛之鬼》，几乎走一段时间就换一换。\n\n\n\n而有些游戏如《The Witness》，走路的速度和现实世界比较近似，但是太阳永不落下，神秘岛永夜明亮。\n\n这更接近一种弥散的状态，是一种精确性的取消，是一种不同于现代资本社会时间观的感觉。就好像在《阴阳师》中你看到阴阳师的式神们在院子中来回走动，仿佛这些时候就好像是梦幻中的时间，循环往复，一如那个永远阳光灿烂，永远不会过去的炎热夏日，你也可以在塞尔达的大陆上随意淌洋，或者是游戏中的新手村，只要你不去接任务，时间就有这么一直无概念式地继续下去，不必担心任何的东西。\n\n\n\n提一句，我觉得《NieR:Automata》的原声带中能非常切实地感受到这种弥散的状态。\n\n### **被规定的时间**\n\n游戏常常也会规定某些时间，那么这个时候时间常常会被作为游戏机制的考量，而不只是一种沉浸手段的加强出现。很简单的例子便是如“在时间限制内完成任务”，或者是像是《守望先锋》这样的，占点超过的时间，进攻需要的时间等等；或者是赛车游戏中完成赛道达成的最短时间。\n\n或者是在一个策略游戏，甚至是动作游戏中关于“时机”或者“时间窗口”的挑战也是如此，这些时间点有其特殊的Gameplay意义，游戏系统在演变中的时间性和玩家交互的时间构成了系统的不同变化。\n\n被规定的时间玩家往往会极为关注——毕竟与胜利失败有着高度相关性。就像是在合作游戏《Keep Talking and Nobody Explode》中的炸弹爆炸的倒计时一样，这样的时间并不是去体会的，而是去不断尝试挑战的。一些很小的时间的改变或者是设置往往会带来十分紧张刺激的想法，毕竟从“快要来不及了”到“太惊险了，我们居然做到了”这样的时间倒数带来的紧张后释放的感觉确实美妙。\n\n### **游戏时对应的现实时间**\n\n即玩家在玩游戏时的现实时间。比如我从8点到10点一直在玩CS，包括我在菜单，我死亡，我复活，我等人这一系列时间都计算在内，主要是要取用玩游戏时的现实的物理时间用于参照，即游戏运行运转的时间。\n\n### **游戏内时间 - 暂停**\n\n即一般意义上的游戏时间。可以与暂停一起来理解。\n\n游戏作为时基媒体的一种，有一种十分特别的能力，它真的可以实现拉马丁式的诗歌愿想：“游戏将在暂停10s后重新开始。”\n\n这句话在200年前简直是不可理喻的，暂停多少时间成了可能。\n\n当我们按下暂停之后，“游戏内时间”就停止了，然后在停止了若干“游戏时对应的现实时间”后，游戏内时间再次运转起来。\n\n现实时间中没有所谓暂停，但是游戏中的暂停在外在时间的包裹下存有，但很多时候，每当游戏突然暂停，就好像看着的电影到精彩处突然就开始网络加载一样，我们会被逼迫着跳出世界之外：“天哪这好感人啊”到“这破烂宽带要换了”。\n\n当然游戏中的“暂停”的意涵不只是暂停游戏内时间，在回合制游戏中、P社游戏中、策略式的游戏中的决策环节，操作选择的环节都可以看做一种“暂停”。当然有些游戏为了推动节奏，比如炉石的烧绳子，依旧会设定一定对应的现实时间来作为限制。\n\n\n\n当然也有类似特别的《Transistor 晶体管》引入了战斗前的规划阶段，然后再执行操作，《Ronin》也是如此，动作回合制。\n\n而其中游戏UI和菜单的操作也是一种，现在特色的手机游戏各种系统化内容中就有很多这样的时间；比如《阴阳师》中的除了战斗部分的菜单、式神、抽卡部分，比如很多游戏中的一些非游戏的版块“加点部分”等等，这不同于前文“弥散的时间”，而是可以看作从游戏世界中的抽离出来的“菜单时间”。\n\n### **游戏的世界时间**\n\n因为实际上游戏中的世界时间是“虚假的”，例如如果玩家不踏入任务触发区域，那可能那个快要死掉期望临别前赠给玩家武器的勇士永远不会死去，哥谭市的坏蛋们总是会等游戏中的蝙蝠侠做完支线任务之后触发主线的时候才开始实施计划。\n\n这种世界时间的推进往往并不是真的对应于的“现实时间”或者“游戏内时间”的流逝（比如村民说好着急啊有强盗来了，但是很多时候你不去触发的话，他们永远不会来）而往往是由于事件的触发，任务的达成，挑战的通过来推进时间发展的，更像是一种游戏世界状态，或游戏剧情推进的时间。\n\n而剧情时间往往就会与现实时间或者游戏内时间发生冲突，带来一种十分“不真实”和出戏的地方。例如：我不往前走我身后的桥就不会塌；例如博士一直喊救命，但是我就一直不去他也不会怎么样；比如某人明明有妻女要挽救，时间紧迫依旧可以在牌局中忘我，诸如此类。\n\n所以我们切入游戏的方式就从这里开始。\n\n## **时间游戏**\n\n### **自我流逝的时间**\n\n——《Outer Wilds 星际拓荒》《Dead Rising》《Vision Soft Reset》\n\n先前曾经翻译过游戏设计师Pietro Righi Riva的**非传统可玩媒体宣言(nontraditional playable manifesto)** 游戏0x0060：rejecta 其中的第一条便是如下表述：\n\n*The game must flow like a river, time must exist beyond player’s action*\n\n*一个游戏应该如同河水般自如流动，时间的运转应该超越出玩家的行动*\n\n*a) Action must always happen in real time, the world’s time must never be frozen*\n\n*行为应总是发生在真实时间中，世界时间永不停止*\n\n*b) Events must exist that happen independently from players’ action*\n\n*事件应该独立存在且其发生独立于玩家的行动*\n\n*c) Reject all fail states, never wait for players’ input to progress all action*\n\n*抛弃所有的失败/停止状态，绝不等待玩家的输入来推进所有的行为*\n\n而游戏制作工具箱GMTK有一期专门讲时钟游戏（Clockwork Game）和时间循环（Timeloop），其中所说的Clockwork Game便是游戏的世界时间会自我流逝的游戏，无论玩家是否进行交互，游戏内的人物，世界总是会按照预设好的自我节奏向前发展。\n\nMarkBrown所举的例子便是《Outer Wilds 星际拓荒》和《Dead Rising》,以前者为例（我还没玩多少），游戏中的星球无论玩家是否到达都会变化，有些星球会瓦解成碎片，有些星球表面的尘埃会散去露出其中的通道，玩家重要的不仅仅再是到达什么地点，而何时到达也同等重要。\n\n\n\n而一旦一个游戏的时间会不断向前发展，那么随之而来的问题便是游戏的内容量要如何处理的问题，除开用系统的规则浮现式的处理方式，很多游戏使用的办法便是“无限循环”，例如《梅祖拉的假面》游戏中3天（大概6小时的现实时间），整个游戏世界便会重置；而《Outer Wilds》也是每22分钟，太阳吞没所有的行星，重新再来。\n\n### **永劫轮回 Time Loop**\n\n——《12 Minutes》《Minit》《The Sexy Brutal》《Elisonore》\n\n\n\n当内容不够的时候，将时间的发展扭成一个循环那么也是一种选择。在电影或者动漫作品中有不少，类似《土拨鼠之日》《凉宫春日的忧郁》这样的作&#x54C1;**，特点为首尾相互连接，形成闭环，主角往往被困在某一段时间之内，难以逃出某一个既定的结局**。\n\n就像MarkBrown在GMTK中所举例的作品：\n\n《The Sexy Brutal》当你在时间剧场看到了结局之后，要想办法在下一次循环中通过线索发现和道具交互来让结局有所不同，而《Elisonore》中你扮演父亲被杀的《哈姆雷特》中的奥菲利亚，试图通过各种选择来改变结局。\n\n而严格意义上的无限循环的作品是非常难制作的，一个可能在放出预告片后四年直到今天还在制作的《Twelve Minutes 十二分钟》或许可以说明一些问题，当希望把可能交互的空间尽可能扩展细化的时候就会带来分支状态变化的无限膨胀，而趣味性也成问题。\n\n不过也有像是《Minit》这样的作品，你六十秒后就会死亡，所以整个游戏的关卡，寻找捷径，找到下一个复活点就构造了这样的一个紧凑的作品。\n\n\n\n其中有一个成就满令人唏嘘的，就是你可以花费你一生（60s）听一位口吃的老人说完他的故事，我还保留着那张截图。\n\n### **时间是一条可来回线**\n\n——《Clocker 铸时匠》《Iron Danger魔铁危机》《Garden Between》《Time lie》\n\n\n\n类似《Garden Between 花园之间》这样精美的作品还有《Time lie》都有一根比较明显的时间轴可以进行调整进度的前后，同时通过在不同位置与不同与时间可以有互动关系的物件交互来解谜。\n\n而《Iron Danger魔铁危机》是前段时间出的一个颇为奇特的冒险动作类游戏，但当你做出了错误决策的时候你可以通过调整时间轴倒退到觉得合适的时间点来重新安排。相识的国人朋友早期的《Clocker 铸时匠》是一个颇为复杂的设定，场景中不同的物品与人物都有自己单独的时间轴，需要在其中寻找逻辑合理的排布来让剧情推进下去。\n\n因为自己制作过类似的原型，所以对于这样的作品颇为关注，但这类作品往往可能比较难做出除了机关交互的变化，需要通过一些不那么优雅的解谜方式来让时间轴可以正常运转下去，但大部分也逃不出下文提到的Braid的范畴。\n\n### **与现实时间同步的游戏时间**\n\n——《生命线Lifeline》《动物之森》Robert Yang、《The Longing 漫长等待》\n\n如果说游戏中有些自我流逝的时间创造出一个小游戏世界的感觉，那么那些与现实时间同步的游戏，那就可以说是试图于我们的生活世界创造出另一个平行前进相互关联的世界了。\n\n\n\n《生命线Lifeline》利用手机不离身的特性以及通知栏推送的方式，通过一种“游戏内时间”与“游戏时对应的现实时间”带来一种同步时间的真实感，在游戏中，你连线的伙伴泰勒说“等我走到远处飞船遗骸处再联系”之后后，你真的要等待15分钟的现实时间后他才会回复你。\n\n其实疫情期间破圈流行的《动物之森》也是如此，游戏自己有着一套运行的规则，而这个时间和现实运转是完全一致的。在这样同步的时间感条件下可以很容易地制造出一个对于游戏世界某种真实感和可信感的想象，类似《Bird Alone》这样的电子宠物也是如此，更容易创造出陪伴感。\n\n\n\n去年IGF获奖的《The Longing 漫长等待》将整个游戏的卖点放置在一本《扎拉图斯特拉》电子书以及400天的真实时间上的对照上也是颇为艺术化的实践。\n\n而例如在同性游戏大师Robert Yang的很多作品中都有类似的同步时间限制的设定，这种真实的时间的限制再次证明了其深得“欲罢不能”的精髓，甚至还会有详细的时间表，你在周三晚上某个时间点浴室就会出现某个特定的可互动的男生——如果他是你喜欢的类型的话，那你可就要准时打开游戏了。\n\n### **交互创造的时间**\n\n——《Time Locker》《Superhot 燥热》\n\n\n\n再者，一般来说“时间感”是默认与玩家现实时间一样捆绑运行的。\n\n但是在某些游戏中，“时间感”被独立了出来，被特殊地作为设计对象予以处理，于是便带来了一种十分惊艳独特的体验。\n\n将游戏内时间流动与玩家交互做了联结，时间的流速变成了关注的对象，当做了系统玩法的一部分。手机游戏《Time Locker》，将时间感的设计与游戏机制，心流理论都结合得非常到位，同样对于上文所提到的独立后的“时间感”与“游戏内时间”（在游戏内表现为黑潮），以及暂停对应的“现实时间”的概念理解都有非常大的帮助。\n\n而最有名气和帅气的《Super Hot 燥热》，在当时的7天FPS Game Jam游戏开发活动大赛中制作出来后，它的概念简单易懂并且令人兴奋，将子弹时间做这样的演绎，将战斗和粒子的场景的美感与决策结合在一起。\n\n拙作《El Hacedor 诗人，创作者》游戏0x0064：EI Hacedor 某些桥段也使用了类似的做法，并且用线条的自我交叉作为时空回返。而NExT Studios马上要推出的《Crown Trick不思议的皇冠》的即时回合制某种意义上也是一种被游戏玩家输入所推动的古老类型。\n\n### **时间连续地倒流**\n\n——《Braid 时空幻境》\n\n\n\n玩转时间的独立神作。\n\n很多我们日常游戏中的“重生/重来”（Retry）其实是一次剧情时间（事件发生先后）的突变性重置，但是《Braid》的巧妙之处在于利用了时间的“倒流”来让这种关卡的重置变得平滑，大大分离了游戏的“时间感”，不仅仅慢放，而是甚至将其倒流以达到剧情时间的倒流。再以此衍生出了许多让人拍案叫绝的关卡设计，开拓了一种全新而独特的时间感受。\n\n在这个意义上，一般游戏的复活如果说是返回一个过去的时间点的穿越，**而《Braid》之于游戏就更像是《信条 Tenet》之于电影的意义**，将时空返回这个主题做成线性的连续点的回返而非时间点的穿越。你是逐渐通过倒退回到过去，而不是直接在过去的一个时间点位置复活。\n\nJonathan Blow充分发挥其谜题设计的深度，通过不同多种的原型设计尝试，最后留下的每一个世界其实都是倒流时光谜题下的某一个变种，而游戏最后的桥段结合叙事的动力，比起《信条》来，我只能说过瘾太多了。\n\n### **多重平行宇宙**\n\n——《拒绝上班 (Does not Commute)》《Echoplex 回音倒影》《Super Time Force》《Quantum League》\n\n在时间上做重复的活动，多周目，多次复活尝试后创造出一个新的自我，这类游戏的设计太多以至于近乎被玩烂了。还有各种变种，例如录制某一部分的自己，然后通过踩头跳跃，或者是踩开关解谜来进行调整。\n\n手机上的游戏《拒绝上班 (Does not Commute)》就是一个俯视角的很好例子，在每一次时间回返之后，你都要避开自己过去的影子来在这个越来越拥挤的世界努力行驶到目标位置。\n\n\n\n而这类游戏通常有一个弊病就是如果处理不好，得到的结果就是混乱，以《Super Time Force》为例，它有一个非常优雅的机制，但是结果却很糟糕：\n\n玩家扮演一个角色，在一段时间内被要求通关。\n\n当玩家死亡的时候，玩家可以倒退时间，自由寻找已经过去的时间点中一个合适的时间点复活角色，然后这个复活不是简单的复活，而是创造另外一个样本，过去的玩家自己依旧会存在，并且在之前的死亡时间线上进行刚才玩家做过的事情，跳跃，射击，死亡。\n\n——然后如果玩家这个时候在他死亡之前击杀了之前的击杀自己的怪物，解救了上个时空中自己后，过去的自己就会停在原地，如果玩家去收集，那么就会和现在的自己合二为一，然后变为现在自己的第二滴HP（如果没有能解救，那么另一条时间线就依旧死亡）。\n\n\n\n结果的实际体验就是玩家不能以自己的节奏过关，也不是通过练习，而是通过累计错误去过关。借用IGN的说法：*混乱根深蒂固的存在于《超级时间力量》的血液之中，这与干脆利落地过关是相冲突地。*\n\n《Quantum League 量子联盟》是一个试图将平行宇宙引入多人对战FPS的一个尝试，我与另外一位杜克大学计算机系的天才朋友一起玩，发现大概在第三回合的时候我们的脑子就失去了运算能力。\n\n\n\n### **时间的拉伸与压缩**\n\n——《Passage》《One Hour One Life》《Killing Time at Light Speed》\n\n这类作品是很常见的，在各类Paradox Interactive的历史游戏，或者文明中，一回合就是百年。\n\n\n\n但从小的游戏上来看或许更有意思：《Passage》通过象征、符号、音乐、美术，表现出一种独特的“时间感”的混合，是对我影响最大的游戏，而作者Jason Rohrer的后来发售的《One Hour One Life》通过将一生的时间和进程以一种多人社会合作，语言交流的方式浓缩成一小时的游戏进程也同样是充满了力量。\n\n《Killing Time at Light Speed》则颇有《星际穿越》式的诗意，你坐在一艘以近光速飞行的宇宙飞船上，你可以刷新你的朋友圈，但是你每次刷新，你地球上的朋友实际上都过去了数月数年，这种时空的压缩带来的体验也非常独特。\n\n### **蒙太奇的时空转换**\n\n——《Gorogoa》《Virginia》《What Reminds of Edith Finch》\n\n\n\n《Virginia》在蒙太奇的电影镜头的使用上颇有自己的一套风格，《What Reminds of Edith Finch》在确切又虚幻的时间之流之间来回跳跃与切换，在各种超现实的场景中来回，勾勒出一个《百年孤独》似的家族的死亡与生长，我现在还能会想起那秋千上的时光。而《Gorogoa 画中世界》从漫画的媒介出发，其中的神兽就是时间的巨兽，从小对于神秘探寻直到垂老的主角在时光的回溯与切换中最终集齐了全部的果实，见证了终极。\n\n## **结语**\n\n怕是没有人像我这样写游戏推荐了，这类处理方式的游戏还有很多。比如《Her Story》中通过一种Remediation式的高位语境方式来对待这些游戏的材料；还有我还不敢挑战的“奇怪的游戏，唯一获胜的办法就是不去玩它”的《多元宇宙时间旅行的5D象棋》；非常有名气的《428被封锁的涩谷》等等，游戏在对于时间的处理上已经有过很多了，在形式上的花样私以为玩得比电影要溜得多。\n\n*从运行肌理来说，电影24帧所记录的时光是被雕刻在底片上的，固定不变并且在电影院以匀速传输至大屏幕上的、不能被修改。但是游戏的核心循环的60帧，是每一帧都在玩家的循环而时刻准备产出相应的结果的，是动态的、不断持续改变的。*\n\n游戏的时间对于每个人是私人的，是可以完全不同的。也是属于己的。\n\n卡林内斯库认为现代性便是来自两套价值观念不可调和的对立之中，这两套价值观分别对应 于资本主义文明客观化的、社会性可测量的时间以及个人的、主观的、想象性的绵延（durée），亦 即“自我”的展开所创造的私人时间。大概现代人难以再去理解那种过去的时间观了，就好像本尼迪克特所提及的，全世界现在就在媒体和互联网的连接下真真切切地共时性地“存在于”这个世界上，现代的资本主义发展带来的理性主义的时间与劳动力的交换让我们越来越",
-      "has_body": true,
-      "body_truncated": true,
-      "classic_discovery": true,
-      "key": "d6848109f82e6e54",
-      "title": "游戏设计中的时间",
-      "url": "https://docs.xpaidia.com/ficstruction/undo/timeingamedesign",
-      "lang": "zh",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "叶梓涛 · 落日间"
-      ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "# 游戏设计中的时间 我感觉自己必须向后回溯，越过帕特农神庙的石马，回到我童年的木马。Paul Gauguin 本文写作于2020/09，发布于公众号，非学术文章，仅提供相关游戏的浏览 > 然而，只有在时间内部，\\ > 那玫瑰园中的一瞬，那凉亭下雨点急速拍打的一瞬， \\ > 那微风习习的教堂中烟雾降临的一瞬， \\ > 才能够被记起；交缠在过去和未来之间， \\ > 只有在时间之中，才能征服时间。 \\ > \\ > —— T·S Eliot ## **时间漫游** 在各个艺术形式中，关于时间的那部分是最令我着迷的。 与时间有关的艺术在六十年代忽然大规模地爆发出来：大地艺术，过程艺术，偶发艺术，激浪派，摄影和录像也被冠以 “ 时基媒体 ” 的大名：以时间为基础的媒体。到了新媒体网络化时期，时间在作品呈现的过程中更加必不可少。 在作品中表现时间，这是很多不同媒介不同形式的作品都尝试过的。意识流的小说暂且不论，杜尚的未来主义尝试，《下楼梯的裸女》在早期的各种作品中都尝试着捕捉时间在同一画面上的展示。 葛哈·李希特（Gerhard Richter）的摄影作品的某种奇特的虚幻感和布列松（Henri Cartier-Bresson），所寻找的“决定性瞬间”——寻找瞬间中美丽的偶然(en quête du bel hasard de l’instant “involontaire”)，并使得他可以到达",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "游戏设计中的时间",
-          "url": "https://docs.xpaidia.com/ficstruction/undo/timeingamedesign",
-          "source": "叶梓涛 · 落日间",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 30,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": true,
-      "content_type": "经典阅读",
-      "section": "features",
-      "title_cn": "游戏设计中的时间：从时间感到时间循环",
-      "what": "作者梳理游戏如何运用时间：时间感与沉浸、被规定的机制时间、暂停与菜单时间、由事件触发的世界时间，并分类讨论自我流逝、时间循环、时间轴回溯、与现实同步、交互驱动、倒流、平行宇宙、拉伸压缩和蒙太奇等时间玩法。",
-      "why": "作者以艺术史和电影中的时间处理为参照，区分游戏内时间、现实时间与时间感，再按时间机制类型列举作品，比较其设计取舍与体验问题。",
-      "for_you": "可研究：当游戏世界时间独立于玩家行动时，内容量与循环结构如何平衡？时间轴回溯类玩法为何容易退化为机关解谜？",
-      "degraded": null
     },
     {
-      "source_id": "web-2c4b61fbd7",
-      "source_url": "https://indienova.com/indie-game-development/",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "432c88d72b9c9044",
-      "title": "冰山下的航道：《黑神话：悟空》棍法与《CHEMISTRIS》算法的启示",
-      "url": "https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "indienova 开发"
-      ],
-      "published": "2026-12-24T16:00:00+00:00",
-      "undated": false,
-      "published_precision": "day",
-      "summary_raw": "indienova 独立游戏 新闻，评测，开发教学, 烽火连城",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "冰山下的航道：《黑神话：悟空》棍法与《CHEMISTRIS》算法的启示",
-          "url": "https://indienova.com/indie-game-development/insights-from-black-myth-wukong-s-staff-stances-and-the-chemistris-algorithm/",
-          "source": "indienova 开发",
-          "lang": "zh",
-          "published": "2026-12-24T16:00:00+00:00"
-        }
-      ],
-      "score": 24,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": 87.18618467249999,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "body": "当搜索失效时\n游戏开发有一条通常正确的经验：不要重复发明轮子。\n遇到问题，先查 Documentation，再搜 Google；Google 没有，就问 Claude、ChatGPT 与 Gemini。绝大多数时候，答案已经躺在某篇文档、某个 Repository 或某位前辈留下的 Stack Overflow 回答里，等着下一个人把它挖出来。\n但偶尔会遇到另一种情况：通用引擎没有现成方案，几个 LLMs 给出的答案互相复制，搜索结果翻到第三页之后开始教你重装显卡驱动。如果这个问题直接来自游戏最核心的 Gameplay，并且每退让一步，游戏都会更像别人的游戏，那么搜不到就不一定是绝路，也可能是一枚坐标。[1]\n看似毫无关系的《黑神话：悟空》（Black Myth: Wukong）的棍法设计与《CHEMISTRIS》的反应算法设计，恰好撞上了同一座冰山：一个问题之所以没有参考，不是因为它特别困难，而是因为此前没有人需要以这种方式解决它。\n笔者把这种问题称为特异性难题，攻克它的时刻称为特异性里程碑。\n在继续讨论算法与棍法之前，先引述 9aqdg 关于“独立游戏开发如何突破美术关？”的回答。它真正讨论的并不是美术，而是开发者如何识别一款游戏中什么是核心，什么只是把项目压沉的货物。[2]\n#STUPIDLY SIMPlE#\n答案是“不突破”。\n啥意思？\n就是大量使用 dummy proxy。\n全部用白模，连材质都不上，一个方向灯代表太阳，一个 ambient light 整体提亮，性能允许就加个简单投影。不允许干脆只要明暗。\n然后开做。\n把时间放在剧情上、玩法上、文案上。\n让这个“白世界”先跑起来。\n用一堆圆锥代表山，一堆盒子代表楼，一堆插着棍子的椭球代表树。圆锥顶个带鼻子的球就代表人。不同角色就颜色大小不同。喜欢的话再带个帽子、加个胡子区别一下。\n攻击就用原地跳动，死亡就用翻倒渐隐，射击就用生成一条弹道线。爆炸就用几个膨胀圆球。放魔法就用不同颜色的圆环、三角闪几下表示。\n先让你的游戏能玩，能算分，能出剧情。\n过关动画空着，自己拿嘴配一下音。\n精力花在音效、手感、玩法上。\nKEEP IT STUPIDLY SIMPlE, BRO.\n如果你的游戏白成这样还能玩，还好玩，能让你爹觉得这不做出来太可惜，你再谈美术。\n这个时候，你直接截图，手绘笔都不用，就拿鼠标描个大概像人的东西，大概像房子的东西，大概像树的东西。\n你跟 AI 说，先画五十张漱漱口。\n选其中最好的几张。无情的抠图拼贴重新组合。\n拿到关键画面的“定妆照”。\n然后上米画师、站酷去找人画。\n到了这个阶段，其实你都不需要钱，你直接把这个白模游戏拿给几个美术玩一下，然后拿出这个“定妆照”，你直接签期权协议就能搞到一群不要钱都肯画的。\n每个阶段你都拍短视频，到时候你直接往 B 站一发——《小白做游戏》。\n游戏的核心是游戏。\nIf you can't enjoy it without all those beauty, it's not a game, it's just interactive p*rn.\nGame is not p*rn.\n这说的不只是游戏。\n离题是万恶之源，而人离题，总是因为形形色色不自知的 p*rn.\nAsk yourself constantly and be true to yourself,\nwhat do you think you are doing?\nIs it really what you think it is, or it's some kind of p*rn in that form?\nThat's why it's always too hard for you, because you mix too much prn stuff in it and it's heavy as sht.\nOtherwise, it should be STUPIDLY SIMPLE.\nThis one worths a million dollars,\nyou can thank me in ten years after you verified.\n这段回答最有价值的部分，不是“先做白模”这种行业常识，而是末尾那个近乎粗暴的问题：What do you think you are doing?\n换成游戏开发的语言，就是：眼前这个困难，究竟来自游戏不可替代的核心，还是来自开发者舍不得扔掉的一堆漂亮废物？[3]\n特异性里程碑\n并非所有困难都值得被命名。一个 Shader 调不出来，一段网络代码报错，甚至某个插件根本无法在操作系统上运行，都可能很痛苦，但不一定与游戏的身份有关。\n特异性里程碑至少应同时满足三个条件：\n| 条件 | 判断问题 | 反例 |\n|---|---|---|\n| 身份相关 | 这款游戏是否非有它不可？ | 换掉某种粒子效果仍不改变游戏身份 |\n| 高风险 | 它是否可能迫使项目重做核心规则或底层结构？ | 只影响局部数值平衡 |\n| 可游玩验证 | 玩家能否通过操作直接感知答案？ | 只有开发者在文档里宣布做出了创新 |\n三个条件缺一不可，否则“特异性”很容易沦为开发者给自己颁发的奖状。奖杯倒是挺亮，游戏还没法玩。\n黑猴的冰山：难做的不是棍子，是孙悟空的棍子\n在分析《黑神话：悟空》的棍法设计之前，需要先问一个看似很蠢的问题：棍子为什么难做？\n南方周末对制作团队的专访中，有这样一段描述：[4]\n棍子要伸长，带来了海量的攻击和基础动画要重做，每一个姿势都要像大圣一样，走路、转身、跳跃、受击都要像大圣，制作组要为一个序章做一个完整的可以战斗的大圣。\n这里的关键不是“海量”，而是“每一个姿势都要像大圣”。\n如果只是让角色拿着一把长度固定的长柄武器挥、扫、砸，成熟的动作游戏管线当然可以处理。真正的问题在于，如意金箍棒不是一把始终保持同一功能的武器，它可以被握在中段作为棍，可以被握在尾端作为枪，可以插入地面变成支点，还能随着棍势改变长度。武器的握持点、重心、攻击范围与角色姿态不再一一对应，原本可以分别处理的动画、碰撞、位移与受击系统被拧在了一起。[5]\n冰山露出水面的部分，是玩家按下按钮后看见的棍花；水面之下，则是手部绑定、动作衔接、碰撞检测、Root Motion 与敌我反馈的连锁反应。\n专访中还有一个更能说明问题的细节：\n主角捡起一把落地的刀，放进耳朵里。为了让这个动作看上去显得平滑，团队花了两三个月。……冯骥和技术负责人招文勇发现，游戏公司育碧提出过\"Motion Matching（运动数据匹配）\"作为解决方案……他们在网上找到了开源的版本，但不成熟，只能通过育碧的方案细节反推，才得以实现最后呈现在游戏中的主角动作。\n“通过育碧的方案细节反推”意味着，他们并非凭空创造了 Motion Matching，但也没有一个下载即可使用的答案。能找到的只是一张地图，地图上画着山脉与河流，至于桥在哪里，仍得自己造。\n一个 B 站视频对棍法设计的难点做过一套很完整的工程化推测：双手动态换握、细长棍身的连续碰撞、钝器打击反馈、三套架势的动作过渡，以及为此建立专属工具链。这不是官方开发资料，因此不能证明游戏科学具体是怎么做的，但它至少解释了为什么玩家只看见一根棍子，开发者面对的却可能是一整座冰山。[6]\n黑猴的航道：劈棍、戳棍、立棍 = 继承、借鉴、创造\n《黑神话：悟空》为天命人设计了三种棍法：劈棍、戳棍与立棍。它们恰好对应开发者面对特异性难题时的三条路径：继承、借鉴与创造。\n《星岛日报》采访大圣劈挂门李飞标时，给出了一个颇为方便的现实坐标：\n至于电玩游戏《黑神话：悟空》之中的三种棍法，其中两种是真实存在。李师傅解释说：\"劈棍，由上而下，拿棍时，右手在前面。一般习惯，右手棍，左手枪，戳棍向前打。学一套棍，通常有 40 至 50 式，好像低扫棍(向脚)、平扫棍、崩棍(加闪身)、撩棍(由下而上)等，一打一挡一点，都是短促发力动作。\"劈棍，由上而下；戳棍，平推向前；这两招游戏的棍法在现实中都练习得到，唯独是立棍，是站在棍上再做动作，这就真正是游戏之内才做到。\n三种棍法因此形成了一条从现实经验通往文学想象的连续谱。\n继承的劈棍：最「正经」的棍法\n劈棍是最符合人类直觉的棍法。随便给一个人一根木棍，他未必懂招式，但大概率知道从上往下砸，或者横着扫。明代戚继光在《纪效新书》中说：“使棍如读《四书》，钩刀枪钯，如各习一经。”棍法在这里不是一种偏门技巧，而是长兵器的基础语法。\n在游戏开发语境下，劈棍对应的是继承：尽可能使用已经被动作游戏验证过的解决方案。固定或相对稳定的握持关系、围绕身体展开的弧线攻击、蓄力后释放的重击、在特定时机触发反击，这些机制都能在既有的动画状态机、Hitbox / Hurtbox 与 I-frame 体系中找到近亲。\n这不是偷懒。恰恰相反，继承是把有限资源留给真正没有答案的问题。每个轮子都自己造的人，通常不是抵达了新大陆，而是还没驶出船坞。\n借鉴的戳棍：枪法入棍\n戳棍的招式以直线突刺为主，核心技能是退寸进尺（后撤躲避后突刺）与搅阵（贴身连续戳击）。这套动作看着眼熟吗？\n某种程度上，游戏科学已经给出了明示。游戏中唯二的两柄枪，其独门妙用的说明分别如下：\n楮白枪：\n在轻棍连招融入枪术，增加所有戳棍招式的伤害。枪术的轻击动作能更好地使出劈棍法的识破。\n三尖两刃枪：\n在轻棍连招融入枪术，并增加所有戳棍招式的伤害；打出进尺时，还可射出飞剑。\n戳棍，本质上就是枪法入棍。\n在游戏开发语境下，戳棍对应的是借鉴：在自己的领域没有直接答案，就到相邻领域寻找结构相似的答案。\n棍与枪当然不是同一种兵器，但当问题被抽象成“如何让长兵器沿纵轴制造距离优势”时，枪法已经积累了成熟的动作语言。借鉴不是把枪的动画贴到棍的模型上，而是先识别二者共享的结构，再重新翻译为孙悟空的动作。\n继承解决的是别人已经做过的同一件事；借鉴解决的是别人做过的一件结构相似的事。两者的差别看似不大，却决定了开发者是在复用资产，还是迁移知识。\n创造的立棍：这就是金箍棒\n劈棍与戳棍在现实武术中有迹可循，立棍则在游戏中才成立。\n现实中，绝不会有任何武术流派教导弟子将长棍杵在地上，自己如同爬树般爬上棍顶，甚至在上面单脚站立来躲避攻击。这是孙悟空的招数，来自《西游记》大闹天宫的文学想象，来自齐天大圣金箍棒“如意”二字的浪漫投射。“棒是九转镔铁炼，老君亲手炉中煅”，能随心意变化长短粗细——立在棍头俯瞰对手，正是这根神棍“如意”属性的极致体现。\n立棍的核心也不只是躲避地面攻击。技能树中的风云转、江海翻以及可以让天命人在杆头饮酒的悠哉，能把武器依次变成支撑结构、旋转轴、攻击平台，最后甚至变成了角色表演的舞台。\n在游戏开发语境下，立棍对应的是创造：当继承与借鉴都无效时，只能建立新的规则。\n这并不等于开发者必须从零发明动画、物理与碰撞系统。真正需要创造的，是这些成熟系统此前没有共同表达出的关系：角色高度随棍势变化，武器在攻击体与支撑体之间切换，角色离开地面后仍要保持可控、可受击、可衔接。底层工具可以继承，局部方案可以借鉴，但组合后的 Gameplay 必须自己定义。\n当玩家第一次让天命人站上棍顶，看到地面攻击从脚下掠过时，立棍才完成了最后一道验证：这个答案不是写在设计文档里的，它可以被玩到。\n《CHEMISTRIS》的算法：灵感、取舍与苦工\n《黑神话：悟空》用三种棍法展示了横向的三条路径。《CHEMISTRIS》的算法开发，则提供了纵向的三个阶段：灵感、取舍与苦工。\n灵感：先找到属于这款游戏的“满行消除”\n这款游戏的第一行代码写于 2018 年 11 月，直到 2022 年 5 月，项目才重新继续。中间当然去干别的事情了，但更重要的原因是：在那个阶段，it's not even a game。\n《俄罗斯方块》（Tetris）的规则非常清楚：方块填满一行，整行消除。《CHEMISTRIS》希望把化学方程式变成消除机制，最初的方案也很直白：如果场上的元素满足某条方程式，就发生反应并消除。\n问题是，这个方案虽然“科学”，却不好玩。玩家不是在操纵空间，而是在等待系统替他核对答案。化学方程式只成为了一道覆盖在俄罗斯方块表面的选择题。\n真正让项目重新成为游戏的，是下面这条规则：\n只有当反应物的堆叠方式能够在方块重新连接之后生成新的分子，这个反应才可能发生。\n这就是《CHEMISTRIS》的“满行消除”。\n灵感不是忽然想到一个漂亮 Feature，而是终于找到了那条一旦删除，整个游戏就不再成立的规则。\n取舍：科学准确性在哪一层停止\n找到规则之后，问题并没有变简单，反而变得更具体：《CHEMISTRIS》究竟要在多大程度上忠于化学？\n立项之初，笔者定下两条原则：\n- 科学准确性的底线是化学方程式。游戏机制必须完整反映方程式中的反应物、生成物与定量关系。\n- Gameplay > 科学准确性。\n两条原则必须同时成立，否则它要么变成穿着实验服的普通消除游戏，要么变成一个非常严谨、也非常不好玩的教学软件。\n于是四个问题有了明确答案：\n| 问题 | 是否忠于现实 | 原因 |\n|---|---|---|\n| 化学方程式的定性关系 | 是 | 这是化学反应本身不可分割的一部分 |\n| 化学方程式的定量关系 | 是 | 这是化学方程式不可分割的一部分，即配平 |\n| 原子的空间排布 | 否 | 完整模拟会影响可读性与操作性 |\n| 化学键的现实结构 | 否 | 游戏需要离散、清晰且可预测的连接规则 |\n苦工：灵光一现之后，还有三个月苦役\n确认规则与边界之后，剩下的事情终于变成了代码问题。遗憾的是，它仍然不容易。\n程序必须在有限的方块结构中判断哪些原子属于同一分子、哪些连接可以构成反应物、反应后如何生成新的分子，以及多个可能反应同时存在时应该如何选择。抽象来看，它接近一组受严格约束的图匹配与产物映射问题；又必须在玩家每次操作后快速、稳定、可预测地给出答案。[7]\n笔者无意深入技术细节。一是枯燥到没有读者会感兴趣，二是这毕竟是游戏最核心的技术机密。仅举一例，最后的数据结构中出现了这样的东西：\nmapofPPLASMAS = Map of Possible Product Single Mole Atom-Struct Array List\n六层嵌套。\n名字长得像程序员在键盘上摔了一跤，实际用途则是保存「可能生成的单分子原子结构数组列表映射」。大约三个月的苦工之后，算法才真正跑起来。\n友情提示，当时还没有 LLMs。[8] 即使把今天的模型搬回 2022 年，它们或许能帮笔者补全循环、重构命名、解释某一次 Null Pointer Exception，却仍然无法替笔者回答最前面的那道题：什么样的化学反应才是一款游戏？[9]\n双轴航图：一款游戏如何穿过无参考区\n现在，两条线终于可以正交在一起。\n《黑神话：悟空》的三种棍法给出了横向路径：继承、借鉴、创造。《CHEMISTRIS》的算法开发给出了纵向阶段：灵感、取舍、苦工。前者回答答案从哪里来，后者回答答案如何落地。\n| 继承 | 借鉴 | 创造 | |\n|---|---|---|---|\n| 《黑神话：悟空》 | 劈棍继承现实棍法与成熟动作语法 | 戳棍借鉴枪法的距离与突刺结构 | 立棍把文学想象变成新的 Gameplay |\n| 《CHEMISTRIS》 | 继承化学方程式的反应关系 | 借鉴《俄罗斯方块》的下落、旋转与堆叠 | 创造“重新连接后生成分子才可反应”的消除规则 |\n而每一列都必须经历同样的三个阶段：\n- 灵感：识别真正值得解决的问题，而不是先写一个宏大的 Feature List。\n- 取舍：决定哪些规则必须忠于来源，哪些规则必须为 Gameplay 让路。\n- 苦工：把概念压进代码、动画、碰撞与数据结构，直到玩家能够亲手验证。\n这套方法最反直觉的地方在于，创造只占其中一列。独创性并不要求所有东西都前所未有。相反，一款成熟的游戏应该大胆继承绝大多数轮子，谨慎借鉴相邻领域，最后把最昂贵的创造留给那个真正定义自己的问题。\n否则，开发者很容易把每个问题都当成冰山，兴致勃勃地撞上去；等船沉了，才发现其中 90%其实都有航标。\n写在最后：当游戏最终被定义\n传统 Roadmap 喜欢记录完成了多少功能：战斗系统 70%，关卡 12 个，角色模型 8 套，Steam 页面正在做。\n这些当然重要，但它们无法回答一个更重要的问题：这款游戏为什么必须存在？\n特异性里程碑记录的不是完成量，而是身份验证过程。当《黑神话：悟空》让玩家真正站上金箍棒时，立棍不再是一张 Concept Art；当《CHEMISTRIS》让化学方程式通过空间连接发生反应时，它也不再是换了皮肤的《俄罗斯方块》。\n一个搜不到答案的问题被解决以后，通常会发生一件很有趣的事情：它不再显得神秘。后来者可以看见成品，拆解规则，建立 Reference，甚至反过来嫌弃你的第一版不够优雅。\n这并不会削弱它的价值。航道的意义本来就不是永远保持空白，而是让下一艘船知道这里可以通过。\n[1]: 这个判断有一个大前提：你确实在做一款有独创性的游戏，而不是换皮。如果你做的是一个 “Flappy Bird Clone” 也搜不到参考——那大概率不是因为你在创新，而是 Google 水平不合格。\n[2]: https://afdian.com/p/bc5f830c3cb711f0bf4d52540025c377 这个是 2025 年 6 月的答案。按照作者的规矩，爱发电答案一年后会开放，故可以引用。\n[3]: 此处 p*rn 的确切含义见 9aqdg 原文。简而言之：任何让事情变得不必要地沉重的「离题」——不一定是色情，而是一切形式的「不自知的沉溺」——都是 p*rn。离题是万恶之源，而人离题，总是因为形形色色不自知的 p*rn。\n[5]: 笔者此处做的是一个归纳性判断而非严格论证。UE 的 Animation Blueprint 和 Motion Matching 系统在技术上是通用的，但其预设模板、示例资产和社区生态绝大多数面向固定长度武器——这是一个生态偏向问题，而非架构限制。如果有引擎工程师认为笔者的理解有偏差，欢迎指正。\n[6]: https://www.bilibili.com/video/BV1rJ4m1g7bt/ 关于黑神话棍法实现难度的技术分析，这个视频讲得比较透彻——虽然作者自己说是外行，但笔者翻遍全网发现，这是对这个问题解释得最清楚的一个视频。\n[7]: 子图同构问题的 NP 完全性意味着不存在已知的多项式时间通用解法。但在实际游戏场景中，分子的规模是有限的（不会有人在《俄罗斯方块》里搭出一个蛋白质），所以问题在特定约束下是可解的——只是没有人解过这个特定约束版本的问题。\n[8]: 笔者拒绝把现在所有的所谓 AI 称之为 AI。因为你只要看过任何一本人工智能教材的前三章，它就会告诉你它不是 AI，只是大语言模型（Large-Language-Models, LLMs），笔者认为更好的称呼是自然语言引擎。\n[9]: 至少在 2026 年中旬还不能。笔者对此保留意见——参见即将发表的另一篇文章：《在速朽中构建不朽：CHEMISTRIS 跨引擎移植实录》。\n封面：AI 生成（ChatGPT）\n图片：AI 生成（Claude）\n*本文内容系作者独立观点，不代表 indienova 立场。未经授权允许，请勿转载。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "从《黑神话：悟空》棍法与《CHEMISTRIS》算法看游戏特异性难题",
-      "what": "作者以《黑神话：悟空》的劈棍、戳棍、立棍和《CHEMISTRIS》的化学反应消除规则为例，提出“特异性难题”与“特异性里程碑”，并归纳继承、借鉴、创造三条路径及灵感、取舍、苦工三个阶段。",
-      "why": "作者认为应把资源留给定义游戏身份的问题：继承成熟动作语法，借鉴相邻领域结构，创造新规则；《CHEMISTRIS》则坚持方程式定性定量准确，但为可玩性放弃原子排布与化学键模拟。",
-      "for_you": "可研究：如何判断一个开发难题属于游戏身份核心而非可舍弃的“漂亮废物”，以及“继承—借鉴—创造”的划分在具体项目中是否可操作。",
-      "degraded": null
-    },
-    {
-      "title": "How to make a level",
-      "title_cn": "如何制作关卡：游戏关卡设计的通用流程与取舍",
-      "url": "https://book.leveldesignbook.com/process/overview",
-      "lang": "en",
-      "sources": [
-        "The Level Design Book"
-      ],
-      "published": null,
-      "summary_raw": "",
-      "editor_note": "补充的常青设计参考；按项目调整制作流程。",
-      "key": "d94ad90625b5a311",
-      "pool": "main",
-      "category": "design",
-      "library": true,
-      "coverage": 1,
-      "tier": 1,
-      "tier_weight": 18,
-      "undated": true,
-      "score": 30,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": true,
-      "content_type": "经典阅读",
-      "body": "🗺️How to make a level\nOverview of general workflow and concepts for video game level design\nMost 3D level design projects involve this process:\nPre-production: plan out the big ideas and overall experience design.\nCombat (optional): for combat games, define how player(s) and enemy types interact.\nLayout: sketch a visual top-down 2D plan for a level.\nBlockout: build a basic in-game 3D rough draft and playtest it.\nScripting: integrate events and behaviors (missions, quests, doors, buttons, AI)\nLighting: arrange light sources for depth and readability\nEnvironment Art: \"art pass\" the level with props and set dressing\nRelease: document, publicize, and publish the project.\nIf you don't know where to start, try doing everything. With more experience, you will learn when to skip or expand a phase.\nTailor the process\nEvery level / project has different needs. There is no single foolproof way to make a level.\nGroup projects need more pre-production and planning, like pacing outlines and layout drawings. Without enough communication and documentation, collaborators can't collaborate.\nCombat games / multiplayer maps need more blockout time to tune encounters and map balance with a strong focus on playtesting.\nSingle player levels with a storytelling focus benefit less from a long blockout period. That may sound appealing but it's actually a special hell with zero certainty. When is a story \"good enough\"? You'll need a lot of iterations on scripting and environment art. If your story changes, you'll have to redo everything, and it's hard to keep everything in sync. Ever play a game where the story doesn't make sense? That's probably going to be your game too.\nProcess overview\n1. Pre-production\nPre-production is about planning the basic shape and scope of the project. What is the project about? What are the design goals and constraints?\nBeginners often neglect project planning entirely, while experienced designers sometimes over-plan. Big commercial studios often spend months or even years in pre-production. When collaborating in a group, this phase is very important because this is when you all align your expectations. When working solo as a hobbyist, you can probably get away with less planning.\nPre-production plans are usually text documents, boards with movable cards, and spreadsheets.\nFor more on conceptual planning, see Pre-production\n2. Combat design (optional)\nIf your project is about combat, then what does a typical fight look like, what is a battle made of? How do players prepare? How can you make fights feel varied and fresh?\nCombat is like any other game system or mechanic. You should define these experience design goals before you make levels for them.\nIf you're making a combat game from scratch, the fights won't \"feel good\" until programmers and artists make it functional and readable. You basically have to make the whole game before you'll know what the combat feels like! Because it's so much work, we recommend modding combat games so you can practice on pre-built battle-tested systems.\nFor more on designing fights, weapons, and enemies, see Combat.\nFor a list of recommended combat games to mod, see Tools.\n3. Layout\nThe layout is the basic structure of the level, usually a flat 2D drawing of core areas and elements.\nFor a small solo hobby project, a simple layout sketch, even a scribble, can be enough.\nFor a group / big project, detailed layout drawings are important communication tools. No one can read your mind; if you don't visualize it and talk about it, then no one will know what you want.\nLayout drawings are usually top-down 2D floor plans, but isometric / perspective drawings are common too. Remember, this isn't about being a great artist; it's about communication! The drawing is a visual plan for where the player can go and what they can do.\nFor more on visual space planning, see Layout\n4. Blockout\nA blockout is a playable rough draft of the level, built with simple blocky 3D shapes in low detail.\nWe prototype the basic structure of the level so we can playtest it within the game engine. Playtesting helps us decide whether the level is too small or too big, confusing or entertaining, balanced or broken, etc.\nThis playtesting is important for any combat game, or anything where rearranging a room can cause big changes in player behavior. If you realize a room design isn't working, then you can modify it more easily when it is made of simple shapes.\nBlockout files are playable game levels / scene files loaded into the game engine.\nFor more on in-game 3D prototyping, see Blockout\n5. Scripting\nScripting is about integrating behaviors, events, and game logic into a level.\nDoor scripting is one of the most difficult problems in game development. Trains and moving platforms are even more complicated. It's better to start with buttons and collectibles.\nMission objectives, quests, cutscenes, choreography -- and any AI control / combat / encounter design -- often rely on scripting. If you're scared of coding, don't be afraid, many game engines and toolsets have special scripting languages and tools to simplify the programming process.\nLevel design culture tends to underappreciates scripters, yet scripting is what makes a level feel \"alive\" and is crucial for transforming a map into an experience.\nFor more about making levels do stuff, see Scripting\n6. Lighting\nLighting adds shadow and depth to a blockout, helping players understand the core shape of the level.\nWithout light, the 3D game world will feel more like a flat 2D image, and it will be difficult to gauge distances or understand the full layout. Light and shadow also serve as a form of cover / layer of information essential for combat gameplay.\nWhile the game industry usually treats lighting more as a decorative facet of environment art, we argue that lighting has crucial gameplay functions and must be crafted in deep consultation with level designers.\nFor more on lighting design for gameplay, see Lighting.\n7. Environment Art\nOnce you have enough certainty about the overall shape and flow of the level, you can begin adding more environment art, or visual detail.\nAn art pass is the process of adding these details. Most projects will require multiple art passes.\nMany people think art passing is the \"fun part.\" Beginners often rush too quickly into art passing without adequate planning, layout, or blockout work. A premature art pass locks-in early design mistakes because it becomes \"expensive\" to change the level and thus redo all the artwork. So, resist the urge! Don't rush into an art pass!\nFor more about making levels pretty, see Environment Art\n8. Release\nWhen the project is complete, it is time to release and make sure it reaches your audience.\nFor commercial projects, the game launch is just the beginning of the nightmare -- you must continue to market and publicize the project, gauge user feedback, ship bug fixes, and even build out additional post-launch content.\nFor personal portfolio projects, you must document the level design properly, or else no one will understand what you did. Without effective documentation, the project basically does not exist.\nBeginners often do not put enough time into the release phase, and assume the project will speak for itself -- but if no one knows about it, then your work has no one to speak to.\nFor more on publishing a level / building a portfolio, see Release.\nTo review\nLevel design usually involves multiple steps, in this general order: (1) pre-production, (2) combat design (unless it's not a combat game), (3) layout, (4) blockout, (5) scripting, (6) lighting, (7) environment art, and (8) release.\nBut every project is different. Sometimes you may want to skip a layout phase, or expand a scripting phase, or do environment art before scripting, etc.\nIf you are early in a project or early your level design career, you should probably try doing everything until you figure out what process works best for you.\nNow what?\nStart with the beginning -- learn about pre-production for level design. Even just a little bit of planning will help a lot. It will help you figure out what the hell you're doing.",
-      "has_body": true,
-      "body_truncated": false,
-      "content_kind": "article_body",
-      "section": "features",
-      "what": "《The Level Design Book》概述3D关卡设计的通用流程：前期规划、战斗设计（可选）、2D布局、3D白盒、脚本、灯光、环境美术与发布，并说明各阶段可按项目需求调整。",
-      "why": "作者主张按项目类型调整流程：多人或战斗地图需更多白盒与试玩，叙事关卡需更多脚本与美术迭代；并强调过早进入美术阶段会锁定设计错误。",
-      "for_you": "可研究：在小型独立项目中，哪些阶段可以合并或跳过，以及如何用试玩结果判断白盒阶段是否该结束。",
-      "degraded": null
-    }
-  ],
-  "ai": [
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "b41d7ea5b9e134db",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "key": "0bcff906a8a63d7b",
+      "title": "2026 Recap: The Best 3D Character Breakdowns of the Year",
+      "url": "https://80.lv/articles/2026-recap-the-best-3d-character-breakdowns-of-the-year/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Simon Willison"
+        "80.lv"
       ],
-      "published": "2026-12-27T11:54:04+00:00",
+      "published": "2026-12-29T05:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec",
+      "summary_raw": "Here are some of our (and your) favorite character breakdowns of 2026, from stylized game fan art to hyperrealistic portraits.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "ai",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -725,11 +348,11 @@
       },
       "members": [
         {
-          "title": "Endings and Beginnings",
-          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-          "source": "Simon Willison",
+          "title": "2026 Recap: The Best 3D Character Breakdowns of the Year",
+          "url": "https://80.lv/articles/2026-recap-the-best-3d-character-breakdowns-of-the-year/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-27T11:54:04+00:00"
+          "published": "2026-12-29T05:00:00+00:00"
         }
       ],
       "score": 22,
@@ -757,200 +380,42 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 19.28507356138889,
+      "age_hours": 2.870414596944445,
       "evergreen": false,
       "content_type": "新闻",
-      "section": "ai",
-      "body": "27th December 2026 - Link Blog\nEndings and Beginnings. Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]\nThe fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.\nMany of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.\nAnd precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "section": "news",
+      "body": "2026 Recap: The Best 3D Character Breakdowns of the Year\nHere are some of our (and your) favorite character breakdowns of 2026, from stylized game fan art to hyperrealistic portraits.\nCharacters have a special place in our hearts. Creating a living being in 3D takes extreme precision and solid anatomical knowledge, but it also requires a deep understanding of emotion. Shaping an expressive character that looks alive is a skill that can't be measured by how many 3D tricks you know or how many pieces you've sculpted before.\nThe artists who shared their character breakdowns with us this year managed to do exactly that – make their creations feel real on every level. Let's take another look at some of our (and your) favorites from 2026.\nGleb Ivanov told us how he turned a fantasy character concept into his Tiefling Lady project, discussing how he used PolyPaint to create the silhouette of the devil-like lady with a cocky smirk and color it. Ivanov commented on shaping accessories and hard-surface elements in ZModeler and walked us through the rendering process in Blender. The artist shared what tricks he used to bring out the gold details, add volume to the character's clothing, and make the piece look stylized.\nMaria Florencia Nespola Mangariello told us how she made her adorable Japanese-inspired character, Haruka – Kitsune Guardian. The artist shared how she crafted the character's clothing in Marvelous Designer and studied numerous references to create the intricate patterns on the girl's kimono. She showed how she shaped Haruka's hair in ZBrush and refined it in Maya, which is her favorite part of the process. Nespola Mangariello talked about posing the Kitsune Guardian in ZBrush and setting up the lighting for the final presentation.\nJessie Chan walked us through the process of creating fan art of A.K.I. from Street Fighter 6 for Capcom's challenge. She shared how she explored facial harmony before finding the look that felt right for the character, and how a low-poly mesh linked to the posed high-poly sculpt in ZBrush made texturing in Substance 3D Painter easier. Chan explained why she constantly switched between ZBrush and Marmoset Toolbag when posing A.K.I., and how she created a character presentation inspired by Arcane's opening sequence.\nSergey Semenovykh talked about the process behind his Chainsaw Man fan art based on the main character from Chainsaw Man – The Movie: Reze Arc. He shared a neat time-saving technique for creating clothing pieces: the artist duplicated parts of the base mesh and used them as the foundation for the garments. Semenovykh said it allowed him to preserve the vertex weights of the original base mesh. The artist also explained how he used overpainting to make effects like dust, fire, and explosions for the dynamic scene.\nIvailo Ivanov told us how his photorealistic 2024 Angelina Jolie 3D portrait changed over time, explaining that while working on the piece, he developed custom shaders and MetaHuman workflows that ended up reshaping the work and pushing likeness to a new level. The artist told us how he used XGen to make clumps of hair stray from the groom to make realistic hair. He revealed the secret behind fast clothing creation with the Marvelous Designer Store: he bought the dress there and sculpted it in ZBrush.\nWe probably should have placed a major trigger warning before this one, because even in Stranger Things, the Demogorgon didn't look that chillingly real or graphic. Nikhil K S commented on the tricky process of collecting real-life textures for lookdev on a complex creature like the Demogorgon. He explained why he doesn't like to max out displacement for a more realistic look and shared how he found ways to add richness and variation to the character's pale, lifeless skin without simply pushing different colors into the texture.\nZephyr Zhou told us how they used a combination of ZBrush sculpting and Maya curve extraction to create the character's silky-smooth, realistic hair. The artist explained how they established the shape of the garment using Marvelous Designer and refined it with Maya. They shared how they adjusted subtle skin breakup, makeup transitions, and roughness variation to achieve lifelike, soft facial features. Zhou also showed how silk-like highlights and embroidered surface patterns on Vernal Prayer's outfit were made.\nQuentin Casse shared a breakdown of his impressively realistic portrait of a pretty ginger lady with freckles and face piercings. He told us how he sculpted the woman in ZBrush and exported the mesh to Unreal Engine to create a custom MetaHuman. The artist explained how he used Mari and Substance 3D Designer to texture different elements of the portrait. Casse also shared how he approached grooming to create lifelike hair with subtle color shifts – brunette on one side and bright, warm ginger on the other.\nSatoshi Takazawa shared a breakdown of his astonishingly realistic Rick Owens portrait. He told us how he sculpted the designer's face with ZBrush and textured the wrinkles, skin spots, and veins using TexturingXYZ and Mari. The artist commented on how he used Marvelous Designer to create Owens's clothing and XGen to make his hair. Takazawa explained how he set up the lighting to bring out all the carefully crafted details of the character.\nJavier Benver walked us through the process of recreating Arcane's Jinx, showing how he used vector brushes and curve brushes in ZBrush to make her hair, sculpted her accessories with ZModeler, and textured the character using PolyPaint. Benver explained why he prefers a simple lighting setup for his renders and showed us how this painterly piece was finalized using a combination of Marmoset Toolbag and Arnold.\nThis concludes our 2026 picks of 3D character breakdowns. What was your personal favorite this year? Have you created character art you'd like to share?\nHappy holidays, and before you go celebrate, subscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Simon Willison 评 Armin Ronacher 的智能体工程年终回顾",
-      "what": "Simon Willison 在链接博客中推荐 Armin Ronacher 的年终回顾，该文讨论智能体工程现状与下一步方向，并呼吁开源社区中退出讨论的人参与其中。",
+      "title_cn": "2026年度3D角色制作解析精选回顾",
+      "what": "80.lv 回顾2026年发布的3D角色制作解析，涵盖风格化游戏同人、写实肖像与生物角色，涉及ZBrush、Maya、Marvelous Designer、Substance、MetaHuman等工具的具体流程。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "8a00b84dd1d8dd98",
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "url": "https://www.qbitai.com/2026/12/519770.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-12-27T02:20:08+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "终极目标是亲手下架Claude Code",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-          "url": "https://www.qbitai.com/2026/12/519770.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-27T02:20:08+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 28.850629116944447,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness\n终极目标是亲手下架Claude Code\n鹭羽 发自 凹非寺\n量子位 | 公众号 QbitAI\nClaude Code，可能有一天会被它的创造者亲手删掉。\n因为很快基模就能直接搞定一切，根本不需要它了。\n最炸裂的暴论，往往出自最懂它的人。\n在Lex Fridman的最新访谈中，Claude Code之父Boris Cherny，以及Claude平台工程负责人Katelyn Lesse火力全开。\n其中最尖锐的，莫过于Boris对Harness的判断：\n随着模型越来越强，Harness会越做越薄。很多今天我们精心设计的工具、提示词和工作流，最终都会被“苦涩的教训”给吞噬殆尽。\n甚至在被问到“你作为Claude Code负责人，目标是不是让它下架”时，Boris只是神秘一笑：\n我觉得那会是一件很棒的事。\n好好好，可以提前给Claude Code倒计时了。（doge）\n但这场对话的含金量远不止于此。\n两位身处AI编程最前线的工程师，几乎把过去一年Anthropic内部的工程范式剧变摊开来讲了个底掉：\n- Claude Code自己的代码，过去一年已经100%由AI编写。\n- AI编程里至少80%的魔法都来自基模本身，而非Harness。\n- 普通任务盲目堆砌多Agent并不会变聪明，真正的智力增益只来自更多有效Token的投入，以及隔离独立的上下文窗口。\n- Anthropic现已取消传统编程面试，全面改测候选人是不是足够「AGI-pilled」——能否和模型协作解决复杂系统。\n- 软件即将迎来古腾堡印刷术时刻：未来写软件最多的人不再是程序员，而是医生、电工、木匠等非技术人员。\n以下附上访谈全文。为保证可读性，量子位在不改变原意的基础上，对内容做了部分精炼。\n访谈正文\nAI编程100%\nLex Fridman：Boris，你和Katelyn，一个负责Claude Code，另一个负责Claude平台工程。所以哪个团队更笃信AGI？\nBoris Cherny：两边都信，Anthropic本身就筛选认同这个方向的人。\n只不过我们做的代码类型差别很大。\n就现在这版Claude Code产品而言，已经可以自动化大部分产品开发与维护工作；平台这边也在逼近这个水平，但分布式系统本身要复杂得多。\nLex Fridman：之前有说法称Claude写了Claude Code大约90%的代码，现在这个比例是多少？哪些部分还需要人类亲自上手？\nBoris Cherny：其实已经100%快一年了。\n之前说90%，只是因为我们还在试图搞清楚最后那10%到底该怎么准确归因。\n转折点发生在2025年底Opus 4.5发布的时候。当时我甚至算是个滞后者，还在用IDE手调最后10%的代码，因为我在乎代码的美感。\n直到有一天我突然意识到，自己已经一个月没打开过IDE了——因为Claude写出来的代码已经和我写的一样好。\n到了今年2月左右，它写的几乎任何代码，都已经比我亲手写的更好了。\nLex Fridman：作为写TypeScript的工程师，亲手放弃写代码这种创作形式，是什么感受？\nBoris Cherny：很多程序员都会有这种对代码美感的执念，我也不例外。\n在Claude之前，我很多晚上都在脑子里琢磨问题，调试程序、反复重写代码只为让它更优雅，代码一直是我的自我表达。\n但有意思的是，当我们不再亲自写代码，我并没有怀念手写的过程。相反，我现在非常享受：\n有想法就能直接落地，瓶颈变成了我能产生多少创意，而非打字速度。\n编程的本质，就是写指令，编码成软件载入计算机内存，再让计算机执行任务。\n编程领域从来都在不停变化，从机器码/汇编、高级语言源码再到智能体，程序员一直在做自动化、向上抽象。\nLex Fridman：每一次跃迁，都会改变从业者，也会扩大能做编程的人群。但对个体而言，还是会感觉旧时代那种技艺、美感正在消失，会有一种失落感。\nBoris Cherny：这种情绪是真实的，可以感伤，也可以兴奋，两种感受可以同时存在。\nClaude Code团队内部工程师也是这样两种态度。\n有同事之前大量写C++，周末还坚持手搓，就是舍不得那种和代码直接连接的感觉；也有同事本身就是C++语言设计团队的成员，完全拥抱新范式，搭建智能体集群，走在实验最前沿。\n整个编程共同体都在经历这场变革，但最让我兴奋的是，我们正在把构建软件的能力开放给全世界。\nLex Fridman：那你现在和Claude交互的主要方式是什么？\nBoris Cherny：写代码90%是在Claude Code的Projects（项目）模式，它会自动分发任务给多个Claude子智能体。\n剩下10%是在Slack里@Claude发指令，它就像一位同事，主动、带记忆、自带工具，和终端里的Claude体验截然不同。\n另外我一直用语音模式，在家经常拿着手机边走边口述指令。\nLex Fridman：那Anthropic工程师典型的一天，有多少时间在和Claude交互？\nKatelyn Lesse：并非全天，因为大量底层实现、编码工作被替代，工程师更多时间用于跨团队协作、做判断决策。\n而且模型长上下文能力变强之后，智能体可以跑长周期任务，不再需要每一步都人工介入，auto mode让模型自己判断是否需要请求人工授权，减少人工循环。\nBoris Cherny：以前我一天90%时间坐在电脑前深度编码，后来变成多开终端，注意力非常碎片化。\n现在大概一半时间和Claude交互，一半时间和人沟通。\n以前睡前会特意启动一大批智能体整夜跑任务，现在不需要了，全天都有成百上千智能体在后台持续工作。\n目前还没有自动化的是构思新功能、提出新想法，这也是模型最弱的能力，现在变成工程师主要的工作内容。\n目前Anthropic内部，单个工程师产出相当于几年前10个甚至100个工程师，个人可以承接更大、更具挑战性的问题。\nLex Fridman：未来总还是需要人在回路（Human in the loop）吧？你们现在怎么把控底层代码？\nBoris Cherny：我大概从六个月前起，就不再读代码了。我认识的大多数程序员现在也不怎么读代码了。\n不读代码绝不是放任不管，是因为我们构建的自动化审查系统比我本人做得更好。\n每次代码上线前，系统都会对照历史上发生过的每一次故障和Bug进行扫描，隐私、安全、可靠性全都有专门的强化检测系统。\n我们的标准很简单：这套系统表现是否优于人类工程师？一旦超过，就把它设为默认流程。\n结果是，今年以来我们内部的代码量呈指数级暴涨，大概翻了10倍，但同期的线上故障率却大幅下降。API和产品反而变得更可靠了。\nKatelyn Lesse：哪怕在我们负责的复杂分布式基础设施团队，工程师现在也极少去盯逐行的代码实现细节了。\n除非遇到极其前沿、模型训练数据里还没有标准答案的新问题，比如我们最近在制定全新的Agent身份认证标准，或者模型在某个底层技术死角卡住了，人类工程师才会深入进去。\n其余绝大多数时候，人类思考的抽象层级已经上移。我们只负责定义系统必须满足的不变量和属性边界，然后验证它是否按预期运行。\n为此，我们已经取消了传统的编程面试，不再考手写算法，而是直接考察候选人能不能熟练和Claude协作解决问题，比如借助Claude修复系统、从零构建项目，并且解释原理。\n编程体验80%靠基模，好Harness都在拼命做减法\nLex Fridman：在Claude Code的办公室里，据说挂着一幅装裱起来的《苦涩的教训》（Rich Sutton的经典文章）。这一哲学在你们过去几个月的工程实践里是怎么体现的？\nBoris Cherny：除开Scaling论文，这是今天所有做AI产品的人最该读的文章。\n它的核心推论正在不断应验：每当我们给模型外围加上一层脚手架（Scaffolding），随着通用基模变强，这层脚手架就会变得多余，甚至阻碍模型发挥。\n因为AI编程体验的魔力，至少80%在于模型本身。\n所以过去一年我们一直在疯狂删东西：\n先是狂砍提示词与工具。\n发布Opus 5时，我们删掉了Claude Code大约80%的系统提示词；发布Opus 5.5时，又把剩下的砍掉了20%到50%，同时不断删除专用工具。\n以前必备的Plan Mode（先制定计划再执行）现在也不用了，模型自己就能规划。\n一年前大家很喜欢在Claude智能体里手写前端、后端、PM、Git专家等自定义角色，现在也全被「苦涩的教训」淘汰了。\n我们发现直接让Claude在当下按需动态拉起它所需要的Agent，效果要好得多。\n我们还抛弃了RAG，退回纯文本。\n其实做记忆系统我们折腾了好几年，做代码检索时也搭过向量数据库搞RAG。但很快我们发现根本不需要这些复杂的花架子，最蠢、最简单的办法往往赢到最后。\n现在我们的记忆就是纯文本文件，代码搜索就是纯文本加grep，模型反而用得最好。\n我们觉得形式化验证也只是过渡。\n我们现在会让Claude用Lean写很多数学证明来确定性地核验代码属性，但我认为这同样只是当下模型还不完美时的阶段性产物，早晚也会被淘汰。\nLex Fridman：如果照这个趋势简化下去，作为Claude Code的创造者和负责人，你的终极目标是把Claude Code下架？\nBoris Cherny：我觉得那会是一件很棒的事。\n说实话，当年发布时我真以为六个月后就会把它删掉，因为大家可以直接和API里的模型对话了。\n但目前看，它还有不短的生命周期，因为你总归需要一个与API交互的Harness薄壳。\n只是我希望它越薄越好，把更多空间交还给模型和用户，而不是死死焊死在内置逻辑里。\n别把多Agent拟人化\nLex Fridman：现在大家都在谈多智能体协作。很多智能体凑在一起分工交流，真的会产生群体智能涌现吗？还是仅仅为了并行提速？\nBoris Cherny：人类总是很容易把这些系统过度拟人化。\n如今外面有个很大的误区，以为遇到难题只要往上堆更多Agent，结果就会自动变好。\n但对绝大多数问题来说，这根本不是真的。\n其实大多数简单问题，比如写一行代码或者解一个常规任务，一个Agent就够了，上10个也不会让结果变好。\n多Agent真正显著的作用首先是并行降低延迟，比如把老旧的COBOL代码库迁移到Java，单Agent要干半年，多Agent可能一天就干完了。\n至于智力上的提升，其实非常微弱，很多时候你对着单个Agent不断催它“继续试、再努力点”，结果还是差不多。\n多Agent偶尔能带来智力增益，原因只有两个：\n第一是往问题里砸了更多有效的Token；第二是彼此隔离的上下文窗口，让不同Agent可以独立思考，不被彼此的思路污染。\nKatelyn Lesse：只有面对极其宽泛的跨领域巨型难题时，多上下文窗口的拓扑编排才真正产生质变。\n每个Agent的上下文窗口都是有限的。\n在我们的平台实践里，与其让一堆Agent蛮力执行，不如让Token各司其职。\n比如专门派一个更大模型的Agent当顾问，派一个负责打分验收，或者引入「做梦机制」，回顾历史会话来整合记忆。\n而对于普通规模的问题，硬拆多Agent只会徒增上下文协调的复杂度，效果反而不如单Agent。\n而现在我们甚至不需要人类去手动设计这些拓扑结构了，动态工作流会让Claude自己决定，为了完成一个庞大任务，需要组建几百上千个什么样的Agent。\n语言只是工具\nLex Fridman：既然模型已经这么强，底层到底用什么编程语言还重要吗？Katelyn团队前阵子把核心代码迁到了Rust，这在以前可是个大工程。\nKatelyn Lesse：是的，因为API的流量规模实在太大了，我们必须压榨出极致性能。\n于是我们决定迁移到Rust，更疯狂的是，我们团队当时没有任何一个人写过Rust。\n但我们还是在全球用户正常调用Claude的情况下，用Claude把整套核心服务换成了Rust。\n工程师不需要逐行死磕语法细节，遇到不懂的直接让Claude解释。换完之后，我们的CPU占用降低了70%，内存占用降低了80%，延迟下降了20%。\n我们当时选Rust，也是因为现阶段还希望底层系统保持一定的人类可读性。\n但团队内部现在也还在讨论，也许再过一两年，当我们继续追求极致效率、且不再执着于人类必须能读懂每一行代码时，我们可能会直接往下走一层，让Claude用汇编语言来写整个系统。\nBoris Cherny：跨语言迁移以前是动辄几百号人干好几年的苦差事，现在成本几乎归零，甚至成了随手可用的日常优化手段。\n我在Claude Code里甚至反过来干过。\nClaude Code核心是TypeScript，为了省掉和Rust依赖库之间的跨边界通信开销，我曾让Claude把模糊文件搜索的Rust代码重写成TypeScript。\n我只下了一句指令：“持续在真实代码上做性能剖析和优化，直到它比原来的 Rust 版本更快。”\n最后跑出来的TypeScript版本，硬是比原来的Rust快了80%到90%。这在传统程序员看来简直天方夜谭。\n未来语言真的就只是工具，Claude会自己在后台盯着性能指标，觉得哪块该换语言了，自己就把它迁移了。\n到那时，就像当年古腾堡印刷术打破了少数抄经人的垄断、催生出文艺复兴一样，当全世界的非工程师都能随口构建出属于自己的个性化软件时，我们这个时代的文艺复兴与工业革命才刚刚开始。\n参考链接：\n[1]https://www.youtube.com/watch?v=Ghu6Od2nCuA\n[2]https://x.com/0xLogicrw/status/2134864740220616923\n- 模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了2026-12-27\n- 237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」2026-12-27\n- GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍2026-11-21\n- 原来OpenAI找到了数学猜想的万能钥匙！2026-12-27",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Claude Code负责人谈AI编程：精简Harness、多Agent与RAG取舍",
-      "what": "量子位整理Lex Fridman访谈，Claude Code负责人Boris Cherny与Claude平台工程负责人Katelyn Lesse谈AI编程实践：Claude Code代码已几乎全由AI编写，团队持续删减提示词、工具和RAG，改用纯文本与grep，并讨论多Agent的并行价值与上下文隔离。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "10cae8016d746c34",
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-12-26T11:41:30+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-          "url": "https://www.qbitai.com/2026/12/519715.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-26T11:41:30+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 43.49451800583333,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜\n12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash\n12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率等方面实现跃级提升。\n根据第三方评测机构 Artificial Analysis 最新智能指数（Intelligence Index v5.1.1），Ling-3.3-flash 综合得分从3.2版本的30分升至41分，位居全球开源模型第二、开源 Flash 模型首位。定价方面，Ling-3.3-flash 每百万 Token 输入2.2元、输出8.8元，缓存命中0.22元。\n此次升级重点强化了模型的复杂任务执行能力，在多项智能体任务评测中表现比肩前沿模型。Ling-3.3-flash 的跨应用任务平均目标完成度从上一代的 54.5%提升至78.7%，真实开源项目的代码修改得分从 17.4% 提升至 23.9%，终端任务通过率高于 GPT 6.2 Sol 和 Claude Opus 5.5。此外，模型的科学推理和复杂问题求解能力较上一代翻倍，事实知识评测中的幻觉率较上一代降低约 40%。\n通过架构与推理引擎的协同优化，为模型带来了更高智效比。相同的硬件配置下，长上下文推理吞吐量更高，在时延要求相同、输入长度为 128K 至 256K Token 的代码生成测试中，Ling-3.3-flash 的最大请求吞吐量达到上一代的 2.75 倍。\n针对多模态任务，百灵还引入了视觉 Token 压缩技术。在单次输入32张图片的测试中，模型平均首 Token 时延从25.11秒降至12.34秒，降幅达50.9%。\n随着智能体逐步进入真实业务流程，模型的任务完成质量、响应速度和推理成本共同影响着智能体的规模化应用。过去一年多，蚂蚁百灵持续迭代 Flash 系列模型，围绕模型智能水平、推理速度和服务成本提升“智效比”。从 Ling-3.1-flash 到 Ling-3.3-flash，模型在参数规模不变的情况下，持续提升复杂任务的完成质量与推理效率。\n据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配。目前，真武 AI 芯片已在蚂蚁阿福、灵光等核心 C 端产品中实现规模化部署，在高并发的真实生产环境中平稳支撑用户请求。目前，Ling-3.3-flash 已在 Hugging Face 开源。\n本文由蚂蚁提供，量子位获授权转载，观点归原作者所有。\n- 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速2026-12-25\n- 范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划2026-12-25\n- 芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场2026-12-24\n- 物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代2026-12-23",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "蚂蚁百灵开源Ling-3.3-flash：参数不变，智能指数升至41分",
-      "what": "蚂蚁百灵发布并开源Ling-3.3-flash，延续560B总参数、25B激活参数，支持1M Token上下文。据Artificial Analysis智能指数，其得分从30升至41，位列开源模型第二、开源Flash模型首位；定价为每百万Token输入2.2元、输出8.8元。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    }
-  ],
-  "ai_features": [
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "1224ab7fbd44b565",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "key": "43cff0b915be1c9a",
+      "title": "Explore Endless Procedural World in This Tabletop Roguelike",
+      "url": "https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Simon Willison"
+        "80.lv"
       ],
-      "published": "2026-12-27T10:05:56+00:00",
+      "published": "2026-12-29T03:55:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulti",
+      "summary_raw": "Candletales surprised one of its developers during an exploration test when its modular ruins linked up into what looked like an abandoned city.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "ai",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -961,11 +426,247 @@
       },
       "members": [
         {
-          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-          "source": "Simon Willison",
+          "title": "Explore Endless Procedural World in This Tabletop Roguelike",
+          "url": "https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-27T10:05:56+00:00"
+          "published": "2026-12-29T03:55:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 3.953747930277778,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Explore Endless Procedural World in This Tabletop Roguelike\nCandletales surprised one of its developers during an exploration test when its modular ruins linked up into what looked like an abandoned city.\nCandletales’ procedural generation created a city of ruins that caught one of the developers off guard while playing around.\nIn the gameplay video by Desalichao Studio, we see a tiny figure walking over a green square grid on top of a wooden table. The grid expands, showing parts of the ruined city bit by bit.\nThe ruins are built from modules of different sizes that can be combined in many ways. The developer mentioned in the Reddit thread comments that it took three months to perfect the procedural generation.\nAnother thing the team worked on was the transition of the board since it is something the player will experience often.\nThe board will expand as you play, showing things such as rivers, merchants, and bonfires without any loading screens. Because of the limited area shown at a time, the developers decided to implement flags that could be placed on merchants you wish to visit again.\nThe merchants offer cards that have synergies as you develop your character.\nDesalichao Studio says Dungeons & Dragons and other old-school RPGs were the inspiration, but the fighting is done in real time once you get within range of an opponent. Time stops while dice are thrown to give the player a moment to make decisions.\nAs explained by the studio, there are five kinds of enemies with unique attacks and a boss version of each.\nIf you are excited for its release, wishlist Candletales on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nKeep reading\nMore Roguelikes With a Tactical Twist",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Candletales：桌面肉鸽游戏的无尽程序化废墟世界",
+      "what": "80.lv报道Desalichao Studio的桌面肉鸽游戏Candletales：不同尺寸的模块组合生成废墟城市，棋盘随游玩无加载扩展，出现河流、商人与篝火；战斗为接近敌人后实时进行，掷骰时暂停时间。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "362df759857509bc",
+      "title": "Fit Picky Cats Into a Messy House in This Cozy Puzzle Game",
+      "url": "https://80.lv/articles/fit-picky-cats-into-a-messy-house-in-this-cozy-puzzle-game/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-28T21:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "\"If it fits, I sits.\"",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Fit Picky Cats Into a Messy House in This Cozy Puzzle Game",
+          "url": "https://80.lv/articles/fit-picky-cats-into-a-messy-house-in-this-cozy-puzzle-game/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-28T21:00:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 10.870414596944444,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Fit Picky Cats Into a Messy House in This Cozy Puzzle Game\n\"If it fits, I sits.\"\nCheck out Catomino, a cozy 3D puzzle game from DrikoStuff, in which you need to fit the felines onto a geometric grid like puzzle pieces, but the catch is that they don't always like where they end up.\n\"If it fits, I sits\" has seemingly become a tagline for many cats, as their owners never stop being surprised by how they manage to fit into very confined spaces like small boxes, and Catomino plays with this quirky habit of feline pets. The game combines cats with polyomino puzzles, in which you need to fit all the pieces together with no empty cells left. However, filling the grid is only the beginning, as the squishy felines have distinct personalities and are quite picky: some want to lie in the sun, some need a soft rug, and others demand their favorite toy, not to mention their love for treats.\nDrikoStuff\nThere are over 40 cats, each with its own personality, and you also need to make sure the cats you place next to each other get along; for instance, grumpy loners are better off away from noisy troublemakers. Catomino features more than 80 handcrafted diorama levels that look like rooms in a real, messy house. You need to tidy up first, pushing aside slippers, stray toys, and room clutter, and watch out for wandering robot vacuums. The game lets you play at your own pace or face stressful Game Over screens.\nDrikoStuff\nDrikoStuff\nThe release date hasn't been announced yet. In the meantime, you can wishlist the game on Steam.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《Catomino》：把挑剔的猫拼进凌乱房间的3D解谜游戏",
+      "what": "80.lv介绍DrikoStuff开发的3D解谜游戏《Catomino》：玩家需将猫像多格骨牌一样拼入网格，同时满足猫对阳光、地毯、玩具等偏好及相邻猫的相处要求，并清理房间杂物、躲避扫地机器人。游戏含40多只猫和80多个手工关卡，发售日未公布。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-15489e2ed4",
+      "source_url": "https://www.gamesindustry.biz/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "495cff56f4eb24cf",
+      "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
+      "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GamesIndustry"
+      ],
+      "published": "2026-12-28T11:01:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
+          "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+          "source": "GamesIndustry",
+          "lang": "en",
+          "published": "2026-12-28T11:01:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 20.853747930277777,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026\n\"What we wanted to do was keep that core small, smaller than perhaps you might have done in the past\"\nGamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site.\nTraditionally, AAA games have been made by in-house teams of hundreds of people – Rockstar now has more than 4,700 staff members – but Fuse Games head Matt Webster told GamesIndustry.biz in October that Star Wars: Galactic Racer was made by a core team of 75. In fact, he said the core team \"averaged a lot smaller than that\" through most of development.\nInstead of hiring hundreds of team members, Fuse Games relied heavily on external providers. \"What we wanted to do was keep that core small, smaller than perhaps you might have done in the past, and scale capacity and capability with what we call distributed development,\" said Webster.\n\"We want to operate at Premier League level,\" he said. \"We know what that takes, but we didn't want to grow and shrink for a bunch of different reasons. Because when you shrink, there's a personal impact to people, but you also lose an incredible amount of knowledge, which I think is probably way more expensive to retrieve.\"\nWhat Fuse calls distributed development is split into three tiers, separated in terms of their distance from the core team. Furthest away is traditional outsourcing – involving the creation of art assets, and so on – which typically involves teams in \"lower cost locations,\" Webster said.\n\"You give a brief, you get an output back, and you integrate it in. Which sounds transactional, but you shouldn't treat it as transactional. It's very important that you build relationships with those folks, you get a better result when you do so.\"\nSlightly closer to the core team is what Fuse calls external development, which involves giving an outside group a self-contained piece of work. Webster gave the example of Galactic Racer's photo mode, which was handed lock, stock, and barrel to an outside studio.\n\"It's clear to brief, clear to point to a set of features, and you need a cross-discipline team to bring it together, so you need production, art, UI, and code to create that thing. But because we're in Unreal, it can be self-contained. So someone can go off and build that, and we can slot it in.\"\nThe closest tier to Fuse's core team is co-development. \"Those are people that are in our stand-ups, they're in our Slack channels, they're in our code base, they're in all of our team stuff. They are, to all intents and purposes, an extension of our team. They just happen to work for another company.\"",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Fuse Games谈《星球大战：银河赛车》的分布式开发",
+      "what": "Fuse Games负责人Matt Webster介绍，《星球大战：银河赛车》采用分布式开发：核心团队约75人，开发期间平均更小，通过外部供应商扩展产能，并将合作分为传统外包、外部开发和共同开发三个层级。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    }
+  ],
+  "features": [
+    {
+      "source_id": "web-a8c0ed683c",
+      "source_url": "https://www.gameres.com/list/25",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "47546ac0337fd80c",
+      "title": "战斗锁敌镜头的再思考——从构图到运镜",
+      "url": "https://www.gameres.com/901204056.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "GameRes 策划"
+      ],
+      "published": "2026-12-29T01:26:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "针对第三人称游戏战斗锁敌镜头，从构图调整、运镜逻辑、环境限制下的取舍等方面，记录镜头设计的迭代思考与实践方案。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "design",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "战斗锁敌镜头的再思考——从构图到运镜",
+          "url": "https://www.gameres.com/901204056.html",
+          "source": "GameRes 策划",
+          "lang": "zh",
+          "published": "2026-12-29T01:26:00+00:00"
         }
       ],
       "score": 34,
@@ -991,31 +692,190 @@
           "value": 0
         }
       ],
-      "topic": "产品观察",
+      "topic": "战斗设计",
       "is_analysis": true,
-      "age_hours": 21.08729578361111,
+      "age_hours": 6.437081263611111,
       "evergreen": false,
       "content_type": "分析",
-      "section": "ai_features",
-      "body": "27th December 2026\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\nNow, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "section": "features",
+      "body": "作者：无404\n原文https://zhuanlan.zhihu.com/p/2119927978490598390\n概述\n之前写过一篇《影视化构图在战斗锁敌镜头中的探索》，记录了我尝试将影视构图原则运用到个人项目战斗镜头中的过程。\n上一版里，我用三分线安排角色和敌人在画面中的位置，同时也用它来判断什么时候需要加快镜头的水平跟随。以右肩视角为例，为了减少遮挡，我希望近身时敌人在画面中偏右一些。随着敌人在画面中的初始位置向右偏移，敌人与右侧三分线之间的距离也相应缩短。同样的绕敌操作就可能更早触发镜头加速。\n原本只想调整双方在画面中的位置，却连带改变了运镜的节奏。这篇文章便从这个问题出发，记录一下我在这次迭代中的思考和取舍。\n文中配图均为示意图，由AI生成。锁敌部分主要讨论体型相近的人形敌人。上方为机位俯视图，蓝色区域表示水平视野，蓝色虚线箭头表示镜头朝向。下方为对应画面，涉及俯仰变化时另附侧视图。\n三分线与镜头跟随\n之前写打击感时提到过，击退距离会影响玩家对攻击力度的感受。假设敌人被击退到画面右侧，镜头也随之向右转动。镜头跟得越紧，敌人在画面中向右移动的幅度就越小。\n击退还会影响后续攻击的衔接。同一招式在贴身命中后，玩家或许可以原地继续攻击。如果在攻击范围的边缘命中，即使击退距离相同，也可能需要先向前追击。\n如果敌人主动绕到角色侧面发起进攻，同样会在画面中向右移动。此时镜头跟随过慢，又可能影响玩家对敌人动作的观察。\n图中固定了机位和镜头朝向。两幅画面里，敌人都越过了右侧三分线，横向位置也相同。左图中，玩家需要根据双方间距判断是否追击。右图中，玩家要看清敌人的动作，判断闪避时机。仅凭敌人越线，很难判断镜头是否需要加速。\n这次我保留了三分线作为构图参考，取消了越线后的额外加速。击退和侧向进攻仍然沿用普通锁敌时的跟随方式。\n动态构图中的取舍\n从画面构图确定肩位\n先从自由镜头说起。以我比较习惯的越肩视角为例，相机位于角色右肩后方，角色全身入镜，靠近左侧三分线，画面右侧留出观察前方的空间。\n以前调整肩位时，我需要先指定相机向角色右侧偏移多远。偏移量固定以后，如果再调整视野角度，角色在画面中的横向位置也会跟着变。\n两幅图的画幅比例相同，相机与角色的前后距离也没变。右图的水平视野更宽，角色占比相应减小。如果沿用左图的肩位，角色就会更靠近画面中央。为了让角色保持在相同的横向位置，右图的机位需要再向右偏一些。\n这次调整肩位时，我先确定了角色在画面中的横向位置，再结合视野角度和镜头距离换算相机的横向偏移。这样即使视野发生变化，角色也能保持在左侧三分线附近。\n自由镜头上仰时，相机还会适当靠近角色。切换到锁敌镜头的过程中，上仰对镜头距离的影响会逐渐减小，直至消失。\n转动镜头与横移机位\n锁定体型相近的敌人时，前景的玩家角色很容易挡住敌人。针对这种情况，我分别尝试了原地转动镜头和横移机位。\n前两幅图中，相机、角色和敌人基本在一条直线上。相机在原地向右转，两人一起移向画面左侧。由于观察位置没变，敌人依旧被遮挡。\n第三幅图中，保持第一幅图的镜头朝向，只将相机向右横移。离相机更近的玩家角色在画面中向左移动得更多，两人也就错开了。\n机位越靠右，角色就越靠近画面左侧边缘。只要能看清敌人的动作，我倾向于保留一部分重叠，给角色向左移动多留一些空间。\n交战距离与横向留白\n对峙时，双方在画面中已经错开。敌人近身后，沿用原来的机位，玩家角色又可能挡住敌人。继续向右横移机位，就要牺牲角色左侧的留白。\n因此，我保留了近距离锁敌时对水平观察角度的调整。以右肩视角为例，双方接近时，相机从角色的右后方绕向右侧，镜头同时向左转。距离拉开后，这部分角度修正逐渐减弱。\n对比后两幅图，双方的站位完全相同。相机绕到侧面，拉开了两人在画面中的横向间距。镜头同时向左转，角色就能保持在左侧三分线附近。\n以角色向左闪避为例，可以更直观地看到横向留白对战斗构图的影响。下图比较了两种初始构图。敌人的站位、角色闪避的起点和落点都相同，浅色身影表示闪避前的位置。为了单独看构图的影响，两幅图都暂时固定了相机。\n左图里，角色向左闪避后，部分身体已经移出画面。右图的初始机位更靠近角色正后方。相较于左图，机位向左移动，前景的角色比远处的敌人向画面右侧移动得更多。镜头再略向右转，就能让敌人在画面中的位置基本不变。\n对比两个浅色身影可以看到，右图在闪避开始前就已经多留出了一段空间。实际战斗中，镜头开始跟随的时机也会影响角色在画面中的移动幅度，进而影响闪避所需的留白。\n锁敌时的俯仰变化\n近身时，如果机位较低，镜头接近平视或略微上仰，即使双方在画面中已经左右错开，落脚点在画面中的高度也可能十分接近。\n两张图中，双方的站位相同。左图机位较低，双方的落脚点在画面中高度相近。右图抬高机位，镜头随之下俯，能看到更多近处的地面，双方的前后距离也更容易判断。\n上一版中，我分别为近距离和远距离锁敌设置了俯仰角（Pitch）偏移。但即使双方的水平距离相同，换成一个身材更高大的敌人，或是让敌人站上高台，锁定点在画面中的高度就会发生变化。\n这次我去掉了近、远距离各自的固定偏移。先确定敌人身上的锁定点应该落在画面的什么高度，再结合视野角度、镜头距离，以及角色与锁定点之间的水平距离和高差，调整镜头俯仰。\n调整俯仰时，我还要兼顾前景角色的构图。以敌人站上高台为例，如果相机只在原地上仰，虽然能让锁定点回到预期高度，但玩家角色也会随之移向画面下方。\n从侧视图可以看到，镜头上仰的同时，相机也绕着玩家角色向下移动。对比下方的画面，敌人的锁定点仍在同一条红色虚线上，玩家角色背部的绿色参考点也基本停留在原来的位置。\n前面提到，自由镜头上仰时，相机会适当收近。这部分视距修正会在切入锁敌的过程中逐渐淡出。完全锁定后，即使臂长不变，相机仍会随俯仰改变机位。\n镜头运动对操作感受的影响\n起步与折返时的机位跟随\n角色向前起步时，我倾向于让角色先与相机拉开一小段距离，随后相机再跟上。即使视野角度保持不变，角色在画面中的占比短暂减小，也有助于表现起步时的加速感。\n如果横向移动也采用相同的跟随节奏，角色折返时在画面中的位移就会更加明显。比如，角色向右移动后立即向左折返，如果相机还在向右移动，角色就会更快地接近画面左侧边缘。\n这次我让自由镜头和锁敌镜头共用一套位置跟随，前后、横向和垂直方向可以分别调整。目前横向跟随比前后跟随更紧，主要是为了减少折返后相机继续向原方向移动的距离。\n近距离绕敌时的镜头旋转\n锁敌后，以相同的速度绕敌移动，双方距离越近，角色在同一段时间内绕敌转过的角度就越大。为了保持相近的越肩构图，镜头也需要转得更快。\n图中的参照物在场景里保持不动。两次绕行的路程相同，近距离绕敌时，参照物在画面中移动得更远。即使角色在画面里的位置很稳定，背景移动过快也容易引起不适。\n为了缓解近距离绕敌时背景移动过快的问题，最直接的做法是降低镜头的旋转速度。假设敌人原地不动，角色绕敌半圈，绕行前后又要保持相同的越肩构图，镜头最终也需要转过半圈。绕行过程中少转的角度，可能要等角色停下以后再补上。如果玩家这时立即折返，就容易产生拖拽感。\n图中的两组对比都从向右绕敌开始。镜头向左转，参照物在画面中向右移。第一组里，角色已经向左折返，参照物仍在向右移。第二组更接近我的预期。角色止步后，参照物只向右移动了一小段。等角色折返时，镜头已经开始向右转，参照物随之向左移。\n上一版里，机位的环绕和镜头的瞄准分别进行跟随，两处跟随产生的延迟会共同影响角色折返时的镜头表现。这次我先根据构图确定镜头朝向，再分别对水平和俯仰方向的旋转进行平滑处理。\n这里需要考虑的是，角色改变移动方向时，镜头未必也需要立即反向旋转。由于镜头本身存在跟随延迟，角色刚开始折返时，镜头可能还需要沿原方向转过一定角度。\n因此，我会根据当前构图所需要的镜头朝向来判断旋转方向。当镜头确实需要反向旋转时，再优先消除原方向的转速，减少折返时的拖拽感。\n环境限制下的构图取舍\n后方墙体对构图的影响\n前面讨论的构图都建立在相机有足够活动空间的前提下。角色背靠墙体时，相机和角色之间就未必能保持原来的距离。\n两幅图都采用右肩视角，玩家角色在画面左侧。双方站位和镜头朝向保持不变。右图中，后方墙体使相机向角色靠近，角色在画面中的占比增大，敌人的锁定点也向右偏移。\n这时把镜头略向右转，能让锁定点重新靠近画面中央。但角色也会跟着向左移，左侧留白进一步减少。相机依然离角色很近，玩家能看到的周围环境也很有限。\n目前的做法是先根据构图确定机位。如果角色与预期机位之间有墙体阻挡，就将相机拉近到可用的位置。待锁定状态稳定后，再根据周围的可用空间对构图进行适当修正。阻挡解除后，相机逐渐恢复到原来的观察距离。只要能看清敌人的动作，也能判断自己与敌人、墙体的相对位置，锁定点有一定偏移也可以接受。\n侧墙与肩位切换\n右侧靠墙时，可以换到左肩观察。这里又涉及上一篇文章里提到的轴线问题。\n以角色和敌人之间的连线为轴线，前两幅图中的相机分别位于轴线两侧。换肩后，角色和敌人在画面中的左右位置随之对调。短时间内连续换肩，玩家就需要反复确认敌人的方向。\n目前选择肩位时，除了比较两侧的可用空间，还会参考之前的肩位。第二幅中，左侧明显更宽，机位换到左肩。第三幅中，两侧都受墙体限制，可用空间又比较接近。此时，换回右肩对改善视野的帮助有限。沿用左肩还可以避免短时间内再次改变双方在画面中的左右关系。\n回到开阔区域后，左右两侧都有足够的空间。此时是否换回右肩，还要看角色的移动状态和肩位偏好。\n总结\n上一篇文章里，我尝试用影视构图的思路安排角色和敌人在画面中的位置。当时我主要从维持构图的角度考虑运镜。先确定双方在画面中的位置，允许他们在一定范围内移动，再根据偏离的程度决定镜头需要多快跟上。\n这次调整动态构图时，我发现自己对构图的预期也会随交战距离和双方站位发生变化。敌人更靠近画面边缘，可能是镜头跟随滞后，也可能正是我为减少遮挡所做的调整。单看敌人离三分线有多远，很难区分这两种情况。\n运镜也会反过来影响构图。上一篇谈方向留白时，我主要考虑给角色的动作留出多少空间。现在我还会考虑，角色在场景中移动相同的距离时，我希望玩家看到角色在画面中移动多远。镜头跟得越紧，角色在画面中移动得越少，速度感也就更多地来自背景的移动。\n对于第三人称动作游戏而言，角色的移动和镜头的运动共同决定了玩家最终看到的位移表现。即使角色的移动速度、位移距离以及起止画面的构图完全相同，改变镜头跟随的时机和运动趋势，也会带来不同的操作感受。\n以前我习惯先把构图调好，再考虑如何通过运镜维持构图。经过这次迭代，我更倾向于在设计构图时，就将角色的运动方式和镜头的跟随节奏一起考虑。构图中预留多少空间，角色在这部分空间内移动多远，以及镜头何时介入，实际上都是对同一段战斗过程的设计。\n登录 后参与讨论\n暂无评论，来抢沙发",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "用编码代理处理技术债：Simon Willison 的实践观察",
-      "what": "Simon Willison 表示，自大量使用编码代理后，他对技术债的容忍度明显下降：过去积累技术债是换取短期开发速度的取舍，如今重构方法、更新测试与文档可交给代理作为并行任务，几分钟后审阅结果。",
-      "why": "作者以自身工作流为例：把重构、测试和文档更新写成提示词，让代理作为旁支任务运行，再由人审阅产出，从而降低偿还技术债的时间成本。",
-      "for_you": "可研究：代理生成的重构与测试更新在多大程度上可靠，人工审阅成本如何影响“技术债容忍度下降”这一判断？",
+      "title_cn": "战斗锁敌镜头再思考：从构图到运镜的取舍",
+      "what": "作者复盘个人项目中第三人称战斗锁敌镜头的迭代：取消敌人越过三分线后的额外加速，改为先确定角色与锁定点在画面中的位置，再换算肩位、俯仰和旋转，并处理绕敌、折返、墙体遮挡与换肩问题。",
+      "why": "作者以示意图对比不同机位与跟随方式，指出构图与运镜相互影响：越线既可能来自跟随滞后，也可能是为减少遮挡而调整；因此按当前构图需求决定镜头朝向，再分别平滑水平与俯仰旋转。",
+      "for_you": "可研究：当角色移动速度与起止构图固定时，镜头跟随时机和旋转方向判断如何改变玩家对位移、速度感与折返拖拽的感知？",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "38f4c4e988245cc5",
+      "title": "How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid",
+      "url": "https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-28T18:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Almira Ali, owner of Big Dream Lab, shared how VR can make workplace safety training more engaging, turning real-life procedures into interactive missions and tests for Kazakhstan's national grid operator, KEGOC.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid",
+          "url": "https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-28T18:00:00+00:00"
+        }
+      ],
+      "score": 34,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": true,
+      "age_hours": 13.870414596944444,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "features",
+      "body": "How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid\nAlmira Ali, owner of Big Dream Lab, shared how VR can make workplace safety training more engaging, turning real-life procedures into interactive missions and tests for Kazakhstan's national grid operator, KEGOC.\nA substation environment built for KEGOC, seen from the perimeter fence. Scenarios begin outside the switchyard, the way a real shift does.\nIntroduction\nBig Dream Lab is an XR studio based in Astana, Kazakhstan. It started with augmented reality books for children, moved on to virtual STEM laboratories, and over the last few years most of its work has shifted to industrial training: simulators for people whose mistakes at work can cost them their health or their lives.\nThis article looks at how occupational health and safety (OHS) training can be gamified, and uses one project as a case study: the VR training system that the Big Dream Lab team built for KEGOC, the company that operates Kazakhstan's national electricity grid, on the basis of Almira Ali's occupational safety simulator platform. Most of it is about game design: how a written safety procedure becomes a mission with objectives, how failure was designed so that it teaches, and why every scenario needs both a tutorial mode and an exam mode. It also covers the production side: references from live substations, the art pipeline, and keeping a dense high-voltage switchyard running on a standalone Meta Quest 3.\nWhy Safety Training Should Be Played, Not Read\nThe safety rules for this work are well documented. The problem is the gap between knowing a rule and following it under pressure. Nobody can rehearse releasing a colleague from live electrical contact on real equipment. So most training relies on lectures, written instructions, videos and drills on de-energized equipment. A worker can pass a written test and still, on the day, pick up two dielectric gloves that don't belong to the same pair.\nThis is where game design helps, but gamification has to be defined narrowly. Points and leaderboards are not the point. In OHS, gamification means four things: a clear task, an immediate and visible consequence, the freedom to try again, and a score that reflects whether the procedure was followed. Games have always taught players complex sequences through feedback and repetition. The same tools can teach a sequence the player will need in real life.\nTip: If you want gamification to teach rather than entertain, tie every mechanic to a real step of the procedure. If a mechanic does not change what the trainee will do on site, cut it.\nThe Case: KEGOC\nKEGOC came to Big Dream Lab with three related problems:\n- Workers needed practical preparation for emergencies that cannot be safely reproduced on real equipment.\n- Management had little visibility into how people actually performed procedures. A completed course says nothing about which step a worker keeps skipping.\n- Equipment inspections were recorded on paper, which delayed defect reports and made it hard to rebuild the history of a specific transformer.\nThe project delivered ten simulators for VR headsets and PCs in Kazakh and Russian, an AR inspection app piloted on power transformers, a bilingual AI assistant, and a web portal connected to KEGOC's SAP Plant Maintenance and HR systems. The simulators cover releasing a person from electrical contact in installations up to and above 1,000 V, work at height, fire response, lifting operations, excavation, electrical switching, and behavioral safety audits.\nReference: Working From Live Substations\nKEGOC operates substations at several voltage classes, mainly 110, 220 and 500 kV, and each scenario is tied to one of them. The team visited the sites several times, photographed and filmed every piece of equipment it needed, and worked from KEGOC's drawings, technical documentation and its own existing video of the substations.\nAccess was the first real constraint. Every visit needed a permit, and some things could not be seen at all. A substation is critical infrastructure, and no one is going to switch off equipment so a VR team can watch what happens. For those states, KEGOC's specialists described the situation, the team built it from photographs and their descriptions, and the specialists reviewed the result in the headset and asked for changes. That review loop replaced the field observation that was not possible.\nTip: If you cannot film a failure state on site, ask the client's specialists to describe it, build a draft from photos, and have the same specialists review it in the headset. Their corrections replace the field visit you cannot make.\nFrom a Technical Card to a Mission\nThe work never starts with the 3D environment. It starts with the procedure. For each scenario, KEGOC's occupational safety specialist provided the technical card for the task: the official step-by-step sequence. The team then went through it with him one step at a time. What does this step look like? Which tool is used? Which PPE, and how do you check it? What do people get wrong?\nEvery step is described by four things. Together they work as a small game design document for each mission:\n- The action: what the trainee must physically do, such as pick up the phone, put on the gloves, or move the disconnector handle.\n- The preconditions: what must already be true, such as PPE checked or the dispatcher notified.\n- The errors: which deviations count as a mistake, and which count as a critical safety violation.\n- The consequence: what the simulation does when that error happens.\nThe electrical rescue scenario shows how this works. Before freeing the injured worker, the trainee must report the incident to the duty dispatcher and the emergency services. Skipping that call is logged as an error even if the rescue itself goes well. Near a ground fault, the trainee also has to respect the step-voltage zone, the 8-meter area around the fault, and move with short shuffling steps instead of walking normally. The simulator checks how the trainee moves inside that zone, which is exactly the kind of rule people know from a lecture and forget under stress.\nOne principle came out of this early: when realism and procedure conflict, procedure wins. A visual detail can be simplified; a safety-critical step cannot.\nTip: If you want scenarios that hold up in an exam, write the list of errors before the success path. At every step, ask the safety specialist: \"What do people usually get wrong here?\"\nModeling the Substation\nThe substations had to be reproduced one to one. The goal was that a worker who trained in VR would recognize the real equipment on their first day on site and know what to do with it. Transformers, switchgear cells and disconnectors were modeled to match their real counterparts, down to labels, warning signs and the layout of the outdoor switchyard.\nA compact transformer substation with 0.4 kV and 10 kV switchgear compartments. Labels and the red \"Stop! Voltage\" barrier follow the real installation.\nThe full switchyard in the Unity editor: power transformers, disconnectors, busbars, lighting masts, and the control building, laid out from KEGOC drawings.\nTexturing and Materials\nEverything was textured in Substance 3D Painter rather than built from photogrammetry. The site photographs served as reference for color, wear, and markings, while the meshes themselves stayed clean and controlled, which mattered a great deal once triangle counts on the headset came into play.\nEach asset is split into a small number of texture sets. On a typical switchgear cabinet, that means one set for the body, one for the labels, and one for small parts, each exported as base color, a mixed ambient occlusion map, and an OpenGL normal map. Keeping labels in their own set made it possible to update text and numbering without repainting the whole object.\nTexture sets for a single-door switchgear cabinet: body (Korpus), labels (Nadpisi), and other parts, each with base color, mixed AO, and normal maps.\nMost materials use URP's standard Lit shader in the metallic workflow, which is the cheapest reliable option on Quest. Assets that arrived from Maya with Autodesk Interactive materials go through Unity's AutodeskInteractive Shader Graph, which maps the original roughness, metallic, emissive, and AO inputs to URP.\nA label material on URP Lit: metallic workflow, opaque, with normal and occlusion maps.\nPerformance on Meta Quest 3\nThe VR version runs on Meta Quest 3. A couple of years ago, the main target was Quest 2, and its performance seriously limited how large a scene could be. Quest 3 roughly doubled the budget. The project worked to about 1.5 to 2 million polygons and up to around 1,000 draw calls.\nEven so, a standalone headset is closer to a flagship phone than to a gaming PC, and almost every optimization problem on the project came down to rendering. Every standard technique was used:\n- Baked lighting with Light Probes for moving objects, so there is almost no real-time lighting cost.\n- Occlusion Culling, which matters in a switchyard where rows of equipment hide each other.\n- Static and dynamic batching to merge draw calls across the switchyard and its props.\n- Texture atlases to reduce the number of materials and draw calls.\nThe hardest problem was not frame rate but clarity. A substation is full of thin, sharp-edged geometry: insulator stacks, lattice towers, cables, railings, and hundreds of small parts. When all of it sat in one scene with trees, a landscape and the assistant character, the headset struggled, and the image at a distance looked unstable, as if it were shimmering. Sharp angles turned out to be a large part of the problem, and softer, slightly rounded forms read much more cleanly in the headset. Balancing that against the requirement for accurate, detailed equipment was the main technical challenge of the project, and it is still being refined.\nThe conclusion from this is that photorealism is often ove",
+      "has_body": true,
+      "body_truncated": true,
+      "title_cn": "如何将职业安全培训游戏化：哈萨克斯坦电网VR案例",
+      "what": "Big Dream Lab为哈萨克斯坦国家电网运营商KEGOC制作VR安全培训系统，将书面安全规程转化为带目标、错误判定和后果反馈的任务，并介绍变电站建模、Quest 3性能优化及教程与考试模式。",
+      "why": "作者主张游戏化应绑定真实操作步骤，先列错误再写成功路径；当真实感与规程冲突时以规程优先，并用现场照片、专家描述和头显评审替代无法拍摄的故障状态。",
+      "for_you": "可研究：把安全规程拆成动作、前置条件、错误和后果四要素后，如何设计失败反馈，使受训者在压力下仍能执行关键步骤？",
       "degraded": null
     }
   ],
+  "ai": [
+    {
+      "source_id": "web-5590904e33",
+      "source_url": "https://www.qbitai.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "c20b200514c9b5d3",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "量子位"
+      ],
+      "published": "2026-12-28T03:59:39+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+          "url": "https://www.qbitai.com/2026/12/519893.html",
+          "source": "量子位",
+          "lang": "zh",
+          "published": "2026-12-28T03:59:39+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 27.876247930277778,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案\n企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。\n允中 发自 凹非寺\n量子位 | 公众号 QbitAI\n近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。\n针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击的完整链路，并发布面向金融机构的专项AI安全解决方案。\n所谓“打金”，是网络黑产针对企业支付与结算系统实施的资金盗取攻击。攻击者通过入侵ERP、OA或银企直连等企业侧系统，篡改付款指令，借助企业已有的数字证书向银行发起交易，进而控制出款环节。由于交易指令经过企业授权认证，银行侧未必能够及时识别异常。攻击者一旦取得ERP、OA等核心业务系统权限，还可能窃取经营数据、客户信息和支付凭据，植入后门，并进一步影响其他业务系统。\n此次追查中，360通过仪天阵AI蜜罐捕获攻击活动，并锁定了攻击者使用的AI自动化渗透平台。\n对该平台程序、数据库和任务记录的分析显示，平台内置22万余条漏洞记录和近1.2万条漏洞利用样本，可根据输入目标自动完成扫描、漏洞尝试、权限验证和报告生成。平台任务列表显示，已有100多个攻击任务，目标涉及700多个企业域名，攻击者正在同时推进多家企业的“打金”行动。\n值得注意的是，多起任务从开始侦察到完成出款通道验证只用了约12小时，企业发现攻击、判断影响和启动应急处置的时间窗口也被大幅压缩。\n△攻击平台登录页：自我定位为“LLM驱动的自主渗透测试平台”，支持内网横向与C2后台\n在捕获攻击过程中，仪天阵模拟真实业务环境，完整记录了攻击者的扫描、入侵和系统控制过程。360随后发现，攻击者使用的AI平台在读取网页内容时存在可被利用的安全漏洞，并据此设置特定内容，诱导对方暴露真实网络地址。获得这一线索后，“破阵子”进一步检查相关服务器，确认该服务器属于攻击者的后台，并留存了程序、配置文件和任务记录等证据。\n360安全专家表示，从这次事件看，针对金融行业的网络攻击正在呈现进入门槛降低、攻击过程自动化、攻击目标批量化的趋势。随着AI进入攻击工具链，金融系统安全建设的关键是更早发现问题、更快完成加固，并在攻击发生后及时控制影响、恢复业务，让企业防御具备“机器速度”。\n为此，360基于“以AI对抗AI”理念，推出了覆盖风险发现、攻击阻断、攻击诱捕、攻击溯源和应急处置等环节的金融行业专项AI安全方案。攻击发生前，依托360图龙锋，对ERP、OA、银企直连、支付前置机等系统和设备开展持续检测，帮助企业发现系统暴露在公网、高危漏洞、弱口令、密钥泄露和高权限账号管理不严等问题。攻击过程中，仪天阵AI蜜罐模拟真实业务环境，识别并诱捕自动化攻击行为，记录攻击者的工具、路径和目标。攻击发生后，“破阵子”—赤隼红队智能体可以自动追踪攻击来源、分析受影响范围、验证安全风险并留存相关证据，帮助安全团队缩短研判和处置时间，帮助金融机构把安全工作从事后补救前移到持续防护。\n同时，360安全专家建议，企业应对银企服务器和前置设备进行网络隔离，启用付款复核、收款方白名单和交易限额，及时轮换支付密钥，清理外包、离职和长期不用的账号。\n*本文系量子位获授权刊载，观点仅为原作者所有。\n- 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发2026-12-16\n- 工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET20272026-12-14\n- KV Cache成本狂降99.4%！MiniMax源神启动2026-12-08\n- 刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果2026-11-30",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "360披露AI“打金”攻击链路并发布金融AI安全方案",
+      "what": "360称，50余家第三方支付机构的银企直连系统遭黑客借助AI工具攻击，个别企业账户被盗划数百万元。360通过AI蜜罐捕获攻击活动，追踪到攻击者使用的AI自动化渗透平台，并发布面向金融机构的专项AI安全方案。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    }
+  ],
+  "ai_features": [],
   "stats": {
-    "events": 159,
-    "news": 6,
-    "features": 3,
-    "ai": 3,
-    "ai_features": 1,
-    "review_candidates": 20,
+    "events": 161,
+    "news": 8,
+    "features": 2,
+    "ai": 1,
+    "ai_features": 0,
+    "review_candidates": 17,
     "multi_source": 0,
-    "deep_read": 3,
-    "ai_deep_read": 1
+    "deep_read": 2,
+    "ai_deep_read": 0
   }
 }
