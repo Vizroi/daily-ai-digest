@@ -4,129 +4,112 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 10 条，策划精选 2 篇，AI 快讯 2 条，AI 精选 1 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 9 条，策划精选 2 篇，AI 快讯 2 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:58:55 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:02:18 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>2026年Steam新作发行量首次突破3万款</title>
-  <link>https://www.gcores.com/articles/224155</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-78072f4642479dbca313b639</guid>
-  <pubDate>Wed, 30 Dec 2026 01:05:00 +0000</pubDate>
+  <title>《明日方舟：终末地》2.0试玩：破碎协议玩法体验</title>
+  <link>https://www.gcores.com/articles/224204</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0baa931e2ac14a7f85a4c648</guid>
+  <pubDate>Wed, 30 Dec 2026 08:08:23 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>据Video Game Insights估算，截至12月20日，2026年Steam新作发行量约3.2万款，较2025年全年增长约58%，平均每天上架90多款；约88%为付费游戏，约八成付费新作售价低于10美元。</p><p><small>来源：<a href="https://www.gcores.com/articles/224155">机核</a> · <a href="https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/">80.lv</a></small></p><p><small>原文发布：2026-12-30 09:05（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核作者参加《明日方舟：终末地》2.0线下试玩，用约4小时体验新玩法“破碎协议”，并简述主线叙事提速、罗德岛场景与模拟经营改动的试玩感受。</p><p><small>来源：<a href="https://www.gcores.com/articles/224204">机核</a></small></p><p><small>原文发布：2026-12-30 16:08（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>6人合作廉航模拟游戏试玩版同时在线近20万人</title>
-  <link>https://www.gcores.com/articles/224111</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-22cceff8f12b340ee88ec7d7</guid>
-  <pubDate>Tue, 29 Dec 2026 01:05:00 +0000</pubDate>
+  <title>《叫魂》线下试玩：国产恐怖游戏的一章内容</title>
+  <link>https://www.gcores.com/videos/224178</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-43418beb3d3ecbb28c1e0da7</guid>
+  <pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>Bonkworks开发的6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》试玩版自12月12日上线Steam后累计玩家达50万，同时在线峰值近20万；正式版计划2027年1月12日发售。</p><p><small>来源：<a href="https://www.gcores.com/articles/224111">机核</a></small></p><p><small>原文发布：2026-12-29 09:05（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核发布《叫魂》国内线下首次试玩解说视频，制作组提供了一整章内容，涵盖玩法、解谜与故事；作者称游戏完成度较高、恐怖氛围强，并提到UE5搭建的90年代场景与老物件。</p><p><small>来源：<a href="https://www.gcores.com/videos/224178">机核</a></small></p><p><small>原文发布：2026-12-30 09:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity员工用Unity Spark将小说构思做成叙事平台游戏</title>
-  <link>https://unity.com/blog/jesse-mourning-light-game-unity-spark</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-bf5f3aeffc7ecd8fb0c14365</guid>
-  <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  <title>Unity按类型列出50个游戏创意起点</title>
+  <link>https://unity.com/blog/50-video-game-ideas</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c9ee5c5b3b05e33f13350d72</guid>
+  <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How Jesse, a fiction writer, built his story as a game with Unity Spark</small></p><p>Unity高级技术产品经理、小说作者Jesse Reiter-Skolnick利用Unity Spark，在工作和育儿间隙开发了2D叙事平台游戏《Mourning Light》。游戏以10岁男孩携带蜡烛穿越失去安全感的空间来表现悲伤，玩家通过点亮灯、收集回忆和躲避影子生物推进关卡。</p><p><small>来源：<a href="https://unity.com/blog/jesse-mourning-light-game-unity-spark">Unity</a></small></p><p><small>原文发布：2026-12-29 08:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：50 video game ideas to start from, by genre</small></p><p>Unity团队按平台跳跃、解谜、射击、角色扮演、策略、模拟、格斗、竞速、Roguelike和叙事等类型列出50个游戏创意，每个创意说明玩家扮演谁、反复做什么以及如何胜负，并附思考提示。</p><p><small>来源：<a href="https://unity.com/blog/50-video-game-ideas">Unity</a></small></p><p><small>原文发布：2026-12-30 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>四人团队用约50个独立资产打造80年代书角场景</title>
-  <link>https://80.lv/articles/this-80s-inspired-book-nook-scene-built-with-50-unique-assets-looks-lived-in/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-fe87ec697c8f9a50316b426d</guid>
-  <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+  <title>《光与影：33号远征队》剧情设计解析</title>
+  <link>https://www.gcores.com/videos/224235</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-767c81358b24a40254e4633a</guid>
+  <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This &#x27;80s-Inspired Book Nook Scene Built with 50 Unique Assets Looks Lived-in</small></p><p>Jon Perez、Pietro Da Rold、Lucas Serrano与Izan Perez合作完成《Project BookNook: 80s Nostalgia》，用约50个独立资产搭建细节丰富的80年代书角场景，耗时一年，在业余时间完成建模、贴图、组装与动画。</p><p><small>来源：<a href="https://80.lv/articles/this-80s-inspired-book-nook-scene-built-with-50-unique-assets-looks-lived-in/">80.lv</a></small></p><p><small>原文发布：2026-12-30 14:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核特别企划视频介绍，作者以欧洲语言本科生视角解析《光与影：33号远征队》的剧情设计，讨论远征故事为何落回家长里短、画家沉迷画界的故事与19世纪法国的关联，以及所谓法式浪漫。</p><p><small>来源：<a href="https://www.gcores.com/videos/224235">机核</a></small></p><p><small>原文发布：2026-12-31 14:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《他予回声》公测前如何用长线物料运营塑造男团</title>
-  <link>http://www.chuapp.com/article/291882.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ec3f3fe303d3e59927a061e5</guid>
-  <pubDate>Wed, 30 Dec 2026 05:55:00 +0000</pubDate>
+  <title>MONOMOON：月光引导的类Animal Well解谜冒险</title>
+  <link>https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3be54de39675f6eb9ca670e8</guid>
+  <pubDate>Thu, 31 Dec 2026 05:30:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐报道《他予回声StarToU》在公测前通过持续释出舞台、练习室、日常花絮等物料，并配合COMICUP 33展台互动、线下先导放送与测试节点，让玩家在正式上线前逐步认识Scoop Culture、MacGuffin和新团PH:X等组合。</p><p><small>来源：<a href="http://www.chuapp.com/article/291882.html">触乐</a></small></p><p><small>原文发布：2026-12-30 13:55（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Explore a Mysterious World &amp; Solve Puzzles in This Animal Well-Like 2D Adventure</small></p><p>80.lv介绍Gentle Giant开发的2D类银河战士恶魔城游戏MONOMOON：玩家以月光为引导和工具，在非线性小世界中探索、解谜并寻找隐藏物品；开发者称单人可通关，但更适合与朋友讨论线索。</p><p><small>来源：<a href="https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/">80.lv</a></small></p><p><small>原文发布：2026-12-31 13:30（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>触乐夜话：又玩一年CRPG与跑团</title>
-  <link>http://www.chuapp.com/article/291878.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f7d9067a8ee0d4ddf32b0c08</guid>
-  <pubDate>Wed, 30 Dec 2026 02:01:35 +0000</pubDate>
+  <title>《和平精英》刺激杯收官战：多赛道队伍同场竞技</title>
+  <link>http://www.chuapp.com/article/291884.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a0d6189767fe3887019d187f</guid>
+  <pubDate>Thu, 31 Dec 2026 04:05:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐作者回顾一年来玩CRPG和线下跑团的经历，谈到CRPG需要精力投入、复杂世界中的探索感，以及桌面跑团中玩家与DM长期形成的默契和临场体验。</p><p><small>来源：<a href="http://www.chuapp.com/article/291878.html">触乐</a></small></p><p><small>原文发布：2026-12-30 10:01（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026年《和平精英》刺激杯于12月26日至27日在南京举行，16支队伍争夺年度最后冠军，参赛者包括PEL职业战队、海外战队、主播队伍和大众赛事晋级队伍，总奖金300万元。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="http://www.chuapp.com/article/291884.html">触乐</a></small></p><p><small>原文发布：2026-12-31 12:05（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>2026年塑造游戏业的五件大事</title>
-  <link>https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-05197f426d1c1476b9f8eee3</guid>
-  <pubDate>Tue, 29 Dec 2026 20:51:23 +0000</pubDate>
+  <title>Blender插件Parting Placer Tool可快速制作自定义发缝</title>
+  <link>https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b1332f5d639e0a6d0681f389</guid>
+  <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：The five major events that shaped the game industry in 2026</small></p><p>Game Developer回顾2026年游戏业：Valve推出Steam Controller、Steam Machine与Steam Frame但Steam Machine定价受AI推高内存价格影响；EA完成550亿美元收购并裁员、关闭BioWare；Xbox进行“重置”并大规模裁员；Steam应对AI生成游戏涌入；GTA VI发售首日收入37.8亿美元。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up">Game Developer</a></small></p><p><small>原文发布：2026-12-30 04:51（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Create Custom Hair Partings With Ease In Blender</small></p><p>80.lv介绍Ebonix的Blender插件Parting Placer Tool：在角色头部网格上悬停点击即可投射发缝，支持预设与自定义遮罩，并可烘焙为颜色、粗糙度和法线贴图。</p><p><small>来源：<a href="https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/">80.lv</a></small></p><p><small>原文发布：2026-12-31 09:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《Guns of Eschaton》如何把西部FPS做成魂系射击游戏</title>
-  <link>https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1c71dc07cfed35c44e497c14</guid>
-  <pubDate>Tue, 29 Dec 2026 20:13:00 +0000</pubDate>
+  <title>CHAOSGOD短片：实景与虚幻引擎环境结合的制作解析</title>
+  <link>https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d303f65a1ab0caf70c11abf1</guid>
+  <pubDate>Wed, 30 Dec 2026 20:08:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter</small></p><p>Eschatology Entertainment 的 Fuad Kuliev 介绍《Guns of Eschaton》如何把魂系战斗融入第一人称射击：用弱点顺序射击迫使玩家等待时机，以19世纪枪械的弹药与装填限制节奏，并说明 Viktor Antonov 的视觉原则如何影响世界观与关卡设计。</p><p><small>来源：<a href="https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/">80.lv</a></small></p><p><small>原文发布：2026-12-30 04:13（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Building the World of CHAOSGOD, a Dark Fantasy Short Film</small></p><p>导演Elliott Gonzo分享暗黑奇幻短片CHAOSGOD的制作过程：团队在LED虚拟制片棚中结合实体岩石地形与Unreal Engine环境，并说明灯光、VFX与表演的配合方式。</p><p><small>来源：<a href="https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/">80.lv</a></small></p><p><small>原文发布：2026-12-31 04:08（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>用ZBrush与Substance 3D Painter重塑维多利亚蒸汽朋克蝙蝠侠</title>
-  <link>https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-21379cd70f63edbacb47a2a8</guid>
-  <pubDate>Tue, 29 Dec 2026 19:17:00 +0000</pubDate>
+  <title>UGC团队谈绿洲启元：AI工具与平台流量如何改变开发</title>
+  <link>http://www.chuapp.com/article/291879.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3f881090f4f5581605bc639b</guid>
+  <pubDate>Tue, 29 Dec 2026 11:45:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush &amp; Substance 3D Painter</small></p><p>角色艺术家Mohanad Hossam介绍其“蝙蝠侠1887”项目的重制思路：受盖·里奇《大侦探福尔摩斯》电影启发，以维多利亚时代蒸汽朋克风格重新设计蝙蝠侠，并分享ZBrush建模、RizomUV展开与Substance 3D Painter贴图的工作流程。</p><p><strong>背景与变化</strong><br>作者希望新战衣体现蝙蝠侠的财富与超前技术，而非早期设计的简陋感；建模上以八头身英雄比例、控制高模细节层级，并让成对部件共享UV与贴图集以节省资源。</p><p><strong>策划视角</strong><br>可关注其“高模只做一二级细节、微细节留给贴图”的取舍，以及成对部件共享UV的做法在4K/8K贴图预算下如何平衡细节与效率。</p><p><small>来源：<a href="https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/">80.lv</a></small></p><p><small>原文发布：2026-12-30 03:17（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐报道2026《和平精英》绿洲启元年度生态交流会，并访谈墨染互动创始人笑宇。其团队在绿洲启元开发《修仙打怪模拟器》，文中介绍平台激励、编辑器与AI工具接入、流量分发及2027年发行规划。</p><p><small>来源：<a href="http://www.chuapp.com/article/291879.html">触乐</a></small></p><p><small>原文发布：2026-12-29 19:45（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Paradox Interactive被曝要求员工在游戏开发中使用生成式AI</title>
-  <link>https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-142812c43c4b557d4107babb</guid>
-  <pubDate>Tue, 29 Dec 2026 16:17:28 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Paradox Interactive reportedly mandates generative AI usage in game development</small></p><p>据Vertical Slice报道，Paradox Interactive在内部全员会上将生成式AI使用定为公司方向而非个人选择，员工称担心因使用不足影响晋升或绩效；Paradox回应称部分措辞不当，但希望团队探索并制定AI使用计划。</p><p><small>来源：<a href="https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development">Game Developer</a></small></p><p><small>原文发布：2026-12-30 00:17（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>从红果番茄总结爽文创作方法论：冲突、钩子与爽点结构</title>
-  <link>https://www.gameres.com/901204081.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-041c5ad1f448f5a610eb588b</guid>
-  <pubDate>Wed, 30 Dec 2026 03:42:00 +0000</pubDate>
+  <title>《影之刃零》评测数居Steam年度好评新作之首</title>
+  <link>https://www.gcores.com/articles/224195</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7f1a319b7322f00ddea4620b</guid>
+  <pubDate>Thu, 31 Dec 2026 01:08:00 +0000</pubDate>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>作者以红果短剧和番茄小说为观察对象，结合自身用AI工作流完本番茄小说但成绩不佳的经历，总结爽文的冲突设计、钩子类型与八步爽点结构，并类比游戏中的资源投放与目标层级。</p><p><strong>设计选择</strong><br>作者认为爽文靠确定性建立期待、靠不确定性维持动力，提出“熟悉经验+违反预期+未解释原因+即将发生的后果”的冲突公式，并用信息发放顺序和多层钩子解释追读。</p><p><strong>策划视角</strong><br>可研究这套“期待—兑现—余波”的循环如何迁移到游戏任务与奖励节奏设计，以及信息发放顺序对玩家体验的影响。</p><p><small>来源：<a href="https://www.gameres.com/901204081.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-30 11:42（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>据日媒电Fami统计，2025年12月至2026年11月Steam新作中，185款游戏评测数不少于1000条且好评率不低于95%。《影之刃零》以158545条评测居首，好评率95%，《生化危机：安魂曲》和《How to Fish》分列二、三位。</p><p><small>来源：<a href="https://www.gcores.com/articles/224195">机核</a></small></p><p><small>原文发布：2026-12-31 09:08（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>恐怖题材四十年演变：从具象怪物到规则与身份焦虑</title>
-  <link>https://www.gameres.com/901204070.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-2e6dcefeed1f0390d4d03a7b</guid>
-  <pubDate>Wed, 30 Dec 2026 01:11:00 +0000</pubDate>
+  <title>《一指就会》1.4.3开发日志：浮标控车与九关撕膜改版</title>
+  <link>https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e05909baf2004f66540d4701</guid>
   <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>文章梳理20世纪下半叶至今恐怖题材的五个阶段，从具象怪物、地图空间、随机灾厄、经济结构压迫到后恐怖与阈限空间，并分析游戏如何把空间探索、资源管理、异常识别和身份审查转化为恐惧体验。</p><p><strong>设计选择</strong><br>作者以社会心理、经济与技术变化解释恐怖形态的迁移，并用《闪灵》、生存恐怖游戏、感染值系统、循环通道和伪人审查等案例，说明恐惧如何从可消灭的实体转向难以定位的规则与结构。</p><p><strong>策划视角</strong><br>可进一步检验：当恐怖机制从空间探索转向异常识别和身份审查时，玩家积累的经验为何反而可能削弱安全感？这种设计在多人合作中如何分配误判风险？</p><p><small>来源：<a href="https://www.gameres.com/901204070.html">GameRes 策划</a></small></p><p><small>原文发布：2026-12-30 09:11（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>一年游戏工作室记录《一指就会》1.4.3的两项改动：新增15关《停车》，用浮标牵引替代方向盘并加入局内双选；重做《九关撕膜》，取消40秒计时，改为九关固定流程与撕破重撕机制。</p><p><strong>设计选择</strong><br>作者以真机试玩为依据，针对手指挡车、倒车打反、卡顿与小屏速度误差等问题，选择保留阿克曼转弯半径、加入15°迟滞区，并用重撕降分替代计时压力。</p><p><strong>策划视角</strong><br>可研究浮标牵引与迟滞区如何影响停车手感，以及取消计时后，重撕降分和“零残留”金章能否维持重复游玩的动力。</p><p><small>来源：<a href="https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893">indienova 会员日志</a></small></p><p><small>原文日期未标</small></p>]]></description>
 </item>
 <item>
-  <title>OpenAI Codex Cloud支持在iPhone上开发并实时预览iOS应用</title>
-  <link>https://www.qbitai.com/2026/12/520014.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0c9b97f30cc89d276f110828</guid>
-  <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
+  <title>元点机器人M1人形机器人5000台量产交付并开放工厂</title>
+  <link>https://www.qbitai.com/2026/12/520116.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-65a8a7e8ea80904eb38b97bf</guid>
+  <pubDate>Wed, 30 Dec 2026 10:13:28 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>OpenAI为Codex Cloud新增iOS应用实时交互预览：用户在iPhone或iPad上通过ChatGPT的Codex入口选择Cloud，即可让云端搭建应用并在聊天窗口旁预览、修改。该功能面向有Codex Cloud权限的Plus、Pro和Business用户，暂不支持安卓和Apple Watch。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520014.html">量子位</a></small></p><p><small>原文发布：2026-12-29 12:56（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，并首次向媒体开放自建量产工厂。文中称M1已进入幼儿园、康养机构和家庭场景，工厂日产能超过100台，采用模块化并行生产、分级检测与全生命周期追溯。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520116.html">量子位</a></small></p><p><small>原文发布：2026-12-30 18:13（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>RoboScience发布Dodopod咚咚包机器人技能创作平台</title>
-  <link>https://www.qbitai.com/2026/12/519999.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a569c6addc7ea31ebe1f54d2</guid>
-  <pubDate>Tue, 29 Dec 2026 03:17:30 +0000</pubDate>
+  <title>高德发布具身仿真平台ABot-Sim 0，真机补拣货成功率超90%</title>
+  <link>https://www.qbitai.com/2026/12/520106.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7b9bedab7ba796767de4c1de</guid>
+  <pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>RoboScience机器科学发布Dodopod咚咚包，称用户可通过自然语言教SO ARM新技能并分享，开发者可接入自定义模型，平台还开放硬件抽象层以适配不同机器人。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/519999.html">量子位</a></small></p><p><small>原文发布：2026-12-29 11:17（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>Datasette 视频降临节日历复盘：用编码代理剪辑与整理字幕</title>
-  <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-ee3decf9c07372f9d8153a27</guid>
-  <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
-  <category>AI 精选</category>
-  <description><![CDATA[<p><strong>AI 精选</strong></p><p><small>原标题：Datasette video advent calendar retrospective</small></p><p>Simon Willison 复盘 2026 年 12 月 1 日至 25 日发布的 Datasette 每日短视频项目：共 25 条，其中 22 条由他录制、3 条由 Alex Garcia 制作，并介绍录制、剪辑、字幕校对和生成带注释文字稿的工作流程。</p><p><strong>背景与变化</strong><br>作者采用单次长录、事后删减的剪辑方式，后期让 Claude Code 或 Codex 结合 MP4 与 SRT 剪辑视频，并用 Claude 生成带截图和链接的注释文字稿；他也反思把十项重大功能分散在 25 条视频中发布并不理想。</p><p><strong>阅读问题</strong><br>可研究：让编码代理依据字幕和抽帧剪辑视频时，如何设定验收标准与反馈记录，才能让多日连续编辑保持一致？</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">Simon Willison</a></small></p><p><small>原文发布：2026-12-30 04:24（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>高德发布具身仿真平台ABot-Sim 0，支持物体建模、场景仿真与轨迹自动生成，并开放超3500个3D物品及场景资产。高德称，仅用约1000条纯仿真数据微调模型，商超补货与拣货真机成功率均达91.67%。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520106.html">量子位</a></small></p><p><small>原文发布：2026-12-30 16:09（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>

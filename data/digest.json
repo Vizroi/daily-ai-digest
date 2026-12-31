@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:58:55.494874+08:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:02:18.685082+08:00",
   "news": [
     {
       "source_id": "web-be9919cef9",
@@ -9,21 +9,20 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "29267ddc5eeed611",
-      "title": "2026年Steam新作首次突破3万款，约为去年的1.6倍",
-      "url": "https://www.gcores.com/articles/224155",
+      "key": "ce54e429b9714971",
+      "title": "《明日方舟：终末地》2.0 试玩会小记：破碎协议是好玩的",
+      "url": "https://www.gcores.com/articles/224204",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
-      "coverage": 2,
+      "coverage": 1,
       "sources": [
-        "机核",
-        "80.lv"
+        "机核"
       ],
-      "published": "2026-12-30T01:05:00+00:00",
+      "published": "2026-12-30T08:08:23+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "据 Sensor Tower 旗下 Video Game Insights 的估算数据显示，截至12月20日，2026年 Steam 新作发行量首次突破3万款，达到约3.2万款。相比2025年全年增长约58%，平均每天有90多款新作上架。 今年 Steam 新作中约88%为付费游戏，11月至12月这一比例升至约91%。截至12月20日，Steam 付费游戏本体的预估销售额已略高于2025年全年，约为2018年的2.1倍。这一数据包含老游戏的销售额，未扣除 Steam 平台分成，也不含免费游戏内购、付费 DLC 和季票等收入。 据悉，今年约八成付费新作的售价低于10美元，售价不超过4.99美元的占付费新作总数的约46%。按游戏本体的预估销售额计算，今年约72%的付费新作销售额不足1000美元。开发者在 Steam 上架游戏时每款需缴纳100美元的 Steam Direct 费用，扣除退款等款项后总销售额达到1000美元即可收回这笔费用。即便只统计1月至10月发售的付费新作，销售额达到1000美元的也只有约31%。 今年的付费新作中，预估销售额达到1万美元的占13.8%，达到100万美元的占1.2%。仅约4%的付费新作销售额高于平均值，而排名前1%的游戏销售额均达到平均值的8倍以上。",
+      "summary_raw": "作者：萝卜 感谢鹰角网络的邀请，我于12月10日参加了《明日方舟：终末地》2.0版本线下试玩会，虽然已经连续一整年都在参加鹰角网络的线下试玩，但接下来毕竟是一次重大版本更新，试玩会办的相当隆重，正式，体贴，同时参加试玩的人数也很多。大家对于能互相见上一面，找个机会聊聊天，也都表现得热情满满。 尤其是看见魔法ZC目录和羽毛站在一起的时候只觉得非常养眼。人到底该怎么把游戏玩的很好同时还长得非常帅呢，不由得发出了感叹，我这也算是公费追星成功了。 当天提供了大约6小时的试玩总时长，我们可以自由体验2.0新的主线故事，地图探索，新角色的战斗方式和动作设计，以及新的玩法模块。但由于内容量实在丰富，只用6个小时就想深度体验是绝对不可能的，所以大家也都各自有各自的体验侧重。想必这篇文章发布的时候，对终末地2.0抱有期待的朋友们也已经看过了不少视频介绍了。 于是我用2小时时间体验了主线故事的初始部分之后，一口气玩了4个多小时的【破碎协议】，本篇文章会讲述一下我的游玩体验。 *注：本文部分画面素材为开发中包体录制 剧情节奏变快 2.0作为大版本更新，这次主线叙事 在节奏上提速巨大。 故事从管理员动身前往罗德岛开始，在新地图迁徙裂谷与罗德岛精英干员Aegis和Sonata二人组相遇。 Aegis和Sonata是来接应管理员前往罗德岛的，但是因为罗德岛与基石势力的战斗已经全面爆发，罗德岛干员在整片区域与基",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -37,21 +36,14 @@
       },
       "members": [
         {
-          "title": "2026年Steam新作首次突破3万款，约为去年的1.6倍",
-          "url": "https://www.gcores.com/articles/224155",
+          "title": "《明日方舟：终末地》2.0 试玩会小记：破碎协议是好玩的",
+          "url": "https://www.gcores.com/articles/224204",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-30T01:05:00+00:00"
-        },
-        {
-          "title": "Nearly 100 New Games Launched on Steam Every Day in 2026",
-          "url": "https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-29T20:38:00+00:00"
+          "published": "2026-12-30T08:08:23+00:00"
         }
       ],
-      "score": 33,
+      "score": 30,
       "score_parts": [
         {
           "label": "来源",
@@ -71,20 +63,20 @@
         },
         {
           "label": "多源",
-          "value": 3
+          "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "战斗设计",
       "is_analysis": false,
-      "age_hours": 5.898748576111111,
+      "age_hours": 22.898801411666664,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "据 Sensor Tower 旗下 Video Game Insights 的估算数据显示，截至12月20日，2026年 Steam 新作发行量首次突破3万款，达到约3.2万款。相比2025年全年增长约58%，平均每天有90多款新作上架。\n今年 Steam 新作中约88%为付费游戏，11月至12月这一比例升至约91%。截至12月20日，Steam 付费游戏本体的预估销售额已略高于2025年全年，约为2018年的2.1倍。这一数据包含老游戏的销售额，未扣除 Steam 平台分成，也不含免费游戏内购、付费 DLC 和季票等收入。\n据悉，今年约八成付费新作的售价低于10美元，售价不超过4.99美元的占付费新作总数的约46%。按游戏本体的预估销售额计算，今年约72%的付费新作销售额不足1000美元。开发者在 Steam 上架游戏时每款需缴纳100美元的 Steam Direct 费用，扣除退款等款项后总销售额达到1000美元即可收回这笔费用。即便只统计1月至10月发售的付费新作，销售额达到1000美元的也只有约31%。\n今年的付费新作中，预估销售额达到1万美元的占13.8%，达到100万美元的占1.2%。仅约4%的付费新作销售额高于平均值，而排名前1%的游戏销售额均达到平均值的8倍以上。",
+      "body": "感谢鹰角网络的邀请，我于12月10日参加了《明日方舟：终末地》2.0版本线下试玩会，虽然已经连续一整年都在参加鹰角网络的线下试玩，但接下来毕竟是一次重大版本更新，试玩会办的相当隆重，正式，体贴，同时参加试玩的人数也很多。大家对于能互相见上一面，找个机会聊聊天，也都表现得热情满满。\n尤其是看见魔法ZC目录和羽毛站在一起的时候只觉得非常养眼。人到底该怎么把游戏玩的很好同时还长得非常帅呢，不由得发出了感叹，我这也算是公费追星成功了。\n当天提供了大约6小时的试玩总时长，我们可以自由体验2.0新的主线故事，地图探索，新角色的战斗方式和动作设计，以及新的玩法模块。但由于内容量实在丰富，只用6个小时就想深度体验是绝对不可能的，所以大家也都各自有各自的体验侧重。想必这篇文章发布的时候，对终末地2.0抱有期待的朋友们也已经看过了不少视频介绍了。\n于是我用2小时时间体验了主线故事的初始部分之后，一口气玩了4个多小时的【破碎协议】，本篇文章会讲述一下我的游玩体验。\n2.0作为大版本更新，这次主线叙事在节奏上提速巨大。故事从管理员动身前往罗德岛开始，在新地图迁徙裂谷与罗德岛精英干员Aegis和Sonata二人组相遇。\nAegis和Sonata是来接应管理员前往罗德岛的，但是因为罗德岛与基石势力的战斗已经全面爆发，罗德岛干员在整片区域与基石造裔展开交火，罗德岛干员们也遭受了伤亡。\n在此期间，罗德岛的处境，迁徙裂谷的地理特点，基石势力的现状和目标，Aegis和Sonata的性格和过去，二人的战斗风格和擅长的技术领域，还有她们二人对罗德岛和终末地的看法，只用不到半小时的时间就全部带了出来，帮助玩家快速进入场景，并把篇幅留给了海量的大场面战斗与动作戏。\n回想过去的版本，一般涉及基石和罗德岛相关的情报，往往“点到为止”，偏偏这两个势力是一路玩来的玩家猜测最多，也最关心的部分。毕竟谁不想知道罗德岛这个“快乐老家”在塔卫二到底过得好不好呢？\n管理员与罗德岛领袖华法琳医生汇合后，管理员被带到了罗德岛。罗德岛是一艘行驶在陆地上的巨大方舟，集成了战斗，工作，生活，工业，医疗等模块。而“这艘”罗德岛的管理人是华法琳医生。\n作为一名从首日开始玩到今日的博士，以精致的3D画面和自由视角第一次踏上明明已经无比熟悉的罗德岛甲板，体验又新又旧，但回想起我岛上曾经也是人才济济，众星如云，虽说我们罗德岛背后从未有任何势力，但也曾经和一些议长，皇帝，法官，骑士，帕夏，代理总辖，领袖，岁兽代理人，魔王啥的，一起出过外勤，吃过食堂，是个热热闹闹的大家庭。\n而如今，在舰上等我们的，目前只有华法琳和M3，不知道这么多年过去罗德岛到底经历了什么，那些老朋友们又有着怎样的过去，以及会有哪种未来呢？带有一丝缅怀过去的苦涩，以及老友重逢，一起展望未来的喜悦，在罗德岛内部进行探索的体验变得非常有层次。尤其是熟悉的音乐响起的那一刻，有被满满的情怀狠狠地击倒在试玩现场。\n在罗德岛内部，可以近距离观看所有工作人员的工作状态。休息区，自动售货机，自动工作机器人，预备干员们之间的交流，还有四处散落的小文本，向玩家传达着这里悠久的企业文化和历史传统，其中不乏一些值得会心一笑的内容。\n“再旅者”对于罗德岛来说一定有着相当重要的意义。对于这种意义，主线叙事里也毫不掩饰的直接点明了，想必接下来的故事里，各位再旅者与塔卫二的罗德岛之间的复杂关系，会是一个讲述重点，我非常期待这部分，毕竟这些再旅者来到终末地已经有些时日，但对于他们与罗德岛之间的事，目前披露的确实不多。\n除此之外，我们这一路上遇到的角色们也没有被遗忘，不仅有艾尔黛拉、小刻等干员第一时间赶赴前线、为罗德岛提供支援；应龙特勤队的诀也前来协助侦察，骏卫和余烬更是亲自率领铁誓军主力火线驰援，直接接管了舰船的防务重任。\n在逛过一圈罗德岛，在主线关卡中完成了首次甲板防卫，以及简单体验了最新的模拟经营玩法之后，我就一头扎进了破碎协议里，后面的全部时间都在沉迷这个玩法。\n在到达罗德岛之后，华法琳医生帮助管理员重新理解了“零号委托”的具体内容，在这里，整个《明日方舟：终末地》的故事背景得到了一次完整的，配合播片演出的讲述。这个环节就像是给玩家扎好安全带，仿佛在说“接下来要提速了，你先整理好目前为止该知道的事情。”\n然后我意识到，来到2.0之后，整个游戏在剧情叙事，角色塑造，以及核心玩法方面，都迎来了一次“大过弯”式的全面升级。\n剧情节奏大幅提高，而不像四号谷地时期的慢慢来，尤其是关于罗德岛和基石相关内容的披露速度发生了彻底的变化。\n核心玩法化繁就简，不再需要电力和传送带，新的模拟经营玩法确实是始料未及，大家都猜到了会降低门槛，但我确实没想到直接再起炉灶。\n角色动机锚点转移，这是我觉得最惊喜的一环，因为在这之前，我一度好奇“再旅者”会怎么看待自己的过去和未来？会怎么看待过往既有的关系？我曾一度以为他们要开始全新的人生，可能和罗德岛的关系不再那么紧密，但2.0之后我看到了一种可能性，这些再旅者或许会以全新的自己，继续保护，陪伴罗德岛，同时在塔卫二开始自己崭新的生活。哪怕目前玩到的部分只是品味出了这样的意愿，说实话也让我有点高兴。\n这种让人觉得“似乎和以前完全不同？”的感觉其实远不止于此，但那些要等大家亲自玩到才能知道了，我在这里说太多，会破坏新鲜感。\n【破碎协议】这个玩法模块的出现弥补了我个人的多个遗憾。首先是我们终末地没有自己的集成战略的遗憾，然后是终末地缺少一个能随时开一把玩很久的玩法的遗憾。最后是终末地未来不会有自己的卫戍协议的遗憾。\n破碎协议非常明显的同时从《明日方舟》的集成战略和卫戍协议里汲取了灵感，最终设计出了一个意外的非常适配终末地战斗系统的玩法模块。\n它同时具备了集成战略的藏品系统，和路线，房间，商店选择，以及卫戍协议的“三合一”，“升本”，“叠层”等玩法。衷心希望这个玩法未来能出双人联机甚至四人联机。\n在这个玩法里，玩家的目标是最终战胜尾王，但这个玩法里随着难度的提升敌人属性也变得非常强大，于是核心在于一路培养自己的阵容，要想培养出强大的阵容，关键在于理解机制，藏品，特质，还有资源管理。当你终于“胡牌”的时候，便能打出相当破格，足以毁天灭地的效果来。\n虽说我一口气玩了4个多小时，并且有幸小胡了两把，但依然无法在这个玩法上线之前给大家做任何深度分析。在这里只介绍一下在我看来这个玩法之所以成立，且能提供良好体验的核心设计。\n在破碎协议这个玩法里，通过重复获得干员，可以让干员和特质三合一升级。升级干员时获得的最大收益主要表现为干员的“特质槽”也变多了。特质是破碎协议里影响干员战斗力的最核心因素之一，特质和藏品数量极度丰富，可以大大改变一个干员在某一方面的能力，从战技攻击力，连携技冷却，终结技充能这些基础属性，到干脆直接改变干员的技能形态和规则，甚至让后援队伍里的干员可以上场使用战技，终结技，连携技，数不胜数，应有尽有。\n而在茫茫多的特质里，名为“理想”与“幻想”的两个特质，是极为特殊，极为重要的，在我看来是不同于其他特质的存在。因为这两个特质是直接改变角色技能形态和机制的，也意味着他们对任何一个干员的意义都是完全不同的。每个角色的个人界面都为理想和幻想单独开了一页，提供技能形态和机制的改变预览，也预示着这两个特质的特殊。而在设计层面上，这意味着过去和未来的所有角色，都要针对这两个特质进行单独的设计，相当走心。\n理想与幻想的作用往往是相辅相成的，单独拥有一个会变得非常强力，而两个同时拥有才是真正的完全体。\n举个例子，在我小胡一把的物理队中，我的干员陈千语同时拥有了3级理想和3级幻想。幻想让小陈的终结技改为范围攻击，前六段斩击每段都会同时消耗敌人身上的一层破防和一层法术附着，这六段斩击里每触发一次消耗，最终一击就会额外造成1500%倍率的额外物理伤害。而理想让小陈的连携技可以额外穿梭3次，总共穿梭4次。配合可以给敌人叠上8层破甲的藏品，以及大量其他特质和队员的辅助，我家小陈的最后一击对最终boss造成的伤害让我眼花缭乱。（比如图所示的素材里这一刀的伤害还要高）\n在另一局里，我凑齐了干员庄方宜的3级理想与3级幻想，以及完整的庄佩梨诀配队。原本只能在地上保留9柄剑的庄方宜现在可以额外保留五六倍数量的剑，只要敌人身上叠一层电异常就额外召唤许多把剑出来，且放战技的时候，每把剑的电击都让战技最终一击的伤害按百分比提高。这让小庄不管是启动速度还是战技伤害都高到了一个无法想象的地步。（此机制为试玩版，请务必以正式上线内容为准）\n更有大量搞耍玩法等待大家去开发，比如我尝试携带大量可以让后援4人上场使用战技，连携技，终结技的特质，同时大量减少冷却，提高启动速度，并且在配队方面，我凑齐了电，火，冰，自然，物理五种颜色。结果就是……连携技和终结技按个不停，场面上8个人一起热热闹闹的像过大年一样。\n最后还想再夸一次破碎协议在降低门槛方面所做的努力。\n总的来说，《明日方舟》的“集”和“卫”绝不是什么好上手的游玩模块。它首先需要玩家对自己box中的角色存在相当程度的理解，在此之上还需要理解和记忆玩法模块本身提供的额外内容，最后，这些玩法本身提供的都是相当高压，相当极限的难度体验。而这种极限体验本身的乐趣让这两种玩法都有了属于自己的，爱不释手的忠实受众，包括我在内。\n在破碎协议里，设计师为每一种特质适配于哪些干员，都提供了官方参考建议，帮助新手游玩的时候快速打开思路，同时也快速理解了自己不熟悉的角色。当商店出现值得抓取，适配性强，或是有意义的特质或角色时，也提供了视觉引导。\n游戏并非一上来就解锁了全部特质，许多特质要在玩家第一次抽取之后才会揭晓内容，防止一上来就被海量的信息冲昏了头。\n在这些辅助设计的帮助下，虽然只短短的体验了4小时，作为一个高度复杂的玩法模块，我的上手体验却是特别丝滑的，稍微摸清之后每一把都有各自的爽点（区也区的清清楚楚）。\n总之，即便2.0有着这种强烈的新鲜感，从各种意义上来讲，我依然觉得《明日方舟：终末地》还处于加速阶段，而不是极速阶段，这一脚油门还没踩死，前方是要拐弯还是直行也不好说。不过我能从很多更新和改动感觉到，项目组是在听取海量玩家反馈之后，又从中做了相当多的平衡性工作，我相信这样的改动思路一定会提升游玩体验，但同时也对未来看到更多叛逆，先锋，意料之外的内容抱有期待。\n期待2.0的正式上线，虽然只在武陵住了将将一年，但终于要搬离这里的时候，竟然稍微有点不舍。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "2026年Steam新作发行量首次突破3万款",
-      "what": "据Video Game Insights估算，截至12月20日，2026年Steam新作发行量约3.2万款，较2025年全年增长约58%，平均每天上架90多款；约88%为付费游戏，约八成付费新作售价低于10美元。",
+      "title_cn": "《明日方舟：终末地》2.0试玩：破碎协议玩法体验",
+      "what": "机核作者参加《明日方舟：终末地》2.0线下试玩，用约4小时体验新玩法“破碎协议”，并简述主线叙事提速、罗德岛场景与模拟经营改动的试玩感受。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -95,9 +87,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "5bd66c061c611197",
-      "title": "6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》试玩版同时在线近20万人",
-      "url": "https://www.gcores.com/articles/224111",
+      "key": "44b2ef6f9abf4d8a",
+      "title": "「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作",
+      "url": "https://www.gcores.com/videos/224178",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -105,10 +97,10 @@
       "sources": [
         "机核"
       ],
-      "published": "2026-12-29T01:05:00+00:00",
+      "published": "2026-12-30T01:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "据 AUTOMATON 报道，Bonkworks 开发的廉航模拟游戏《ALL PASSENGERS BUCKLE UP》自12月12日在 Steam 推出试玩版以来，累计玩家数已达50万。SteamDB 数据显示，试玩版的同时在线人数峰值达19万9611人。正式版计划于2027年1月12日登陆 Steam，已有8.5万人加入愿望单。 本作支持最多6人在线合作。玩家将成为廉价航空公司 Trash Jets 的员工，分头担任飞行员、乘务员和行李搬运员等。玩家每天要飞3趟航班，没能完成当天的营收指标就会全员被解雇，从第一天重新开始。 每趟航班出发前，玩家都要从3个目的地中选出一个。越是容易遇上乱流或机身结冰的航线，报酬就越高。不过，降落的机场也是下一趟航班的出发地。要是为了多赚钱飞去雪山里的机场，下一趟就得从结冰的跑道上起飞。 玩家还要检查乘客的护照和行李的 X 光扫描图，决定是否放行。登机检查结束后，玩家得开牵引车把行李运到飞机旁，装进货舱并用绑带固定好。起飞前还得逐一帮乘客系好安全带。 飞行途中，除了驾驶飞机的玩家，其他人都要在客舱里忙着煮咖啡、用微波炉加热飞机餐，还得拿拖把清理乘客的呕吐物。遇上乱流时，乘客和行李会在客舱里四处乱飞，乘客甚至可能从破碎的舷窗或敞开的舱门飞出机外。单人游玩时，玩家也可以开启自动驾驶，离开驾驶舱去照顾乘客。 目前试玩版在 Steam 上收到约400条玩家",
+      "summary_raw": "你现在看到的是《叫魂》国内线下首次试玩解说视频！制作组大大方方地提供了一整章的游戏内容，玩法，解密，甚至故事都值得一看，游戏目前的完成度很高，恐怖氛围极佳。特别是用UE5搭建的熟悉的90年代场景老物件值得停下来仔细把玩。",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -122,11 +114,11 @@
       },
       "members": [
         {
-          "title": "6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》试玩版同时在线近20万人",
-          "url": "https://www.gcores.com/articles/224111",
+          "title": "「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作",
+          "url": "https://www.gcores.com/videos/224178",
           "source": "机核",
           "lang": "zh",
-          "published": "2026-12-29T01:05:00+00:00"
+          "published": "2026-12-30T01:00:00+00:00"
         }
       ],
       "score": 25,
@@ -154,15 +146,15 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 29.89874857611111,
+      "age_hours": 30.03852363388889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "据 AUTOMATON 报道，Bonkworks 开发的廉航模拟游戏《ALL PASSENGERS BUCKLE UP》自12月12日在 Steam 推出试玩版以来，累计玩家数已达50万。SteamDB 数据显示，试玩版的同时在线人数峰值达19万9611人。正式版计划于2027年1月12日登陆 Steam，已有8.5万人加入愿望单。\n本作支持最多6人在线合作。玩家将成为廉价航空公司 Trash Jets 的员工，分头担任飞行员、乘务员和行李搬运员等。玩家每天要飞3趟航班，没能完成当天的营收指标就会全员被解雇，从第一天重新开始。\n每趟航班出发前，玩家都要从3个目的地中选出一个。越是容易遇上乱流或机身结冰的航线，报酬就越高。不过，降落的机场也是下一趟航班的出发地。要是为了多赚钱飞去雪山里的机场，下一趟就得从结冰的跑道上起飞。\n玩家还要检查乘客的护照和行李的 X 光扫描图，决定是否放行。登机检查结束后，玩家得开牵引车把行李运到飞机旁，装进货舱并用绑带固定好。起飞前还得逐一帮乘客系好安全带。\n飞行途中，除了驾驶飞机的玩家，其他人都要在客舱里忙着煮咖啡、用微波炉加热飞机餐，还得拿拖把清理乘客的呕吐物。遇上乱流时，乘客和行李会在客舱里四处乱飞，乘客甚至可能从破碎的舷窗或敞开的舱门飞出机外。单人游玩时，玩家也可以开启自动驾驶，离开驾驶舱去照顾乘客。\n目前试玩版在 Steam 上收到约400条玩家评测，好评率为42%，综合评价为褒贬不一。有玩家喜欢和朋友一起笑看意外发生，再合力化险为夷的体验。也有玩家抱怨飞机难开，人少时游戏难度过高。试玩版还存在帧率不稳定、卡在 Steam 连接界面等问题。",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\n收藏\n历史\n消息\n参与者\n肉肉引擎！\n「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作\n一个人别看\n1 天前\n发布于\n特别企划\n你现在看到的是《叫魂》国内线下首次试玩解说视频！制作组大大方方地提供了一整章的游戏内容，玩法，解密，甚至故事都值得一看，游戏目前的完成度很高，恐怖氛围极佳。特别是用UE5搭建的熟悉的90年代场景老物件值得停下来仔细把玩。\n叫魂\n游戏\n39\n6\n特别企划\n4261 人关注\n订阅\n好耶\n资讯\n新游《叫魂》正式公布：回到世纪末前的中国小镇\nYT17\n2026-10-09\n27\n6\nTYLOO2比0不敌paiN\n资讯\nTYLOO出局：《CS2》英特尔极限大师赛成都小组赛Day2战报\nYT17\n2025-11-04\n12\n3\n十年了都\n资讯\n《巫师3：狂猎》迎发售十周年，CDPR公布纪念贺图\n蛙子蛙子蛙\n2025-05-06\n45\n13\n评论区\n发送\n共 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "6人合作廉航模拟游戏试玩版同时在线近20万人",
-      "what": "Bonkworks开发的6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》试玩版自12月12日上线Steam后累计玩家达50万，同时在线峰值近20万；正式版计划2027年1月12日发售。",
+      "title_cn": "《叫魂》线下试玩：国产恐怖游戏的一章内容",
+      "what": "机核发布《叫魂》国内线下首次试玩解说视频，制作组提供了一整章内容，涵盖玩法、解谜与故事；作者称游戏完成度较高、恐怖氛围强，并提到UE5搭建的90年代场景与老物件。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -173,9 +165,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "cd66768b93a1ebfe",
-      "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
-      "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
+      "key": "ec199d1ce381b5be",
+      "title": "50 video game ideas to start from, by genre",
+      "url": "https://unity.com/blog/50-video-game-ideas",
       "lang": "en",
       "tier": 1,
       "tier_weight": 18,
@@ -183,10 +175,10 @@
       "sources": [
         "Unity"
       ],
-      "published": "2026-12-29T00:00:00+00:00",
+      "published": "2026-12-30T00:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Jesse, a senior technical product manager at Unity, built Mourning Light with Unity Spark in the gaps of a busy life: parking lots and school runs.",
+      "summary_raw": "Find 50 video game ideas sorted into 10 genres, each with thought starters to make it yours, and how to start building your favorite one in Unity Spark.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -200,11 +192,11 @@
       },
       "members": [
         {
-          "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
-          "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
+          "title": "50 video game ideas to start from, by genre",
+          "url": "https://unity.com/blog/50-video-game-ideas",
           "source": "Unity",
           "lang": "en",
-          "published": "2026-12-29T00:00:00+00:00"
+          "published": "2026-12-30T00:00:00+00:00"
         }
       ],
       "score": 23,
@@ -232,117 +224,39 @@
       ],
       "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 30.982081909444442,
+      "age_hours": 31.03852363388889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "How Jesse, a fiction writer, built his story as a game with Unity Spark\nUnity Team - Unity Technologies\nJesse is a senior technical product manager at Unity and a lifelong storyteller. He had one idea he'd carried for years but very little free time. Unity Spark closed the gap.\nJesse Reiter-Skolnick is a senior technical product manager at Unity and a fiction writer who has wanted to tell one particular story for a long time. He built a game based on that story with Unity Spark, in the gaps between a full-time job and two daughters.\nOne afternoon he arrived at school pickup 30 minutes early, parked, tethered his laptop to his phone, and started building. \"I was making a game in the parking lot waiting for my daughter to get out of school,\" he says. That was the moment he decided Unity Spark was \"going to be a really powerful product.\"\nThe game is Mourning Light, a 2D narrative platformer about grief, told through the story of a 10-year-old boy who carries a candle through the places that used to feel safe. Jesse originally called it Flicker, and you'll hear that name in his video. He renamed it Mourning Light when a burst of inspiration hit.\nTwenty years in games, and one idea that wouldn't leave\nJesse has worked in the games industry for 20 years. He has been a game designer at a mobile studio, a game writer for massively multiplayer online games (MMOs), a narrative designer, and a release manager, and he has run operations for digital storefronts. Outside of work he writes fiction. Games are the best storytelling tool he knows, because of one thing no other medium has: you are the one pushing the button.\nMourning Light's concept goes back to earlier in his career. About 15 years ago, when he was trying to transition into the creative side of game development, he tried to make it as a hobby project, and it never came together. He couldn't get what was in his head into a form the team could build. When he got a chance to try Unity Spark, he picked the idea back up.\nBuilding a game between meetings\nJesse set aside an hour or two a day and wasn't sure how much of his plan would fit. More fit than he expected. He wrote his prompts up front, handed one to Unity Spark, and let it build while he sat in a meeting or took the kids to school. When he came back, the result was usually close. If it missed, a couple of small tweaks fixed it. He ended up having to resist adding more than he'd planned.\nWhen he playtested a first-pass build, he was surprised. \"I was just shocked at how well Unity Spark did,\" he says. The game has stopped feeling like an experiment with a tool and started feeling like an opportunity.\nTwo things stood out to Jesse as he built Mourning Light. Unity Spark can playtest its own work, look at screenshots of what it built, and correct itself. And it filled gaps in Jesse's skills. When the game started to lag after he added an enemy, Unity Spark audited the project, cleaned things up, and got it running smoothly. Jesse says he might not have managed that on his own.\nIt also built him tools: an interface for managing the game's text and controls for tweaking enemy and player settings, including how fast the player's light drains each second. Those helped turn what felt like a prototype into something fun to play.\nFor the look and sound, Jesse gave Unity Spark a style guide describing the tone he wanted. The color palette and audio matched what he'd pictured. For a game with a delicate tone, that's one of the hardest things to get right.\nMourning Light: a boy and his candle\nIn Mourning Light, you play a 10-year-old boy who has recently lost his mother. The places that once felt safe to him have gone dark. He carries a candle, and the candle is both his light and his energy, so every step forward costs something. Jesse built that around a feeling he knows well as a parent: how you keep your strength up when your resources are constantly being drained.\nIn each level, you push the darkness back by lighting lamps until the space feels safe again. Along the way you collect memories of the boy and his mom, which go into a scrapbook with a short note on each. Shadow creatures get in the way. One charges across the screen like a wave, and the player has to take cover until it passes. Others put out lamps you've already lit, so you relight them. \"When you have a regression, that's not a failure. It's progress,\" Jesse says.\nEvery level builds on the last, and you can't hack and slash your way through, so you have to think creatively with the tools you have. The idea underneath it all, in Jesse's words is: \"Grief is not something to be defeated. It's something to carry with you and learn to live with.\" Making the game was therapeutic for him, too.\nThe ending that showed up during playtesting\nJesse had an ending written out before he started building. Then he played the last level for the first time, and a different ending \"announced itself.\" It was obvious, he says, and it wouldn't have been obvious until he was playing his own game.\nThat's the player agency he loves about games, showing up in the middle of making one. After that he started noticing small details everywhere that could reinforce the story.\nWhy Jesse thinks Unity Spark matters\nJesse describes Unity Spark as being like a studio of contractors with deep expertise who turn work around in minutes instead of weeks, with him as the client. After years of working in studios where you're one specialist among many, he says being \"your own creative director and the person who executes everything\" is empowering.\nHe also thinks about people who have strong ideas but not the skills or the time: therapists and teachers. Interest in games from those fields has been there for years, he says, and the tools to act on it mostly haven't. He hopes people see Mourning Light and think, maybe I can do that too.\nPlay Mourning Light, then try Unity Spark\nPlay Mourning Light here.\nIf Jesse's story made you think of an idea you've been carrying around, try Unity Spark. You don't need to be an engineer, and you don't need a lot of free time.\nUnity Spark is in closed beta (18+, select regions).",
+      "body": "50 video game ideas to start from, by genre\nUnity Team - Unity Technologies\nKey takeaways\n• A good first game idea says who you play, what you do over and over, and how you win or lose.\n• Picking a genre first gives you a set of player actions to build around.\n• Start with an idea you’d want to play, kept small enough to finish.\n• In Unity Spark, typing /new-game with your idea starts a short interview that turns it into a game brief and a plan.\nA video game idea is a short description of a game: who you play, where it happens, what you do over and over, and how you win or lose. Here are 50 video game ideas to start from, sorted into 10 genres with thought starters to help you make each one your own. The genres are platformer, puzzle, shooter, role-playing, strategy, simulation and cozy, fighting, racing and sports, roguelike, and story and narrative. All of them are small enough to try as a first game in Unity Spark, the browser-based AI game creation tool from Unity.\nIf you want to make a game, the blank page is usually the hard part. Unity’s game idea generator tackles that by setting limits first. This list works from the other end: find something close to what you’d enjoy, then change it.\nHow to use these game ideas\nEach genre says what players do in it and who it suits, then gives thought starters and five games to try. Every example names who you play, what you do, and how you win or lose, the shape Unity’s beginner guide to Unity Spark suggests for a first message.\nPlatformer game ideas\nPlatformers are video games about running, jumping, and dodging through a level in real time. Start here to learn how a game feels. In most platformers, the jump is the core game loop.\nThought starters\n- What’s the smallest thing in your home that would make a great obstacle course?\n- Which part of your daily commute would you turn into a level?\n- Which everyday place would feel huge if you were tiny?\nGames to try\n- Lost sock: Escape a washing machine before the spin cycle, jumping across buttons and lint.\n- Snail mail: Cross a rainy garden, climbing walls on a slime trail that dries fast.\n- Balloon seller: Each balloon lifts you higher, so let one go to drop and reach the fair with one left.\n- Kitchen rescue: Jump across pots to save the ingredients as the burners flare in a pattern.\n- Last leaf: Drift down a tree branch by branch and land softly in the pond.\nPuzzle game ideas\nPuzzle games ask players to work out a system’s rules by planning, matching, rotating, and routing. They suit you if you like clever rules more than quick reflexes.\nThought starters\n- What chore do you always do in the same order, and what if you couldn’t?\n- What lock, code, or secret would you most like to crack?\n- What mess in your life would feel great to sort out?\nGames to try\n- Seating plan: Seat wedding guests so no rival relatives sit together.\n- Library return: Sort returned books by color and size in as few moves as you can.\n- Goat garden: Grow hedges to steer a hungry goat to the gate before it eats your flowers.\n- Switchman: Flip track switches so three trains reach the right towns without sharing a track.\n- Lost and found: Match each lost item to its owner from three clues.\nShooter game ideas\nShooters ask players to aim, shoot, dodge, and reposition in real time. Start here if the games you can’t put down run on quick reactions.\nThought starters\n- What could you shoot that isn’t a weapon: paint, water, or seeds?\n- What gets out of hand fast, like bubbles, pigeons, or popcorn?\n- What's the most satisfying thing to knock over?\n- Who would you want next to you on a night shift guarding something: a pet, a sibling, or a neighbor?\nGames to try\n- Paint gallery: Paint only the targets in your color, since hitting another color wipes them clean.\n- Snowball fort: Rebuild your wall between waves of neighborhood kids, then throw back.\n- Bubble patrol: Pop bubbles drifting toward a sleeping baby, timing each noisy pop between snores.\n- Scarecrow: Guard a cornfield from crows with a water pistol; lose three ears and you’re replaced.\n- Comet catcher: Fire tow lines at passing comets and reel in the ice before your water tank runs dry.\nRole-playing game (RPG) ideas\nRole-playing games (RPGs) let players grow a character and make choices as they explore a world. Egor, a Unity employee, built a Viking game with his wife as the hero while away on a long trip.\nThought starters\n- Who in your life would make a good hero or a good final boss?\n- What are you level 1 at right now: a new job, a new city, a new hobby?\n- Which everyday object would be your best magic item?\n- Who in your town would hand out quests, and what would they ask for?\nGames to try\n- Retired hero: Your old party wants one last quest, and your skills return one memory at a time.\n- Night market trader: Level up by trading between villages and talking your way past bandits.\n- Babysitter quest: Three kids are bosses with their own attack patterns, and bedtime is the final fight.\n- Hometown map: Your neighborhood, where the bakery is the inn and the neighbor’s cat is the boss.\n- Apprentice witch: Brew potions for villagers, where a wrong one has funny side effects.\nStrategy game ideas\nStrategy and tactics games are about positioning units, managing resources, and outsmarting an opponent. They suit you if you like thinking a few moves ahead.\nThought starters\n- Which two groups in your life would never agree, and what do they fight over?\n- What do you plan every week that always falls apart?\n- What does the player have too little of: time, people, or space?\nGames to try\n- Sandcastle siege: Place walls, moats, and towers to keep your flag dry until the tide turns.\n- Beehive planner: Assign bees to gather, guard, or build, and get the hive through winter.\n- Bake sale: Outsell the rival table across the hall by choosing what to bake and what to charge.\n- Living room chess: The cat, the dog, and the hamster each move like a different chess piece.\n- Wildfire crews: Move three crews across a forest grid as the wind shifts, and save the village.\nSimulation and cozy game ideas\nSimulation and sandbox games let players build, tweak, and manage things. Start here if a job, hobby, or pet could be a game. Rayene, a Unity web manager with no coding background, built a game about his corgi, where you dogsit while keeping up with remote work.\nThought starters\n- What job or hobby do you know well enough to turn into rules?\n- What if a pet, roommate, or little sibling kept interrupting?\n- Which place would you run for a day: a bakery, a laundromat, a bus stop?\n- What’s the best part of your nighttime routine?\n- What do you take care of that needs attention every day?\nGames to try\n- Barbershop: Match each customer’s reference photo, knowing every snip is permanent.\n- Community garden: Share a plot with neighbors who borrow your tools on their own schedules.\n- Food truck: Pick a corner each day and change the menu to suit whoever shows up.\n- Aquarium keeper: Balance light, plants, and fish to keep the tank clear as new fish arrive.\n- Repair shop: Open broken radios and toys, find the bad part, and put them back together.\nFighting game ideas\nFighting games are short matches built on timing: attacking, blocking, countering, and chaining combos. They suit you if you like fast, tense matches against an opponent.\nThought starters\n- Who would you most like to beat in a fair fight, and with what?\n- Which two things in your kitchen would make the best rivals?\n- What argument with a sibling would make a good match?\n- What would a fight look like with no punching: tickling, staring, nagging?\n- What’s the funniest move you’d be proud to win with?\n- What signature move would you give your best friend?\nGames to try\n- Pillow fight league: Land three hits in a row to burst the pillow and blind both players for a second.\n- Kitchen duel: The whisk spins, the ladle blocks, and the baguette has reach.\n- Rhythm robots: Pick rock, paper, or scissors on each beat, and chain a combo when you win.\n- Snowman sumo: Push your rival out of a frozen ring, though every hit you take makes you smaller.\n- Tavern arm wrestling: Time presses to the music and you learn each regular’s tell.\nRacing and sports game ideas\nRacing and sports games ask players to compete on speed or score. They’re a natural pick if you like chasing a faster time or a higher score.\nThought starters\n- What if cheating were part of the rules?\n- What could race that usually doesn’t: toddlers, chairs, beds, growing plants?\n- What sport would you invent for your living room?\nGames to try\n- Shopping cart derby: Race carts through a supermarket at closing, where every item you grab makes turning harder.\n- Office chair grand prix: Drift around desks in an empty office and dodge the cleaner.\n- Backyard mini golf: Design a nine-hole course, then dare a friend to beat your score.\n- Paper boat rally: Race down a rainy gutter, where drains are shortcuts and soggy boats sink.\n- Sled dog sprint: Cross a frozen lake, trading top speed against stops that keep the dogs happy.\nRoguelike game ideas\nRoguelikes and roguelites build a new layout for every run, and losing usually sends you back to the start. They suit you if you love the pull of one more try.\nThought starters\n- What changes each run: the map, the enemies, or the tools?\n- Which place in your life is different every time you visit?\n- What’s your lucky item, and what’s your unlucky one?\n- What would you lose at over and over and still want another go?\nGames to try\n- Haunted hotel: Each run puts you on a new floor, and the ghosts you’ve escaped remember your tricks.\n- Thrift store hero: Start each run with three random thrift store items.\n- Shipwreck diver: Dive deeper each run and keep only what you carry up before your air runs out.\n- King for a day: Rule a tiny kingdom for one day per run, and your choices reshape the next map.\n- Funhouse: Escape a funhouse that rearranges itself, keeping one prize for the next try.\nStory and narra",
       "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Unity员工用Unity Spark将小说构思做成叙事平台游戏",
-      "what": "Unity高级技术产品经理、小说作者Jesse Reiter-Skolnick利用Unity Spark，在工作和育儿间隙开发了2D叙事平台游戏《Mourning Light》。游戏以10岁男孩携带蜡烛穿越失去安全感的空间来表现悲伤，玩家通过点亮灯、收集回忆和躲避影子生物推进关卡。",
+      "body_truncated": true,
+      "title_cn": "Unity按类型列出50个游戏创意起点",
+      "what": "Unity团队按平台跳跃、解谜、射击、角色扮演、策略、模拟、格斗、竞速、Roguelike和叙事等类型列出50个游戏创意，每个创意说明玩家扮演谁、反复做什么以及如何胜负，并附思考提示。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "98591222e137bfce",
-      "title": "This '80s-Inspired Book Nook Scene Built with 50 Unique Assets Looks Lived-in",
-      "url": "https://80.lv/articles/this-80s-inspired-book-nook-scene-built-with-50-unique-assets-looks-lived-in/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-30T06:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "The detailed diorama took Jon Perez, Pietro Da Rold, Lucas Serrano, and Izan Perez a year to complete.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "This '80s-Inspired Book Nook Scene Built with 50 Unique Assets Looks Lived-in",
-          "url": "https://80.lv/articles/this-80s-inspired-book-nook-scene-built-with-50-unique-assets-looks-lived-in/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-30T06:00:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 0.9820819094444444,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "This '80s-Inspired Book Nook Scene Built with 50 Unique Assets Looks Lived-in\nThe detailed diorama took Jon Perez, Pietro Da Rold, Lucas Serrano, and Izan Perez a year to complete.\nJon Perez, Pietro Da Rold, Lucas Serrano, Izan Perez\nProject BookNook: 80s Nostalgia is a collaborative piece built by Jon Perez, Pietro Da Rold, Lucas Serrano, and Izan Perez. The scene is astonishingly detailed, even though it uses around 50 unique assets. It took the team a year of sculpting, texturing, assembling, and animating in their free time to finish the artwork.\nJon Perez, Pietro Da Rold, Lucas Serrano, Izan Perez\nJon Perez and Lucas Serrano modeled the assets. They shaped all the tiny items filling the scene in Maya, which were then textured by Pietro Da Rold, who was responsible for lookdev. Izan Perez took part in both parts of the project, bridging modeling and lookdev. Although each of the artists has their distinct style, they defined the aesthetic of the piece early on and agreed on the visual style of the props, which resulted in an incredibly consistent appearance across all the tiny elements of the book nook.\n\"I aimed for a sweet spot between realistic and stylized: blending grounded details (like crisp typography, labels, and printed text) with slightly cartoonish textures and materials that complement the bold, chunky silhouettes of the modeling. I also had a blast sneaking in tons of tiny Western pop-culture references wherever I could. In fact, this little environment is packed with Easter eggs! Almost every single asset hides references, mostly to 80s and 90s cinema,\" Da Rold shared on LinkedIn.\nOnce everything was ready, Jon Perez handled the lighting, camera setup, and compositing for the final shots. He also created four different scene views: daytime and nighttime versions, plus a spooky, UFO-style composition and a dark, mysterious Power of the Beast-inspired design.\nJon Perez, Pietro Da Rold, Lucas Serrano, Izan Perez\nJon Perez, Pietro Da Rold, Lucas Serrano, Izan Perez\nJon Perez, Pietro Da Rold, Lucas Serrano, Izan Perez\nThe team is planning to make a behind-the-scenes video to show the process in more detail. If you liked this project, you can find more on their ArtStation profiles: Producer and Director of the project, Jon Perez; Lookdev Artist, Pietro Da Rold; 3D Modeler, Lucas Serrano; and Prop Artist, Izan Perez.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore stunning scenes for you to see",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "四人团队用约50个独立资产打造80年代书角场景",
-      "what": "Jon Perez、Pietro Da Rold、Lucas Serrano与Izan Perez合作完成《Project BookNook: 80s Nostalgia》，用约50个独立资产搭建细节丰富的80年代书角场景，耗时一年，在业余时间完成建模、贴图、组装与动画。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "028e8388f4b76d66",
-      "title": "还没公测的《他予回声》，是怎样让玩家“爱上男团”的？",
-      "url": "http://www.chuapp.com/article/291882.html",
+      "key": "dcc08be329d2cedc",
+      "title": "只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores",
+      "url": "https://www.gcores.com/videos/224235",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "触乐"
+        "机核"
       ],
-      "published": "2026-12-30T05:55:00+00:00",
+      "published": "2026-12-31T06:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "“我觉得Moon的性格应该会很反差吧！因为一开始看到组合照，感觉是很清冷的，但是后面看到单人海报，感觉他的面部表情又有一点点的魅惑和神秘。” “我对Ginn印象深刻，那个小香风外套、手环，感觉应该是一位小少爷或者公子哥的设定。特别有少年感，还有点小恶魔的感觉……” “看完舞台我觉得最反差的是Akira。一开始，我以为他是那种比较有野性、狂放的那种偶像，但在表演时，他戴的眼镜又很斯文败类，你懂吗？啊，一下子抓住了我，我全程一直在盯着他看，非常非常吸引我。” 这是12月29日的《他予回声StarToU》（下文简称《他予回声》）线下先导放送现场。现场的玩家们正围绕着新公布的组合PH:X分享自己的想法，几乎每位玩家都在兴奋地举手参与讨论，每当有玩家说出大家共同的心声时，台下也会随之响起掌声和笑声。 先导放送现场，举手参与发言的玩家 此前在PH:X的概念预告公开时，已经有玩家根据预告片中的碎片对成员进行了一些推测和分析 这种感觉非常奇妙。和身边的玩家们在一起，大家对着PV、组合海报各种分析讨论，我真的体会到了那种“聊美了”的感觉，和为男团“接生”的心情，并且随之开始畅想新的物料、舞台。此前，我从未想过自己会在一款游戏中体会到这种纯粹的惊喜感和期待感。 类似的体验并不是第一次。在前几天的COMICUP 33的《他予回声》展台现场，我也有同样的感受。官方在现场搭建了以MacGuffin为主题的展",
+      "summary_raw": "距离《光与影：33号远征队》拿下年度游戏已经过了一年了，但我们玩完游戏那股后劲还是久久没有消散。 一个看起来波澜壮阔的远征故事，为什么最后落回到了家长里短？为什么这个游戏的剧情只有法国人能写得出来？一个画家沉迷画界的故事，又和19世纪的法国有着怎样的共振？ 今天这期视频，欧洲语言本科生带你深度解析《光与影：33号远征队》的剧情设计，希望你看完也能被它那种法式浪漫所打动！ 如果你喜欢我们的视频，别忘了一键三连！新年快乐！",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -356,11 +270,11 @@
       },
       "members": [
         {
-          "title": "还没公测的《他予回声》，是怎样让玩家“爱上男团”的？",
-          "url": "http://www.chuapp.com/article/291882.html",
-          "source": "触乐",
+          "title": "只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores",
+          "url": "https://www.gcores.com/videos/224235",
+          "source": "机核",
           "lang": "zh",
-          "published": "2026-12-30T05:55:00+00:00"
+          "published": "2026-12-31T06:00:00+00:00"
         }
       ],
       "score": 22,
@@ -388,42 +302,42 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 1.0654152427777779,
+      "age_hours": 1.0385236338888888,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "“爱上男团、难道是我的错吗？”\n“我觉得Moon的性格应该会很反差吧！因为一开始看到组合照，感觉是很清冷的，但是后面看到单人海报，感觉他的面部表情又有一点点的魅惑和神秘。”\n“我对Ginn印象深刻，那个小香风外套、手环，感觉应该是一位小少爷或者公子哥的设定。特别有少年感，还有点小恶魔的感觉……”\n“看完舞台我觉得最反差的是Akira。一开始，我以为他是那种比较有野性、狂放的那种偶像，但在表演时，他戴的眼镜又很斯文败类，你懂吗？啊，一下子抓住了我，我全程一直在盯着他看，非常非常吸引我。”\n这是12月29日的《他予回声StarToU》（下文简称《他予回声》）线下先导放送现场。现场的玩家们正围绕着新公布的组合PH:X分享自己的想法，几乎每位玩家都在兴奋地举手参与讨论，每当有玩家说出大家共同的心声时，台下也会随之响起掌声和笑声。\n这种感觉非常奇妙。和身边的玩家们在一起，大家对着PV、组合海报各种分析讨论，我真的体会到了那种“聊美了”的感觉，和为男团“接生”的心情，并且随之开始畅想新的物料、舞台。此前，我从未想过自己会在一款游戏中体会到这种纯粹的惊喜感和期待感。\n类似的体验并不是第一次。在前几天的COMICUP 33的《他予回声》展台现场，我也有同样的感受。官方在现场搭建了以MacGuffin为主题的展台，仿佛 4 位已出道成员从游戏中走出，在现场与玩家进行 1V1 互动。和其他排队的玩家站在一起，我意识到，几乎每位成员做出些什么小动作，我都会由衷地觉得惊喜，并且有很多想要和身边玩家讨论的心情。\n我也很快联想起了此前在组合PV、舞台作品和日常plog中看到的关于MacGuffin的诸多细节，并且有点惊讶地发现，自己对4位成员的印象早在不知不觉的时候就已经非常清晰、鲜明了。正因如此，当我在线下真实看到他们的时候，确实有一种参加见面会一般的心情：亲昵、幸福，在互动中对偶像有了新的了解，并开始期待下一次的见面。\n打开社交媒体，你也会发现，许多玩家关于《他予回声》的心态同样如此，是持续的、期待感贯穿始终的。最近几天的话题当然主要是关于CP33的互动，还有对新团PH:X的猜测和分析；12月初是诺可·讪攀的生日，有粉丝发起了12小时生贺接力企划；更早一点，天气刚刚转凉时，官号评论区开始分析MacGuffin的火锅聚餐照，分析“能吃干油碟的猛人是谁”……\n说到这里你可能会有一点儿困惑，《他予回声》不是还没有正式公测吗？为什么大家看起来好像已经对这些组合很了解、很关注，甚至连二创产出都源源不断了？\n这也是《他予回声》在过去一年内给我最深刻和特别的印象：持续、长期的偶像关注与互动体验，从“首曝”开始就已经从游戏延伸到生活中了。甚至可以说，在官方巧妙的宣发、运营思路下，正式公测前的很多节点，都成为了加强这种贴近现实的应援感与沉浸体验的一部分。\n不得不说，在当下，游戏宣发正面临着越来越激烈的竞争，尤其对于女性向产品来说，长线预热、线下展会互动基本也成为了标配。但像《他予回声》这样，将音乐作品、组合关系与日常陪伴整合为持续更新的内容，并且细水长流地提供给玩家，在整个女性向市场中都十分少见。\n《他予回声》是怎样做到这些的？带着这样的好奇，触乐和《他予回声》项目组进行了一次交流。在我们看来，《他予回声》所打造的内容和情感参与体验，也对应着团队对当下女性向用户需求变化的理解。\n从首曝开始，《他予回声》就试图呈现一种真实的偶像生活。这种“真实”体现在很多细枝末节：游戏的内容释出不再是常规的节点宣发，而是不同组合的日常物料运营、幕后花絮。打开《他予回声》的账号主页，你会看到排练版舞台作品、练习结束后的街角便利店合照、成员的聚餐记录……从评论区也能看出，很多玩家也都非常自然地沉浸到了这些偶像生活中。\n如果你看过今年年初上线的《他予回声》首曝PV，可能还对PV中明快、清新的现代都市风格和各种可爱的细节有所印象。在大约半年后，今年7月的Bilibili World现场，PV中出现的三位来自Scoop Culture的练习生，用一种青涩、真诚的态度为现场的玩家递上了自己的“出道简历”——非常让人印象深刻的夏日初见，也和游戏当时的状态对应。\n这种配合着游戏节点、线下活动以及长线日常运营而打造出的“真实感”和“陪伴感”，是《他予回声》给不少玩家留下的最深印象。\n这次的COMICUP 33展台也是如此。时间点在一测“寻星测试”结束后，正是玩家们对MacGuffin最关注、对几位成员也有了一定认识的时间。而且，仔细想想，作为Hip-Hop创作组合，MacGuffin成员的个性、自我表达和创作态度都很鲜明，天然与同人展会这种强调理解和再表达的场景契合，我们确实很容易由此相信他们会来到现场。\n从现场互动的氛围也能感受到，很多上台互动的玩家非常喜欢挖掘几位成员的不同性格特质：有玩家请4位成员分别用她的手机发了一则朋友圈，结果每位成员在发朋友圈时的语气、关注点都截然不同，这种性格差异也引起了不少玩家的兴趣、传播和讨论。\n这次新团PH:X的公布也是如此——伴随着二测招募节点的开启，以及和此前Scoop Culture 练习生、MacGuffin截然不同的PV风格，让不少玩家再次耳目一新。如果说Scoop Culture练习生的PV传递了日常感、初见感，MacGuffin则从PV就开始展现鲜明的人设、情绪与冲突，那么PH:X的PV则异常强烈地展现了一种实验性的概念：整体偏金属、冷感的视觉效果，大量的数学螺旋、雕像、玻璃、鲜花，都给人一种无机质的感觉。\n目前，这则PV已经正式上线，玩家们对PV中细节的考究也紧锣密鼓起来。有趣的是，新出场的5位成员并未在PV中进行对话，彼此间的互动也非常克制，但反而碰撞出了一种危险的张力。PV开头的画面看起来非常“完美”，整个组合的气质也偏纯净和冷淡，但后半程很快通过火焰、苹果，和几位偶像的表情、肢体语言打破这种秩序感，给人一种由“秩序”到“崩塌”的视觉节奏。\n而且，在我看来，这则PV的价值不只在于影像本身，因为它不仅在画面和概念上可圈可点，也意味着玩家们可以从中看到《他予回声》会在后续的视觉语言上的更多尝试。我也由此开始期待，这样的组合，后面会是怎样的日常风格呢？\n不难看出，对《他予回声》而言，市场宣发既要完成角色与组合的认知，也要为后续游戏体验积累真实用户，而游戏体验又会继续传导进下次宣发内容中。也因此，几乎在每一次线下活动、测试节点中，我们都能够看到上一轮传播内容的延续，细水长流的物料更新也在过程中为玩家建立起长期对偶像的情感连接。\n在项目组看来，《他予回声》在市场宣发思路上一定程度上参考了偶像行业的经验，比如用持续内容代替单次集中曝光，通过舞台、练习室和日常花絮让角色逐步立体；分层呈现组合、成员及成员关系，为用户提供丰富多元的进入点；还有保留成长过程，让早期关注者获得共同见证的参与感——这套思路能够十分完整地围绕组合、成员关系及粉丝陪伴展开长期运营，让玩家有足够良好的体验。\n换句话说，当玩家因为首曝而认识某个自己感兴趣的组合时，她很快就能够从官方持续释出的日常物料进一步对组合的成员有更多认知，陪伴他们成长，并在下一次的线下展会、测试中参与到偶像成长的过程中。\n如果你是《他予回声》的早期关注者，那么这种真实感和陪伴感会显得尤为强烈和美妙，如果你在中期或后期接触到产品，也有足够丰富和舒适的“考古”体验。\n当然，作为一款游戏，角色物料能够帮助用户建立初步认知与情感连接，但用户也需要在一次次的测试体验中了解产品的实机表现与核心玩法。就像在“寻星测试”之前，玩家主要通过官方内容认识角色；进入测试后，她们则开始基于自身体验理解角色与产品。从社媒讨论也能看出，测试后，很多玩家对不同成员的理解开始出现了更多的差异和丰富度，这种每位玩家的不同解读，也丰富了组合和成员的形象塑造和魅力。\n“因此，我们更关注的是，经过持续的内容沟通，用户是否比最初更了解这些角色，更清楚这是一款怎样的游戏，也更愿意参与产品的下一阶段。”项目组对我说，“如果游戏正式上线时，玩家面对的不再是一个完全陌生的产品，而是产生一种‘终于要见到一群已经认识了很久的人’的期待，那么这套宣发节奏便真正实现了它的价值。”\n由于还没有展开大规模的测试，目前《他予回声》给大多数玩家提供的内容体验更多在场外。不过，从此前结束的一测可以看出，大部分玩家对游戏的反馈集中在对于组合概念、歌曲品质和玩法的好评，和对角色塑造、剧情的高要求。显然，对于女性向用户来说，在游戏中感受到“真实”，在游戏中体验沉浸式的追星体验甚至陪伴感，在很多地方的挑战都比之前变得更多了。\n项目组透露，《他予回声》的创作理念源于近几年全球偶像产业的多元化趋势，他们观察到，很多年轻用户开始日益“想要看到偶像活人感的一面”，结合现代都市的写实路线风格也看起来成为了值得探索的土壤。因此，项目组希望结合更写实的美术、叙事与沉浸式玩法，去构建一个新的情感场景，为玩家提供更丰富的偶像体验。\n在我看来，《他予回声》的“写实”更接近于一种对偶像组合、偶像生活状态、偶像与粉丝之间互动模式的写实。而并不意味着完全把组合概念、歌曲、视觉要素和对偶像之间关系性的呈现限制在现实的流行题材中。或者说，得益于游戏作为载体，它反而可以把很多组合概念展现得更淋漓尽致。这次的新组合PH:X就是一个很好的例子：发挥了超前的视觉概念，呈现偏艺术的组合风格和质感，在PV的视觉呈现上充满实验感。\n在我看来，《他予回声》的玩法一定程度上保持了此前偶像题材作品的内容生产模式，比如长线的剧情内容、卡面收集、音乐舞台玩法，但在很多与之搭配的内容上都进一步强化了沉浸感与真实感，也因此，它所提供的体验即使在同类型产品中也非常鲜明。\n在游戏世界观里，StarToU是一个以偶像文化为核心的娱乐社区平台；从产品体验看，这种包装意在模糊游戏界面与真实日常的边界，打破游戏和现实之间那堵“无形的墙”。也因此，玩家可以在游戏中体验到大量的偶像组合活动：音乐舞台玩法对应观看和参与演出，集卡则对应收藏照片、影像与纪念内容，ToU Link中的直播和动态资讯，则进一步补充舞台外的内容。\n从这些内容中，我们已经能初步看到一套真实、完整、可持续运转的偶像生态。\n这套内容更吸引人的地方还在于这个偶像世界的不断扩充和发展——就像在先导放送会结束当晚、今天PH:X的PV正式发布后，整个玩家社区也立刻随之活跃起来，这是因为玩家们从这些内容中不仅看到了新男团的信息，也看到了官方在技术力上的进度、世界观上的扩充，还有足够复杂、有解读空间的群像叙事。这种立足现实，一直在变化、生产的偶像世界，也是“真实感”的核心来源之一。\n在参与一测后，我也能从一测提供的剧情体验中感受到，《他予回声》在世界观、人物关系设计上有不少不那么“安全牌”的尝试。包括从此前的MacGuffin上线PV中，我们也能看到叛逆、争吵、摩擦之类的要素，我很喜欢这种愿意在偶像题材中讨论竞争、妥协与彼此支撑的尝试，这种在内容上的深度和厚度，同样是真实感的一部分。\n“我们希望每个成员的行为都有自身的动机与逻辑，成员间的关系也会随经历和处境不断变化。偶像并非只有被仰望的完成态，他们也有舞台之外鲜活、复杂，甚至不那么完美的一面。”项目团队说。\n这当然会带来很多巨大的困难和挑战。对于研发团队而言，这意味着他们不能只持续释放新成员或新卡面，而要让剧情、歌曲、演出和互动彼此衔接，共同构成一个可持续运转的内容世界，音乐、叙事、舞台与玩法，还有场外的持续运营、线下活动，都需要围绕人物与关系形成合力。\n由此，玩家才会从中逐步建立一种信任：角色值得理解，关系值得投入，她们付出的关注与陪伴也会持续得到回应。\n我想，某种意义上来说，制作、整合、持续打磨和运营这些内容所需要花费的精力和难度，甚至已经超过了打造真实的偶像组合。但对于乐元素来说，一切又好像是应有之义：在过去十余年里，乐元素早就在偶像游戏赛道上积累了足够的市场洞察和经验，也在很多产品上呈现了优异的技术管线和工业化产能，如果想要让《他予回声》达到我们想象中的那种全然先进的偶像类产品形态，确实也只有乐元素能够做到。\n在这次的COMICUP 33和线下先导放送体验中，我也随之对《他予回声》的未来运营与IP衍生思路有了不少畅想——COMICUP 33的周边物料非常精美和“有梗”，我看到不少玩家已经用手提袋上那句“爱上男团，难道是我的错吗？”作为自己的社媒文案；而在线下先导放送后，我也不禁开始随之幻想未来或许也能参与线下打歌、虚拟演唱会之类的活动，还有被不少玩家津津乐道的周边和实体音乐合集，这都是我所看到的、可预想的沉浸式体验中的一部分。\n而从更远的未来来说，我觉得《他予回声》还有很多可能会在未来被我们关注到的意义和价值。在游戏中，官方花费了大量的精力对不同偶像、组合之间关系性和情感体验进行了塑造；而且，与侧重舞台高光的偶像产品相比，《他予回声》不止有舞台高光的呈现，也愿意将镜头投向幕后，呈现舞台之外的故事与真实状态。\n这些内容不以纯粹的情感关系、追星体验为核心，而是更多关于音乐、个体成长、组合关系与支持者——这是一种长期以来深刻地影响了许多女性用户，又并没有得到足够充足的探讨和呈现的情感体验。也对应着女性向玩家的需求和变化：很多玩家们都正在游戏中寻求新的互动体验与情感表达，并不只是“恋爱”和“崇拜”，还有很多更细腻、丰富的维度。\n从这一点来说，《他予回声》能够给玩家们带来的是目前国内市场环境中极具辨识度的一种体验。\n就像项目组对我说的那样：“从测试中，我们更清晰地感受到，女性向用户越来越重视自身在情感体验中的主体性。她们不只是接受被预设的偶像形象或关系模板，而是更倾向依据自身审美与理解，判断人设是否独特、关系是否可信、成长是否值得投入，并主动选择关注谁、以什么方式参与，以及如何建立情感连接。”\n在很多时候，我们都会谈到，女性向游戏产品的竞争，已经延伸到游戏之外的文化内容和生活消费场景。在线下，这种感受总会显得更加清晰：比如在先导放送现场，和很多玩家们聚集在一起，在看到PV时发出惊呼、热切地讨论画面和人设，在主持人的引导下，记住一位成员的名字而后自如地呼唤他，这一刻，真实和虚拟的界限已经开始模糊。\n伴随着新团信息的公布，《他予回声》的二测招募也已经在官网开启，我已经看到不少玩家跃跃欲试了——我想，对于她们来说，《他予回声》带给她们的和偶像之间的关系，以及游戏内容与现实生活的连接，会在未来越来越深。",
+      "body": "GPASS\n首页\n机组\n讨论\n资讯\n播客\n文章\n视频\n有声书\n商店\n游戏库\n播单\n专题\n预告\nBOOOM\n机核发行\n下载机核 APP\n收藏\n历史\n消息\n参与者\n困鼠\nannann\n玩的核WonderCores\n只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores\n轻松Bonjour\n1 小时前\n发布于\n特别企划\n距离《光与影：33号远征队》拿下年度游戏已经过了一年了，但我们玩完游戏那股后劲还是久久没有消散。\n一个看起来波澜壮阔的远征故事，为什么最后落回到了家长里短？为什么这个游戏的剧情只有法国人能写得出来？一个画家沉迷画界的故事，又和19世纪的法国有着怎样的共振？\n今天这期视频，欧洲语言本科生带你深度解析《光与影：33号远征队》的剧情设计，希望你看完也能被它那种法式浪漫所打动！\n如果你喜欢我们的视频，别忘了一键三连！新年快乐！\n光与影：33号远征队\n游戏\n29\n3\n特别企划\n4261 人关注\n订阅\n岁至，命陨......\n资讯\n明日将至！《光与影：33号远征队官方艺术设定集》即将发售\nDarlin'菈妮\n2026-04-24\n13\n10\n140:34\n23k\n入驻播客\n《光与影：33号远征队》之我爱我家\n超级游文化\n2025-06-22\n137\n154\n人性的复杂情感与超越性的崇高光芒\n有感而发\n《光与影：33号远征队》故事中的“哀悼”主题\n哀木\n2025-05-28\n44\n12\n评论区\n发送\n共 1 条评论\n热门\n最新\n回到顶部\n外观样式\n建议反馈",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "《他予回声》公测前如何用长线物料运营塑造男团",
-      "what": "触乐报道《他予回声StarToU》在公测前通过持续释出舞台、练习室、日常花絮等物料，并配合COMICUP 33展台互动、线下先导放送与测试节点，让玩家在正式上线前逐步认识Scoop Culture、MacGuffin和新团PH:X等组合。",
+      "title_cn": "《光与影：33号远征队》剧情设计解析",
+      "what": "机核特别企划视频介绍，作者以欧洲语言本科生视角解析《光与影：33号远征队》的剧情设计，讨论远征故事为何落回家长里短、画家沉迷画界的故事与19世纪法国的关联，以及所谓法式浪漫。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "cc604483b726de6f",
-      "title": "触乐夜话：又玩一年",
-      "url": "http://www.chuapp.com/article/291878.html",
-      "lang": "zh",
+      "key": "2390dce8efae125e",
+      "title": "Explore a Mysterious World & Solve Puzzles in This Animal Well-Like 2D Adventure",
+      "url": "https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/",
+      "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "触乐"
+        "80.lv"
       ],
-      "published": "2026-12-30T02:01:35+00:00",
+      "published": "2026-12-31T05:30:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 图/小罗 又是一年到头。看着自己Steam页面的年度回顾，我发现自己又热爱了一年CRPG。除了各种经典之作之外，年初的时候我玩了一通《奥秘消退》，年末的时候赶上《战锤40k：行商浪人》DLC4上线，明年更是盼着《黑暗异端》的到来。中间，我还零散地尝试过各种诸如《主权辛迪加》还有《以太与铁》这样的作品。 线下，虽然经常被各种事情打断，我还是一直在参与桌面游戏跑团。最近刚刚开始尝试“黑暗世界”规则的短模组，对庞大的世界观一头雾水，但感觉故事的风味很足。 倒也不是说每一部作品我都无条件喜欢。因为CRPG其实是个很需要精力投入的品类。如果感觉故事不有趣、战斗不有趣，也很难像一些3A作品那样当互动电影看到结局。但我仍然很享受那种在一个设计得非常复杂的世界里任性探索可能性的感觉。 《行商浪人》的新DLC出现了还挺吸引人的新角色 之前一位制作人曾告诉我，RPG游戏最好的感觉就是让玩家体会到有个冥冥之中的GM在看顾着他们——一些看似无厘头的玩法到最后总能获得意外收获，仿佛不管干什么都有人用各种方式兜底和照应着。 但再优秀的电子游戏也有一点很难超过桌面游戏的实际体验，那就是玩家和DM长期建立起来的默契。在一个长团当中，我的施法者角色静态防御比较弱一点，常常在战斗当中被针对。最惨的一次，我不仅被打了很多伤害还没有过豁免，队友找补了很多buff也没能扭",
+      "summary_raw": "In MONOMOON, you let moonlight guide you through a tiny open world.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -434,11 +348,11 @@
       },
       "members": [
         {
-          "title": "触乐夜话：又玩一年",
-          "url": "http://www.chuapp.com/article/291878.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-30T02:01:35+00:00"
+          "title": "Explore a Mysterious World & Solve Puzzles in This Animal Well-Like 2D Adventure",
+          "url": "https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-31T05:30:00+00:00"
         }
       ],
       "score": 22,
@@ -464,43 +378,43 @@
           "value": 0
         }
       ],
-      "topic": "战斗设计",
+      "topic": "关卡设计",
       "is_analysis": false,
-      "age_hours": 4.955693020555556,
+      "age_hours": 1.5385236338888888,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "以后也一起跑团吧。\n又是一年到头。看着自己Steam页面的年度回顾，我发现自己又热爱了一年CRPG。除了各种经典之作之外，年初的时候我玩了一通《奥秘消退》，年末的时候赶上《战锤40k：行商浪人》DLC4上线，明年更是盼着《黑暗异端》的到来。中间，我还零散地尝试过各种诸如《主权辛迪加》还有《以太与铁》这样的作品。\n线下，虽然经常被各种事情打断，我还是一直在参与桌面游戏跑团。最近刚刚开始尝试“黑暗世界”规则的短模组，对庞大的世界观一头雾水，但感觉故事的风味很足。\n倒也不是说每一部作品我都无条件喜欢。因为CRPG其实是个很需要精力投入的品类。如果感觉故事不有趣、战斗不有趣，也很难像一些3A作品那样当互动电影看到结局。但我仍然很享受那种在一个设计得非常复杂的世界里任性探索可能性的感觉。\n之前一位制作人曾告诉我，RPG游戏最好的感觉就是让玩家体会到有个冥冥之中的GM在看顾着他们——一些看似无厘头的玩法到最后总能获得意外收获，仿佛不管干什么都有人用各种方式兜底和照应着。\n但再优秀的电子游戏也有一点很难超过桌面游戏的实际体验，那就是玩家和DM长期建立起来的默契。在一个长团当中，我的施法者角色静态防御比较弱一点，常常在战斗当中被针对。最惨的一次，我不仅被打了很多伤害还没有过豁免，队友找补了很多buff也没能扭转骰子的意志，我的角色就这样被残血孤零零地传送去了其它位面，自己还没有手艺回来……纯靠DM后来放水，Boss被打败后自动让我回来了。时间一长“战中失踪”都变成了一个梗，“开战谁会最先被迫撤离战场”？\n捱到等级终于高起来，每天在剧情里早上起来，我都会拿着自己准备的法表在DM面前晃来晃去：“我对策带齐了哦，你确定还要为难我吗？”然后战斗就变成了“DM到底会不会骗掉角色一个高环法术位然后再把她传走”的心理博弈……\n在同桌玩家都非常熟悉的情况下，这种互相猜玩家和DM的后手的过程还挺有意思的，很像一种冒险舞台之下属于朋友之间的插科打诨。\n我也尝试过网团。但网团一方面对打字速度比较有要求，另一方面，桌友的配合度还有整体的故事节奏就比较难把握了。虽然我个人在文字扮演上，确实比当着一桌子人的面演绎要更加放得开一点、也更能开玩笑或者插嘴，但临场感的缺失还是很难弥补的一环。这大概也是为什么，我虽然CRPG和跑团都玩得多，但至今不怎么和其他人联机。《博德之门3》的地下城主模式我就从没玩过。\n又到了年末，桌友们又在计划跑一些欢乐的短团，车一些奇奇怪怪的人物卡。而大家每年许的愿望则都是差不多，无非是“希望能一起跑一辈子团”。随着年龄增长，大家要忙的事情越来越多了，这个愿望也显得更加奢侈。但至少下一年，它应该能够实现。",
+      "body": "Explore a Mysterious World & Solve Puzzles in This Animal Well-Like 2D Adventure\nIn MONOMOON, you let moonlight guide you through a tiny open world.\nMONOMOON is a hypnotically dreamy, atmospheric Metroidvania where you follow the moonlight as you explore a tiny world full of odd inhabitants and solve puzzles on your way through it. The moon is not just your guiding light – it's a magic tool that helps you on your journey.\nAs a true fantasy adventure, MONOMOON is a non-linear game that emphasizes exploration and discovery. There are no instructions or strict guidelines to lead you from point A to point B. Instead, you must rely on your deduction skills and attention to detail to solve riddles, find hidden items, and unravel intriguing secrets of this curious place.\nIf you want a strategic, efficient, and straightforward run, you can complete the game in around 10 hours. But if you let moonlight carry you deeper into this world, you will find layers of hidden mysteries and game mechanics. Plus, the journey doesn't end after the credits roll if you are adventurous enough.\nGentle Giant\nGentle Giant\nGentle Giant\nThe game's developer, Gentle Giant, states that while MONOMOON is playable as a solo adventure and each clue can be found and decoded by a single player, it's more captivating when you discuss the process with a friend and brainstorm together. It requires quite a bit of outside-the-box thinking, which is one of the main reasons players praise the game.\nYou can get MONOMOON on Steam for 15% off before January 4, 2027.\nSubscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates\nKeep reading\nMore games to check out",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "触乐夜话：又玩一年CRPG与跑团",
-      "what": "触乐作者回顾一年来玩CRPG和线下跑团的经历，谈到CRPG需要精力投入、复杂世界中的探索感，以及桌面跑团中玩家与DM长期形成的默契和临场体验。",
+      "title_cn": "MONOMOON：月光引导的类Animal Well解谜冒险",
+      "what": "80.lv介绍Gentle Giant开发的2D类银河战士恶魔城游戏MONOMOON：玩家以月光为引导和工具，在非线性小世界中探索、解谜并寻找隐藏物品；开发者称单人可通关，但更适合与朋友讨论线索。",
       "why": "",
       "for_you": "",
       "degraded": null
     },
     {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
+      "source_id": "web-68554a31d0",
+      "source_url": "https://www.chuapp.com/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "3bb04346cbc2d12d",
-      "title": "The five major events that shaped the game industry in 2026",
-      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-      "lang": "en",
+      "key": "c6c0b227cde71394",
+      "title": "《和平精英》的2026年收官战，迎来了一群新观众",
+      "url": "http://www.chuapp.com/article/291884.html",
+      "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Game Developer"
+        "触乐"
       ],
-      "published": "2026-12-29T20:51:23+00:00",
+      "published": "2026-12-31T04:05:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+      "summary_raw": "12月26日，我来到了南京国际博览中心，观看今年《和平精英》的最后一场大型赛事——刺激杯。 这场年末杯赛有意思的地方在于，除了和平精英职业联赛（PEL）的职业战队，海外战队、主播队伍和从大众赛事中一路打上来的队伍，也会在这里同场竞技，争一争谁才是今年《和平精英》最强的队伍。尽管参赛队伍的来路各不相同，比赛的激烈程度却丝毫不亚于顶级职业赛事，总奖金也达到了300万元。 12月15日至18日，2026年《和平精英》刺激杯在成都进行了两轮突围赛，决出10个晋级名额。12月26日至27日，来自各个赛道的16支队伍齐聚南京国际博览中心，争夺年度最后一个冠军。 不过，要聊起现在的《和平精英》赛事，有一档看起来和电竞没什么关系的综艺，恐怕很难绕得过去。 要说今年下半年最火的词条，《后会友期》肯定在名单里。节目请来了四组曾经亲密、后来又疏远的朋友，让他们在一趟旅行中重新面对彼此。节目中各种名场面层出不穷，相关的讨论也在网络上持续了很长时间。 其中一组嘉宾，便是两位《和平精英》的职业选手——青稚和白小纯。 两人曾经一起在苏州天霸战队训练、比赛，还在2024年拿下了PEL春季赛的冠军。后来，两人因为分歧渐渐疏远，白小纯也离开了天霸战队。时隔一段时间，他们在节目中重逢，重新聊起了过去的事。 《后会友期》中的白小纯和青稚 随着节目的热播，两个原本活跃在电竞圈的年轻人，突然在圈外收获了意想不到的关注。截至1",
       "rss_content": "",
-      "content_kind": "article_body",
+      "content_kind": "rss_summary",
       "category": "games",
       "pool": "main",
       "signals": {
@@ -512,11 +426,11 @@
       },
       "members": [
         {
-          "title": "The five major events that shaped the game industry in 2026",
-          "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-29T20:51:23+00:00"
+          "title": "《和平精英》的2026年收官战，迎来了一群新观众",
+          "url": "http://www.chuapp.com/article/291884.html",
+          "source": "触乐",
+          "lang": "zh",
+          "published": "2026-12-31T04:05:00+00:00"
         }
       ],
       "score": 22,
@@ -532,6 +446,240 @@
         {
           "label": "近期",
           "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 2.9551903005555555,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "",
+      "has_body": false,
+      "body_truncated": false,
+      "title_cn": "《和平精英》刺激杯收官战：多赛道队伍同场竞技",
+      "what": "2026年《和平精英》刺激杯于12月26日至27日在南京举行，16支队伍争夺年度最后冠军，参赛者包括PEL职业战队、海外战队、主播队伍和大众赛事晋级队伍，总奖金300万元。",
+      "why": "",
+      "for_you": "",
+      "degraded": "source_excerpt"
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "5be84456c62d5173",
+      "title": "Create Custom Hair Partings With Ease In Blender",
+      "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-31T01:00:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Works great for creating braided, loc, cornrow, and other parted hairstyles.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Create Custom Hair Partings With Ease In Blender",
+          "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-31T01:00:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 6.038523633888889,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Create Custom Hair Partings With Ease In Blender\nWorks great for creating braided, loc, cornrow, and other parted hairstyles.\nIf you're creating 3D characters for games, animation, VRChat, or other projects, Parting Placer Tool by Ebonix can be a valuable addition to your workflow. It's designed specifically to create scalp parting patterns for braided hairstyles, like box braids, cornrows, and locs. All you have to do is hover over your character's head mesh and click to place a parting. It projects directly onto the surface, following the natural shape of the head, from the crown to the sides and back. The mesh is never deformed.\nReady-made parting masks are also included, with shapes ranging from sharp and soft squares to triangles, and you can load your own masks as well. Since the tool projects directly onto the mesh instead of relying on UVs, the partings stay consistent without stretching or distortion and can be easily adjusted to follow the head's shape.\nTo use the tool, you'll need Blender 4.4 or newer. You'll also need a head mesh with an assigned material and UV map (required for baking textures). Parting Placer Tool supports game-ready workflows: once you're happy with your partings, you can bake everything into Color, Roughness, and Normal maps, ready to export.\nA few limitations to note: Partings on mirrored geometry won't bake, and exported overlays are tied to the original mesh's UV layout. 16-bit baking doesn't always improve quality, and the choice between Premultiplied and Straight Alpha depends on your game engine's requirements.\nLearn more about how to use the Parting Placer Tool and purchase it here. You might also want to check out HairMesh, a tool for creating quad-based hair meshes using curves, along with other free Blender hair tools like Draw-Hair, MT Hair Taper, and Hair Bone Generator. Also, subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Blender插件Parting Placer Tool可快速制作自定义发缝",
+      "what": "80.lv介绍Ebonix的Blender插件Parting Placer Tool：在角色头部网格上悬停点击即可投射发缝，支持预设与自定义遮罩，并可烘焙为颜色、粗糙度和法线贴图。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "82df948857b0cfac",
+      "title": "Building the World of CHAOSGOD, a Dark Fantasy Short Film",
+      "url": "https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-30T20:08:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Elliott Gonzo shared a breakdown of the short film CHAOSGOD, discussing how the team combined physical sets with Unreal Engine environments and approached lighting and VFX.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Building the World of CHAOSGOD, a Dark Fantasy Short Film",
+          "url": "https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-30T20:08:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 10.905190300555557,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Building the World of CHAOSGOD, a Dark Fantasy Short Film\nElliott Gonzo shared a breakdown of the short film CHAOSGOD, discussing how the team combined physical sets with Unreal Engine environments and approached lighting and VFX.\nIntroduction\nI'm a writer and director based in the UK, working across commercials, music videos, narrative films and documentary.\nI originally studied production design at Arts University Bournemouth, which shaped the way I approach filmmaking. I've always loved writing stories, particularly ones set in dark, strange and slightly surreal worlds. I'm fascinated by the process of taking something that exists purely in your imagination and finding a way to make it physically exist on screen.\nOver the years, I've written and directed several short films, including Sour Milk, Yeast and Hard Times, which was shortlisted for the Sony Future Filmmaker Awards. My debut feature documentary, Tight: The World of Indian Bodybuilding, premiered at the BFI, and I've also written my first narrative feature, UNDERCURRENT, which I'm currently developing.\nI've previously been rostered at PRETTYBIRD and directed work for brands including Royal Enfield, Dr. Martens, Cîroc, Red Bull and Monster Energy, alongside music videos for Muse, Meduza, Goldie, CASISDEAD, Fatboy Slim and The Rolling Stones.\nMusic videos have been a brilliant playground for me, allowing me to experiment with storytelling, visual techniques and unconventional ideas. I think working across so many different types of projects has encouraged me to get my hands into every part of the filmmaking process.\nWith CHAOSGOD, I spent a lot of time writing the lore, mythology and history of the universe. Understanding what had happened to this planet, what its inhabitants believed in, and how they existed within it was fundamental to shaping the visual world. I didn't just want to design something that looked cool. I wanted there to be a reason why everything looked the way it did.\nThe projects I get most excited about are the ones where I can build an entire universe from the ground up. That's a big part of why I'm so drawn to the creative possibilities within the games industry.\nTerry Joshi/Terry Joshi Images\nElliott Gonzo with the performer on the CHAOSGOD set\nGetting Started with CHAOSGOD: Idea, Visual Style, & Camera Movement\nFunnily enough, CHAOSGOD started when I went down a rabbit hole researching virtual production. I'd been watching behind-the-scenes footage of The Mandalorian and was fascinated by the possibilities it opened up for filmmakers.\nWhen the opportunity came up to shoot at CUBE Studio, I thought it would be fun to create an entirely new planet and bring together a group of talented artists to see what we could make.\nThe idea evolved into an original dark-fantasy game universe, inhabited by ancient orders, rotten religions, and cathedral-sized Titans worshipped as gods. I'm fascinated by the relationship between religion and the unknown, particularly the idea of people worshipping something they can't fully comprehend.\nVisually, I was pulling from the distressed costumes of Mad Max, the monumental scale of Dune, the Riddick films, H.R. Giger's artwork for Alien, and the real-world environments in The Matrix. I love that era of science fiction where everything felt dirty, industrial, and physically constructed.\nCinematographer J.P. Garcia and I wanted the camera to take the audience through two very different experiences. There are incredibly intimate moments where you're almost inside the character's head, contrasted with enormous wide shots where he becomes insignificant within the landscape.\nAs the monolith awakens, the performance and visual language become increasingly intense. I wanted the audience to feel that something was happening to the character rather than simply observe a spectacular event.\nFor me, the most exciting part was finding a way to combine modern filmmaking technology with that tactile, almost nostalgic quality of older science-fiction cinema.\nStill from CHAOSGOD, created, written, directed, and edited by Elliott Gonzo. Cinematography: J.P. Garcia.\nComposition, Blockout, & Environment Creation\nI wanted the world itself to feel like a character. There's something really unsettling about landscapes that appear completely devoid of life but still have a huge amount of presence.\nI wasn't interested in filling the environment with buildings or objects. A lot of the visual complexity comes from the geology, the textures, the atmosphere, and the suggestion that this landscape has existed for an incredibly long time.\nThe human figure was key to establishing scale. As soon as you place a tiny person within a vast landscape, it changes how you experience that environment. I wanted the audience to feel the weight of the world surrounding him.\nWorking with Unreal Engine artist Ben Dosage, I provided loads of visual references, from black deserts and strange geological formations to ancient religious artifacts.\nThe monolith was probably the most important piece of design within the film. It needed to feel like something ancient and sacred, but also alien and potentially alive. I gave Ben a lot of creative freedom to interpret those ideas and develop its visual form.\nProduction designer Fin Sullivan and the art department created physical rock formations and terrain around our performer, while Ben's digital environments allowed the landscape to extend far beyond the studio.\nThe interesting thing about combining those two approaches was that we could create an incredibly ambitious environment while still having something real and tactile in front of the camera.\nDevelopment images\nStill from CHAOSGOD, created, written, directed, and edited by Elliott Gonzo. Cinematography: J.P. Garcia.\nRetopology, Unwrapping, & Texturing\nMy role in this part of the process was more focused on art direction than on the technical construction of the 3D assets. Ben was responsible for developing the Unreal environments.\nCreatively, one of the most important things for me was finding a visual consistency between the rocks we physically built and the ones that existed digitally.\nComing from production design, I'm slightly obsessed with textures and the imperfections you find in real materials. The rocks had to feel harsh, irregular, and weathered, as though they'd been exposed to thousands of years of violent storms.\nThe physical terrain was particularly valuable because we could photograph real surfaces, with all their little flaws and the way light naturally interacts with them.\nThe digital environment then gave us the freedom to explore a much greater sense of scale.\nOne of the things I love about this approach is that we're not necessarily trying to recreate every aspect of traditional filmmaking digitally. We're using both disciplines for what they do best.\nFor CHAOSGOD, that combination was fundamental to achieving the tactile quality I wanted the film to have.\nEarly physical stage preparation with the LED wall dark\nStill from CHAOSGOD, created, written, directed, and edited by Elliott Gonzo. Cinematography: J.P. Garcia.\nTerry Joshi/Terry Joshi Images\nTerry Joshi/Terry Joshi Images\nCrew discusses a tall practical rock formation on set\nPractical sand and rock formations with the monolith and storm environment on the LED wall\nVFX\nI wanted the visual effects to feel like an extension of the story and the character's performance.\nAt the beginning of the film, the environment feels hostile but relatively grounded. As the pilgrim approaches the monolith, the world begins to behave in increasingly unnatural ways.\nEthan Samuel Jacobs, our performer and movement director, and I spent time rehearsing movements that would mimic the storm's behavior. We wanted his body to almost become an extension of the environment, with this ancient energy seemingly traveling through him.\nThat relationship between the performance and the visual effects was really important. I didn't want the lightning to simply look spectacular around him. It had to feel like something that was physically affecting him.\nJamm Visual came on board in post-production, adding lightning, smoke, dust and atmospheric effects, as well as helping to create the enormous final wide shot through a combination of VFX and CGI.\nI'm particularly proud of those final moments, when Ethan collapses after absorbing the ancient power and the monolith erupts with light.\nAs both director and editor, I found it incredibly exciting to bring the different elements together. CORVAD's music, Guilt Free's sound design, Ethan's movements, and Jamm's visual effects all contribute to this escalating sense of chaos.\nI wanted the climax to be something you feel physically as you watch.\nScattering Details & Compositing\nWhat excited me about virtual production was the ability to make decisions about a digital environment in much the same way you would when shooting on location.\nRather than filming the performer against a green screen and imagining what might eventually surround him, we had the physical terrain and the Unreal environments together on the LED stage.\nThat meant we could look through the camera and make creative decisions about composition, scale and the relationship between the foreground and background.\nWe shot on the Sony VENICE with TRIBE7 BLACKWING X-Tuned lenses. I wanted the virtual world to have the same photographic character as the live-action elements.\nThe practical foreground was really important in the wider compositions. Having real terrain close to the camera helped ground the images, while the Unreal environments gave us the freedom to create the enormous geological formations and distant landscapes.\nThe final wide shot was developed further with Jamm Visual in post-production. It needed to go beyond the scale of what we'd established earlier in the film and become something much more supernatural.\nFor me, the most successful shots are the ones where you're not consciously thinking ",
+      "has_body": true,
+      "body_truncated": true,
+      "title_cn": "CHAOSGOD短片：实景与虚幻引擎环境结合的制作解析",
+      "what": "导演Elliott Gonzo分享暗黑奇幻短片CHAOSGOD的制作过程：团队在LED虚拟制片棚中结合实体岩石地形与Unreal Engine环境，并说明灯光、VFX与表演的配合方式。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-68554a31d0",
+      "source_url": "https://www.chuapp.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "667744d67dbc8a30",
+      "title": "AI时代下，UGC从业者在期待“绿洲”的第二次爆发",
+      "url": "http://www.chuapp.com/article/291879.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "触乐"
+      ],
+      "published": "2026-12-29T11:45:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "■ 前言 笑宇从主持人手里接过话筒，走上舞台中央。他是2026《和平精英》绿洲启元年度生态交流会的分享嘉宾。开口的第一句话，他说：“第一次在这么多人面前讲话，有点紧张。” 笑宇是墨染互动的创始人，他曾在2016年加入腾讯游戏，2020年起又在海外头部UGC平台负责开发者社区的运营，2023年开始，因为“还是想自己做游戏”，于是组队深耕起UGC内容的创作。截至目前，团队UGC内容的累计访问达到6亿次。今年，团队在《和平精英》绿洲启元工坊中的新作《修仙打怪模拟器》一度冲上平台收入榜第2名，热度达到2200万，成为了这次生态交流会的一个典型。 UGC全称User-Generated Content（用户生成内容），指由用户而非官方团队创作并分享的游戏内容。这条赛道的源头最早可追溯到上世纪90年代兴起的Mod文化，比如《毁灭战士》的开放WAD文件、《魔兽争霸3》的地图编辑器等；在Steam上，不少游戏也会开放创意工坊，允许玩家在框架内上传自制的玩法Mod，作为丰富游戏玩法和活跃社区的重要内容。2010年左右开始，不少海外平台开始尝试UGC的商业化探索。 中国音数协游戏工委在12月18日发布了《2026年中国游戏产业报告》。报告指出：2026年，国内游戏市场实际销售收入3714.19亿元，同比增长5.88%；用户规模6.87亿，同比增长0.55%。市场收入和用户规模均创历史新高，增速较上年均",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "games",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "AI时代下，UGC从业者在期待“绿洲”的第二次爆发",
+          "url": "http://www.chuapp.com/article/291879.html",
+          "source": "触乐",
+          "lang": "zh",
+          "published": "2026-12-29T11:45:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
         },
         {
           "label": "分析与方法",
@@ -544,195 +692,41 @@
       ],
       "topic": "行业动态",
       "is_analysis": false,
-      "age_hours": 10.125693020555557,
+      "age_hours": 43.28852363388889,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "The five major events that shaped the game industry in 2026\n2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.\nThe count is ticking down on 2026, and as with every year, the game industry went through a roller coaster series of events that either seemed completely inevitable, or stunningly surprising. If nothing else, it's a year that shows our creative medium is a living embodiment of \"the greater theory of small domino-big domino,\" as coined by the podcast Lions Led by Donkeys. When Jensen Juang flaps his leather jacket in China as he wheels and deals to prop up the AI industry, a typhoon roars through our business. With the US invasion of Iran, post-pandemic inflation, AI-driven inflation, and tariffs keeping interest rates stubbornly high, studios and publishers suddenly face the dual challenges of securing interested investors and lower consumer purchasing power.\nAnd yet, another highly-anticipated domino tipped forward too: the launch of Rockstar Games and Take-Two Interactive's Grand Theft Auto VI. The industry has prayed at this game's altar for years in hope of salvation, and what we were greeted with was an exceptional systems-driven game that values empathy and compassion as much as it does drug dealing and armed robbery. We'll need to wait anywhere from a year to three years to see what direction said dominoes will tip in, but the positive mood it seems to have brought to the game development community is already a welcome sensation.\nBut to celebrate said welcome sensation, we must begin with the most peculiar event of the year—a much-awaited hardware launch that ended not with a whimper or a bang, but more like the shrugging of the shoulders.\nNew Steam Hardware Launches\nLate in 2025, we learned that industry juggernaut Valve was ready to tackle the video game hardware market once again, this time with the three-fold trifecta of the Steam Controller, the Steam Machine, and the Steam Frame. Excitement abounded—Valve already reshaped the entire PC hardware market with the release of the Steam Deck, and we wondered if it could hit the same highs with its new devices?\nDid it? The results are…well, uncertain. Right as Valve was preparing to launch these devices, it signaled that it would have to increase the price of the Steam Machine because of the ongoing price hikes in memory driven by generative AI (for more on that, see our look back at the top trends of 2025).\nThe Steam Controller, not impacted by such demands, launched smoothly and to rave reviews. The Steam Machine's debut price point rocketed past expectations, though Valve defended the number by standing by its promise to not \"subsidize\" its hardware in order to drive software adoption.\nOur peers at industry research firm Omdia estimate that Valve has sold 250,000 Steam Machines as of this writing. Is that good for Valve? Well it's not a publicly traded company, and its primary revenue driver is obviously Steam, so it's certainly not doomed.\nIs this good for the industry? For now we'll call it a potentially missed opportunity. If consumer spending on electronic hardware were in a healthier spot, it might have seeded a new generation of high-end customers interested in peeling away from Windows or bringing their PCs to the living room.\nBut maybe that's good for Valve—another shot at the market, another iteration of hardware, and another chance to learn lessons that will make the next Steam Deck—or whatever comes next—all the more exciting.\nEA Acquisition concludes\nThis year, a consortium of investors led by the Saudi Public Investment Fund (PIF), Silver Lake Partners, and Affinity Partners finalized their $55 billion acquisition of storied (though often-criticized) developer and publisher Electronic Arts. Despite developer and congressional criticism, regulators across the globe shrugged at the deal, giving it a far lighter pass than what we saw when Xbox acquired Activision Blizzard.\nWhy did the deal face public pushback? The PIF—chaired by Saudi Arabia Crown Prince Mohammad Bin Salaman—has spent years deepening its video game investments, but developers, activists, politicians, and the press have pointed out this puts game developers uncomfortably close to the domestic and foreign policy of Saudi Arabia, a policy laden with accusations of human rights violations, oppression of LGBTQ people, and the suppression and alleged assassination of dissidents. Would the government's values dictate anything about life at EA?\nThat remains uncertain—because for now, the economic realities of the deal, which saddled EA with $20 billion in debt, are striking first. EA has laid off 400 employees since closing the acquisition and shut down storied game studio BioWare, which was working on a new entry in the Mass Effect franchise.\nNow the publisher has been integrated into Savvy Game Group, with EA CEO Andrew Wilson helming the combined organization. What comes next remains frustratingly uncertain, both for the industry and the hundreds of developers within EA itself.\nXbox executes its \"reset\"\nTwo things can be true at once: first, the economics of Xbox, Xbox Game Studios, and Xbox Game Pass were failing to drive big wins for Microsoft, and were proving unsustainable. Second, its decision to course correct by severing relations with multiple game studios and laying off thousands of workers was a lamentable course of action that largely punished individual developers for the mistake of highly-paid executives.\nXbox CEO Asha Sharma called it a \"reset,\" but from the distance it played out like strange corporate theater. First there was the sudden ousting of Phil Spencer and Sarah Bond, the previous CEO and president of the division respectively. Sharma and head of studios Matt Booty took their places, beginning the year with a publicized tour of the Xbox family of studios, with plenty of praise for its biggest and smallest teams.\nPhoto/logo via Xbox\nThen the tide turned—a successful Xbox summer showcase was upended by reports rippling through the press of looming layoffs, ominous statements from Microsoft CEO Satya Nadella, publicly-posted memos calling the business \"unhealthy,\" and the revelation that some of the first-party games announced at the showcase were among those that Xbox no longer wanted any part of. All the while, Sharma carried on with a campaign of Xbox hype on social media, capitalizing the brand name as the result of a poll on X and championing small quality-of-life updates.\nThen the cuts came. Studios like Double Fine, Undead Labs, and Compulsion Games were cast into the wind, with the final fates of Arkane Lyon and Ninja Theory still in the balance. And even as of this writing, Xbox is working its way through the remaining 1,600 in promised cuts, with workers at surviving studios like Obsidian Entertainment, Activision Blizzard, and Halo Studios wondering if the hammer will fall.\nA healthy Xbox is better for everyone involved in the art and business of making games, but we now wait to see if it can achieve that kind of financial health, or if this \"reset\" does more harm than good\nSteam fends off a storm of AI \"slop\"\nAdvancements in generative AI technology escalated this year and opened the door for canny prompt wizards to dictate their dream games to agentic large language models, which now have the power to burn millions of tokens and spit out a playable executable of a file that does meet the definition of \"video game.\" Said wizards, possibly drunk on what might be some degree of the ELIZA Effect, rushed to get their games on Steam all at once, and the industry bore witness to what happens when a crowd of people try to rush through a door that suddenly seems too small.\nDevelopers saw their releases delayed, the autumn Steam Next Fest was overloaded with games, and players complained about struggling to find the gems in a sea of samey, sometimes cloned games. In a rare move, Valve acknowledged it was overwhelmed by the flood of new titles, and began taking action to speed up its approval processes and cancel its February Next Fest, removing a major marketing beat from multiple developers' calendars.\nGame industry professionals must now wonder \"what is Valve to do?\" Some of the \"shotgunned\" AI games found a bona fide audience, proving some players will shrug off the use of AI tools. It's difficult to define the difference between a low-effort AI game and a low-effort asset flip, especially when both parties will gladly throw $100 to pop their games on the marketplace. Will Valve need to raise its standards for listing your game on the platform? Will it use Nintendo's new eShop guidelines as a reference point for new standards?\nSmarter minds than ours are tackling the problem. For now we, like the rest of the industry, can only observe the chaos as we wait for the often-opaque company to announce its incoming plans.\nGrand Theft Auto VI caps off a wave of stellar autumn releases\nThough chaos and confusion defined many events of 2026, we ended the year with an exceptionally positive outcome: the launch of Rockstar Games' and Take-Two Interactive's Grand Theft Auto VI, which grossed $3.78 billion on its first day of sales.\nGTA VI's successful launch caps off years of speculation about the nature of the game and what impact it might have on the industry, with some still hoping that a confirmed boost in console sales means more players will try out other games. That notion is still yet to be determined. But in the meantime, developers have every opportunity to study this ambitious title and see how it can inspire their own games.\nSo that's it. Grand Theft Auto VI launched, mainstream news outlets suddenly remembered that video games exist. Is that truly all?\nImage via Rockstar/Take-Two\nIt feels strange to pin the industry's hopes on one game. Especially when the entirety of autumn 2026 proved to be an except",
+      "body": "他们的作品最终连成一片，成为了如今敦煌沙漠里璀璨的莫高窟。\n笑宇从主持人手里接过话筒，走上舞台中央。他是2026《和平精英》绿洲启元年度生态交流会的分享嘉宾。开口的第一句话，他说：“第一次在这么多人面前讲话，有点紧张。”\n笑宇是墨染互动的创始人，他曾在2016年加入腾讯游戏，2020年起又在海外头部UGC平台负责开发者社区的运营，2023年开始，因为“还是想自己做游戏”，于是组队深耕起UGC内容的创作。截至目前，团队UGC内容的累计访问达到6亿次。今年，团队在《和平精英》绿洲启元工坊中的新作《修仙打怪模拟器》一度冲上平台收入榜第2名，热度达到2200万，成为了这次生态交流会的一个典型。\nUGC全称User-Generated Content（用户生成内容），指由用户而非官方团队创作并分享的游戏内容。这条赛道的源头最早可追溯到上世纪90年代兴起的Mod文化，比如《毁灭战士》的开放WAD文件、《魔兽争霸3》的地图编辑器等；在Steam上，不少游戏也会开放创意工坊，允许玩家在框架内上传自制的玩法Mod，作为丰富游戏玩法和活跃社区的重要内容。2010年左右开始，不少海外平台开始尝试UGC的商业化探索。\n中国音数协游戏工委在12月18日发布了《2026年中国游戏产业报告》。报告指出：2026年，国内游戏市场实际销售收入3714.19亿元，同比增长5.88%；用户规模6.87亿，同比增长0.55%。市场收入和用户规模均创历史新高，增速较上年均有所回落。不少从业者认为，国内游戏产业早已进入存量市场，企业或开发团队要开辟新的市场空间，或许只有出海。\n但绿洲启元今年的成绩似乎展示了另一种解法。过去一年里，它作为UGC平台的商业化成绩开始进一步显现。此前，绿洲启元的DAU超过了5800万，根据交流会现场披露，累计游玩超过了700亿次，2026年累计激励金额发放超过3亿。\n作为UGC赛道的老兵，笑宇在分享中给出了自己的判断：绿洲启元是后AI时代的一张船票。他将UGC平台比喻为启动慢、增长快的“飞轮”，而一个持续成长的UGC平台通常会有两个爆发点，每次爆发都能为平台带来5到10倍的增长。他判断，绿洲启元已经在 2025 年迎来了它的第一个爆发点，“未来两年之内，肯定还会迎来第二个增长点”。\n这听起来是一个充满了信任的判断。会后，触乐与笑宇深入聊了聊，他说自己的团队最早服务于海外UGC赛道，而今年开始，团队已经扩张到了近30人，其中“三分之二的人都是做绿洲启元的”。这也让我们感到好奇：为什么这位UGC的老兵，会转换赛道，选择重注绿洲启元？\n在做内容之前，笑宇自己也是UGC的深度玩家。他最早从War3的地图编辑器时期开始关注UGC内容。在他看来，UGC内容的创意更能吸引他。“这个赛道更看重玩法和创意，会奖赏一些真正做好游戏的团队”，他说，“另一方面，不少如今的热门游戏赛道，最早也是脱胎于UGC内容，比如MOBA玩法的诞生，最早也是从玩家社区里的一张地图里来的。”\n因为喜欢游戏，笑宇从中国科学院读完研究生后，就在腾讯游戏做起战略分析的相关工作。也是那个时候，他研究起全球游戏市场的新机会。那时候，商业化的UGC平台刚刚兴起，2020年前后，他开始担任某个海外UGC平台在中国的开发者社区负责人，次年，他关注到《和平精英》绿洲启元上线了第一批玩法。“绿洲应该是从2021年开始做的……其实我从2022年左右的时候，就很关注这个事情……”笑宇回忆道。从那时候起，他就认为这个项目能够做下来，一方面是数据维度的不断攀升；另一方面——用他的话说——是“一种感觉”。\n一般来说，从零开始做UGC平台，周期非常长，需要的投入也大。根据他的观察，海外主流的UGC平台已经经营了超过20年。他回忆道：“（这个平台）做了十年之后，才迎来了自己的一个爆发点，然后又过了四年左右，才迎来第二个爆发点。”\n笑宇认为，在腾讯的庞大组织架构下，同时又是《和平精英》这样一个重要的项目里，能够“坚定不移地做五年”其实是非常难的。“我觉得这个决心是很大的。”他说，“这也是我自己愿意在这方面投入的最重要的原因。”\n他还记得，在更早之前参与过的几次绿洲启元交流会上，PC工坊编辑器的功能就一直是重要议题，编辑器功能在不断迭代升级，在2025年1月，绿洲启元正式上线了共创手机编辑器功能。“我就能明显地感受到，这些功能就是为了长期地把UGC社区做下去而设立的，要不然（不会这么做），它的短期性价比非常低。”\n2023年左右，笑宇在深圳成立了墨染互动科技有限公司。几年下来，团队在海外UGC平台上共发布过十几款UGC作品。团队的商业模式是跑通了，但笑宇也越来越感受到在海外市场发展的一些瓶颈。\n“他们看我们始终很像一个company，然后他们也不太喜欢这种（沟通方式），他们更喜欢的是一个creator。”笑宇说。他和他的团队当然也是“creator”，但在服务海外用户时，由于语言和文化上的天然隔阂，团队的表达受限，他们只能收敛起自己的气质，用户也自然只能把他们当作公事公办的公司。\n“文化壁垒一直是我的一个痛点。”笑宇强调。\n另一个痛点则在推广端：高度成熟的海外UGC平台下，竞争也同样激烈，供给饱和的情况下，团队之间在很大程度上都要通过买量来抢夺用户。“没钱可能不太好做，”笑宇说，“我们希望可以更专注地把资源都集中在开发上，研究怎么把游戏做得更好玩。”\n直到今年年初，笑宇觉得时机已到，团队与绿洲启元项目组一拍即合，开始了第一个项目《修仙打怪模拟器》的开发。\n进入绿洲启元后，墨染团队首先面临的挑战是本土化。\n立项初期，团队曾经向绿洲启元的策划团队提过几个项目方案。笑宇回忆，策划团队对策划案的意见非常细致。“他们会跟我们说，当时的方向其实不太适合绿洲启元，我们把海外平台的经验直接拿过来是不行的，要更加地本地化，”笑宇说，“然后他们给我们提了很多意见，而且每一个意见都特别关键。”\n在策划团队的帮助下，墨染团队敲定了《修仙打怪模拟器》的核心思路。当时，这个项目从3个人开始，笑宇、另一位创始人伙伴，以及一位美术同学花了5周左右的时间，拿出了游戏的第一版demo。这一版demo同样收到了策划团队的细致反馈，“要改的内容差不多有70%到80%”。\n“因为模拟器的玩法没办法做持续运营，玩法比较浅……策划团队就建议增加一些RPG玩法的元素进去。”笑宇回忆道。比如，在初版游戏里是没有生命值的概念的，如果没有这些底层架构的话，也无法加入RPG的玩法，所以“他们建议这个一定要加上”。\n在墨染团队看来，这种提供反馈的帮助其实非常“无私”。笑宇事后总结，虽然UGC内容存在一些通用的经验，但海外用户和国内用户的喜好和习惯都会有很大差别；而策划团队本身拥有最多的平台数据，也对玩家最了解，所以他们给出的意见“肯定都是很中肯的”。\n“现在回过头来看，如果当时我们不这样改的话，游戏肯定就‘跪’了，”他补充道，“……本质上还是要针对用户去做游戏。”\n明确了方向之后，游戏的开发就非常纯粹了。今年4月份，《修仙打怪模拟器》正式上线，游戏以几乎每三周一次的节奏不断迭代。团队坦言，许多版本更新其实单独拿出来都足够做一个单独的UGC内容了，但他们更倾向于“把它们放到这个游戏里”，这可以理解为团队初期积累核心用户的过程。“而且这些用户也给了我们很大的支持，虽然我们做新的游戏可能钱会多赚一点，但我们还是想要让这些用户留得更久。”笑宇补充道，“我们在绿洲启元上做游戏，就很容易跟玩家产生一种互相支持的感觉。”\n在此过程中，绿洲启元项目组给到墨染团队的支持不仅限于开发工具和策划顾问上的支持。“在绿洲启元的另一个好处，说白了，就是不用买量。”笑宇说。某种程度上，绿洲启元的流量推送主要依靠算法推荐，依靠游戏的数据来决定平台推荐位。\n“本质上，在这一套体系下，更好的产品更容易被认可。”笑宇强调，“可以把自己的能力和专注力都集中在产品端。”\n墨染团队透露，接下来，他们除了为《修仙打怪模拟器》筹备春节活动外，一个全新的“大世界”玩法项目也正在研发当中。团队迎来扩张，资源全面向绿洲启元倾斜。笑宇表示，能做这种大体量的项目，首先有赖《和平精英》本身的支撑，这里有足够大的“大地图”，以及本身“能容纳100多人”的底层框架，为开发节省了大量成本。另一方面，绿洲启元的玩家对于游戏玩法，尤其是社交类玩法的需求也一直非常热切。\n“绿洲启元它还是就有很多宝藏可以开发，它上面其实有非常多的空白品类是值得去做的，这个是我们特别愿意在绿洲启元持续投入、并且加大投入的另一个原因。而且我们立项的时候基本上都会倾向于去做一些长期的项目。”笑宇忍不住补充道。\n仅从做《修仙打怪模拟器》的这一年来看，笑宇认为绿洲启元今年的变化是“翻天覆地”的。“都不用说一年了，就是跟上半年比，感觉都不是一个画风了。”他说。\n画风的变化当然是最直观的。在年初，绿洲启元里的一些UGC内容仍主要依靠工坊提供的美术工具箱来支持创作。“可能大家看起来都挺好的，但有时候容易长得一样，因为有些素材都一样嘛，这样成本也比较低。”笑宇说，“但是半年之后，大家都开始自己做一些更好的美术表现，也多了很多酷炫的特效和技能。”\n总体来看，今年的工坊不仅更新了好几个大的版本，绿洲启元团队也陆续在编辑器中增加新的素材。同时，AI也是引发改变的重要催化剂。笑宇回忆，在年初时，工坊编辑器的MCP（模型上下文协议）支持还刚刚起步，团队里的一些想法还不太容易通过AI在工坊里实现。到了年底后，AI coding、MCP就已经陆续开放了，绿洲的开发者不仅可以使用WorkBuddy中的“和平精英绿洲启元开发专家”，也能为工坊接入外部的大模型。总体来看，笑宇认为绿洲工坊“对AI的接入都已经比较顺利了”。\nAI已经成为笑宇和团队在工作中的日常，他在分享中也提到，近两个月开始，他的工作已经几乎交由AI来完成。这个过程中，他只需要“戴个耳机来跟AI用语音进行交互”。他说：“我觉得再过一段时间，可能我打字都不太会了，就只会说。”\n这也带来了开发工作流上的变化。与传统的“金字塔型”工作架构不同，笑宇认为，在“AI大人”的支持下，游戏的生产关系已经发生了改变。团队内的每个成员都可以通过AI快速完成玩法验证和迭代，在研发过程中“直接对项目最后的结果负责”。他说：“现在是任何人的想法，只要是对这个项目好的，或者是有意思的东西，都可以快速地在我们项目里去迭代，然后去验证。”\n工坊功能提升、AI平权之后，如何“被看见”成为了开发者们关注的另一个问题。在交流会的官方介绍环节中，官方明确了未来的新玩法将统一测试，并通过可量化的数据进行评级，冷启动之后表现好的玩法还会获得逐级加热；与此同时，绿洲启元团队在圆桌会议环节中提到，会“用魔法打败魔法”——通过AI来做第一道筛选，分析玩法作品的完成度，把“一看质量就不高”的内容先淘汰。最终实现“AI提供产能的同时，也让AI监督整体产品的质量”。\n而在平台内的流量分发机制之外，平台也在向外拓展更多的导流玩法。在交流会公布的2027年规划里，除了流量激励池翻倍外，玩法发行、合作发行这些能力也会陆续打开——很大程度上，开发者的作品推流机制将不只在绿洲启元内部被运作，它们也将被推到更大的池子里。\n和笑宇聊完之后，我回到了会场，开发者们对绿洲启元的交流仍在继续。台下的开发者仍然热切——期间我偶尔抬头张望，几乎没有看到有人离席；而上台的嘉宾里，有不少人像笑宇一样，是“第一次上台”，他们大多会在开场前紧张地说一句类似“如果有说不好的地方，请多见谅”的开场白，然后非常详细地介绍起自己的游戏和心得。\n有不少人看起来都非常年轻，他们中有像笑宇一样专门的UGC开发者，也有人原本是视频内容创作者，通过绿洲启元编辑器学会了做游戏，打通了内容创作和玩法开发之间的壁垒。\n身处其中的开发者和创作者可能觉得没有什么，他们只是在一点点地吸收经验，然后期待打磨出自己的下一个爆款，但对平台来说，这些点滴的努力确实正在慢慢变成一种生态的繁荣。\n我想起笑宇在访谈最后时的感慨。他自己也做过平台，知道从零到一的过程确实非常煎熬。“有种‘柳暗花明又一村’的感觉”，他说，“在漫长的等待中，能够等待到它的第一个爆点，我是非常能共情（这个过程）的，就真的很煎熬。”\n会场外的展板上，展示着近年来绿洲启元上的优秀作品。这些作品框在一个个格子里，就像是绿洲启元自己的壁画一样，它们一点点地累积起来，让绿洲启元本身成为了创作者真正的绿洲。\n在很多年以前，有一名叫乐僔的僧人曾经路过敦煌，他在鸣沙山的崖壁上凿下了第一个洞窟。此后一千年里，一代又一代的工匠在这里接力，很多人一辈子只能画完一面墙，但他们的作品最终连成一片，成为了如今敦煌沙漠里璀璨的莫高窟。",
       "has_body": true,
-      "body_truncated": true,
-      "title_cn": "2026年塑造游戏业的五件大事",
-      "what": "Game Developer回顾2026年游戏业：Valve推出Steam Controller、Steam Machine与Steam Frame但Steam Machine定价受AI推高内存价格影响；EA完成550亿美元收购并裁员、关闭BioWare；Xbox进行“重置”并大规模裁员；Steam应对AI生成游戏涌入；GTA VI发售首日收入37.8亿美元。",
+      "body_truncated": false,
+      "title_cn": "UGC团队谈绿洲启元：AI工具与平台流量如何改变开发",
+      "what": "触乐报道2026《和平精英》绿洲启元年度生态交流会，并访谈墨染互动创始人笑宇。其团队在绿洲启元开发《修仙打怪模拟器》，文中介绍平台激励、编辑器与AI工具接入、流量分发及2027年发行规划。",
       "why": "",
       "for_you": "",
       "degraded": null
-    },
+    }
+  ],
+  "features": [
     {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
+      "source_id": "web-be9919cef9",
+      "source_url": "https://www.gcores.com/rss",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "c6446a6755bf0759",
-      "title": "How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter",
-      "url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/",
-      "lang": "en",
+      "key": "5b9b416dbe62e1d1",
+      "title": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
+      "url": "https://www.gcores.com/articles/224195",
+      "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "80.lv"
+        "机核"
       ],
-      "published": "2026-12-29T20:13:00+00:00",
+      "published": "2026-12-31T01:08:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Guns of Eschaton dev explains how Viktor Antonov shaped the game's Weird West, how the team designed its Soulslike gunplay, and what playtests taught them about breaking FPS habits.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter",
-          "url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-29T20:13:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 10.76541524277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter\nGuns of Eschaton dev explains how Viktor Antonov shaped the game's Weird West, how the team designed its Soulslike gunplay, and what playtests taught them about breaking FPS habits.\nIn case you missed it\nRead More\nIn early playtests of Guns of Eschaton, players kept aiming for the head. Eschatology Entertainment wanted them to study monsters and hit weak points in a specific order, but weeks of work on a tutorial couldn’t undo years of shooter muscle memory. The solution was simpler: make the first enemy headless and put a bucket where its head should be.\nAs we covered in our first look at Guns of Eschaton earlier this month, the game brings Soulslike combat to an apocalyptic American frontier shaped by the late Viktor Antonov, whose work helped define the worlds of Half-Life 2 and Dishonored. Antonov started with real architecture, machinery, and terrain before introducing the supernatural. The team even brought in an architect to design buildings. In one region, players can see a giant worm stretched across the mountains long before they meet the people who use it to transform their bodies.\nIn this interview, Eschatology Entertainment CEO and Creative Director Fuad Kuliev explains how the studio carried Antonov’s visual principles through production, why its painterly Unreal Engine 5 environments still needed to make weak points legible in poor light, and how historical firearms informed everything from reload animations to the cost of getting a shot off faster.\nGuns of Eschaton combines the deliberate, punishing combat of Soulslike games with first-person shooting in an apocalyptic Wild West setting. What inspired this combination, and what were the biggest design challenges in translating traditionally melee-focused Soulslike mechanics into gun-based combat?\nFuad Kuliev, CEO and Creative Director, Eschatology Entertainment: We wanted to bring the core Soulslike experience into a first-person shooter: almost any weapon can remain effective from beginning to end if you master it. Every gun is a style, and progression is about the player—their experience, observation, and readiness for a challenge.\nI’m a big RPG fan, and for years I’d wanted a shooter that delivers that feeling without turning enemies into bullet sponges or making progression a race between ever-growing numbers. Souls games had solved this beautifully in melee combat. The question was how to make it work at a distance without making the difficulty overwhelming.\nA melee Souls duel relies on distance and timing, while a gun lets you act the moment you see an enemy. We needed a reason to wait before firing. Our answer was weak-point sequences: vulnerable spots you hit in a specific order, making you watch an enemy turn, leave cover or stop moving.\nAnd once players mastered sequence shooting, we wanted them to have other approaches. Builds and ammunition offer alternatives that still reward preparation, knowledge of the enemy, and choosing the right moment.\nAnother major part of the solution was the setting. Nineteenth-century weapons naturally slow both you and your enemies down through limited ammunition and lengthy reloads. Every advantage has a cost, including resource consumption. But we also had to adapt enemies and bosses to this setting while preserving recognizable archetypes and the world’s internal logic.\nUltimately, the hardest part was balancing all these reimagined mechanics. Everything had to feel fair, logical, and believable under new conditions. You build, test, rework—and repeat. That really is a challenge.\nThe game's world was shaped by the late Viktor Antonov, whose work on Half-Life 2 and Dishonored helped establish some of gaming's most memorable environments. How did his creative vision influence the game's art direction, architecture, atmosphere, and environmental storytelling, and how has the team approached carrying that vision forward?\nFuad Kuliev: The setting itself – the Weird West – was what drew Viktor to the project. He brought a wealth of ideas he’d wanted to realize for a long time. Those early days were an incredible joy for both of us—and a nightmare for the team, who had to make the impossible happen through major reworks and difficult experiments.\nViktor’s approach to art direction always began with reality. He would study the architecture, technology, topography, lighting, and history of real places in depth, and only then add his own ideas and shape them around the needs of the game. One example I often mention is that we had an actual architect on the team. Almost every building was designed as architecture, rather than simply as an image. So our architecture is believable at its foundation: you recognize the towns, the buildings, the industrial machinery. You reach a viewpoint, and it takes your breath away. It’s an extraordinary world—an alternate, apocalyptic one, yet deeply believable and familiar.\nFuad Kuliev: Environmental storytelling grew from the same idea and was another part of Viktor’s approach. Every faction has its own kind of corruption, and that corruption changes not only people and monsters but the land itself. In the desert, you see a giant worm lying across the mountains from the very first level. Later, you meet the White Shepherds, people who use it to transform their own bodies, and discover their places of worship and transformation. You read the story of a region through its terrain before anyone tells you anything.\nViktor always said we were building a world and telling a story through visuals, rather than simply making a striking picture. He was deeply involved in the project’s narrative and game design. He had completed his work on that part of the project and was already working on marketing assets, sharing the principles of our visual approach to maintain consistency in every detail.\nLosing him was deeply painful. But when it comes to Guns of Eschaton, that pain isn’t about unfinished production work. We had enormous plans together, and we were only just getting started.\nGuns of Eschaton features a striking visual identity that blends Western architecture, industrial machinery, supernatural imagery, and a distinctive painterly aesthetic. What were the main artistic references behind this world, and how did you establish visual consistency across its different locations, factions, and environments?\nFuad Kuliev: Our references came from two directions: history and culture. We drew on nineteenth-century America—its iconic figures, architecture, machinery, weaponry, geography and history—then added mythologies, cults and more surreal, psychedelic influences.\nCulturally, this era and its alternative versions have always had a distinctive, recognizable identity. Viktor liked to mention Jodorowsky in that context. Many people on the team love westerns, drawing inspiration from both the classics and lesser-known films.\nConsistency grew from two rules. First, everything starts with a historical and cultural foundation and is then corrupted, so every location shares the same underlying reality. Second, each faction and biome has its own corruption, magic, and visual language. The desert combines burning and bio-horror; other regions bring mechanical or mystical corruption. Regions look different for a reason, and players learn to recognize who controls a place through how it has been twisted.\nGameplay also kept the art grounded. Our designers propose a monster, it goes through concept art, then comes back for testing and refinement. Sometimes it looks beautiful but doesn’t work, so we keep adjusting its hitboxes, weak-point readability, and silhouette until the whole system works. In our game, an enemy’s design is also its manual.\nCan you walk us through the environment art production pipeline, from early concepts and architectural references to blockouts, modeling, texturing, materials, lighting, and final implementation? Were there any particularly interesting workflows or techniques used to achieve the game's stylized yet highly detailed presentation?\nFuad Kuliev: I have to be honest: I’m really not an artist, and that’s part of how my work and friendship with Viktor began. We had strong technology, game design, and ideas, but only people who were very fond of us praised the visuals. Viktor brought inspiration, structure, the right people, and clear visual principles—for example, you should have heard him explaining lighting. That let me remain a game designer first: even now, I mostly see hitboxes that are too small and monsters that move too fast. Our processes now let us change gameplay quite freely while preserving the environments and visual style.\nFuad Kuliev: Once those processes were established, each biome began with function and research in parallel. Level and mission design came as a grey box: routes, encounters, and hidden areas. We invested heavily in documentation and collaboration between the art, technical and game design teams – essential for a visually complex project based on new ideas in Unreal Engine. Exploration had to be supported from day one: on some levels, around thirty percent of the content may go unseen unless players actively look for it.\nWhat I’m proudest of is the collaboration between game design and art. We kept refining each space until it looked right and played right, without either side sacrificing what mattered. There used to be a joke that a finished game reveals who won during development: artists, designers or programmers. Our approach was to make sure all three won together.\nGunplay is central to the experience, particularly the deliberate handling of revolvers, ammunition management, and realistic reloading. How did the team approach weapon modeling, first-person animation, sound design, camera feedback, and mechanical interactions to make each weapon feel physical, weighty, and satisfying?\nFuad Kuliev: This is my favorite topic, and there’s almost no end to the details ",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "《Guns of Eschaton》如何把西部FPS做成魂系射击游戏",
-      "what": "Eschatology Entertainment 的 Fuad Kuliev 介绍《Guns of Eschaton》如何把魂系战斗融入第一人称射击：用弱点顺序射击迫使玩家等待时机，以19世纪枪械的弹药与装填限制节奏，并说明 Viktor Antonov 的视觉原则如何影响世界观与关卡设计。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "39c13662fa17c288",
-      "title": "Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush & Substance 3D Painter",
-      "url": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-29T19:17:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Mohanad Hossam explained how Guy Ritchie's Sherlock Holmes films inspired his take on Batman and how he used Substance 3D Painter to make the leather pucker along the seams of the cowl.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush & Substance 3D Painter",
-          "url": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-29T19:17:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 11.698748576111113,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush & Substance 3D Painter\nMohanad Hossam explained how Guy Ritchie's Sherlock Holmes films inspired his take on Batman and how he used Substance 3D Painter to make the leather pucker along the seams of the cowl.\nIntroduction\nMy name is Mohanad Hossam, or simply MO. I'm an Art Director and Character Artist with 14 years of experience across multiple CGI-related industries.\nFirst, I'd like to thank 80 Level for featuring my work on multiple occasions and for its continued dedication to professional journalism within this beautiful industry. I truly appreciate the platform's efforts to shine a spotlight on the talented artists who often work behind the scenes, bringing to life some of the most prominent entertainment products in the games and film industries.\nI think a lot of readers will share this feeling with me: 2019 feels like a century ago! Between the pandemic, the rise of LLMs and generative AI in recent years, and several major global events, we've witnessed enormous changes that have affected economies, industries, and work cultures around the world.\nAs for my own journey, I went on to become the Studio Art Director at an Egypt-based studio called LZRD, where I helped establish the CGI department and develop its production pipeline for TV commercials.\nHowever, I wanted to expand outside the Egyptian market and focus more on the international market, so I eventually transitioned to full-time freelancing.\nMy work included advertising work for major brands such as McDonald's, Jeep, Topo Chico, Nestlé, Canada Goose, Ferrero Rocher, DU, STC, and Salam Mobile, as well as animation and cinematic projects with studios like Agora Studio in Montréal, Canada, and many others.\nOne project I'm particularly proud of is creating the cover art for the highly successful game Helldivers 2, in collaboration with Reservoir Creative, a Montréal-based creative studio.\nI've also co-developed a full character lineup for an upcoming Netflix production involving game and cinematic character work (still under development). I've also been designing and creating a variety of independent 3D assets for different game studios through outsourcing partners.\nI think my approach to design and character creation has fundamentally remained the same but has matured naturally with experience. Adopting better tools and hardware with faster feedback, like real-time renders instead of traditional (unbiased) offline renderers, has been one of the things that helped me express my ideas and iterate on them better.\nThe 1887 Batman\nI've always been a fan of Sir Arthur Conan Doyle's Sherlock Holmes novels. I watched Guy Ritchie's masterpiece (in my humble opinion), Sherlock Holmes (2009) and its sequel (2011), and I was absolutely captivated by the production and costume design, the music, and Philippe Rousselot's phenomenal cinematography. Every frame felt like an oil painting. I completely fell in love with that world and felt like I wanted to travel in time and live in it. I'm still waiting for Part 3 of that series, by the way! :D\nFor my Batman interpretation, as a millennial kid who grew up watching Batman, I decided to challenge myself and create my own version inspired by the Victorian period and the beautiful scenery from the Sherlock movies.\nGotham City and Batman's original visual language and gothic atmosphere from the comics were naturally so fitting for the 19th-century steampunk idea.\nWhat started as a character design gradually evolved into something much bigger. I envisioned an entire world with its own characters, steampunk technology, conflicts, and drama. I wanted to explore that world through character design first and present these creations as part of my art portfolio, using the CGI tools and craftsmanship available to me.\nThe first design in this series was Batman 1887, which I created back in 2016. It was followed by Catwoman, which was featured by 80 Level in 2019, then Bane, and finally Robin.\nAlmost a decade later, I decided to revisit Batman. I felt that my skills, experience, and understanding of this world had matured considerably, and that the original design deserved a little more love and attention, especially given how popular the artwork had become and how much it meant to me personally.\nThere were also aspects of the original design that I wanted to revisit and improve, particularly the overall visual language and the intention behind the costume construction.\nThe original suit had an improvised, almost primitive quality to it. Although it felt grounded and believable within its historical period, I wanted to take a different approach this time. Batman has always been ahead of his time, equipped with cutting-edge technology, and he's also one of the wealthiest men in his world. I wanted the new suit to reflect that.\nMy goal was to create something that felt deliberately engineered and technologically advanced for its era. Something slightly ahead of its time in terms of design and fashion, but still believable and harmonious with the materials, craftsmanship, and technology available in the late 19th century.\nI also set some additional goals for the project. Once the suit design was finalized, I wanted to move beyond character presentation and explore more cinematic renders, potentially bringing together other characters I've designed for this universe, such as Catwoman and Robin.\nThe idea was to use these scenes to reveal more of this world's atmosphere, introduce elements of its storyline, and capture moments of action and interaction between the characters. I wanted to give people a glimpse of the larger universe rather than presenting Batman only as a character design.\nModeling\nDesigning a successful portrait has a few aspects. First, understanding the personality and the backstory: what type of character are you designing, and what are their famous personality traits? Are they a hero or a villain? Strong or weak? Sneaky or confrontational? Energetic or melancholic? We are using some sort of \"personology\" to define the features of the character we are making.\nFor instance, heroic characters are generally represented in the media with a wide jaw, a strong chin, and well-defined facial features. Does this reflect real life? Absolutely not! But sometimes you want to use people's expectations to sell your idea or create a surprise element through your story.\nBatman is an established identity for the audience and one of the most popular fictional figures, so changing his appearance dramatically won't be perceived well except for a good reason.\nInitially, I did a separate portrait study and rendered it inside Maya with V-Ray.\nI took inspiration from both the comics and real-life photography to achieve a likeness that represents the comic-book hero proportions we discussed earlier.\nLater, I used a scanned texture from 3D Scan Store to add micro details.\nFor the body, I used eight heads as a foundation for the heroic proportions.\nEight heads might be a bit exaggerated for realistic human proportions, but that's the beauty of character design: you can create a little bit of exaggerated, heroic features without breaking the sense of realism.\nOne very important note: always pay attention to the proportions of the head and body and how they read from a distance. If you can't clearly identify your character in a medium shot, then all the extra details won't matter much or contribute to the overall realism.\nEverything was modeled entirely inside ZBrush, which has gradually become my ultimate tool for modeling and sculpting. I used to rely on other software, such as 3ds Max and Maya, particularly for hard-surface modeling and retopology. However, with the recent updates and improvements to ZBrush, I can now comfortably handle the entire character creation process without needing to switch to other applications.\nAs you may notice in this example, I keep my high-poly details under control. I only sculpt primary and secondary details to establish the proper silhouette and overall form of the asset, leaving micro-details for the texturing stage. I only sculpt micro-details when absolutely necessary.\nOther than that, keeping your high-poly mesh clean and organized will help you work more efficiently.\nThe glove and gauntlet share a single 4K texture set.\nUVs are a very important factor in ensuring the texturing process works properly. As you can see, I try to straighten the glove pieces as much as possible when unwrapping them, especially around the hand area. This makes the UV layout more efficient and ensures that the UV islands have the correct orientation, so the texture tiling direction remains logical and consistent.\nTopology & UV Unwrapping\nI'm using RizomUV for UV unwrapping. I absolutely love this software; it's incredibly clever, intuitive, and handy. I've been using it for a very long time, and it's become an essential part of my workflow.\nI'm using 11 texture sets in total, all at 4K resolution, except for the goggles, which are 2K, and the cloak, which is 8K.\nSince the gauntlets, kneepads, and boots are mirrored on both sides, each pair shares the same UV set. The pouches and throwing knives also share the same UV layout to make more efficient use of texture space.\nFor topology, I'm using ZBrush's new Retopo Brush in combination with the ZModeler brush. ZBrush has become an incredibly powerful, all-in-one modeling package, combining subdivision modeling tools with its already phenomenal sculpting capabilities.\nYou can see in this example how I used the new Retopo Brush to create the gauntlet spikes.\nFor more info about the Retopo Brush, please follow the link to the official ZBrush YouTube channel.\nTexturing\nIn the past, I've experimented with various texturing workflows, including procedural texturing in 3ds Max and Maya, as well as dedicated texturing applications like Mari and Substance 3D Painter. Substance 3D Painter has come a long way over the years",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "用ZBrush与Substance 3D Painter重塑维多利亚蒸汽朋克蝙蝠侠",
-      "what": "角色艺术家Mohanad Hossam介绍其“蝙蝠侠1887”项目的重制思路：受盖·里奇《大侦探福尔摩斯》电影启发，以维多利亚时代蒸汽朋克风格重新设计蝙蝠侠，并分享ZBrush建模、RizomUV展开与Substance 3D Painter贴图的工作流程。",
-      "why": "作者希望新战衣体现蝙蝠侠的财富与超前技术，而非早期设计的简陋感；建模上以八头身英雄比例、控制高模细节层级，并让成对部件共享UV与贴图集以节省资源。",
-      "for_you": "可关注其“高模只做一二级细节、微细节留给贴图”的取舍，以及成对部件共享UV的做法在4K/8K贴图预算下如何平衡细节与效率。",
-      "degraded": null
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "fa9122bdc5ab2ccd",
-      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
-      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Game Developer"
-      ],
-      "published": "2026-12-29T16:17:28+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+      "summary_raw": "据日媒电 Fami 统计，过去一年在 Steam 发售的新作中，共有185款游戏获得好评如潮且评测数达到1000条。按评测总数排名，《影之刃零》以158545条评测位居榜首，《生化危机：安魂曲》和《How to Fish》分别以120258条和102253条评测位列第二、第三。 本次统计涵盖2025年12月1日至2026年11月30日期间发售的游戏，不包括仅限成人的作品。电 Fami 手动检索了 Steam 上的数据，筛选出评测数不少于1000条、好评率不低于95%的游戏。去年同期共有132款游戏符合条件，今年增加了53款，增幅超过40%。 《影之刃零》于10月29日发售，统计时好评率为95%。这款由甄子丹参演的武侠动作 RPG 还在12月11日举行的 The Game Awards 上拿下了最佳动作游戏奖。前十名榜单如下： 1.《影之刃零》（158,545条评测，好评率95%） 2.《生化危机：安魂曲》（120,258条评测，好评率96%） 3.《How to Fish》（102,253条评测，好评率95%） 4.《Big Walk》（56,107条评测，好评率95%） 5.《卡店模拟器》（50,883条评测，好评率96%） 6.《海狸浮生记》（40,801条评测，好评率95%） 7.《Fields of Mistria》（37,945条评测，好评率97%） 8.《遥遥西土 Fa",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "games",
@@ -746,11 +740,174 @@
       },
       "members": [
         {
-          "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
-          "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-          "source": "Game Developer",
-          "lang": "en",
-          "published": "2026-12-29T16:17:28+00:00"
+          "title": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
+          "url": "https://www.gcores.com/articles/224195",
+          "source": "机核",
+          "lang": "zh",
+          "published": "2026-12-31T01:08:00+00:00"
+        }
+      ],
+      "score": 42,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 8
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "产品观察",
+      "is_analysis": true,
+      "age_hours": 5.905190300555556,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "features",
+      "body": "据日媒电 Fami 统计，过去一年在 Steam 发售的新作中，共有185款游戏获得好评如潮且评测数达到1000条。按评测总数排名，《影之刃零》以158545条评测位居榜首，《生化危机：安魂曲》和《How to Fish》分别以120258条和102253条评测位列第二、第三。\n本次统计涵盖2025年12月1日至2026年11月30日期间发售的游戏，不包括仅限成人的作品。电 Fami 手动检索了 Steam 上的数据，筛选出评测数不少于1000条、好评率不低于95%的游戏。去年同期共有132款游戏符合条件，今年增加了53款，增幅超过40%。\n《影之刃零》于10月29日发售，统计时好评率为95%。这款由甄子丹参演的武侠动作 RPG 还在12月11日举行的 The Game Awards 上拿下了最佳动作游戏奖。前十名榜单如下：\n1.《影之刃零》（158,545条评测，好评率95%）\n2.《生化危机：安魂曲》（120,258条评测，好评率96%）\n3.《How to Fish》（102,253条评测，好评率95%）\n4.《Big Walk》（56,107条评测，好评率95%）\n5.《卡店模拟器》（50,883条评测，好评率96%）\n6.《海狸浮生记》（40,801条评测，好评率95%）\n7.《Fields of Mistria》（37,945条评测，好评率97%）\n8.《遥遥西土 Far Far West》（37,762条评测，好评率95%）\n9.《识质存在》（37,739条评测，好评率96%）\n10.《Dressmaker》（31,895条评测，好评率99%）",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "《影之刃零》评测数居Steam年度好评新作之首",
+      "what": "据日媒电Fami统计，2025年12月至2026年11月Steam新作中，185款游戏评测数不少于1000条且好评率不低于95%。《影之刃零》以158545条评测居首，好评率95%，《生化危机：安魂曲》和《How to Fish》分列二、三位。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "indienova-members",
+      "source_url": "https://indienova.com/blogs/all",
+      "platform": "开发者社区",
+      "evidence_kind": "community_post",
+      "requires_transcript": false,
+      "discovery_only": false,
+      "requires_review": true,
+      "publication_scope": "public",
+      "body": "大家好，这里是一年游戏工作室。这是一个由 1 位制作人与多位 AI 助手共同协作推进的小工作室——策划草案、美术生成、代码实现和文档维护都有 AI 深度参与，而核心取舍、真机手感和最终发布由制作人亲自把关。 这次记录的是我们单指休闲小游戏合集《一指就会》1.4.3（微信小游戏平台，单机无服务器）的两次核心设计改动。我们一直在用自己的三个笨办法检查每一款小游戏： 1. 打开几秒内能不能感受到乐趣？ 2. 过程里是不是有真正的选择，而不是重复点按同一个动作？ 3. 赢了之后还有没有理由再玩一局？ 按这个标准复盘，《一指就会》决定在保持 7 款小游戏 / 21 颗星不变的前提下，先动刀两处。 一、新上 15 关《停车》：把方向盘藏进「浮标牵引」里 我们在合集里新加入了 15 关《停车》，放在第一排正中间。 做竖屏一指停车游戏，最烦的不是画地图，而是两个手感问题：手指挡车和倒车打反。我们在真机试玩后砍掉了底部方向盘和一笔画自动开，定了「一指浮标牵引控车」： - 任意空地落指： 浮标生成在手指按下的地方，拇指不需要碰车身。 - 自动 D/R 挡与迟滞区： 按着往车头前半球（≤85°）拖是前进（绿虚线预测），往车尾后半球（>95°）拖自动切倒挡（琥珀虚线＋白灯＋轻轻的「嘀—嘀—」），90° 边界留出 15° 迟滞区防误切；拖动分蠕行与巡航两段速度，抬手 0.15 秒 刹停。 - 保留真实阿克曼转弯半径： 拒绝「螃蟹横移」，让倒车入库、侧方停车和三点掉头的空间感留下来。 另一个重要改动是解决「通关一次就不想再玩」。15 关里我们保留了经典的单一教学/综合关，但专门在第 4、8、10、12、13 关放进了局内双选： - 第 4 关「墙角直角」：正停稳过 vs 车头朝外倒停拿金章； - 第 8 关「窄位还是远位」：近处极窄金框位 vs 绕花坛宽敞普通位； - 第 10 关「环岛双路」：左穿锥筒「捷径」 vs 右绕花坛「稳路」； - 第 12 关「巡逻让行」：避开扫地车时选左宽位还是右夹心金位； - 第 13 关「鱼骨反倒」：顺向 45° 滑入 vs 反向 45° 斜倒进金位。 单关用绿勾「已停」和金色方向盘「一把完美」勋章区隔成就，而合集星只在停好第 1 / 8 / 15 关点亮 1 / 2 / 3 颗，避免两套星星体系打架。剐蹭采用卡通轻弹反馈。 二、重做《九关撕膜》：从 40 秒快撕，到不计时的九关一条龙 旧版《撕个膜》只要放慢速度就能无风险过关，缺乏张力。第一版改版我们做了「40 秒快撕＋撕破跳过当前物品」，脚本测试还挺像样，但制作人一拿真机上手就发现了问题： 1. 规则太苛刻： 40 秒塞不下 8 件物品，撕破直接跳过让玩家根本没法把一件东西好好撕完。 2. 掉帧和小屏差异： 长帧卡顿会把手指位移算成超高瞬时速度，小屏缩放比例不同也会让同样手速显得「快了一截」。 所以我们做了三件很务实的事： - 改掉卡顿与小屏误差： 把手指位移按帧分摊，并按舞台缩放比例补偿安全速度。 - 改成不计时、无模式选择的固定《九关撕膜》： 新手机 → 钢化膜 → 快递箱 → 新冰箱 → 新闹钟 → 酸奶盖 → 新车屏 → 巨幕电视 → 第 9 关「100 米超长保鲜膜」。 - 改成「撕破就重撕本关，且胶会稍微软一点」： 既保住「一口气越拉越值钱、松手才入账」的紧张感，又确保再手抖的人也能慢慢打通全部 9 关；只是撕破或重来后本关剩余分数降为四分之一，并且拿不到「零残留」金章，留给想冲三星与全图鉴的玩家练习。 第 9 关把 100 米保鲜膜做成了沿长桌滚动的单指拉力段：每 20 米一个存档点、三条膜命，穿插静电吸黏、超薄脆膜、异物夹心和双层叠胶；100 米完撕结算，之后还留了一个「冲无尽纪录」的入口。 (注：若在 2026-12-31 至 2027-01-03 之间打开游戏，首页还会自动显示 2027 元旦限时夜景与烟花装饰。) 试玩方式与交流 游戏目前在微信小游戏平台免费可玩（合集完整 7 款：一刀两半、撕个膜、小羊回圈、谁在装睡、停车、亲戚别问了、甜咸大战）： - 微信搜一搜「一指就会」 - 或扫码体验（如站方/版主介意二维码，烦请留言我立即移除）： 非常欢迎各位开发者和玩家在评论区拍砖：浮标控车的手感有没有不跟手的地方？《九关撕膜》从第 1 关一路撕到 100 米的节奏会不会太长？每一条具体反馈都会直接进我们的下一轮迭代清单。",
+      "has_body": true,
+      "body_truncated": false,
+      "classic_discovery": false,
+      "key": "c737c7ac84b02eac",
+      "title": "【开发日志】《一指就会》1.4.3：15 关一指浮标停车与九关 100 米撕膜设计记录",
+      "url": "https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893",
+      "lang": "zh",
+      "tier": 3,
+      "tier_weight": 2,
+      "coverage": 1,
+      "sources": [
+        "indienova 会员日志"
+      ],
+      "published": null,
+      "undated": true,
+      "published_precision": null,
+      "summary_raw": "大家好，这里是一年游戏工作室。这是一个由 1 位制作人与多位 AI 助手共同协作推进的小工作室——策划草案、美术生成、代码实现和文档维护都有 AI 深度参与，而核心取舍、真机手感和最终发布由制作人亲自把关。 这次记录的是我们单指休闲小游戏合集《一指就会》1.4.3（微信小游戏平台，单机无服务器）的两次核心设计改动。我们一直在用自己的三个笨办法检查每一款小游戏： 1. 打开几秒内能不能感受到乐趣？ 2. 过程里是不是有真正的选择，而不是重复点按同一个动作？ 3. 赢了之后还有没有理由再玩一局？ 按这个标准复盘，《一指就会》决定在保持 7 款小游戏 / 21 颗星不变的前提下，先动刀两处。 一、新上 15 关《停车》：把方向盘藏进「浮标牵引」里 我们在合集里新加入了 15 关《停车》，放在第一排正中间。 做竖屏一指停车游戏，最烦的不是画地图，而是两个手感问题：手指挡车和倒车打反。我们在真机试玩后砍掉了底部方向盘和一笔画自动开，定了「一指浮标牵引控车」： - 任意空地落指： 浮标生成在手指按下的地方，拇指不需要碰车身。 - 自动 D/R 挡与迟滞区： 按着往车头前半球（≤85°）拖是前进（绿虚线预测），往车尾后半球（>95°）拖自动切倒挡（琥珀虚线＋白灯＋轻轻的「嘀—嘀—」），90° 边界留出 15° 迟滞区防误切；拖动分蠕行与巡航两段速度，抬手 0.15 秒 刹停。 - 保留真实阿克曼",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "【开发日志】《一指就会》1.4.3：15 关一指浮标停车与九关 100 米撕膜设计记录",
+          "url": "https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893",
+          "source": "indienova 会员日志",
+          "lang": "zh",
+          "published": null
+        }
+      ],
+      "score": 14,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 2
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 0
+        },
+        {
+          "label": "分析与方法",
+          "value": 12
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": true,
+      "age_hours": null,
+      "evergreen": false,
+      "content_type": "分析",
+      "section": "features",
+      "title_cn": "《一指就会》1.4.3开发日志：浮标控车与九关撕膜改版",
+      "what": "一年游戏工作室记录《一指就会》1.4.3的两项改动：新增15关《停车》，用浮标牵引替代方向盘并加入局内双选；重做《九关撕膜》，取消40秒计时，改为九关固定流程与撕破重撕机制。",
+      "why": "作者以真机试玩为依据，针对手指挡车、倒车打反、卡顿与小屏速度误差等问题，选择保留阿克曼转弯半径、加入15°迟滞区，并用重撕降分替代计时压力。",
+      "for_you": "可研究浮标牵引与迟滞区如何影响停车手感，以及取消计时后，重撕降分和“零残留”金章能否维持重复游玩的动力。",
+      "degraded": null,
+      "reviewed": true
+    }
+  ],
+  "ai": [
+    {
+      "source_id": "web-5590904e33",
+      "source_url": "https://www.qbitai.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "a22989365f6f73e8",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "量子位"
+      ],
+      "published": "2026-12-30T10:13:28+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+          "url": "https://www.qbitai.com/2026/12/520116.html",
+          "source": "量子位",
+          "lang": "zh",
+          "published": "2026-12-30T10:13:28+00:00"
         }
       ],
       "score": 22,
@@ -778,188 +935,28 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 14.690970798333334,
+      "age_hours": 20.814079189444442,
       "evergreen": false,
       "content_type": "新闻",
-      "section": "news",
-      "body": "Paradox Interactive reportedly mandates generative AI usage in game development\nParadox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.\nIn an internal town hall held by developer Paradox Interactive, the studio's leadership declared an end AI use in development being a choice and categorized it as an imperative that will have consequences for non-compliance, according to a report from Vertical Slice, the independent industry news publication founded by former Game Developer news editor Chris Kerr.\nThe town hall, which focused on AI usage after a few public incidents involving AI game development with Paradox games, reportedly reinforced that AI use was mandatory or there needed to be a good reason why it was not being implemented. The presentation, which was obtained by Vertical Slice and corroborated by attendees, stated that generative AI use at Paradox is a \"company direction [and] not a personal choice.\"\nAccording to the report, Paradox employees fear that management will assess work based on how effectively AI is being used and little else. Some employees are concerned about being denied promotions or pay raises for not using AI enough, while others state concerns that they could end up on performance improvement plans over their lack of AI use. While not stated out right by Paradox, the wording from the presentation makes an implied argument that those who refuse to take part could face disciplinary measures.\nThe slideshow, which was presented by Paradox Interactive leadership, allegedly stated \"What we no longer accept: Opting out. Waiting it out. Hoping AI goes away. Choosing not to build the skill. None of these will do.\"\nIn response to the report, a spokesperson from Paradox told Vertical Slice \"Over the last year, Paradox has held a series of optional town halls to discuss how teams can effectively use AI. In a town hall today, regrettably, some of the language and tone used in parts of the presentation was unnecessarily aggressive. The language chosen there was not appropriate and does not reflect how we want to communicate. We expect them to explore and test how these tools can add value to their work and benefit our players, and the teams have flexibility and freedom in how to test and implement in a way that makes sense for them and their work. However, we do want them to utilize AI and have a plan for it, as we believe it is a tool that can support us.\"\nIn November of this year, Paradox Interactive announced that retiring CEO Fredrik Wester would officially vacate the role in January 2027 with Mattias Lilja expected to step into the CEO position. It is unknown what part either played in the town hall meeting or the policies behind it.\nRead more about:",
+      "section": "ai",
+      "body": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂\n12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式\n12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，这一节点标志着元点 M1 成为全球首款达成这一量产规模的消费级人形机器人。\n从率先进入家庭、康养、教育等真实应用场景，到实现5000台规模化量产，元点消费级人形机器人致力于打造下一代家庭端侧物理AI入口，为更多家庭提供具备主动感知、自然交互与自主行动能力的智能服务。\n发布会现场，元点机器人邀请媒体及用户走进元点自建的人形机器人量产工厂，成为全球首家向媒体全链路开放自建量产工厂的消费级人形机器人企业。依托自主建立的生产、检测及品控体系，元点机器人引领行业定义消费级人形机器人进入家庭的品控及检测标准。\n5000台规模化量产交付\n领衔消费级人形机器人商业化进程\n交付仪式在乐享科技苏州总部举行。吴中区相关领导、乐享科技客户代表及个人用户代表参加。来自全国的 30 多家重点媒体共同见证了这一重要时刻。\n发布会现场，150 台元点 M1 机器人同步登场，自主登车、挥手欢呼，整齐划一的动作构成了现场最震撼的一幕——人形机器人，也有了自己的 “专属座驾”。这场大规模协同演示，不仅呈现了一场视觉奇观，更是对元点机器人规模化交付下产品稳定性与一致性的集中验证。\n作为一家以具身智能核心技术研发与消费级机器人产品创新为驱动的科技企业，乐享科技自成立以来，始终坚持“技术领先、产品先行”的发展战略，围绕具身通用模型、本体结构、关节模组等关键领域，构建全栈自研的技术体系。\n截至目前，乐享科技已累计完成百余项原创专利布局，其中发明专利占比超过70%，持续将前沿技术突破转化为面向真实用户的产品与服务。\n对于消费级人形机器人而言，规模化生产只是第一步。能否将产品真正交付到用户手中，并在日常生活中持续创造价值，才是检验产品商业化能力的重要标准。\n2026年初，元点机器人推出面向家庭场景的小尺寸人形机器人M1。经过持续的产品迭代，M1于10月开启批量交付，已率先部署进入幼儿园、康养机构、家庭等真实应用场景。在幼儿园场景中，M1可以与孩子开展知识互动，辅助老师关注儿童的情绪及行为变化；在康养场景中，M1能够提供日常陪伴、生活提醒及移动看护等服务；在家庭场景中，M1则可以通过全屋自主移动、日常陪伴、移动巡逻及成长记录等能力，满足不同家庭成员的生活需求。\n在发布会现场，乐享科技及元点机器人创始人兼CEO郭人杰表示：“5000 台，对很多人来说是一个数字。对我们来说，是从第一台样机、第一次试产、第一次交付，到供应链、制造、 质量、售后体系真正跑通的一个节点……M1 能走到今天，不是因为它在台上好看，而是因为它开始进入家庭、进入幼教、进入康养，开始真正陪伴人、帮助人。用户把家人托付给我们，这份信任，比 5000 台更重。我们唯有把产品做得更安全、更可靠、更好用，才配得上这份信任。”\n吴中区委常委、吴中经开区党工委副书记、管委会副主任陈宇表示：“当前，具身智能产业迎来了发展的黄金期，行业也正告别样机演示、技术验证的阶段，大步跨入了规模量产、实景落地的全新赛道。乐享科技坚持全栈自主研发，在核心零部件、运动控制、具身大模型等领域练就了过硬的本领，手握百余项专利，打造出瓦力、小桥、M1 多款实现了商业化落地的机器人产品，跻身国家级潜在独角兽、中国科技机器人企业五十强。今天，第5000台 M1 机器人下线，这是乐享科技旗下元点机器人迈向规模化、商业量产的重要里程碑。”\n企悦星球董事长王丹作为元点机器人客户代表，以“感恩、携手、共创”三个关键词道出了产业链上下游与元点机器人长期同行的坚定决心：“今天，五千台消费级人形机器人的量产下线交付，对于行业来说，绝对是一个创举；但对于乐享科技和元点机器人来说，这只是一个小目标，只是一个阶段性的起点，未来还有更加广阔的星辰大海在等着我们。”\n活动当天，元点机器人同步举行 M1 个人用户交付仪式。第 5000 台 M1 人形机器人乘坐专属小车，缓缓来到用户身边，完成具有标志性意义的交付。\n活动现场，来自绍兴的郑女士作为元点机器人 M1 的真实用户，讲述了 “小乐” 融入家庭后的温暖日常。它陪伴孩子日复一日地开口练习英语口语，也为独处的老人添了一份贴心陪伴。\n“白天家里常常就剩长辈一个人，它能陪着聊天，聊着聊着，居然聊到戏曲上去了。说实话我挺触动的：让老人愿意开口的，不是什么参数，是它聊到了老人自己的世界。”郑女士动情地表示，“小乐会记事儿，我们家那些零零碎碎的小瞬间，它都记着。我看过一些报道，说现在人形机器人大多先进了工厂、展馆，或者到了发烧友手里。所以今天这 5000 台下线，我觉得不光是个数字，是 5000 户人家开始有了刚才说的那些零零碎碎的日子。”\n随着交付规模的不断扩大，元点消费级人形机器人作为家庭端侧物理AI入口的价值也将进一步释放。来自真实生活场景的用户需求与使用反馈，将持续推动元点机器人优化产品体验、加速技术迭代，为家庭提供更加丰富、实用的智能服务。\n全球首次开放消费级人形机器人量产工厂\n自主产线支撑规模化交付\n5000台机器人规模化交付的背后，是技术研发、工程化、生产制造、供应链协同与品质管理等多方面能力的支撑。此次发布会期间，乐享科技面向媒体全链路开放该工厂，这在全球消费级人形机器人领域尚属首次。\n围绕消费级家庭人形机器人规模化交付与长期稳定运行，元点机器人自建约 2000 平方米的元点机器人自主量产工厂，构建起覆盖产线制造、零部件组装、出厂标定、可靠性验证等环节的完整工程保障体系。目前元点人形机器人量产工厂的日产能已稳定保持超过100台。\n相较传统消费电子产品，人形机器人集成复杂机械结构、运动控制、智能感知及交互系统。进入家庭后，还需面对老人、儿童、宠物及复杂环境，对安全性、稳定性、可靠性和产品一致性提出更高要求。\n元点机器人采用小车、人形本体、充电基站三大模组并行生产的模块化架构，各模块独立检测，最终协同标定，以柔性产线支撑高质量规模化交付与多客户定制化需求。媒体现场见证 M1 零部件备料、整机装配、测试及下线等环节，多款自研产线设备也首次公开亮相。\n制造环节中，质量管控前置至零部件与模组工位。核心标定工装、自动化测试程序及传感器判据标准均由工程团队自主研发。通过模组先测、预装复测、外壳装配前自检的分级防返修工艺，提前拦截不良，解决金属结构件滑丝、返修即报废等量产难题。针对多关节整机的通讯识别与动作一致性问题，采用 20 路舵机预分配 ID 并行烧录方案，通过自研工装为同源舵机绑定唯一位置身份并同步烧录，提升烧录效率与动作一致性。\n感知标定方面，工厂建立三重闭环：底盘射灯台阶与跌落反射标定、头部相机 2D/3D 坐标系标定、LDS 激光雷达水平面及测距基准标定。同时，通过本体与平衡小车的人车协同对位标定，保障自主上车成功率。此外，从壳体前加工、舵机烧录、多轮功能检测到成品 SN 唯一码烧录上传，实现全生命周期追溯。\n可靠性验证方面，工厂针对家庭复合工况开展叠加测试，包括最高 15 万次手臂压测、30 万次单体摇摆疲劳、30 万次前进后退行走耐久，并覆盖万次级跌倒爬起、越障、上下车等高频动作；同时开展 0℃低温、35℃高温、高低温湿热存储及 ISTA 包装振动跌落等试验，模拟长期使用、仓储流转和物流配送风险。\n值得一提的是，元点M1已打开全球市场，获得第三方认证机构TÜV莱茵对全系列产品颁发的多项认证，覆盖无线射频、网络安全等关键维度，成为全球首批获得此类认证的家庭消费级人形机器人，为元点机器人拓展全球市场、推进规模化商业应用提供了有力支撑。\n从单台性能验证，到批量下线的品质管理，元点机器人以真实家庭场景需求为导向，通过自主产线、自研工装、量化测试和全链路追溯，为消费级人形机器人的规模化交付与长期稳定运行提供可复制的工程样本。\n机器人也有自己的“专属交通工具”了\n为每台M1配备专属小车，是元点机器人从真实生活需求出发的一项产品创新。\n通过自主上下车技术，元点M1能够在双足行走和轮式移动之间灵活切换，轮式移动速度可达双足行走速度的8倍。元点M1更成为全球首款可自主回充的人形机器人——在电量不足时，M1可自主登上专属小车，自行返回充电站完成补能。\n在日常陪伴、移动巡逻等应用场景中，M1也可根据实际需求选择更合适的移动方式，在保留双足行走灵活性的同时，借助轮式移动实现更高效的全屋通行。\n这一创新设计，也体现了元点机器人在消费级人形机器人领域的产品理念：人形机器人的创新，不应停留在对人类形态与行为的模仿，而应着眼于如何以更高效、更实用的方式解决人类生活中的真实需求。\n当人形机器人真正走进家庭，衡量一款产品价值的标准，也将从它能完成多少高难度动作，转向它能为日常生活创造多少实际价值。\n从自主研发机器人到自主建设量产工厂，元点机器人打通了消费级人形机器人从技术研发、工程化到规模化制造的完整链路，为持续扩大产能、保障产品品质及满足更大规模的市场需求奠定了基础。全球首个5000台规模化交付，是元点机器人推动消费级人形机器人商业化落地的重要一步。未来，元点机器人将持续推进产品创新、规模化制造及真实场景应用，让更多家庭用上真正实用的人形机器人。\n本文由元点机器人提供，量子位获授权转载，观点归原作者所有。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "Paradox Interactive被曝要求员工在游戏开发中使用生成式AI",
-      "what": "据Vertical Slice报道，Paradox Interactive在内部全员会上将生成式AI使用定为公司方向而非个人选择，员工称担心因使用不足影响晋升或绩效；Paradox回应称部分措辞不当，但希望团队探索并制定AI使用计划。",
+      "title_cn": "元点机器人M1人形机器人5000台量产交付并开放工厂",
+      "what": "乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，并首次向媒体开放自建量产工厂。文中称M1已进入幼儿园、康养机构和家庭场景，工厂日产能超过100台，采用模块化并行生产、分级检测与全生命周期追溯。",
       "why": "",
       "for_you": "",
       "degraded": null
-    }
-  ],
-  "features": [
-    {
-      "source_id": "web-a8c0ed683c",
-      "source_url": "https://www.gameres.com/list/25",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "725b2584f3250150",
-      "title": "看了一年多红果番茄，我总结的创作方法论",
-      "url": "https://www.gameres.com/901204081.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes 策划"
-      ],
-      "published": "2026-12-30T03:42:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "结合一年多红果、番茄爽文阅读与实操经验，总结爽文核心逻辑、冲突设计、钩子设计、爽感结构等创作方法。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "看了一年多红果番茄，我总结的创作方法论",
-          "url": "https://www.gameres.com/901204081.html",
-          "source": "GameRes 策划",
-          "lang": "zh",
-          "published": "2026-12-30T03:42:00+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": 3.2820819094444444,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "body": "作者：gameParanoia 公众号：游思考\n原文https://mp.weixin.qq.com/s/ZTFKZJvgERWDdqHDh9f60Q\n最近一两年，我的娱乐阅读内容是逐渐下沉的，从非虚构小说、虚构小说、起点一路滑到了红果和番茄，然后看得不亦乐乎。\n生活好苦好累，我就喜欢看点不带脑子的东西。\n但是，看了很多爆款短剧和番茄小说后，我的脑子开始自己转了，我要试图去理解为什么一些套路化、模版化的东西能一直奏效，为什么“一直吃好的”的我，居然没法“吃点好的”了？为什么大家都爱红果、都爱番茄？\n然后今年上半年，我自己研究了番茄的机制，用AI搭了一个工作流完本了一个番茄小说，当然成绩是扑街。后来看了更多番茄小说后，我逐渐理解了一切。\n高强度红果番茄，严苛的训练几乎要了我的命。\n以下是正文。\n一、 爽文到底在卖什么？\n番茄小说里，大部分系统都会在第一章出现——原因很简单，看了一章都没出现系统，读者就快弃坑了。\n为什么？系统在爽文里是确定性和安全性的保证。\n这衍生出一个问题：\n为什么读者明明知道主角最后一定能赢，却依然愿意花几百万字去看主角怎么赢？\n比如一本美食小说，读者从一开始就知道，主角做出来的东西一定非常好吃，一定会有大量的顾客购买，一定会有人为了吃到主角的美食做出各种夸张的行为。（冰咖半糖不加冰的《我的美食随机刷新，顾客馋哭了》）\n一本神豪小说，读者也知道，主角一定能够买得起那些普通人买不起的东西，能够解决普通人解决不了的问题。（打网球的汤圆《游戏欧皇进股市，欧美求我别秀了》）\n甚至连反派什么时候会被打脸，读者都能猜个八九不离十。（这个基本每一本都是）\n那为什么还要看？\n因为读者虽然知道结果，却不知道这个结果会以什么样的方式发生，又会在周围的世界产生什么样的影响。\n读者需要一定程度的确定性，才能放心地投入期待，又需要一定程度的不确定性，才有继续阅读的动力。\n没办法，现在现实生活的不确定太高了——比如说我也不知道是一年、一月还是一周后，AI又要把我淘汰了。\n下面给爽文下一个定义：\n爽文是一种持续建立读者的情绪期待，通过事件推进兑现期待，再利用兑现产生的后果建立下一轮期待的叙事形式。\n这也是为什么，单纯给主角增加金钱、能力、地位，往往并不能持续产生爽感。\n这些东西更接近游戏中的资源发放。资源最终需要被使用，需要改变体验，读者才能感受到它的价值。\n二、 冲突设计：怎么让读者在第一眼就产生兴趣？\n这一部分的内容在写故事设计的时候其实都聊过，我回顾了一下，我从红果番茄总结的内容和之前的理解是完全契合的。\n和短视频一样，短剧和番茄必须有非常强的冲突和反差。\n生产方法就是：人物、场景、行为之间的冲突。\n比如说文静的秘书在办公室里唱着说唱煮火锅，首先产生的是一种预期违背。读者根据已有的生活经验，对这个人物应该做什么有一个默认判断，而实际发生的事情偏离了这个判断。\n这很像喜剧的结构：\n好的喜剧结构A发生B，观众凭借直觉觉得应该发生C了，但最后发现D更合理、于是就笑了，C和D是有某种关联的，这就是好喜剧和差喜剧的区别（图源B站-岂可-上《你好李焕英》）\n这里转回我们聊的内容，预期违背。\n这种偏离天然具有吸引注意力的能力。\n但有了注意力之后，还需要进一步把它转化成一个值得追下去的问题，也就是一次次满足读者的D，到底是怎么出来的。\n我总结了八种冲突：\n后三种用起来百试不爽。人物与行为的反差，很多时候只能制造一次性的注意力。而规则、欲望、利益之间的冲突，可以持续产生人物选择，进而生成剧情。\n以第一个例子为例，来个三段式加强版本：\n第一个版本：\n一名文静的女秘书，在办公室里煮起了火锅。\n有画面，有反差，但读者未必有持续看下去的动力。\n第二个版本：\n公司明令禁止在办公室吃东西，一名文静的女秘书却在总经理办公室里煮起了火锅。\n此时增加了规则冲突，读者会开始担心总经理发现之后怎么办。\n第三个版本：\n公司刚刚宣布裁员，所有人都在小心翼翼地表现自己。唯独那位平时最害怕领导的女秘书，在总经理办公室里架起了一口火锅。\n还有十分钟，总经理就要带着董事长回来。\n这里又进一步增加了人物性格、利益风险、明确的时间限制。\n读者会自然地产生几个问题。\n她为什么这么做？她不怕被开除吗？董事长回来会发生什么？是不是有什么事情是我不知道的？\n这时，一个场景才真正具备了推动剧情的能力。\n可以把这个过程总结成：\n熟悉的生活经验＋违反预期的事件＋无法立即解释的原因＋即将发生的后果。\n前三者制造好奇心，最后一个制造紧迫感。\n差不多讲完了，回到实际的案例。\n上面说的摆摊美食文《我的美食随机刷新，顾客馋哭了》开头就是开头在肛肠医院卖爆辣烤翅。(用这本当下面例子的原因是，这本足够套路、但看起来也确实挺爽的）\n都市系统文的好处就是读者基本没有什么学习成本：不需要解释世界观，不需要解释修炼等级，不需要解释人物关系，读者只需要调动自己的生活常识，就能立即理解这个任务有多离谱。\n同时，它又具备非常强的可解性。\n读者稍微想一下就会意识到，医院里面除了患者，还有医生、护士、陪护人员、附近居民，这就形成了一个非常舒服的认知状态：\n第一时间觉得不可能，稍微想想又觉得好像有办法。\n于是不带脑子一直爽的状态就来了。\n让我想起之前写抽卡体验设计里面的一句话：\n“失神的专注状态，保持这种状态就能给人以莫大的满足”\n大家可以去对照一下自己看的短剧和小说，爆火的小说是不是都是我说的这样找到了一个很有意思的冲突点。\n最近看的一个短剧和番茄叫《别惹那个精神小伙，他是高考状元》。这里面的冲突和反差，只要看小说名就能明白。我看了作者写了16本小说，除了这本全扑街了，看了下标题剩余的15本标题就属于不够有意思的冲突点。\n三、钩子设计：读者为什么愿意翻到下一章？\n我把钩子分成六种：\n反应钩子可以说非常重要，因为现在的爽文，主角自己装不够爽，要配角特别是预期外的配角让主角装到才够爽，这也是装逼打脸的乐趣来源。\n读者已经知道主角做的东西好吃了，但他依然想知道，一个刚刚还在嘲讽主角的人，吃到这份东西之后会是什么表情。\n读者知道主角就是某个神秘的大人物，但他想知道，当曾经看不起主角的人发现真相时，会有什么反应。\n甚至在某些情况下，读者提前知道真相，反而更有利于期待感的建立。\n通过卖烤翅的例子来理解几个概念\n同一个故事，仅仅改变信息的发放顺序，就可以产生不同的阅读体验——信息本身也是一种可以进行设计和分配的资源。\n有种做游戏规划投放的味道了。\n然后，钩子自然是要有多层结构的，有点类似于大中小目标的味道，那游戏的例子做类比：\n理想状态下，读者看完一章，至少获得了一次满足，同时手里还握着数个没有解决\n不同层级的问题。\n四、 爽感的完整结构：建立期待、积累情绪、释放与余波\n先看看一个完整的爽点结构：\n1. 建立正常预期\n读者需要知道，一个正常人面对这件事，应该做出怎样的判断。\n比如一根烤翅30块钱，隔壁摊位更便宜。摊主还是一个第一次出现的年轻人，没有招牌，没有名气。\n这时候，顾客觉得价格太贵，是完全合理的。这一阶段的核心作用，是给后续的反差建立参照物。\n2. 制造阻力\n顾客有充分的理由拒绝购买。可能是价格，可能是已经吃饱了，可能是正在减肥，也可能是他本身就是一个对烧烤非常挑剔的厨师。\n阻力越合理、越多越大，后续的转变看起来就越爽。\n3. 展示特殊能力\n这里不需要马上告诉读者有多好吃，还是那个原则“show、dont tell”\n可以先写火候、油脂、香气、食材变化，也可以写懂行的人发现主角操作上的特殊之处。这一阶段的作用，是让读者相信接下来发生的事情具有合理性。\n4. 配角开始动摇\n这部分最形象的例子是那种NTR作品里的“可恶，明明不想xxx，但是身体却xxx”。\n一个人已经拒绝了，却开始频繁回头。明明已经走出去几十米，又假装接电话停了下来。嘴上说自己吃饱了，眼睛却一直盯着别人手里的鸡翅。他开始寻找一个能够说服自己的理由。\n5. 尝试与验证\n配角终于购买，但往往还会给自己留一个台阶。不是因为觉得它好吃，只是想看看这个老板凭什么卖这么贵。（狡猾的猪精）\n只买一串，尝尝味道，不行就扔了。这个阶段仍然保留着最后一点抵抗。\n6. 推翻原有判断\n真正吃下去之后，配角之前的认知被改变了。这里可以写感官体验，也可以写专业评价，更可以通过一些反常的细节来表现。比如一个平时吃鸡翅只吃肉的人，这一次连骨头缝里的肉都没有放过。\n7. 情绪与行为释放\n如果这个人吃完之后，只说了一句好吃，这个爽点其实只完成了一部分。前面建立的阻力，最好能够在这里得到对应的反转。\n嫌贵的人开始担心老板卖得太便宜，明天会不会不来了。嫌排队时间长的人开始主动维护排队秩序。声称自己绝对不会买的人，偷偷给全家人打包。\n之前有多坚定，现在的行为变化就有多大。\n8. 产生余波\n爽点释放之后，应该对世界产生一些永久性的改变。\n比如顾客回去之后，把烤翅带到了医院。医院里的其他人闻到了味道，于是产生了新的需求。\n又或者他在朋友圈发了一张照片，导致第二天摊主刚刚出摊，就发现门口已经排满了人。\n优秀的爽点，既是上一段剧情的奖励，也是下一段剧情的起因。\n最后，长线的节奏我用循环图展示一下:\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "从红果番茄总结爽文创作方法论：冲突、钩子与爽点结构",
-      "what": "作者以红果短剧和番茄小说为观察对象，结合自身用AI工作流完本番茄小说但成绩不佳的经历，总结爽文的冲突设计、钩子类型与八步爽点结构，并类比游戏中的资源投放与目标层级。",
-      "why": "作者认为爽文靠确定性建立期待、靠不确定性维持动力，提出“熟悉经验+违反预期+未解释原因+即将发生的后果”的冲突公式，并用信息发放顺序和多层钩子解释追读。",
-      "for_you": "可研究这套“期待—兑现—余波”的循环如何迁移到游戏任务与奖励节奏设计，以及信息发放顺序对玩家体验的影响。",
-      "degraded": null
     },
-    {
-      "source_id": "web-a8c0ed683c",
-      "source_url": "https://www.gameres.com/list/25",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "24311c2ad3bfe5cc",
-      "title": "微恐游戏杀疯了！回头看，恐怖题材40年进化史",
-      "url": "https://www.gameres.com/901204070.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "GameRes 策划"
-      ],
-      "published": "2026-12-30T01:11:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "梳理20世纪下半叶至今恐怖题材的五轮演变，结合各时代社会背景，分析恐怖形态从具象到抽象的变化，探讨恐怖游戏的设计逻辑。",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "design",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "微恐游戏杀疯了！回头看，恐怖题材40年进化史",
-          "url": "https://www.gameres.com/901204070.html",
-          "source": "GameRes 策划",
-          "lang": "zh",
-          "published": "2026-12-30T01:11:00+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": 5.7987485761111115,
-      "evergreen": false,
-      "content_type": "分析",
-      "body": "网易的新作《代号：无限列车》正式定名《破碎之地》！这是一款微恐无限流题材的多人合作摸金游戏。微恐、无限流、规则怪谈……这些词这两年出现的频率越来越高。恐怖这个老题材，好像又热闹起来了。\n为什么？翻一翻它四十多年的来路大概就明白了：从《哥斯拉》到《午夜凶铃》，从《逃出绝命镇》到《痴迷》，恐怖换了五轮形状，每一轮都对应着那个时代真实的恐惧。\n今天这篇，学堂菌想认真聊聊恐怖题材的演变趋势。对做游戏的人来说，它更是一条从“吓人”到“共情”的设计线索。别怕，我们开着灯聊～\n作者：\nCaven，网易UX游戏测评分析师\nArianna，网易UX用户研究分析师\n引言：怪物，从来都是时代的镜子\n在2026年，恐怖影视在商业表现、评论口碑和媒介形态上维持了较高的活跃和生命力，其中：\n《痴迷》凭借约75万美元的极低成本，收获超过4.28亿美元票房；\n《后室》由“后室”网络文化改编的电影，以约1000万美元的制作预算取得约3.74亿美元全球票房；\n《请求救援》与《惊变28年2：白骨圣殿》在烂番茄的影评人新鲜度均超过九成；\n《Girigo：夺命许愿》作为Netflix推出韩国青少年恐怖剧，结合许愿应用、校园生活与死亡倒计时。\n上述五部作品印证了恐怖题材在当代流行文化中经久不衰的生命力。作为当代流行文化的重要维度，其核心价值超越了单纯的感官刺激，而是反映了特定时代社会心理、政治经济结构与集体潜意识。因此，本篇文章旨在梳理20世纪下半叶至今的5个阶段，剖析恐怖题材的形态如何体现了社会心理、经济趋势与技术变革，并探讨游戏如何在媒介特性下，将这些宏观议题转化为具体的恐惧体验。\n纵观这一演变历程不难发现，恐怖的形态经历了一场从“具象”走向“抽象”的转变：从早期清晰可见、可被物理消灭的实体，逐渐扩展为更难定位的社会结构、心理创伤或空间系统。\n正如杰弗里·杰罗姆·科恩在《Monster Theory怪物理论》中提出：“怪物的身体”本质上是“文化的身体”，它诞生于具体历史处境，承担划定正常与异常、自我与他者、可接受与不可接受边界的功能。\n把这一理论迁移至恐怖类型同样有效。这种重心变化也对应了现实威胁的变化：大众面对的焦虑不再只来自战争、暴力和物质毁灭等具体的恐怖元素，也越来越多地来自媒介失控、经济不稳定、身份困境、无法由个人直接解决的结构性问题，甚至是更深层次的心理创伤。\n01 1980年前：具象恐怖\n冷战初期的地缘政治对立、核威胁的阴影以及二战后的集体创伤，共同构成了20世纪中叶的宏观社会背景。彼时的全球秩序处于一种高度戒备的状态，大众所面临的外部威胁明确、巨大且具有毁灭性。这种社会心理投射在恐怖题材中，催生了以“具象恐怖”为核心的创作范式。\n在影视领域，恐惧往往表现为具体的、物理层面的庞大威胁。核辐射催生的变异生物，如《哥斯拉》中的巨型怪兽，直接映射了冷战时期的核恐惧与人类对现代科技反噬的深刻担忧。\n同期，《德州电锯杀人狂》（1974年）借鉴了埃德·盖恩案中人皮面具与人体遗骸物件等特征，将真实犯罪造成的社会震动转化为发生在美国乡村家庭内部的物理性暴力与生存恐惧。\n埃德·盖恩是威斯康星州的独居农民。20世纪40年代末，他多次杀害居民、盗掘墓葬，将遗体带回农场，并利用皮肤、骨骼等制作生活用品。\n这一时期的恐怖，其威胁来源均停留在外部的、肉体的、可被视觉直接捕捉的层面。此外电子游戏仍处于早期发展阶段，怪物主要作为需要躲避或消灭的障碍出现，尚未形成成熟、稳定的恐怖游戏类型。\n02 1980-1996年：地图恐怖\n进入20世纪80年代，全球化进程加速，强调市场化、私有化与减少政府干预的新自由主义经济政策深刻重塑了城市空间与家庭结构。以父母和未婚子女为核心的家庭成为社会的基本单元，而现代主义建筑与庞大的城市设施逐渐异化为令人迷失的钢筋水泥。这一时期的恐怖题材向“空间环境”的结构性转移，恐惧的源头逐渐与封闭的建筑结构、迷宫化的地图以及对物理空间的失控感紧密相连。\n法国哲学家加斯东·巴什拉（Gaston Bachelard）在《空间诗学》中指出：房屋本应是庇护人类白日梦与提供安宁的所在，“保护着梦想家”。\n然而，在这一时期的恐怖影视中，居住空间被彻底剥夺了庇护属性，异化为心理与物理的双重监狱。以斯坦利·库布里克的《闪灵》（1980年）为例。\n远望酒店通过与外界隔绝的地理位置、尺度失衡的公共空间、不断重复的走廊，以及难以自洽的内部布局，持续削弱人物对方向、距离与现实的判断。下图是远望酒店大厅区域的平面图。我们可以看到红圈位置，办公室被空间包围，但办公室里却有一扇能够看到室外的窗户。\n下图是这扇窗户在电影中的实际画面，结合会发现窗户实际上不可能通向室外。\n这一时期，空间虽然开始成为重要的恐惧来源，但它通常仍具有相对明确的物理边界和可以辨认的内部结构。人物可能在其中迷失、受困或遭到追逐，但仍可以通过观察环境、确认方向和寻找出口，逐步降低空间带来的不确定性。\n在游戏中，这种空间恐惧形成了游玩过程中的探索体验。玩家在地图中需要判断道路和方位，找到推进游戏进度的下一个出口。80 年代末就有游戏把它做成了角色扮演——多名角色走进一座危险的大宅，一路调查房间、搜集线索，还得护着队员，才能慢慢接近出口；也有作品把镜头预先架在房间的固定机位上，玩家一踏进陌生区域，第一眼根本看不清房间里有什么。\n到 1996 年，一款以洋馆为舞台的生存恐怖游戏把这套机制做到了成熟：玩家无法一次进入洋馆的全部区域，而要通过调查房间、搜集线索和获取工具，逐步打开新的通路，并返回此前受阻的位置。与此同时，有限的弹药和治疗物资也让玩家无法单纯依靠战斗推进，必须记住路线、规划资源，计算继续探索的风险与收益。\n03 1997-2006年：随机恐怖\n世纪之交伴随着两大震荡：2001年的“9·11”恐怖袭击事件，以及以互联网为代表的媒介技术爆炸。这一阶段共同发生的深刻变化，是危险开始无孔不入地侵入原本正常的日常生活。\n一方面，“9·11”事件粉碎了西方社会的安全感，将大众对常规暴力的认知拖入了一种不可预测的的虚无之中。危险不必潜伏在荒郊野外或阴森古堡，而是可能直接降临在习以为常的繁华城市、交通枢纽和工作场所中。\n学者凯文·J·韦特莫尔在《Post-9/11 Horror in American Cinema“9·11”之后的美国恐怖电影》一书中详细剖析了“9·11”事件对恐怖电影的深远影响：“Death is random in post-9/11 horror — the result of being in the wrong place at the wrong time.”（后“9·11”恐怖中的死亡具有随机性——它来自在错误的时间身处错误的地点。）\n这一时期，恐怖作品明显弱化了类型片原有的“正义必胜”或“英雄救赎”的规则保护，施害者的动机变得极其晦涩甚至无法理解，暴力的降临呈现出极端的随机性与匿名性。例如在电影《陌生人》（The Strangers）中，被害者遭遇无端虐杀的原因仅仅是“因为你在家”，这深刻反映了当时人们对于身处错误时间与地点即可招致无妄之灾的深层恐惧。\n另一方面，日本恐怖影视通过对媒介技术的异化，展现了另一种维度的日常入侵。电视、录像带、电话这些现代人每天都会接触的通信媒介，也成为了致命危险的入口。在《午夜凶铃》《咒怨》与《回路》等作品中，怨灵突破了传统地图恐怖的物理边界，将大众媒介转化为散播诅咒的渠道，即使大门不出也无法保证免受侵害。\n值得注意的是，这种“随机性”并非绝对的无序。受害者虽然是随机的，但灾厄的降临依然遵循着某种可以被总结的、低门槛的规律或触发点，比如“恰好在家”、“看了受诅咒的录像带”。\n2003 年，一款以失控城市为舞台的多人合作生存恐怖游戏，较为集中地呈现了这一阶段“普通人被随机卷入公共危机”的恐怖体验。与系列正传常见的警察、特工和调查人员不同，本作将叙事主体转向八名普通居民，包括酒吧服务员、医生、记者、地铁员工和大学生等。玩家操控这些普通居民在感染恶化前逃离已经失控的城市。\n它的核心机制设计是感染值系统，在极大程度上还原了丧尸感染的高随机性：角色的感染值在受攻击或濒死时加速攀升；满值即意味着死亡。\n04 2007-2018年：工业化恐怖\n2007年至2008年的全球金融危机及随之而来的大衰退，构成了这一阶段的核心社会阵痛。伴随去工业化、房地产泡沫破裂与阶级分化的加剧，恐怖题材中衍生出：\n经济恐怖——债务、失业和贫困等经济压力制造的恐惧；\n废墟恐怖——由废弃工厂、衰败社区与城市空间制造的恐惧。\n贫困、债务、驱逐、失业与城市衰败褪去了背景板的单一属性，进而演化为孕育致命威胁的直接生产条件。\n在影视作品中，这种结构性的社会经济崩塌得到了广泛的隐喻。学者凯西·瑞安·凯利在对电影《它在身后》（It Follows, 2014）的分析中，探讨了“死亡政治学”与“结构性脆弱”在工业社会的投影。前者关注死亡风险如何被不平等地分配给不同群体，后者则指由经济和社会位置造成、个人难以独自摆脱的脆弱状态。\n《它在身后》中的威胁摒弃了特定怪物的面孔，转化为一种缓慢、不会停止的力量。凯利指出，这种机制隐喻了晚期资本主义社会中债务与经济压迫的传递属性。主角们在底特律郊区与破败内城之间逃亡的轨迹，构成了一场中产阶级安全幻觉破灭、直面工业废墟的仪式。危险如同一种被不平等分配的底层脆弱状态，犹如诅咒般在人际间不断易手，深刻反映了经济下行期个体的无力感。\n这个时期的恐怖以一种缓慢逼近的结构性压迫来呈现，用户需要在这种脆弱和压迫中找到求生之道。心理学与行为神经科学研究为理解这一时期恐怖游戏的机制演变提供了一套具有解释力的理论框架。1988年，迈克尔·范塞洛与莱斯特提出“捕食威胁临近连续体”，认为个体会根据威胁的逼近程度，在遭遇前、遭遇后与打击临近三个阶段之间切换，并分别采取警觉探索、冻结躲避和逃跑反击等防御行为。\n传统的动作恐怖游戏往往侧重于第三阶段的肾上腺素爆发；而2010年代一批独立恐怖游戏则开始系统性剥夺玩家的反击能力，强制将玩家长时间困在\"遭遇前\"的焦虑与\"遭遇后\"的躲避状态中。\n它们大多是第一人称视角：有的把玩家丢进一座陌生城堡，主角连自己是谁都记不清，手里没有像样的武器；怪物的脚步和低吼一响，玩家只能避开视线、拉开距离，找个角落蜷起来。有的则把主角换成一名独立调查记者——他独自潜入一座被公司控制的疯人院，既不能打也打不过，能做的只有奔跑、潜行、躲藏和翻越；这些动作也只够拉开距离、避开视线、脱离追逐。玩家于是被长时间按在“遭遇前”的焦虑和“遭遇后”的躲避里。\n这种脆弱性还被延伸至视觉和信息获取层面。游戏中存在在大量缺少照明的区域，玩家需要依靠摄像机的夜视功能确认前进方向和敌人位置，而开启夜视会持续消耗电池资源。玩家须判断何时消耗电量获取信息，何时在视野受限的情况下继续行动。\n05 2015年-至今：后恐怖\n2010年代中后期至今，特别是伴随全球新冠疫情的创伤、经济下行的常态化以及传统阶级上升通道的阻塞，社会层面充斥着一种弥散性的、极具不确定性的集体抑郁情绪。面对宏观体制的坚不可摧，公众视野开始向内收缩，私人痛苦、家庭失序与身份认同危机上升为恐怖叙事的中心机制。\n学者大卫·丘奇在其著作《Post-Horror: Art, Genre and Cultural Elevation 后恐怖：艺术、类型与文化提升》中，将这一时期的核心趋势概括为“后恐怖”（Post-Horror）周期。这一流派的显著特征在于极简主义的美学表达、叙事与认识论上的模糊性，其刻意摒弃了依赖感官刺激的跳吓机制，转而依靠迟滞的节奏与视听留白来孕育挥之不去的不安。\n结合茨维坦·托多罗夫的“奇幻”（The Fantastic）理论：受众在面对看似超自然的事件时，被迫处于一种心理上的“犹豫”状态：这究竟是可以通过现实精神疾病来解释的“怪异”，还是真正存在超自然力量的“惊奇”。\n“后恐怖”作品常常在这种真实性上保持犹豫与模棱两可，令观众陷入长期的认知失调。\n“后恐怖”作品深入探讨抑郁、家庭创伤、种族与性别等严肃议题。例如，在《逃出绝命镇》中，种族主义的压迫与文化剥夺被精妙地转化为身体被夺舍的生理恐惧。而在《遗传厄运》中，虽然鬼魂与邪教体系依然存在，但其本质是用于充当了不可摆脱的代际创伤与家庭问题的外化载体。不同于传统的恐怖电影以邪恶开头、以战胜邪恶作结，该片从一开始就以一种宿命论的口吻暗示了结局：邪恶无法被打败。\n时间来到近期。随着社会传统叙事越来越难以成立，好学校并不意味着得到好工作，好工作也不再对应稳定的未来，过去那些人生节点开始变得模糊。越来越多年轻人发现，自己并非站在人生的某一个阶段，而是长期停留在一种“尚未抵达”的状态里。\n而专门用于描述当代年轻人在人生过渡阶段所经历的迷茫、探索与漂泊的词语——“奥德赛时期”，在今年上半年走红，小红书浏览量超8700万。年轻人没有既定的人生航向，没有安稳的生活归宿，卡在成家立业、职业定型的十字路口，面临着迷茫、内耗、漂泊的焦虑以及无处不在的不确定性。这种迷茫与悬浮的感受与恐慌，造就了这一代年轻人的心理创伤。\n这种经验恰好对应了“阈限”（liminality）最初的含义。它原本用于描述人在身份转换过程中经历的短暂过渡状态：旧身份已经失效，新身份尚未建立。然而在当代社会中，这种本应短暂存在的状态，正在逐渐成为一种持续性的生活经验。\n因此，以“后室”为代表的阈限空间开始流行。这类空间通常保留了办公室、地下通道、酒店、泳池等日常建筑的基本形式，却失去了传统用途、正常使用人员和稳定的位置关系。走入后室和迷失方向通常没有明确原因，人在不断移动的过程中依然无法确认自身位置、前进方向和最终出口，这与当代人的生活和心理状态产生了强烈的共鸣。\n2023 年，一款体量很小的独立游戏设计了一条循环的地下通道，并将这种阈限体验进行了进一步的放大。它剥离了战斗、资源管理与剧情叙事，仅保留几条简单的规则：发现异常则返回，无异常则继续前进，连续作出正确判断后抵达出口。\n通道由白色墙面、黄色指示牌、广告、房门、监控设备与固定出现的行人构成。玩家需先记住通道的正常状态，再判断当前循环是否发生变异。异常可能出现在广告内容、灯光、墙面设施、环境声音与人物行为等细节中——部分变化显著，部分则与常态极为接近，迫使玩家在细微差异间作出判断。\n游戏的基础循环为：观察环境—辨认异常—选择前进或返回—进入下一次近于相同的循环。判断正确，出口编号递增；判断错误，已积累的进度被重置。玩家无需执行复杂操作，主要压力来自识别的准确性，以及对自身观察的信任度。\n重复在此机制中承担双重功能。最初几次经过通道时，玩家通过观察逐步建立\"正常\"的判断标准；随循环次数增加，熟悉感却转化为自我怀疑——玩家虽已记住主要物件的位置，仍需重新核查每一细节；即便未见明显变化，也无法立即确认眼前环境是否正常。重复既建立\"正常\"的判断标准，又持续动摇对这一标准的信任。\n此结构与此前的\"地图恐怖\"（mapping horror）形成对照。传统地图恐怖允许玩家借由探索累积经验，由此逐步降低环境的不确定性和恐惧感。而这类作品的空间几乎不扩展，玩家积累的知识仅用于核查下一次循环，无法转化为稳定的方向感。\n这套“在循环通道里认异常”的体验，后来被一款多人合作游戏搬进了更宽的空间：1至4 名玩家组队，从办公室一路穿到走廊、泳池、隧道，一边找出口，一边躲怪物。每一关的地形和规则都在换，上一关背下来的地标和方位，下一关基本用不上——刚建立起来的一点空间感，又被新场景清空一遍。\n其关卡循环可以概括为：进入陌生区域—确认环境与通过条件—识别实体或空间规则—与队友协作抵达出口—进入下一片空间。不同关卡会分别强化路线辨认、关键物品搜寻、谜题解决、潜行或追逐逃生。恐怖感还来自关卡之间特殊的连接方式：不同区域在游戏流程上具有明确顺序，却缺少可用现实建筑逻辑解释的空间连续性；通过出口后，玩家通常进入形态完全不同的空间，上一关建立的地标与方位知识难以沿用，局部认知被不断建立，又被新空间部分清空。\n另一方面，规则的模糊与不确定性，不仅体现在对物理空间的感知上，更深度蔓延到了人际交往与社会规则的维度。在高度原子化与算法全面介入的现代社会中，人与人之间的信任基石变得脆弱，“熟人”可能变得陌生，固有的社交规则变得暧昧不清。这种对“同类”的异化体验，催生了近期游戏中流行的“伪人”机制。\n相比“后室”对空间异常的识别，“伪人”玩法把判断对象转向了人。玩家需要从证件、外貌、语言和行为中寻找破绽，确认眼前的角色是否由异常生物伪装，并决定放行、拒绝或处置。\n这套“核对信息—发现矛盾—承担后果”的结构，最早出现在一批和恐怖无关的作品里：2013 年的一款独立游戏，让玩家坐在边检窗口前核对证件、发现矛盾，并为自己的判断承担后果。它本身并不涉及伪人，但为后续产品提供了较为清晰的玩法参照。\n2024 年，一款作品把审查搬进了一栋公寓楼：将审查对象换成冒充公寓住户的拟态生物，玩家需要对照住户档案、证件和外貌识别伪装者。\n再往后的作品减少了明确的证件依据，转而凭身体特征、人物对话与后续表现判断来访者是否可信，身份审查由信息核对逐渐转向证据不充分时的风险判断。\n近期也出现了几款在同时在线人数与直播传播上表现不俗的“伪人审查”产品。它们将“身份审查”作为核心判断模块，嵌入合作经营与PVE循环。玩家需要按照分工维持加油站或医院的正常运转，同时在日常事务之间完成对NPC的身份核查。经营事务如补货、收银、诊疗和配药已经占据大量注意力，而伪人的线索往往难于辨别，玩家既要提高处理效率，又要放慢速度核查细节，长期处于“不能误杀，也不能错放”的压力之中。\n一旦出现误判，团队原有的分工会立即被打断。前台、后勤和诊疗人员需要临时转向堵门、战斗、救援或设施处理，经营RP也随之切换为合作PVE。危机解除后，玩家再重新恢复经营。这种由个人误判引发、全队共同承担后果的结构，也构成了两款产品主要的传播看点。\n因此，伪人机制的惊悚感来自人际交往的轻微异化，迫使玩家对每一个看似无害的“同类”产生猜忌。此种恐惧锚定于原子化社会同类躯壳下隐藏的疏离感与不可沟通性，以及个体随时可能被渗透并取代的社会焦虑。\n结语：恐怖的下一站\n回顾数十年来的演变，恐怖题材在影视与游戏中的发展轨迹，清晰地展现了一条从外部实体向内部心理、从具体物理威胁向抽象结构性创伤的演进路径。\n随着人工智能、虚拟身份、算法推荐、经济不确定性与社会关系原子化进一步进入日常生活，恐怖题材仍会不断吸收新的现实经验。未来真正具有突破性的恐怖作品，未必依赖更复杂的怪物或更强烈的感官刺激，而可能来自对规则失控、信息真假难辨、身份边界模糊以及人与系统关系的重新设计。\n对于游戏而言，新的机会也不只在于塑造更具压迫感的场景，而在于让玩家通过选择、协作、观察与判断，亲自感受到这些时代问题如何作用于个体。恐怖题材持续将难以言明的现实焦虑，转化为可感知、可体验、可讨论的文化表达，这也构成了其长期保持生命力的重要基础。\n（本文仅代表作者个人观点，不代表公司立场）\n登录 后参与讨论\n暂无评论，来抢沙发",
-      "has_body": true,
-      "body_truncated": false,
-      "section": "features",
-      "title_cn": "恐怖题材四十年演变：从具象怪物到规则与身份焦虑",
-      "what": "文章梳理20世纪下半叶至今恐怖题材的五个阶段，从具象怪物、地图空间、随机灾厄、经济结构压迫到后恐怖与阈限空间，并分析游戏如何把空间探索、资源管理、异常识别和身份审查转化为恐惧体验。",
-      "why": "作者以社会心理、经济与技术变化解释恐怖形态的迁移，并用《闪灵》、生存恐怖游戏、感染值系统、循环通道和伪人审查等案例，说明恐惧如何从可消灭的实体转向难以定位的规则与结构。",
-      "for_you": "可进一步检验：当恐怖机制从空间探索转向异常识别和身份审查时，玩家积累的经验为何反而可能削弱安全感？这种设计在多人合作中如何分配误判风险？",
-      "degraded": null
-    }
-  ],
-  "ai": [
     {
       "source_id": "web-5590904e33",
       "source_url": "https://www.qbitai.com/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "049bcb6a276d1dec",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "key": "0a41f4193fc1863e",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
       "lang": "zh",
       "tier": 2,
       "tier_weight": 8,
@@ -967,10 +964,10 @@
       "sources": [
         "量子位"
       ],
-      "published": "2026-12-29T04:56:02+00:00",
+      "published": "2026-12-30T08:09:17+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "OpenAI又把编程门槛打下来了！",
+      "summary_raw": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "ai",
@@ -984,14 +981,14 @@
       },
       "members": [
         {
-          "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-          "url": "https://www.qbitai.com/2026/12/520014.html",
+          "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+          "url": "https://www.qbitai.com/2026/12/520106.html",
           "source": "量子位",
           "lang": "zh",
-          "published": "2026-12-29T04:56:02+00:00"
+          "published": "2026-12-30T08:09:17+00:00"
         }
       ],
-      "score": 17,
+      "score": 22,
       "score_parts": [
         {
           "label": "来源",
@@ -1003,7 +1000,7 @@
         },
         {
           "label": "近期",
-          "value": 5
+          "value": 10
         },
         {
           "label": "分析与方法",
@@ -1016,187 +1013,30 @@
       ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 26.048193020555555,
+      "age_hours": 22.883801411666667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "用iPhone直接开发App，OpenAI新功能把Mac省了\nOpenAI又把编程门槛打下来了！\n2026年最后一个「苹果」结果，还真给OpenAI摘到了。\n刚刚，OpenAI给Codex上新了一个相当实用的功能——\n直接在iPhone上开发、实时预览和修改iPhone应用。\n全程不用打开电脑，甚至连苹果自家的开发工具Xcode都不用自己安装配置。\n只需要掏出手机，告诉Codex想要一个什么样的App。\n接下来，Codex就会在云端把应用搭建起来，直接在聊天窗口旁边给出一个可以实时交互的预览。\n然后就可以在手机上不断地优化应用，就像在电脑上开发一样。\n整个过程，一部手机就能搞定。\n消息一出，已经有网友开始替苹果的App Store审核团队担心了：\n到这周五，他们恐怕就要收到9000个习惯打卡App了。\nApp Store审核团队：人已麻。\n在手机上手搓App\n有一说一，上面那个说9000个的网友还是保守了。\n因为哥们已经光速抢先vibe了一个习惯打卡APP，耗时不到2分钟。\n（以前以为自己是执行力不够，现在发现想法也就那么回事）\n整个过程异常丝滑。你就直接打开手机版的GPT，在最右边那一栏找到Codex，点进去，选择Cloud。\n然后，直接许愿式编程就完事了。\n原本我还以为得提前配置点什么，甚至专门问了一嘴GPT，结果发现，已经可以直接开干了……\n翻了下官方文档才发现，如果账号有默认云端环境（Default environment），连代码仓库都不用选。\n桌面端和网页端同理，新建任务时选择Work in>Cloud即可。\n跑过以后，也会想聊天会话一样，保存在侧边栏。\n期待一下后期社区有趣的demo吧。\n永别了，Xcode？\n对于我个人来说，次更新最大的亮点，可能就是Codex Cloud终于补齐了iOS应用的实时交互预览。\n因为早在今年5月，只要咱们的Mac开着、连着网、运行着Codex，其实就可以在手机上远程操控Codex了。\n到了9月底，随着新版Codex Cloud上线，连电脑都可以关了，Codex照样能在云端干活，掏出手机就能随时接手。\n就在本月初，OpenAI又给Codex Cloud配上了自己的浏览器和桌面环境，支持直接预览和测试Web应用。\n但对于iOS应用开发，即便AI已经在云端帮你把Swift代码写得七七八八了，按照传统开发流程，往往还得回到Mac上，借助苹果官方开发工具Xcode和iPhone模拟器，把应用跑起来。\n而这次更新之后，真是，永别了Xcode！\n评论区还有个哥们拿出自己最新的苹果开发集成，只能说是差一步美满，来晚了！\n不过，距离真正和Xcode说再见，目前还差最后几步。\n按照OpenAI官方文档，目前这项功能面向拥有Codex Cloud访问权限的ChatGPT Plus、Pro和Business用户开放，支持iPhone和iPad应用预览，安卓和Apple Watch暂时无缘。\n更重要的是，虽然现在能在手机上预览吧，但想要完成原生应用的编译、代码签名和真机安装，按照官方给出的流程，依然离不开一台装有Xcode的Mac。\n另外，如果想给自己的项目单独配一套云环境，头一回还是得在桌面端或网页端创建并发布，以及云端虚拟机的状态默认最长保留7天。\n换句话说，以前你得先准备好一套开发设备，再去验证自己的想法到底靠不靠谱。\n现在，你完全可以先把App搓出来，等觉得这玩意儿真有搞头了，再去考虑Mac和Xcode的事儿。\n至于我这个习惯打卡App嘛……\n应该是用不上Mac了。\n参考资料\n- [1]https://x.com/OpenAIDevs/status/2137619257206976604\n- [2]https://help.openai.com/en/articles/20001545-using-codex-cloud\n- [3]https://developers.openai.com/codex/environments/cloud-environments\n- OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码2026-12-29\n- MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务2026-12-28\n- OpenAI要办学校了，年薪270万招六边形校长2026-12-26\n- 下一代Agent想要打开世界的大门？得需要这把钥匙！2026-12-26",
+      "body": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%\n近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0\n近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，该平台不仅可批量生产高精度3D数据，还打通了机器人从仿真训练到真机部署的全链路。在货架补货和拣货两项测试中，机器人仅依靠仿真数据训练，真机操作成功率便双双突破 90%，真正实现了从仿真到真机的零样本迁移。同时，高德还在Hugging Face和魔搭社区开放了全球最大的可交互具身仿真数据集，涵盖超3500个3D物品及场景资产。\n覆盖物体建模、场景仿真与轨迹自动生成，批量生成高精度具身数据\n今年，随着物理AI（Physical AI）的发展，不仅VLA、WAM等技术路线加速迭代，各路通用大模型也集体跨界涌入具身智能赛道，推动模型能力从数字世界向物理实体延伸。然而，大模型要学会理解物理规律、指挥机器人完成复杂操作，面临着训练数据、训练环境极度匮乏的困境，传统真机示教不仅昂贵，还非常耗时。\n围绕这一需求，ABot-Sim 0从物体建模、场景仿真和轨迹自动生成三个方面入手，为机器人提供可交互、可编辑的仿真训练环境。\n在物体建模方面，ABot-Sim 0可根据照片或视频还原物体的几何结构、材质纹理，并对可活动部件进行独立建模。以微波炉为例，开发者不仅可以还原炉门、把手及面板刻度等细节，还能分别设定炉门的开合角度、旋钮的转动范围，模拟机器人开关炉门、调节旋钮等操作。\n在场景仿真方面，ABot-Sim 0支持通过单张图片、多视角图片或3D高斯泼溅（3DGS）数据还原室内空间。以商超场景为例，开发者无需重复建模，只需调整货架布局、商品陈列及环境光照，即可搭建多种补货、拣货训练场景。\n在轨迹自动生成方面，开发者既可以通过VR遥控虚拟机器人完成示范，也可以让智能体编写并验证任务程序。以补货为例，平台支持随机改变货架上的商品排列和待补商品的起始位置，批量生成不同的操作轨迹。\n真机补拣货成功率超90%，打通仿真训练到真机部署全链路\n在真机验证环节，高德利用ABot-Sim 0生成的仿真数据对世界动作模型 OpenWAM-α进行任务微调，并在多款双臂机器人上完成实测。结果表明，在保持真机示范数量不变的前提下，引入仿真示范使多项任务的真机成功率均获得显著提升。\n在商超补货（对齐摆正商品并保持直立）与拣货（按指令取物入篮）测试中，平台仅凭约 1000 条纯仿真数据微调模型，两项任务的真机成功率便双双达到 91.67%。测试还表明，随着仿真示范由 600 条增至 1000 条，补货成功率从 71.67% 快速提升至 91.67%。\n在对双臂协同和操作精度要求更高的顺序插笔任务中，机器人需一手握稳笔筒，另一手按指定的颜色顺序将三支笔逐一插入筒中。在约200条真机示范的基础上，加入约1000条仿真示范后，真机成功率由28.33%提升至73.33%，提高了45个百分点。\n在做早餐任务中，高德进一步验证了仿真数据在灵巧手操作中的有效性。实验中，机器人需双手配合制作牛排三明治，依次完成烤面包机取片、深碗取肉到叠盖装配的整套操作。平台仅凭 354 条仿真数据微调模型，真机成功率便达 72.7%，略高于261条真机示范取得的68.8%成功率。\n据悉，此次高德开放的3500多个物体资产涵盖食品饮料、厨房用品、办公电子等14个大类，场景资产覆盖住宅、商超、办公空间等。开发者可以利用这些资产还原真实场景，在仿真中训练和评测模型，再将学到的操作策略部署到真机上，完成从现实到仿真、再回到现实（Real2Sim2Real）的全过程。\n官方网站：https://abot-world.amap.com/simulation-assets\n技术报告：https://arxiv.org/abs/2612.45318\nModelScope：https://www.modelscope.cn/datasets/amap_cvlab/ABot-Sim-0-Assets\nHugging Face：https://huggingface.co/datasets/acvlab/ABot-Sim-0-Assets\n本文由高德提供，量子位获授权转载，观点归原作者所有。\n- Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」2026-12-31\n- 国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo2026-12-31\n- 威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地2026-12-31\n- 元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂2026-12-30",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "OpenAI Codex Cloud支持在iPhone上开发并实时预览iOS应用",
-      "what": "OpenAI为Codex Cloud新增iOS应用实时交互预览：用户在iPhone或iPad上通过ChatGPT的Codex入口选择Cloud，即可让云端搭建应用并在聊天窗口旁预览、修改。该功能面向有Codex Cloud权限的Plus、Pro和Business用户，暂不支持安卓和Apple Watch。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "45f173eddab90641",
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "url": "https://www.qbitai.com/2026/12/519999.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-12-29T03:17:30+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "教机器人新本领，只需三步",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-          "url": "https://www.qbitai.com/2026/12/519999.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-29T03:17:30+00:00"
-        }
-      ],
-      "score": 17,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 27.690415242777778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！\n教机器人新本领，只需三步\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n机器人并不是一个非常复杂的东西。\n一块电路板驱动几个电机，带着几个机械关节运动，这就是一台机器人最基本的构成了。\n可真要指挥得动它，哪怕只是让它打个招呼，也得一路打穿控制器、感知、操作、规控、标定等诸多关卡。\n想教机器人一招，自己得先学会十招。\n这样看来，在桌子上吃灰，或许是很多机器人的宿命。\n然而，RoboScience机器科学（下称“机器科学”）希望机器人能够活过来，能听懂指挥，更重要的是，能学会人教给它的东西。\n机器科学相信，每个人都有关于机器人的奇思妙想，创造一个机器人技能，应该和向朋友描述想法一样简单。\n今天，机器科学正式发布Dodopod咚咚包，一个面向所有人的机器人技能创作平台。\n现在，用户拿起手边的SO ARM，只需点击几下鼠标，就可以将它接入Dodopod咚咚包平台，解锁一系列有趣的玩法。\n比如，让它跟着节奏跳舞：\n比如，让它陪着下棋：\n比如，让它模仿人的动作：\n当然，这些只是机器科学能想到的玩法，至于机器人还能学会什么，机器科学更期待用户的想象。\n现在就访问：\nhttps://agent.models.robosci.com\nLet’s Awaken the Robots!\nPlug & Play（即插即用）\n三步唤醒SO ARM！\n不需要任何繁琐的操作，只要将SO ARM连上电脑，打开Dodopod咚咚包平台的网页，就可以开始操作。\nTeach Anything（教它一招）\n机器科学教会了机器人一些技能，但很快就意识到一个问题。\n一家公司的想象力终归有限，再努力，能想到的玩法也就那么几种。\n更多的创造力，属于屏幕前的每一个用户——万千用户当中或许就有一个官方从来没有想到过的好主意。\n所以，机器科学把创造机器人技能的能力，也交给了用户。\n不用写一行代码，也不用枯燥地录上百遍动作。\n在Dodopod咚咚包平台上教机器人新本领，只需三步。\n第一步，把想法说给它听。\n某天，用户突然想教SO ARM干杯，于是直接对它说：\n我教你怎么干杯。拿起桌上的瓶子，举起来跟我碰一下。\n它会自己拆解步骤，立刻进行第一次尝试。\n第二步，哪里不对，直接用嘴“改”。\n第一次尝试时，它多半有些笨手笨脚，但像聊天一样随口纠正它就行。\n抓得太靠上了，往中间挪一点。\n举慢点，碰完记得放回桌上再松手。\n每说一句，它就立刻调整，再试一次。\n聊上几轮，SO ARM的动作就越来越接近想要的样子。\n第三步，满意了，让它把这招“记住”。\n等它稳稳地举起瓶子碰完杯，只需要说一句：\n记住，这招叫‘干杯’。\n刚才一起磨合的动作细节，就会被存进本领库。\n下次，只要说一句“来，碰个杯！”，它就知道该怎么做了。\n这项新本领还可以一键分享给其他SO ARM玩家。\n看着它从一开始的笨手笨脚，到最后熟练地举起瓶子碰杯，那种成就感非常奇妙：\n这台机器人原本不会干杯，这一招是教出来的。\n接下来，轮到更多人上场了。\nCreate Anything（共创开放）\n当然，仅靠自然语言和机器人交流，还不能满足所有硬核玩家的需求。\n如果是机器人开发者，想挑战更精细的操作任务，或者手里已经有了自己训练好的操作模型，也可以将模型封装成自定义技能（Skill），接入Dodopod咚咚包平台。\n模型只需专注于自己最擅长的操作任务，理解指令、拆解任务、编排技能这些工作，都可以交给Dodopod咚咚包平台。\n比如，开发者训练了一个“擦桌子”的模型。\n接入Dodopod咚咚包平台后，就可以直接对机器人说：\n帮我把桌子收拾干净。\n它会先挪开桌上的杂物，再调用“擦桌子”技能，擦完后，甚至还能把东西放回原位。\n这就相当于给专精模型装上了一个会思考、会编排的云端大脑。\nAdapt Any Robot（适应多种机器人）\n能自由创造的，除了技能，还有机器人本体。\nSO ARM只是起点。\nDodopod咚咚包平台开放了硬件抽象层（HAL）。\n无论想把单臂改成双臂，还是自由搭配不同的机械臂、灵巧手和相机，都可以按照HAL规范完成接入，让自行设计的机器人也拥有一个云端大脑。\n比如，机器科学将一套由xArm机械臂和xHand灵巧手组成的自定义机器人，通过HAL接入Dodopod咚咚包平台后，它就能直接听懂指令，甚至还能记住使用习惯。\nCreativity for Everyone（人人可创）\n过去，决定一台机器人能够做什么的，往往是制造它的工程师。\n未来，机器科学希望每一个拥有机器人的人，都可以参与定义它的能力。\n机器科学同样期待有一天，用户教给机器人的新本领，可以被世界另一端的陌生人轻松体验、修改和再创造。\n一个人的奇思妙想，或许可以成为一万台机器人的新能力。\n机器科学期待任何人都可以参与创造，无论拥有的是一个想法、一段代码、一个模型，还是一台自己设计的机器人。\n目前，机器科学已经教会了机器人一些有趣的玩法。\n接下来，就看用户的创意了。\n用户会教自己的机器人什么？\n免费开放，即刻体验！\nhttps://agent.models.robosci.com\n*本文系量子位获授权刊载，观点仅为原作者所有。\n- DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代2026-12-29\n- 国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）2026-12-22\n- 国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！2026-12-22\n- AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET20272026-12-19",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "RoboScience发布Dodopod咚咚包机器人技能创作平台",
-      "what": "RoboScience机器科学发布Dodopod咚咚包，称用户可通过自然语言教SO ARM新技能并分享，开发者可接入自定义模型，平台还开放硬件抽象层以适配不同机器人。",
+      "title_cn": "高德发布具身仿真平台ABot-Sim 0，真机补拣货成功率超90%",
+      "what": "高德发布具身仿真平台ABot-Sim 0，支持物体建模、场景仿真与轨迹自动生成，并开放超3500个3D物品及场景资产。高德称，仅用约1000条纯仿真数据微调模型，商超补货与拣货真机成功率均达91.67%。",
       "why": "",
       "for_you": "",
       "degraded": null
     }
   ],
-  "ai_features": [
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "3e4c92a4c7654139",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-29T20:24:35+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to tak",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Datasette video advent calendar retrospective",
-          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-29T20:24:35+00:00"
-        }
-      ],
-      "score": 34,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "产品观察",
-      "is_analysis": true,
-      "age_hours": 10.572359687222223,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "ai_features",
-      "body": "Datasette video advent calendar retrospective\n29th December 2026\nFrom December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here’s a retrospective on the Datasette advent calendar project.\n- Project goals\n- Big feature launches\n- Alex Garcia’s video contributions\n- Recording and editing the videos\n- Using coding agents to edit video\n- Building the annotated transcripts\n- Recovering a crashed Descript session\n- By the numbers\n- Lessons for next year\nProject goals\nI had two goals in mind when I decided to take on this project.\nThe first was to fill a sizable gap in Datasette’s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you’ve built and video demos are an excellent platform that we had mostly ignored.\nThe second was more personal: I still drag my heels at the thought of releasing a video, and I’d like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future.\nThat’s absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result.\nBig feature launches\nIn December 2024 OpenAI ran a promotion they called the 12 days of OpenAI. It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out.\nI made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos:\n-\ndatasette-llama-server (day 9)—a plugin to run the\nllama.cpp\nLLM server as a subprocess managed by Datasette, complete with a UI for searching for and installing models. - sqlite-utils migrations --record (day 10)—new tools in sqlite-utils for building migration files by running and recording individual schema changes using the CLI.\n- datasette-graphql integration with Datasette Agent (day 11)—the datasette-graphql plugin now lets Datasette Agent construct and preview GraphQL queries for you.\n- datasette-auth-atproto (day 12)—sign in to Datasette using a Bluesky or other AT Protocol account.\n- Datasette extract columns (day 14)—a UI in Datasette core for extracting one or more columns into a new foreign key table, shipped in Datasette 1.0a49.\n- datasette-agent-sandbox-sprites (day 15)—a plugin that makes Fly.io Sprites v2 available as a sandboxed code execution environment for Datasette Agent.\n- datasette-enrichments redesigned and integrated with Datasette Agent (day 16)—the biggest upgrade to Datasette Enrichments all year.\n- datasette-import-from-url and datasette-open-data-search (day 18)—two plugins that let you search government open data portals and then import data from them into Datasette with a couple of clicks (or paste in any other CSV/TSV/JSON URL).\n-\nThe\n<datasette-lite>\nweb component (day 20)—now you can embed a full WebAssembly+Pyodide version of Datasette on any web page using a<datasette-lite src=\"path-to-SQLite-file\"></datasette-lite>\nWeb Component. - Datasette Edit (day 23)—the launch of edit.datasette.io, a new browser-based tool for importing and cleaning data and exporting it as a SQLite database, built on top of Datasette Lite.\nThe initial goal of the calendar was to describe work that had taken place earlier in 2026. The above ten projects were all completed in December, using the advent calendar videos as artificial deadlines to help get them over the hump.\nWith hindsight, shipping that many new platform features sprinkled across 25 videos over the course of a few weeks wasn’t the most effective way to release all of that new stuff.\nAlex Garcia’s video contributions\nAlex stepped in for 3 of the 25 days. I learned something new from each of his videos:\n- Datasette Paper, collaborative markdown documents inside of Datasette (day 17) shows how Datasette Paper integrates with other data in Datasette—you can paste in a URL to a Datasette page and have that information display as an embedded table in your Paper document. This is a really neat pattern, and Datasette Paper has plugin hooks for expanding it out to other custom content types.\n- Using OpenTelemetry Traces in Datasette to fix slow SQL is a useful introduction to Alex’s work integrating OpenTelemetry into Datasette back in Datasette 1.0a41 in September.\n- Sharing SQLite databases with others on dbshare.town shows how dbshare.town lets you publish a SQLite database to a Bluesky (or AT Protocol) Personal Data Server and use Datasette Lite to browse it. Decentralized Datasette!\nRecording and editing the videos\nI used Descript for my recordings. Descript records the screen and the webcam at the same time, then provides a transcript-driven editing interface where you can delete individual words or sentences, or edit against an audio waveform version of the recording.\nDescript also has animation support. I used this a few times, mainly to zoom in on relevant areas of the screen, but I found it fiddly to use and I’m still not 100% confident I know how to configure a zoom in and zoom out at the exact points where I want them to happen.\nI quickly learned that the key to productively recording a demo is to hit start, then work through the rough plan of the demo in order as a single take. Any time I mispronounced a word or came up with better phrasing I would leave a short silent gap and then perform the same action again. If I needed to look something up in another window I would go ahead and do that, staying quiet to make it easier to edit out that portion later on.\nThe result was often 15-20 minutes of footage. I found editing that down through deleting repeated sections to be much quicker than trying to build an edit by pasting together clips.\nI recorded audio through a Blue Yeti microphone for most of the videos, and via the MacBook Pro’s own microphone for a couple where I wasn’t at home. I ran Descript’s “Studio Sound” audio filter against them to remove background noise and reduce the clicking sound from the keyboard.\nI edited my earlier set of videos manually in Descript, mostly deleting segments and words by hand and occasionally trying out Descript’s own AI editing tools.\nThen GPT-6.3 Astra and later Claude Opus 5.6 came out, both claiming improved skills at video editing. My last few videos were edited entirely by those models, and since I’m not at all experienced at video editing they did a comparable (if not slightly better) job than my own hand-editing.\nMy general flow was this:\n- Hit record, then shoot 10-20 minutes as a single take.\n- If that take felt flawed (I came up with a better demo flow halfway through, for example) I might record a second take, start to finish.\n- Run “Studio Sound” in Descript.\n- Edit the video to try to get to a final version.\n- Export a local copy as MP4.\n- Run that MP4 through MacWhisper to generate SRT subtitles.\n- Have Claude Code or Codex read those subtitles, confirm that everything seems to make sense, and edit them to fix things like the spelling of Datasette.\n- Upload the MP4 to a private YouTube video and set the edited SRT as the custom English subtitles.\n- Watch it on YouTube as the final preview before going live.\nLater on, once I started having the models edit for me, I would export the unedited (but audio improved) MP4 from Descript, generate the subtitles with MacWhisper, and then tell Claude Code or Codex to edit the video file while giving it both the MP4 and the subtitles SRT to work from.\nUsing coding agents to edit video\nGPT-6.3 Astra supports audio input and has a special video understanding skill, which works by feeding in frames from the video.\nClaude Opus 5.6 doesn’t accept audio input, but it can still do a surprisingly good job of editing. It can generate waveform images and use them as vision input, and also runs all sorts of code snippets to analyze the audio.\nBoth models are skilled at using ffmpeg. They make frequent use of contact sheets, creating a grid of frames as a single image to efficiently understand the layout of the videos.\nI didn’t use a single prompt for this. Instead, I had a long running conversation that I used to edit multiple videos over the course of the month. I provided feedback on earlier edits, which meant that for later edits I could just say e.g. “edit day 23” and it would know to look in ~/Dropbox/Presentations/2026/advent/day23\nfor the .mp4\nand .srt\nfiles and edit those to match the feedback I had given it on previous days.\nHere’s the starter prompt from the first time I used Codex for a video edit:\nIn ~/Dropbox/Presentations/2026/advent/day15 edit Day 15 Fly Sprites.mp4 - use the .srt to help start the process\nThis is going to be a tricky edit because I messed up at one point and had to re-do a lengthy segment - there are a bunch of false starts, and there's even a bit where I switch desktop and switch back again\nBuilding the annotated transcripts\nI’ve never liked publishing videos or slides as solo artifacts. My annotated-talks tag dates back to 2007 with different attempts I’ve made to turn my talks into more useful long-form content.\nWriting up a talk as an article can take multiple hours. For this project I decided to see if I could get Claude to do that work for me.\nI’m very happy with the results, collected here. Each video got a full page that combined the lightly edited video transcript (links added, where appropriate) with static screenshots of key points in that video.\nHere’s the prompt I used to kick off th",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "Datasette 视频降临节日历复盘：用编码代理剪辑与整理字幕",
-      "what": "Simon Willison 复盘 2026 年 12 月 1 日至 25 日发布的 Datasette 每日短视频项目：共 25 条，其中 22 条由他录制、3 条由 Alex Garcia 制作，并介绍录制、剪辑、字幕校对和生成带注释文字稿的工作流程。",
-      "why": "作者采用单次长录、事后删减的剪辑方式，后期让 Claude Code 或 Codex 结合 MP4 与 SRT 剪辑视频，并用 Claude 生成带截图和链接的注释文字稿；他也反思把十项重大功能分散在 25 条视频中发布并不理想。",
-      "for_you": "可研究：让编码代理依据字幕和抽帧剪辑视频时，如何设定验收标准与反馈记录，才能让多日连续编辑保持一致？",
-      "degraded": null
-    }
-  ],
+  "ai_features": [],
   "stats": {
     "events": 174,
-    "news": 10,
+    "news": 9,
     "features": 2,
     "ai": 2,
-    "ai_features": 1,
-    "review_candidates": 20,
-    "multi_source": 1,
+    "ai_features": 0,
+    "review_candidates": 19,
+    "multi_source": 0,
     "deep_read": 2,
-    "ai_deep_read": 1
+    "ai_deep_read": 0
   }
 }
