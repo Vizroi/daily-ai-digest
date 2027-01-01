@@ -4,112 +4,111 @@
 <title>策划日报 · 游戏资讯与设计</title>
 <link>https://vizroi.github.io/daily-ai-digest/</link>
 <atom:link href="https://vizroi.github.io/daily-ai-digest/feed.xml" rel="self" type="application/rss+xml"/>
-<description>游戏资讯、设计分析与开发实践。游戏动态 9 条，策划精选 2 篇，AI 快讯 2 条，AI 精选 0 篇。</description>
+<description>游戏资讯、设计分析与开发实践。游戏动态 7 条，策划精选 2 篇，AI 快讯 4 条，AI 精选 0 篇。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:02:18 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:27:11 +0800</lastBuildDate>
 <generator>daily-ai-digest v3</generator>
 <item>
-  <title>《明日方舟：终末地》2.0试玩：破碎协议玩法体验</title>
-  <link>https://www.gcores.com/articles/224204</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-0baa931e2ac14a7f85a4c648</guid>
-  <pubDate>Wed, 30 Dec 2026 08:08:23 +0000</pubDate>
+  <title>Take-Two在美国和英国申请“SixM”商标</title>
+  <link>https://www.gcores.com/articles/224270</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c8364c04681caaeec06fef2f</guid>
+  <pubDate>Fri, 01 Jan 2027 01:15:00 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核作者参加《明日方舟：终末地》2.0线下试玩，用约4小时体验新玩法“破碎协议”，并简述主线叙事提速、罗德岛场景与模拟经营改动的试玩感受。</p><p><small>来源：<a href="https://www.gcores.com/articles/224204">机核</a></small></p><p><small>原文发布：2026-12-30 16:08（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>据Dexerto报道，Take-Two已在美国和英国申请“SixM”商标，涉及《GTA 6》角色扮演服务，包括多人服务器托管、模组工具和用户生成内容，并涵盖虚拟商品与虚拟环境的零售。业内人士指出其与FiveM现有服务相似。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://www.gcores.com/articles/224270">机核</a></small></p><p><small>原文发布：2027-01-01 09:15（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>《叫魂》线下试玩：国产恐怖游戏的一章内容</title>
-  <link>https://www.gcores.com/videos/224178</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-43418beb3d3ecbb28c1e0da7</guid>
-  <pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
+  <title>Bryant Francis 评选的2026年度十佳游戏</title>
+  <link>https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a09422c37e43f65e78530849</guid>
+  <pubDate>Thu, 31 Dec 2026 23:19:25 +0000</pubDate>
   <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核发布《叫魂》国内线下首次试玩解说视频，制作组提供了一整章内容，涵盖玩法、解谜与故事；作者称游戏完成度较高、恐怖氛围强，并提到UE5搭建的90年代场景与老物件。</p><p><small>来源：<a href="https://www.gcores.com/videos/224178">机核</a></small></p><p><small>原文发布：2026-12-30 09:00（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Bryant Francis&#x27; top 10 games of 2026</small></p><p>Game Developer 高级编辑 Bryant Francis 列出其2026年度十佳游戏，涵盖《GTA VI》《火焰纹章：Fortune&#x27;s Weave》《星球大战：零连》《魔兽世界：Forever》等，并说明这些作品如何以成熟主角与出人意料的系统设计带来惊喜。</p><p><small>来源：<a href="https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up">Game Developer</a></small></p><p><small>原文发布：2027-01-01 07:19（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>Unity按类型列出50个游戏创意起点</title>
-  <link>https://unity.com/blog/50-video-game-ideas</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-c9ee5c5b3b05e33f13350d72</guid>
+  <title>2026年度最佳3D道具制作解析回顾</title>
+  <link>https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-13eef87dd9ad5efae5009082</guid>
+  <pubDate>Thu, 31 Dec 2026 23:00:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：2026 Recap: The Best 3D Prop Breakdowns of the Year</small></p><p>80.lv回顾2026年采访过的3D道具制作解析，涵盖《英雄联盟》卡特琳娜水晶剑、《艾尔登法环》辉石克力士、镰刀、枪械皮肤、古董相机、工具箱、背包和机械小鸡等作品，并概述各作者展示的建模、贴图与材质流程。</p><p><small>来源：<a href="https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/">80.lv</a></small></p><p><small>原文发布：2027-01-01 07:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>3D艺术家分享部落风女战士角色肖像制作流程</title>
+  <link>https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9e72e52e60088caab354cf6c</guid>
+  <pubDate>Thu, 31 Dec 2026 19:24:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Creating Tribal-Inspired Female Warrior Character Portrait In 3D</small></p><p>3D艺术家Quentin Pinaud介绍如何将Tooth Wu的2D插画转化为3D半身像，在保留漫画风格的同时处理轮廓线、手绘纹理与渲染，并说明建模、摆姿和UV规划中的取舍。</p><p><strong>背景与变化</strong><br>作者先拆分概念并逐项找参考，用ZBrush分阶段塑形、Blender处理曲线与几何节点，再以灰度明度层和渐变层建立手绘底色，最后在3DCoat手绘并处理轮廓。</p><p><strong>策划视角</strong><br>可研究：在非游戏就绪的个人项目中，如何用ZRemesher和UDIM规划在变形便利、贴图密度与漫画式手绘观感之间取得平衡。</p><p><small>来源：<a href="https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/">80.lv</a></small></p><p><small>原文发布：2027-01-01 03:24（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>动作肉鸽新作《Koshmar: The Last Reverie》公布预告</title>
+  <link>https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9dcfa358b0d5354fccbf1682</guid>
+  <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：This Dreamy Action Roguelike Blends Deadlock &amp; Alice: Madness Returns</small></p><p>Purple Ray Studio 在 Women-Led Games x The Game Awards 2026 Showcase 上展示了动作肉鸽游戏《Koshmar: The Last Reverie》的预告，并于12月进行首次公开试玩。玩家扮演殡葬师之女 Violet，在梦境与现实间穿梭，封印梦魇裂隙并做出改变自身的选择。</p><p><small>来源：<a href="https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/">80.lv</a></small></p><p><small>原文发布：2027-01-01 02:00（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《三国志：王道天下》公测体验：布阵与减负如何支撑SLG长线策略</title>
+  <link>http://www.chuapp.com/article/291886.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-f86aa5b9062a3b6e0c488031</guid>
+  <pubDate>Thu, 31 Dec 2026 11:45:00 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐作者体验《三国志：王道天下》约一周，称其开荒期通过铺路队、战事预测、城建免CD等减负设计降低重复操作，配将加入前后排布阵、射程与兵种克制，并介绍12月31日开放的“风云演武”选将车轮战玩法。</p><p><small>来源：<a href="http://www.chuapp.com/article/291886.html">触乐</a></small></p><p><small>原文发布：2026-12-31 19:45（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>触乐夜话：AI与老游戏复刻、重制及移植</title>
+  <link>http://www.chuapp.com/article/291883.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-9adec44b402fa4ea32c99758</guid>
+  <pubDate>Thu, 31 Dec 2026 11:26:49 +0000</pubDate>
+  <category>今日游戏日报</category>
+  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐作者回顾2026年游戏行业，讨论重启、重制、复刻的区别，并以《神偷：暗黑计划》复刻版为例，指出AI降低了老游戏高清化、移植和本地化的技术门槛，也带来版权灰色地带。</p><p><small>来源：<a href="http://www.chuapp.com/article/291883.html">触乐</a></small></p><p><small>原文发布：2026-12-31 19:26（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>《补天疑云：828世界》盾反0.25秒窗口的设计取舍</title>
+  <link>https://indienova.com/u/dreamky/blogread/39904</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-5f7384146378174d37e0e8c9</guid>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>开发者日志说明《补天疑云：828世界》盾卫山姆的盾反机制：敌人近战前摇0.55秒，盾反窗口定为0.25秒，成功可免伤、反弹1.5倍伤害并触发1.5秒硬直与处决，每次消耗20能量。作者称这是设计假设而非实测最优解，并列出试玩反馈问题。</p><p><strong>设计选择</strong><br>作者以0.55秒前摇为参照，认为0.5秒窗口会让玩家见抬手就按、0.15秒又可能显得不公平；同时用能量成本与按住格挡区分点按盾反，避免无脑连按。</p><p><strong>策划视角</strong><br>可研究：0.25秒窗口与0.55秒前摇的差值，是否足以让新手从“见抬手就按”过渡到“等刀落下再按”，以及20能量成本会如何改变玩家使用盾反的频率。</p><p><small>来源：<a href="https://indienova.com/u/dreamky/blogread/39904">indienova 会员日志</a></small></p><p><small>原文日期未标</small></p>]]></description>
+</item>
+<item>
+  <title>《哀牢山·第三声》开发日志：充电器为何放在窗边</title>
+  <link>https://indienova.com/u/yeguoyeye/blogread/39901</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-dcbea2d10428161e6a01ec92</guid>
+  <category>策划精选</category>
+  <description><![CDATA[<p><strong>策划精选</strong></p><p>《哀牢山·第三声》独立短篇「隔窗」中，玩家需在电表与窗外敲击声之间分配注意力。作者说明手电与雨披共用电池，拔线时机按敲击次数结算电量，并解释将充电器与窗户放在同一处的原因。</p><p><strong>设计选择</strong><br>作者把电表置于画面下方、敲击声安排在窗玻璃上，让玩家盯指针时靠听觉判断窗外动静；结算只看拔线时已敲次数，保留第一声后离开的选择，并让“再等一下”的劝告随敲击次数变得危险。</p><p><strong>策划视角</strong><br>可研究：当视觉资源与听觉威胁被放在同一注意力区域时，玩家如何判断“再等一下”的风险？作者计划在试玩中区分冒险与没听清第二声，这一区分能否用于检查混音与引导？</p><p><small>来源：<a href="https://indienova.com/u/yeguoyeye/blogread/39901">indienova 会员日志</a></small></p><p><small>原文日期未标</small></p>]]></description>
+</item>
+<item>
+  <title>ARD 1.0与Banyan：让智能体检索开放数据</title>
+  <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-401fe357013c2dffb3ed35d8</guid>
   <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：50 video game ideas to start from, by genre</small></p><p>Unity团队按平台跳跃、解谜、射击、角色扮演、策略、模拟、格斗、竞速、Roguelike和叙事等类型列出50个游戏创意，每个创意说明玩家扮演谁、反复做什么以及如何胜负，并附思考提示。</p><p><small>来源：<a href="https://unity.com/blog/50-video-game-ideas">Unity</a></small></p><p><small>原文发布：2026-12-30 08:00（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>《光与影：33号远征队》剧情设计解析</title>
-  <link>https://www.gcores.com/videos/224235</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-767c81358b24a40254e4633a</guid>
-  <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>机核特别企划视频介绍，作者以欧洲语言本科生视角解析《光与影：33号远征队》的剧情设计，讨论远征故事为何落回家长里短、画家沉迷画界的故事与19世纪法国的关联，以及所谓法式浪漫。</p><p><small>来源：<a href="https://www.gcores.com/videos/224235">机核</a></small></p><p><small>原文发布：2026-12-31 14:00（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>MONOMOON：月光引导的类Animal Well解谜冒险</title>
-  <link>https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3be54de39675f6eb9ca670e8</guid>
-  <pubDate>Thu, 31 Dec 2026 05:30:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Explore a Mysterious World &amp; Solve Puzzles in This Animal Well-Like 2D Adventure</small></p><p>80.lv介绍Gentle Giant开发的2D类银河战士恶魔城游戏MONOMOON：玩家以月光为引导和工具，在非线性小世界中探索、解谜并寻找隐藏物品；开发者称单人可通关，但更适合与朋友讨论线索。</p><p><small>来源：<a href="https://80.lv/articles/explore-a-mysterious-world-solve-puzzles-in-this-animal-well-like-2d-adventure/">80.lv</a></small></p><p><small>原文发布：2026-12-31 13:30（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>《和平精英》刺激杯收官战：多赛道队伍同场竞技</title>
-  <link>http://www.chuapp.com/article/291884.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-a0d6189767fe3887019d187f</guid>
-  <pubDate>Thu, 31 Dec 2026 04:05:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>2026年《和平精英》刺激杯于12月26日至27日在南京举行，16支队伍争夺年度最后冠军，参赛者包括PEL职业战队、海外战队、主播队伍和大众赛事晋级队伍，总奖金300万元。</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="http://www.chuapp.com/article/291884.html">触乐</a></small></p><p><small>原文发布：2026-12-31 12:05（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>Blender插件Parting Placer Tool可快速制作自定义发缝</title>
-  <link>https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-b1332f5d639e0a6d0681f389</guid>
-  <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Create Custom Hair Partings With Ease In Blender</small></p><p>80.lv介绍Ebonix的Blender插件Parting Placer Tool：在角色头部网格上悬停点击即可投射发缝，支持预设与自定义遮罩，并可烘焙为颜色、粗糙度和法线贴图。</p><p><small>来源：<a href="https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/">80.lv</a></small></p><p><small>原文发布：2026-12-31 09:00（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>CHAOSGOD短片：实景与虚幻引擎环境结合的制作解析</title>
-  <link>https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-d303f65a1ab0caf70c11abf1</guid>
-  <pubDate>Wed, 30 Dec 2026 20:08:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p><small>原标题：Building the World of CHAOSGOD, a Dark Fantasy Short Film</small></p><p>导演Elliott Gonzo分享暗黑奇幻短片CHAOSGOD的制作过程：团队在LED虚拟制片棚中结合实体岩石地形与Unreal Engine环境，并说明灯光、VFX与表演的配合方式。</p><p><small>来源：<a href="https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/">80.lv</a></small></p><p><small>原文发布：2026-12-31 04:08（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>UGC团队谈绿洲启元：AI工具与平台流量如何改变开发</title>
-  <link>http://www.chuapp.com/article/291879.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-3f881090f4f5581605bc639b</guid>
-  <pubDate>Tue, 29 Dec 2026 11:45:00 +0000</pubDate>
-  <category>今日游戏日报</category>
-  <description><![CDATA[<p><strong>今日游戏日报</strong></p><p>触乐报道2026《和平精英》绿洲启元年度生态交流会，并访谈墨染互动创始人笑宇。其团队在绿洲启元开发《修仙打怪模拟器》，文中介绍平台激励、编辑器与AI工具接入、流量分发及2027年发行规划。</p><p><small>来源：<a href="http://www.chuapp.com/article/291879.html">触乐</a></small></p><p><small>原文发布：2026-12-29 19:45（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>《影之刃零》评测数居Steam年度好评新作之首</title>
-  <link>https://www.gcores.com/articles/224195</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7f1a319b7322f00ddea4620b</guid>
-  <pubDate>Thu, 31 Dec 2026 01:08:00 +0000</pubDate>
-  <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>据日媒电Fami统计，2025年12月至2026年11月Steam新作中，185款游戏评测数不少于1000条且好评率不低于95%。《影之刃零》以158545条评测居首，好评率95%，《生化危机：安魂曲》和《How to Fish》分列二、三位。</p><p><small>来源：<a href="https://www.gcores.com/articles/224195">机核</a></small></p><p><small>原文发布：2026-12-31 09:08（北京时间）</small></p>]]></description>
-</item>
-<item>
-  <title>《一指就会》1.4.3开发日志：浮标控车与九关撕膜改版</title>
-  <link>https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-e05909baf2004f66540d4701</guid>
-  <category>策划精选</category>
-  <description><![CDATA[<p><strong>策划精选</strong></p><p>一年游戏工作室记录《一指就会》1.4.3的两项改动：新增15关《停车》，用浮标牵引替代方向盘并加入局内双选；重做《九关撕膜》，取消40秒计时，改为九关固定流程与撕破重撕机制。</p><p><strong>设计选择</strong><br>作者以真机试玩为依据，针对手指挡车、倒车打反、卡顿与小屏速度误差等问题，选择保留阿克曼转弯半径、加入15°迟滞区，并用重撕降分替代计时压力。</p><p><strong>策划视角</strong><br>可研究浮标牵引与迟滞区如何影响停车手感，以及取消计时后，重撕降分和“零残留”金章能否维持重复游玩的动力。</p><p><small>来源：<a href="https://indienova.com/u/mHEzoU2VN002YBYL/blogread/39893">indienova 会员日志</a></small></p><p><small>原文日期未标</small></p>]]></description>
-</item>
-<item>
-  <title>元点机器人M1人形机器人5000台量产交付并开放工厂</title>
-  <link>https://www.qbitai.com/2026/12/520116.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-65a8a7e8ea80904eb38b97bf</guid>
-  <pubDate>Wed, 30 Dec 2026 10:13:28 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，并首次向媒体开放自建量产工厂。文中称M1已进入幼儿园、康养机构和家庭场景，工厂日产能超过100台，采用模块化并行生产、分级检测与全生命周期追溯。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520116.html">量子位</a></small></p><p><small>原文发布：2026-12-30 18:13（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</small></p><p>Hugging Face介绍Agentic Resource Discovery 1.0与开放知识格式OKF，并推出基于二者的Banyan发现服务，覆盖SEC、世界银行、Eurostat、美国人口普查等来源的12.5万多个公开变量，让智能体按变量描述定位数据并直接向发布方取数。</p><p><small>来源：<a href="https://huggingface.co/blog/agentic-resource-discovery">HuggingFace Blog</a></small></p><p><small>原文发布：2026-12-30 08:00（北京时间）</small></p>]]></description>
 </item>
 <item>
-  <title>高德发布具身仿真平台ABot-Sim 0，真机补拣货成功率超90%</title>
-  <link>https://www.qbitai.com/2026/12/520106.html</link>
-  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-7b9bedab7ba796767de4c1de</guid>
-  <pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
+  <title>unkernel</title>
+  <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-dc63695eadbbbee1a164ca41</guid>
+  <pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
   <category>AI 快讯</category>
-  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>高德发布具身仿真平台ABot-Sim 0，支持物体建模、场景仿真与轨迹自动生成，并开放超3500个3D物品及场景资产。高德称，仅用约1000条纯仿真数据微调模型，商超补货与拣货真机成功率均达91.67%。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520106.html">量子位</a></small></p><p><small>原文发布：2026-12-30 16:09（北京时间）</small></p>]]></description>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa , who has serious open source credenti</p><p><small>来源摘要 · 细节请参见原文。</small></p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/31/unkernel/">Simon Willison</a></small></p><p><small>原文发布：2027-01-01 07:47（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>Grok 5与River-1-Base同日发布，披露训练算力</title>
+  <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-1126ad7671cd95a35ff73093</guid>
+  <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p><small>原标题：Grok 5 and River-1-Base</small></p><p>SpaceX Super Intelligence发布Grok 5，称其为1.8万亿参数循环Transformer，用22万块GPU训练11天；River发布2.66万亿参数开放权重模型River-1-Base，称由4人团队约60天完成，训练耗约138万GB300 GPU小时。</p><p><small>来源：<a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Simon Willison</a></small></p><p><small>原文发布：2027-01-01 07:33（北京时间）</small></p>]]></description>
+</item>
+<item>
+  <title>百曜科技发布生命科学研发智能体Halo，称两项评测居首</title>
+  <link>https://www.qbitai.com/2026/12/520306.html</link>
+  <guid isPermaLink="false">https://github.com/Vizroi/daily-ai-digest#article-226bf015ef03d13783c2b998</guid>
+  <pubDate>Thu, 31 Dec 2026 05:21:39 +0000</pubDate>
+  <category>AI 快讯</category>
+  <description><![CDATA[<p><strong>AI 快讯</strong></p><p>百曜科技发布生命科学研发智能体Halo，称其在SciAgentArena和LongevityBench两项评测中排名第一，并介绍其AIVC虚拟细胞平台、RSI自迭代机制及邀请制内测版CellAura。</p><p><small>来源：<a href="https://www.qbitai.com/2026/12/520306.html">量子位</a></small></p><p><small>原文发布：2026-12-31 13:21（北京时间）</small></p>]]></description>
 </item>
 </channel>
 </rss>

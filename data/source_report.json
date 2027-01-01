@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T07:01:23.153848+00:00",
+  "checked_at": "2027-01-01T07:26:17.386943+00:00",
   "sources": [
     {
       "id": "youtube-gmtk",
@@ -223,17 +223,17 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "state": "ok",
-      "count": 2,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
+      "count": 3,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 3 条候选"
     },
     {
       "id": "web-15489e2ed4",
       "name": "GamesIndustry",
       "platform": "网站 / RSS",
       "url": "https://www.gamesindustry.biz/feed",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 1 条候选"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取 100 条订阅记录；72 小时时间窗内取得 0 条候选"
     },
     {
       "id": "web-9667abeb70",
@@ -259,8 +259,8 @@
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
       "state": "ok",
-      "count": 2,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 2 条候选"
+      "count": 1,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
     },
     {
       "id": "web-70e4da96dc",
@@ -277,8 +277,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gcores.com/rss",
       "state": "ok",
-      "count": 19,
-      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 19 条候选"
+      "count": 18,
+      "detail": "读取 20 条订阅记录；72 小时时间窗内取得 18 条候选"
     },
     {
       "id": "web-68554a31d0",
@@ -322,8 +322,8 @@
       "platform": "网站 / RSS",
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
-      "count": 14,
-      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 14 条候选"
+      "count": 12,
+      "detail": "读取 100 条订阅记录；720 小时时间窗内取得 12 条候选"
     },
     {
       "id": "web-33e649875b",
@@ -376,8 +376,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-news/",
       "state": "ok",
-      "count": 6,
-      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 6 条候选"
+      "count": 5,
+      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 5 条候选"
     },
     {
       "id": "manual-inbox",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 171,
-    "deduplicated": 171,
-    "retained": 171,
+    "raw": 166,
+    "deduplicated": 166,
+    "retained": 166,
     "restricted_withheld": 0
   }
 }
