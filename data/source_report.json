@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T07:26:17.386943+00:00",
+  "checked_at": "2027-01-02T06:55:05.773402+00:00",
   "sources": [
     {
       "id": "youtube-gmtk",
@@ -223,8 +223,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.gamedeveloper.com/rss.xml",
       "state": "ok",
-      "count": 3,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 3 条候选"
+      "count": 1,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
     },
     {
       "id": "web-15489e2ed4",
@@ -258,9 +258,9 @@
       "name": "Unity",
       "platform": "网站 / RSS",
       "url": "https://unity.com/blog/rss",
-      "state": "ok",
-      "count": 1,
-      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 1 条候选"
+      "state": "empty",
+      "count": 0,
+      "detail": "读取 50 条订阅记录；72 小时时间窗内取得 0 条候选"
     },
     {
       "id": "web-70e4da96dc",
@@ -286,8 +286,8 @@
       "platform": "网站 / RSS",
       "url": "https://www.chuapp.com/feed",
       "state": "ok",
-      "count": 7,
-      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 7 条候选"
+      "count": 3,
+      "detail": "读取 30 条订阅记录；72 小时时间窗内取得 3 条候选"
     },
     {
       "id": "web-68f622da94",
@@ -376,8 +376,8 @@
       "platform": "网站 / RSS",
       "url": "https://indienova.com/indie-game-news/",
       "state": "ok",
-      "count": 5,
-      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 5 条候选"
+      "count": 4,
+      "detail": "读取 16 篇文章页面；72 小时时间窗内取得 4 条候选"
     },
     {
       "id": "manual-inbox",
@@ -390,9 +390,9 @@
     }
   ],
   "counts": {
-    "raw": 166,
-    "deduplicated": 166,
-    "retained": 166,
+    "raw": 158,
+    "deduplicated": 158,
+    "retained": 158,
     "restricted_withheld": 0
   }
 }

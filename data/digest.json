@@ -1,109 +1,31 @@
 {
   "schema_version": 3,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:27:11.081638+08:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:55:58.845570+08:00",
   "news": [
     {
-      "source_id": "web-be9919cef9",
-      "source_url": "https://www.gcores.com/rss",
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "f758190a3c95bf8e",
-      "title": "Take-Two申请《GTA 6》“SixM”商标",
-      "url": "https://www.gcores.com/articles/224270",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "机核"
-      ],
-      "published": "2027-01-01T01:15:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "据 Dexerto 报道，Take-Two 已在美国和英国申请“SixM”商标，内容涉及《GTA 6》中的 GTA 角色扮演服务，包括多人服务器托管、模组工具和用户生成内容。申请文件表示，SixM 可提供“零售服务和在线零售服务”，允许玩家购买“扩展包和软件捆绑包”、虚拟商品及虚拟环境。 业内人士指出，相关内容与 GTA RP 主平台 FiveM 现有的服务器托管、模组和用户生成内容服务相似。R星母公司 Take-Two 首席执行官 Strauss Zelnick 此前曾表示，公司在玩家群体中的商业化探索「还只是触及表面」。 GTA 角色扮演社区自《侠盗猎车手4》时期便以不同形式存在，后来随着《GTA5 Online》普及而发展壮大。最受欢迎的 NoPixel 服务器团队目前已归入 Rockstar 旗下，其他服务器仍可通过 FiveM 访问。",
-      "rss_content": "",
-      "content_kind": "rss_summary",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Take-Two申请《GTA 6》“SixM”商标",
-          "url": "https://www.gcores.com/articles/224270",
-          "source": "机核",
-          "lang": "zh",
-          "published": "2027-01-01T01:15:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 6.203078232777778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "",
-      "has_body": false,
-      "body_truncated": false,
-      "title_cn": "Take-Two在美国和英国申请“SixM”商标",
-      "what": "据Dexerto报道，Take-Two已在美国和英国申请“SixM”商标，涉及《GTA 6》角色扮演服务，包括多人服务器托管、模组工具和用户生成内容，并涵盖虚拟商品与虚拟环境的零售。业内人士指出其与FiveM现有服务相似。",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
-      "source_id": "web-b8285cb6e3",
-      "source_url": "https://www.gamedeveloper.com/rss.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "96cd5a75f5ff538e",
-      "title": "Bryant Francis' top 10 games of 2026",
-      "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+      "key": "34aa478026869b26",
+      "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+      "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
       "coverage": 1,
       "sources": [
-        "Game Developer"
+        "80.lv"
       ],
-      "published": "2026-12-31T23:19:25+00:00",
+      "published": "2027-01-01T19:17:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+      "summary_raw": "Oleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with Vellum, and rigged it by hand.",
       "rss_content": "",
       "content_kind": "article_body",
-      "category": "games",
+      "category": "development",
       "pool": "main",
       "signals": {
         "hn_points": 0,
@@ -114,11 +36,11 @@
       },
       "members": [
         {
-          "title": "Bryant Francis' top 10 games of 2026",
-          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
-          "source": "Game Developer",
+          "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+          "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+          "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-31T23:19:25+00:00"
+          "published": "2027-01-01T19:17:00+00:00"
         }
       ],
       "score": 22,
@@ -144,19 +66,19 @@
           "value": 0
         }
       ],
-      "topic": "新游动态",
+      "topic": "开发动态",
       "is_analysis": false,
-      "age_hours": 8.129467121666666,
+      "age_hours": 11.649679325,
       "evergreen": false,
       "content_type": "新闻",
       "section": "news",
-      "body": "Bryant Francis' top 10 games of 2026\nMature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.\nIs it possible to work in games for so long and still be surprised by what developers are capable of? Yes, obviously. You can watch hundreds of GDC talks, learn so many secrets of trade, and still scream \"how did they do that?!\" when booting up again.\nThat said, my favorite games from 2026 feel practically defined by that surprise. In some way or another I'd written off some of this year's highest-profile releases, internalizing the notion that these games would probably be good, but I wouldn't belong in the target audience. Instead, I became a fiend, an advocate, a hyperfixated champion of games in little need of championing.\nIt's a year where I felt closest to being a teenager or college student again, experiencing an era where video games are evolving and showing how much of the medium is yet to be explored. I mourn that this is taking place against the backdrop of continued layoffs and studio closures, and lament that so many developers aren't being given that chance, either because companies are playing it as safe as possible or because they're threatened with replacement by generative AI.\nBut that is for another post. For now, let me tell you of the games that surprised me, delighted me, and helped me get through the challenging year that was 2026.\nGrand Theft Auto VI — Rockstar Games/Take-Two Interactive\nImage via Rockstar Games/Take-Two Interactive\nI had no idea I'd be so in love with Grand Theft Auto VI. I find other GTA games too cynical, I get queasy when pointing a gun at unarmed people in games, and the endless hype wore me out. I also don't like Florida (the inspiration for the setting of Leonida) very much! I didn't think I'd want to spend time in its digital counterpart.\nBut Rockstar got me. The world of Leonida is as wild as all of GTA VI's predecessors, but there's so much more heart and humor here that stretches beyond the nihilism. The simulationism is unparalleled, and somehow the exceptionally complex controls become a foundation for letting the game teach you how to improve and improvise your way out of ever-evolving bad situations. Friction, chaos, and failure are part of the point, not just edges to be sanded over.\nI've been thoroughly won over. I'm cackling at almost every cutscene, I'm petting every dog and cat I can find, and I'm constantly conniving ways to steal cars and get the hell out of dodge—good old-fashioned Grand Theft Auto. The bar has been raised for what can be done in open world games, and I'm excited to see how this game inspires other developers to reach higher and see what can be accomplished by embracing failure on the path to meet Rockstar's new standard.I'm thrilled to have spent many months building my army and in some cases, repeating the same missions four times.\nFire Emblem: Fortune's Weave—Intelligent Systems/Nintendo\nImage via Intelligent Systems/Nintendo\nIt's been a fantastic few years for turn-based tactics fiends like myself, and it's amazing to see developers across different contents explore the multiple paths the genre has to offer.\nFire Emblem: Fortune's Weave feels like playing 5-6 Fire Emblems stuffed into one game. The series' main strategic combat remains as smooth and pleasant as ever, but said combat is defined by whatever complex system defines this new series. This time, it's not one system, but several, depending on how you count, and the open-ended choice of how to engage with them having such an impact on the endgame is stunning.\nThe game also has some of the best writing I've seen in the series in a long time. It successfully juggles a revenge plot, political tensions, a young boy's shonen adventure, and the positively bonkers journey of an aspiring serial killer who everyone somehow falls in love with. My jaw dropped when it even took the time to address one of the under-remarked costs of war in games—the choice to deploy soldiers to pillage invading territory and rob civilians to maintain a long campaign.\nStar Wars Zero Company – Bit Reactor/Electronic Arts\nImage via Bit Reactor/Electronic Arts.\nI love Star Wars. As mentioned before, I'm a turn-based tactics fiend. Is Star Wars Zero Company exactly the game I wanted? Yes, it turns out. Positively, absolutely yes.\nIn some ways a successor to Firaxis' XCOM series (thanks to BitReactor's roster of series alumni in the ranks), Zero Company plugs itself into a little side niche in the Star Wars universe and proves to be a well-paced, tightly-designed tactical game with some excellent new characters and a healthy amount of cameos from the Star Wars TV shows and films. If Andor: A Star Wars Story was a hard-edged, brutal-yet-hopeful look at the spycraft that fuels a rebellion, Zero Company takes a lighter touch, exploring what motivates its cast of characters to think beyond their paychecks and dream of doing good in the galaxy.\nI'd like to take a moment here to acknowledge the difficulties BitReactor's staff faced in shipping this game—first with the furloughs, then the layoffs, that the studio made around launch. It's heartbreaking that so many who contributed so much must now struggle with the difficult employment market in game development.\nTo everyone who worked on Zero Company: this game helped me through one of the most stressful months of my career. It kept my love of games alive in a moment I could have been badly burned out. It made me feel like a big-brained genius in one of my favorite playgrounds for stories and stellar gameplay. Thank you for putting in the work. I hope we make it through these Dark Times.\nStar Wars: Galactic Racer – Fuse Games/Secret Mode\nImage via Fuse Games/Secret Mode\nAgain, we have a game that took me completely by surprise. Sure, a spiritual successor to Star Wars Episode I: Podracer was enough to catch my interest—I have so many fond memories of that game. But in a busy year like this, would I take interest in circling around a racetrack over and over again?\nOh yes. Absolutely.\nWhat truly convinced me was the game's run-based roguelike system that encourages the player to change up their playstyle with every shot at the championship. Sometimes I built speeder bikes that aimed to light on fire. Sometimes I put my trust in the autopilot so I could focus on sabotaging the other racers. These systems were so well designed and laid out that I actually took joy in actually engaging with slipstream and drifting mechanics. I frankly hate these systems in so many other games!\nBut the sensation of racing for a tight corner, timing the \"square\" button push just right, and hearing that heavy shift sound inspired by Ben Burr's work in Star Wars Episode I: The Phantom Menace.\nObviously we must also celebrate the fine figure that is Biddy Blas, but Fuse Games filled this game with a worthy zero-to-champion story that shows you don't always need the \"War\" in \"Star Wars.\" Casting the player character as the stone-faced straight man against a gaggle of over-the-top aliens is a smart move.\nRedeeming Sebulba? The villainous racer from Episode I? That's just plain GENIUS.\nWorld of Warcraft: Forever – Blizzard Entertainment/Xbox\nImage via Blizzard Entertainment/Xbox.\nI'm playing World of Warcraft again? I'm playing World of Warcraft again! After my friend group lured me in to my old ways, I tentatively agreed with the knowledge that its design conceit of \"reinventing\" the 2004 launch version of World of Warcraft meant I would be in very familiar territory. I'd reached level 60 once. Maybe I'd love doing it again.\nAnd indeed I have. Forever is an amazing celebration of the Blizzard Entertainment of 2004 and the Blizzard Entertainment of today, a near-seamless update of classic MMORPG logic that preserves the friction while tuning up certain systems and most importantly, doing everything possible to make Azeroth feel like a living, populated world.\nI've paused to take screenshots of the crowded streets of Stormwind. I've collided with other playgroups while tangling with trolls in Stranglethorn Vale. And while no online community is perfect, 99 percent of my interactions with other players are the most positive and friendly I've seen in an online game. Casually partying up for quests has never felt easier, and it's been especially delightful encountering players taking their first step into Blizzard's megahit MMORPG.\nWorld of Warcraft: Forever is the first game in eons to make me want to drown in nostalgia. To grumble as I wait for a boat I just missed. To cackle when my friend accidentally wipes the group. To spend a week not leveling my mage, but wandering Silverpine Forest in search of herbs to fund a mount.\nWhat fine work from Blizzard, and an excellent sign for its ambitions to update its existing portfolio of games. This is interesting new territory for long-running companies—maybe back catalogues aren't just fodder for remakes or Steam Sales. Maybe their players are waiting to come back.\nEsoteric Ebb – Christoffer Bodegård/Raw Fury\nImage via Christoffer Bodegård/Raw Fury\nI confess that while I find ZA/UM Studio's Disco Elysium to be a groundbreaking, iconic game, its tone and sensibilities…aren't to my personal taste. Esoteric Ebb's are. It's a more streamlined murder mystery that places the player character not in a moment of societal stagnation, but potentially positive change, challenging them to weigh the different fantasy factions and individuals they encounter as potential murderers and people with their own (often strange) wants and needs.\nIt's also a game that celebrates silliness. I love Disco Elysium's snarky and chaotic personalities, but Ebb's inner thoughts come off as being like a golden retriever chasing a ball instead of a doctoral thesis on society.\nIt's funny to put this game alongside Grand Theft Auto VI, because while they are of almost entirely opposite scale, they both use their systems to make failure fun and e",
+      "body": "Creating a Procedural Forest Creature in Houdini & Blender\nOleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with Vellum, and rigged it by hand.\nIntroduction\nHi! I'm Oleg Mendelson, a freelance CG generalist and VFX artist based in Bangkok. I'm self-taught and have no formal education in the field.\nMy interest in CG started in childhood with games and films. Avatar made an especially strong impression on me, and over time that impression probably grew into an interest in 3D graphics. I came to graphics through 2D. I once had to Photoshop a picture for an acquaintance, and I unexpectedly got hooked on the process. In 2019 I started learning 3D as a hobby, mostly from YouTube tutorials, forums, Reddit, and any resource I could find. Sometimes I found useful things right here, in articles on 80 Level.\nBefore CG became my job, I tried quite a few different things. I worked in a motorcycle store warehouse and drove a forklift, then moved to the media department in 2021 to make visual content. Later, after moving to another city, I worked in sales. None of it excited me the way graphics did. My first commercial 3D project came in 2022, a visualization of a construction site for an internal presentation.\nToday I work as a CG generalist and VFX artist, mostly on layout and environments, lighting, LookDev, FX, and procedural workflows. I have experience working on feature film productions. As a freelancer, I've worked with studios on international projects for Netflix, the Esports World Cup, Sony, Epic Games, and others.\nWhat I value most in my work is organizing the production process well and finding the simplest solution that still gives a high-quality result, without unnecessary complexity or wasted resources.\nThe Forest Creature Project\nThis project started as an exercise. I had long wanted to gain experience creating and animating a character, so I decided to make a creature completely from scratch and, along the way, start building my own pipeline for this kind of work. Everything was made specifically for this one shot, including the creature, environment, rig, animation, and simulations.\nIn the end, the idea evolved into a slow, unsettling encounter. The creature gradually emerges from the fog, approaches the camera, and leans toward the viewer. It should look like it has lived in the forest for so long that it has grown into it.\nThe key thing about this project is that I didn't sculpt the creature at all. Instead, I built it procedurally from a skeleton, which turned out to be a much more natural way for me to work. More on that below.\nComposition, Blockout, & the Custom Meshing Tool\nComposition and blockout. I started with the camera. The project turned out quite chaotic and very creative. At first, I wanted to make a dark forest landscape, but as I worked, I realized the scene needed life and action, so I rebuilt it into what you see now. The camera sits low, right above the ground; the grass in the foreground frames the shot, and the puddle and fog lead the eye into the depth, toward the creature's eyes.\nThe first iteration. Here is the very first version of the shot. The composition and the idea were already there, with a low camera, grass in the foreground, and something slowly coming out of the fog.\nWhy a custom tool? Sculpting is not my strongest suit, even though the work of professional sculptors often really impresses me. I've tried it following tutorials, but it's a painstaking process that, unfortunately, never really pulled me in. I'm much more comfortable with procedural workflows, so I built the creature procedurally in Houdini. The only non-procedural part is the skeleton itself, a ready-made asset by Eleanie from BlenderKit.\nThe skeleton asset by Eleanie (BlenderKit), the only non-procedural part\nHow the tool works. First, the skeleton, which I posed myself into a long-legged, spider-like silhouette, is converted into a VDB, dilated, smoothed, and remeshed. This gives me a soft \"shell\" over the bones, one continuous mesh with even density. It's there so that the Find Shortest Path node works correctly, and that node is essentially the core of the whole setup. On this shell, I pick start and end points by hand, and then everything is driven by a subnetwork I called \"Veins\":\nSkeleton → VDB → remeshed shell, with the hand-picked start and end points\n- Find Shortest Path draws curves between the start and end points across the surface, so every strand follows the anatomy underneath;\n- The curves are blurred and resampled to get smooth, natural paths;\n- A Sweep turns them into tubes that taper toward the end;\n- An Attribute VOP with flow noise, driven by the tube UVs and the position along the curve, pushes the surface along the normal and creates the rings, bumps, and irregularities you see on every strand;\n- Finally, the tubes are converted to VDB, eroded, and converted back, and tiny floating pieces are removed by measuring their volume.\nInside the \"Veins\" subnetwork\nThe flow-noise Attribute VOP that adds rings and bumps along each strand\nThe \"Veins\" tool interface\nThe system is layered, so each pass of \"Veins\" can build on the result of the previous one. I used three levels. Large details grow directly on the skeleton shell and are heavily smoothed to form the main masses; medium details grow on top of them, and small, thin veins grow on top of everything. After each level, a \"Combine_Clean\" network merges all strands into one finer VDB, smooths it, and converts it back into a single watertight mesh.\nHow the mesh builds up, from the posed skeleton to the final mesh\nThe full meshing network\nThe big advantage is that the shape lives at the skeleton and parameter level. If I change the pose or the start and end points, the whole body rebuilds automatically, without any manual remodeling. A full rebuild takes about 46 seconds, and the final mesh is around 1.5 million polygons. I didn't optimize it, since it rendered without problems, and for a personal project optimization would have been wasted time.\nBuilding the tool went surprisingly fast. It was one of those projects where you start and already see the whole technical path in your head, and since I set the task myself, nothing had to change along the way. The tool was made specifically for this creature, so I don't plan to reuse it as is, though a modified version could work for other organic forms in the future.\nVegetation and procedural details. The grass and plants are scattered procedurally in Blender with Geo-Scatter, using models from their free pack. The foreground grass is from Megascans, with a very simple Geometry Nodes setup for light wind. The ropes hanging from the creature are procedural and simulated in Houdini. It's hard to notice in the breakdown, but in the final shot there are skulls and bones hanging on the ropes; they're also added procedurally, directly in Blender.\nThe environment\nWater. There's no simulation for the puddle; it's a plane with animated displacement driven by Perlin noise. A real simulation would have been overkill here, and this gives exactly the subtle movement the shot needs.\nGround and puddle\nRetopology & UVs\nThere was no retopology. The 1.5-million-polygon mesh coming out of Houdini went straight to rigging and rendering. I didn't unwrap UVs either, since all the creature's textures are procedural and use the automatically generated coordinates from Blender's Texture Coordinate node. I knew from the start that the shot would be very dark and these details wouldn't be readable anyway, so skipping retopology and unwrapping was a conscious decision to keep the process fast. For a personal project with a single shot, that time is better spent on the image itself.\nTexturing & LookDev\nThe creature's shader is a simple procedural material in the Shader Editor, built from layered noise textures. In such a dark shot, the silhouette, light, and motion carry the image much more than surface detail.\nI did the LookDev right in the scene itself. For the moss, I went with the fastest approach I know: a regular Blender particle system on the body that instances a grass mesh. In the dark, it reads as moss and small plants growing on the creature. The bark and surrounding trees come from Megascans.\nVellum Simulations\nRopes. The ropes are fully procedural. I start with a circle-shaped curve and copy it onto points scattered over the creature's body, with randomized attributes for variation. The body is brought in as an animated Alembic, and the scattered points follow it through Point Deform. The ropes are simulated as Vellum hair and pinned by the parts that go inside the body.\nI ran the simulation in two passes. The first pass only lets the ropes fall and settle under gravity, so they get a natural hanging rest shape, and I cache that state. The second pass starts from this rest shape and simulates the ropes on the animated creature, so they swing and lag behind every step. The final ropes are cached and exported to Blender as USD, where I procedurally hang skulls and bones on them.\nRopes copied onto the body, settled in the first pass, simulated on the animation in the second pass\nDirt. The chunks of dirt falling off the legs are Vellum grains. I generated a noise mask over the surface of the claws to define where the dirt sits, and then animated the reveal of that mask by hand. Since it's a noise, I couldn't choose exactly where a chunk breaks off, but I could control how much dirt comes off with each step. Animating it by hand instead of relying on velocity or collisions gave me control over both the amount and the timing.\nDrool. For the drool, I built a separate setup based on an approach I learned from the triangle_fx channel on YouTube. It has a proxy mesh of the skull, an isolated teeth mesh, a spreading mask, emitter points, and Vellum grains whose constraints are used as part of the visible geometry, so th",
       "has_body": true,
       "body_truncated": true,
-      "title_cn": "Bryant Francis 评选的2026年度十佳游戏",
-      "what": "Game Developer 高级编辑 Bryant Francis 列出其2026年度十佳游戏，涵盖《GTA VI》《火焰纹章：Fortune's Weave》《星球大战：零连》《魔兽世界：Forever》等，并说明这些作品如何以成熟主角与出人意料的系统设计带来惊喜。",
-      "why": "",
-      "for_you": "",
+      "title_cn": "用Houdini与Blender程序化制作森林生物",
+      "what": "CG通才Oleg Mendelson分享其个人项目：以现成骨架为基础，在Houdini中通过最短路径、扫掠和噪声生成生物网格，并用Vellum模拟绳索与泥土，在Blender中完成绑定、材质与场景。",
+      "why": "作者不擅长雕刻，选择从骨架程序化生成网格，并跳过重拓扑与UV展开，以适配单镜头暗场景；绳索先沉降再随动画模拟，泥土用手动遮罩控制脱落量。",
+      "for_you": "可研究：在单镜头、暗光条件下，程序化网格与跳过重拓扑的取舍如何影响后续绑定、模拟和渲染流程？",
       "degraded": null
     },
     {
@@ -165,9 +87,9 @@
       "platform": "网站 / RSS",
       "evidence_kind": "publisher_article",
       "publication_scope": "public",
-      "key": "190ecb35c5f907d4",
-      "title": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
-      "url": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/",
+      "key": "0a3908ad4030e1e9",
+      "title": "Check Out This Nostalgic Game Inspired by the 2000s Frutiger Aero Aesthetic",
+      "url": "https://80.lv/articles/check-out-this-nostalgic-game-inspired-by-the-2000s-frutiger-aero-aesthetic/",
       "lang": "en",
       "tier": 2,
       "tier_weight": 8,
@@ -175,10 +97,10 @@
       "sources": [
         "80.lv"
       ],
-      "published": "2026-12-31T23:00:00+00:00",
+      "published": "2026-12-31T15:00:00+00:00",
       "undated": false,
       "published_precision": "second",
-      "summary_raw": "Let's see who impressed and inspired us in 2026, from weapons to bags and dangerous mecha chicks.",
+      "summary_raw": "Frutiger Space features character creation, home decoration, and racing, and will get a free demo in January.",
       "rss_content": "",
       "content_kind": "article_body",
       "category": "development",
@@ -192,804 +114,11 @@
       },
       "members": [
         {
-          "title": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
-          "url": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/",
+          "title": "Check Out This Nostalgic Game Inspired by the 2000s Frutiger Aero Aesthetic",
+          "url": "https://80.lv/articles/check-out-this-nostalgic-game-inspired-by-the-2000s-frutiger-aero-aesthetic/",
           "source": "80.lv",
           "lang": "en",
-          "published": "2026-12-31T23:00:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 8.453078232777777,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "2026 Recap: The Best 3D Prop Breakdowns of the Year\nLet's see who impressed and inspired us in 2026, from weapons to bags and dangerous mecha chicks.\nToday, we are finishing our recap series with the most beautiful and intricate props we had the honor of featuring in 2026 interviews. The works are presented in no particular order, as all of them awed us.\n3D artist Swayam Sontakke showed us how he modeled and textured crystal swords inspired by League of Legends' Katarina Du Couteau, described the work with UVs, and explained how he made lighting sparkle on the crystal edges.\nThe mesmerizing glass-like texture is especially gorgeous and detailed – the artist worked hard on the shapes and layers.\nAnother weapon in our list is this stunning dagger created by ShangYu Wang, a recreation of the Glintstone Kris from Elden Ring. You can learn how to make one yourself from the artist's breakdown, where they showed us the Maya blockout, ZBrush high-poly sculpting, and texturing in Substance 3D Painter. Wang focused on the challenges of building realistic crystal materials, so even if your goal is making jewelry, this interview might be useful for you.\nArtem Romanov's Scythe project has a fierce aura, fueled by Wayfinder and his own creative vision. The scythe is like a creature, not just a weapon, made out of toothy monsters and sharp lines. In the breakdown, Romanov discusses his approach to stylized PBR texturing and hand-painting the prop, so if this is something you're interested in, be sure to read the full interview.\nMoving from blades to guns, Senior Hard Surface Artist Alexander Sheynin at Crytek showcased his incredibly intricate work on the Nitro Express Checks and Balances skin for Hunt: Showdown 1896. The raised patterns and a tiny scene depicting dogs hunting a deer might make you want to level up your skills or become a 3D artist altogether if you aren't one yet. In the interview, Sheynin goes over the golden details and shows the material setup, check it out.\nIt has been 2 years since Arcane ended, but it keeps inspiring artists all over the world. One of them is Arkady Nabirenkov, who showed us the workflow behind his Toxic Cannon project, explained how he contained the Arcane style within a real-time game production pipeline, and discussed how he used the Diffuse map to polish the lines.\nIn this detailed breakdown, Rajan Verma showed the tiniest folds and wrinkles of an antique camera, which took first place in a 3D art challenge. He created a fictional backstory and textured each part to make it look as realistic as possible. The wear and tear of different materials show the artist's mastery well, so read the full interview if you want to learn how to achieve the same level.\nVitaliy Kovalchuk made a shockingly realistic toolbox for the S.T.A.L.K.E.R. 2: Cost of Hope DLC, where every piece has history, every scratch hints at something. Kovalchuk shared his work on fabric simulation and explained how to give props this weathered look through texturing. Who knows? Maybe if you follow these steps, one day you'll also be a part of S.T.A.L.K.E.R. development.\nLet's step back from the dark world of S.T.A.L.K.E.R. and enjoy the fantasy realm where Konstantin Kusakin's Elven Herbalist's Backpack project came from. The prop could already be a part of any adventure game with its leather textures, herbs, and ornate teapot. There is character in every tiny part, and you can learn how to sculpt something similar in 3D from the interview.\n80 Level is a hub for all kinds of genres, and retrofuturism is also here. David MK showed the process behind creating his anomaly detector, and its story is hidden behind every cord and piece of metal. Phasmophobia would work well with a tool like this, or perhaps another game, about aliens or mimics.\nLet's complete our 2026 list with something unusual: a chick turned into a war machine. Marco Lombardi definitely has some crazy ideas, as evidenced by this mechanical creature that can destroy objects much bigger than it is with its gun-beak. The chick has seen some action, as its worn edges suggest, and if you are inspired by the concept, check out the full breakdown.\nThose were our 2026 picks of 3D prop breakdowns. What is your favorite? What did you create this year?\nSubscribe to our Newsletter, join our 80 Level Talent platform and Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nHappy holidays!",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "2026年度最佳3D道具制作解析回顾",
-      "what": "80.lv回顾2026年采访过的3D道具制作解析，涵盖《英雄联盟》卡特琳娜水晶剑、《艾尔登法环》辉石克力士、镰刀、枪械皮肤、古董相机、工具箱、背包和机械小鸡等作品，并概述各作者展示的建模、贴图与材质流程。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "ec17b0db68ff92d3",
-      "title": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
-      "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-31T19:24:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Quentin Pinaud explained how he translated a 2D illustration into 3D while preserving its comic-book aesthetic, sharing his technique for creating outlines and tips for rendering hand-painted textures.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
-          "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-31T19:24:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 12.053078232777779,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D\nQuentin Pinaud explained how he translated a 2D illustration into 3D while preserving its comic-book aesthetic, sharing his technique for creating outlines and tips for rendering hand-painted textures.\nIntroduction\nHello! My name is Quentin Pinaud, and I'm a 3D Artist based in Savoie, France. I've always been drawn to character creation. As a kid, I used to flip through my Kid Paddle comics with tracing paper and pick out parts of the monsters: an arm here, a leg there, an eye, a torso... Then I'd put them together to create my own creatures. I was already doing character design in my own way, long before I knew what it was!\nDriven by this interest in creation and characters, I went on to study art after high school. I graduated from ECV Bordeaux in 2021 and joined Ubisoft Bordeaux as an intern, which led to several contracts within the studio, mainly in environment art. I then moved to Savoie to join Piraknights Games, a small studio where I worked on Sintopia. In a small team, you wear many hats: I got to explore different aspects of 3D and spend more time on character art, which I absolutely loved!\nReferences\nFor PRIMAL, I set myself a few constraints before looking for a concept. I wanted an expressive female face, a hand-painted look, and a fairly short project of about a month, which is why I chose to do a bust rather than a full character.\nWith that in mind, I went looking on ArtStation and came across Tooth Wu's work. His style clicked with me right away, and his concept ticked every box. I immediately saw the challenge: how do I reproduce his illustration in 3D while keeping that comic-book look? It was exactly the kind of problem I wanted to dig into.\nTooth Wu\nMy first step is to break the concept down into small pieces. I isolate every element of the concept and look for references for each one: bones, hair, fur, anatomy, face, expression, and so on. The goal is to leave as few grey areas as possible and to have a clear vision of where I'm going. It keeps me from getting lost along the way.\nBreaking everything down into small pieces also makes the project far less intimidating. I think this is especially valuable for beginners: many give up because the project they've set for themselves feels impossible. But once that groundwork is done upfront, everything becomes much more achievable.\nModeling\nFor modeling, I mainly use ZBrush. In production, I often start from a base mesh to save time, but for personal projects, I like to begin with a ZSphere. It's always a good opportunity to practice anatomy again.\nBlockout and Defining the Forms\nThe first step is to block out the proportions and quickly place all the elements of the concept. At this stage, I try to work without keeping the concept in the background and do it \"by eye.\" It's a great exercise for training your eye and getting better at judging proportions. Then, to check that I'm not too far off, I use Spotlight in ZBrush to display the concept and adjust my blockout accordingly.\nA little tip: ZBrush lets you save cameras. During this phase, I line up my blockout as closely as possible with the concept displayed in Spotlight, then save that view. This allows me to quickly return to the same position and compare my changes with the concept, without having to reposition the view manually every time.\nSince I work with symmetry at the beginning, you have to find a balance between your 3D model and the concept. The concept isn't symmetrical, so I try to find the best compromise possible at this stage.\nI also regularly switch to Blender for the more \"technical\" elements. For example, for the bone necklace that wraps around the character, I used a Curve with an Array to distribute the pieces along it. Then, with the help of ChatGPT, I built a Geometry Nodes setup to add variation between each element for a more organic result.\nOnce I'm happy with the blockout, I start gradually defining the forms. I adjust the volumes and silhouettes of each element without going into too much detail. The goal is to get closer to the concept while keeping a consistent look across the whole character. A common mistake at this stage is to start detailing some parts while others are still at the blockout level. So I try to work on all the elements in parallel and give them the same level of attention.\nSince the character was meant to be fully hand-painted, I also allowed myself to leave some areas of the sculpt less detailed. I knew I could add or emphasize certain details directly in the textures instead of trying to reproduce everything in the sculpt.\nFor the face, I follow the same approach, sculpting it gradually alongside the rest of the character. However, I try to work on the eyes fairly early to get a first idea of the expression. I like to roughly paint the eyes, with the iris and pupil, even if it's not final. It helps me visualize the gaze better and adjust the sculpt accordingly.\nFor this character, I wanted to stay faithful to the spirit of the concept without trying to reproduce it exactly. I preferred to capture the emotion and expression of the face rather than copy its proportions and features precisely. The idea was to offer my own interpretation while keeping the mood of the original illustration.\nHair and Fur\nHair was without a doubt the most challenging part of the sculpt. Since I had never made such a complex hairstyle before, I wasn't sure how to approach it. It took a lot of testing: I started over several times with different approaches. In the end, I began by roughly sculpting a sphere to define the overall volume and the flow of the strands. Then I created a base strand and duplicated it many times. I used Bend Curve to adjust their shape and give them the desired movement. It's quite a long process, since every element is placed and adjusted by hand, but it gave me complete control over the final result. I applied the same principle to the fur.\nTesting the Look Along the Way\nI regularly merge my sculpt and send it to a Blender or Marmoset scene, just for a quick look. I set up a few lights to get an idea of the final look and spot anything that isn't working as expected. It helps me take a step back, as the result in ZBrush can be quite different from what you get once the character is lit.\nPreparing and Posing\nOnce the main forms are defined well enough, I move on to preparing the pose. For this character, I wanted to be able to deform the different elements without too much difficulty. So I duplicated my meshes and ran them through ZRemesher to get a relatively even mesh density, then reprojected the details from the original meshes onto these new versions.\nSince this project wasn't meant to produce a game-ready character, I knew these ZRemesher versions would be my \"low-poly\" version, the one I'd use going forward. I wasn't aiming for perfect topology, just a mesh clean and light enough to deform easily. A mesh that's too dense quickly becomes hard to manipulate and pose.\nFor posing, I use the Transpose Master plugin. I use TPoseMesh to combine the different elements into a single version of the character, then work on the pose on that mesh. Once I'm happy with it, I use TPose > SubT to transfer the pose onto my original SubTools.\nIt's important to prepare this step properly, because once the character is posed, it becomes difficult to keep working with symmetry. So I make sure I've finished, as much as possible, everything that can be sculpted symmetrically before moving on.\nRetopology and UVs\nSince these ZRemesher versions were already my low-poly, there wasn't really a dedicated retopology step: it happened gradually, alongside the sculpt. I simply wanted a mesh clean enough to work with without getting bogged down in edge flow, with a roughly even density from one SubTool to the next. I still had to touch up some of them to get a cleaner result.\nFor the complex areas where ZRemesher alone didn't give a satisfying result, I did a quick manual retopo in Blender, for example on the face and body.\nFor the UVs, I worked in Blender using the UDIM system. I planned my UVs around what I wanted for the face and body: an entire 4K tile for them, to get a high texel density and a crisp hand-paint with no blurry areas.\nTo keep that same texel density across the whole character, the remaining elements had to be spread across other tiles, which brought me to a total of 6 tiles in 4K. So I started from the result I wanted for the face, and everything else followed naturally, keeping things consistent across the whole character.\nTexturing\nValue Construction\nI like to start my hand-painted base in Substance 3D Painter. I'm more comfortable with it, and it has tools I can't find in 3DCoat. I first convert the original concept to black and white, then start by building the values in grayscale, so I can focus purely on the volumes without being distracted by color. I create a Value Construction folder where I stack a few layers (AO, shadows, light, edges and cavities) to bring out the volumes, followed by three layers, Dark Tone, Mid Tone and Light Tone, where I assign each element the value that best matches the black-and-white concept.\nThen I move on to color with a Gradient folder placed above. In it, I create one layer for each element that deserves a different color. For the bones, for example, I add three or four colors to my gradient by picking them directly from the concept with the eyedropper, then adjust the sliders to get closer to the illustration. I use gradients rather than flat colors because they preserve the volume construction I've just done, whereas flat colors would flatten it.\nThe goal isn't to get a perfect result, just a base close to the concept to paint on. Once I'm happy with it, I send everything to 3DCoat.\nHand-Painting and Outline\nOnce in 3DCoat, I start the actual hand-painting. I create a first layer on which I do a first pass over the whole character. I keep the ",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "3D艺术家分享部落风女战士角色肖像制作流程",
-      "what": "3D艺术家Quentin Pinaud介绍如何将Tooth Wu的2D插画转化为3D半身像，在保留漫画风格的同时处理轮廓线、手绘纹理与渲染，并说明建模、摆姿和UV规划中的取舍。",
-      "why": "作者先拆分概念并逐项找参考，用ZBrush分阶段塑形、Blender处理曲线与几何节点，再以灰度明度层和渐变层建立手绘底色，最后在3DCoat手绘并处理轮廓。",
-      "for_you": "可研究：在非游戏就绪的个人项目中，如何用ZRemesher和UDIM规划在变形便利、贴图密度与漫画式手绘观感之间取得平衡。",
-      "degraded": null
-    },
-    {
-      "source_id": "web-9667abeb70",
-      "source_url": "https://80.lv/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "9667fb0ced69ef3b",
-      "title": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
-      "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "80.lv"
-      ],
-      "published": "2026-12-31T18:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "The upcoming action roguelike Koshmar: The Last Reverie from Purple Ray Studio follows a mortician's daughter who can lucid dream and travel between the real and the dream worlds.",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
-          "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/",
-          "source": "80.lv",
-          "lang": "en",
-          "published": "2026-12-31T18:00:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 13.453078232777779,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "Check out Koshmar: The Last Reverie, an upcoming action roguelike from Purple Ray Studio. The game is reminiscent of Deadlock and Lies of P in its art style and, like Alice: Madness Returns, takes players into a world of dreams.\nThe developer presented a trailer for Koshmar: The Last Reverie at the Women-Led Games x The Game Awards 2026 Showcase and conducted the game's first public playtest in December.\nAccording to the game's description, a mysterious epidemic is plunging the people of Radwan into an endless sleep. Players take on the role of Violet, a mortician's daughter who moves between the dream world and waking life, and must uncover the dark secrets behind Koshmar before the entire city is lost to nightmares. Violet fights through dreams, seals nightmare rifts, and makes choices that slowly change who she is.",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "动作肉鸽新作《Koshmar: The Last Reverie》公布预告",
-      "what": "Purple Ray Studio 在 Women-Led Games x The Game Awards 2026 Showcase 上展示了动作肉鸽游戏《Koshmar: The Last Reverie》的预告，并于12月进行首次公开试玩。玩家扮演殡葬师之女 Violet，在梦境与现实间穿梭，封印梦魇裂隙并做出改变自身的选择。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "182004b09569ca6c",
-      "title": "真正有后劲的SLG，应该是什么样的？",
-      "url": "http://www.chuapp.com/article/291886.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-31T11:45:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "第一次打开《三国志：王道天下》时，最先抓住我的，是一股纯正的“三国味”。游戏拿到了光荣特库摩的正版授权，武将立绘、美术风格到UI、沙盘、整体质感，都能让人一下子联想到经典的“三国志”系列。 12月24日公测以来，《三国志：王道天下》的成绩也颇为亮眼。首日登上iOS畅销榜第2，新服也随着一路走高的热度不断开启。 《三国志：王道天下》公测首日登上iOS免费榜第一、畅销榜第二（数据来源：七麦数据） 与此同时，玩家们对《三国志：王道天下》的初期评价其实有点儿分化：有人喜欢这份扎实的复古质感，也有人觉得招将、打地、升级这一套流程，和自己玩过的同类SLG颇为相似。 起初，我也感受到了这种熟悉，但仍然想看看《三国志：王道天下》与市场上常见的几款SLG有何不同。而在体验了一周左右之后，我的想法慢慢改变了。我发现，它是一款相当“名副其实”的好游戏——度过新手期，逐渐进入深度策略部分之后，它的优点才真正显现出来。它能让人明确感受到，打从S1赛季起，项目组就已经把长线运营当成目标，追求的不是一时爽，而是“越玩越香”。 ■ 开荒越玩越舒服 公测前几天，我把目标先定成了“稳健发育”，先用手里有的武将凑出一支能打地的队伍。顺着这个思路，我组出了“赵云+主公+甄氏”的开荒队，赵云、主公负责输出，甄氏治疗，配置十分均衡。靠着这套班底，出生点附近的1到6级地块都可以凭借它顺利拿下，平稳铺开。 这也是开荒阶段最容易获",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "真正有后劲的SLG，应该是什么样的？",
-          "url": "http://www.chuapp.com/article/291886.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-31T11:45:00+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "行业动态",
-      "is_analysis": false,
-      "age_hours": 19.703078232777777,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "玩了一星期《三国志：王道天下》，我越来越惦记下一场。\n第一次打开《三国志：王道天下》时，最先抓住我的，是一股纯正的“三国味”。游戏拿到了光荣特库摩的正版授权，武将立绘、美术风格到UI、沙盘、整体质感，都能让人一下子联想到经典的“三国志”系列。\n12月24日公测以来，《三国志：王道天下》的成绩也颇为亮眼。首日登上iOS畅销榜第2，新服也随着一路走高的热度不断开启。\n与此同时，玩家们对《三国志：王道天下》的初期评价其实有点儿分化：有人喜欢这份扎实的复古质感，也有人觉得招将、打地、升级这一套流程，和自己玩过的同类SLG颇为相似。\n起初，我也感受到了这种熟悉，但仍然想看看《三国志：王道天下》与市场上常见的几款SLG有何不同。而在体验了一周左右之后，我的想法慢慢改变了。我发现，它是一款相当“名副其实”的好游戏——度过新手期，逐渐进入深度策略部分之后，它的优点才真正显现出来。它能让人明确感受到，打从S1赛季起，项目组就已经把长线运营当成目标，追求的不是一时爽，而是“越玩越香”。\n公测前几天，我把目标先定成了“稳健发育”，先用手里有的武将凑出一支能打地的队伍。顺着这个思路，我组出了“赵云+主公+甄氏”的开荒队，赵云、主公负责输出，甄氏治疗，配置十分均衡。靠着这套班底，出生点附近的1到6级地块都可以凭借它顺利拿下，平稳铺开。\n这也是开荒阶段最容易获得、性价比最高的队伍之一。主公与孙坚都可以免费获取，甄氏来自首充。68元直接解锁的赵云则是非常有成长潜力的建队核心。随着政厅升级，将御值提升，第三四天就可以解锁“赵云+刘备+马云禄”的环绕骑，是相当强力的pvp队伍，面对各种阵容都不虚。\n从6级地开始，我发现敌方变成了两队。自此，游戏自然而然地引入了策略部分：想要提升实力，不能只考虑数值，而是要观察敌军阵容，随机应变。在这个阶段，其他玩家分享的经验也很有帮助，比如由赵云担任主力的队伍可以优先挑选两队弓兵，或者一盾一弓来打，能够发挥赵云的机动优势，更加省兵省力。\n如果你愿意付出更多资源，那么以关羽、郭嘉、张飞等武将为核心的特色阵容都可以尝试。社交平台上，追求不同风格的玩家贴出了他们研发的强度阵容——关羽有着高爆发，几乎可以适配所有组合，特别适合越级打地；郭嘉可以大幅提升主要武将输出，配合强势输出的武将和曹操，走高输出碾压流；累充获取的张飞在《三国志：王道天下》的棋盘阵形中富有奇效，加上刘备、关羽，即可组成全能、高强度的桃园队。\n玩到这里，我也发现，想要入门《三国志：王道天下》的确不累。新手引导方面，游戏做得相当不错，开局福利也十分丰富——主公和孙坚是免费获得的，甄氏来自首充，队伍核心赵云则是充值68元即可直接获取。搭配所有玩家都可终身获得的0元月卡和付费月卡，前期压力不算大，玩得也相当舒适。\n从整个S1赛季来看，玩家还能累计获得18888黄金和220抽。抽卡价格也不算贵，五连388黄金，20抽保底出橙，还带不重复招募卡池，开局就能拿到一套乃至几套不错的阵容。\n《三国志：王道天下》让人舒适的地方还不止这些。在肝度、资源获取、实际体验等方面，它都作出了系统性的优化升级————增设了铺路队、48小时行军功能，占领时间大大缩短，城建更是免cd；主线和探索任务中可以获得大量预备兵，还有每日商店预备兵和义务额度，以及伤兵营机制；48小时可以免费无损继承战法与武将，铜币资源也相当丰富；战事预测功能可以在不损失任何资源的前提下了解胜算和大致消耗，避免“翻车”；开垦功能则可以将早期占下的2级地“升级”成高级地，减少玩家之间不必要的争夺，保障弱势方发育。\n论坛和社交平台上，玩家们也感受到了这些优化。有人说，自己平时在通勤途中常用战事预测和自动铺路功能，碎片时间就能顺利开荒。还有玩家分享了自己的练级节奏：主力在外面打地，副队可以派到城边去开发大型资源地，有效利用资源，平稳提升。\n我加入同盟之后不久，就遇上了攻城战，盟主在宣战公告里特地提及，成员可以使用预约功能，成员只要提前预约，到时就能按照分工出兵征战，不用守在手机前卡点操作。这再一次让我觉得：一般SLG里那种打卡上班的感觉，可算是减少了！\n总的来说，《三国志：王道天下》的开荒期主打的是“舒适”。用减负、明确新手教程等策略让新玩家丝滑入门，又用系统性优化提升核心玩家的体验，让他们在习惯主要玩法的前提下玩得更舒服。起码，我没有被铺路、城建、“上班感”限制住，反而很快进入了游戏真正核心的部分之一——配将。\n如果让我用一个词来总结《三国志：王道天下》配将的特色，我会说是“活”。刚开始配将时，我就注意到，《三国志：王道天下》除了武将、战法，还加入了布阵功能，每队前后两排各有3格，首回合前排拥有先手行动的优势。每个武将都有各自的射程和移动距离，通常情况下，武将会对射程之内的敌人发起攻击，但也有赵云这样主打机动的武将，更适合放在前排侧翼，既能抢到先手，又有空间顺着边路攻击敌方后排。\n这个功能看似简单，实际上给配将增添了一个新维度，让配将变得更加灵活。开服阶段，我看过一位玩家的帖子，他用控制变量法十分明确地测试出了武将在前、后排的影响：他在打大地图演武事件“以力破巧”时，原本把周瑜放在后排，结果周瑜还没来得及放技能，先中了贾诩的混乱，导致落败；第二场，其他条件都不变，只是把后排的周瑜和前排的孙策对调了位置，周瑜先出手，就获得了胜利。\n这也让我开始思考：围绕手里的核心赵云，还能配出什么队伍来？将御值凑满18之后，“赵云+刘备+马云禄”的环绕骑当然不错，但假如敌方后排输出多，我就可以把刘备换成公孙瓒，加强赵云的突进和输出能力；如果敌方阵容前排多、爆发力强，则可以让张飞替代马云禄，在前排承伤控制，提高阵容的稳定性。\n游戏中的兵种、战法克制也不是一成不变。环绕骑遇上“孙权+小乔+吕蒙”的孙权弓，可以说是相当有效，但假如面对的是“袁绍+张角+董卓”的召唤盾，场上的召唤物堵住了路，赵云的技能反而派不上用场。还有新卡包“季汉虎臣”中的战法“流言四起”，它专门针对高机动武将制造伤害，赵云遇上它，与其死磕，还不如干脆换一队来战。\n值得一提的是，为了尽量降低“二等一”的影响，《三国志：王道天下》增设了拜师功能，主公可以通过向不同武将拜师，直接获得对方的能力。再直白一点说，玩家有了想要尝试的组合，只要抽出其中2人，第三人就可以让拜师后的主公担任。这也为玩家的配将思路带来了更高的灵活性。\n在论坛和社交平台上，不少玩家也根据克制关系来研究套路。孙权弓虽然有点怕骑兵，但对付“夏侯惇+曹操+贾诩”“张飞+诸葛亮+刘备”这样的阵容却很有效果；赵云当然也不是无敌的，抖音上的一位玩家就分享了用吕布枪针对赵云骑的思路。在实际战斗中，这种你出招、我拆招的玩法真的相当吸引人。尽管公测时间还不长，但我已经期待看到未来有更多的“整活”队伍。它们或许可以用来对付不常见的敌人，或许能够凑出玩家喜闻乐见的梗和段子，再给策略玩法带来一丝幽默感。\n《三国志：王道天下》的配将让我“上头”，原因在于它把布阵、兵种、射程、地形等要素加了进来，与原本的武将、战法一起，形成了更多元的思路。同样重要的是，武将多、卡池深的玩家能凑出的体系和阵容更多，上限固然很高，但具体落到某一场战斗里，仍然需要随机应变。再直白点说，想在《三国志：王道天下》里成为高手，抄几套“T0阵容”“轮椅阵容”是不够的，玩家自己的思考和策略显然更加重要。\n不论是开荒占地，还是配将对战，SLG的核心最终都会落在“与人斗”上。人与人之间的博弈才是这类游戏最核心的乐趣。从这个角度看，《三国志：王道天下》虽然公测时间不长，有经验的玩家们却已经进入了开关、结盟、互斗的阶段。游戏社区与社交平台上，也能看到不少有意思的人际博弈。\n有玩家分享了自己的“微操”。费力打下关口之后，本以为部队能够顺利开出关外，结果因为必须等前哨接管关口才能继续向外铺地，导致关外第一格地块需要等待很久才能占上。这让不少人开始考虑，如果两家结盟，就需要把前哨归属、推进次序等问题先讨论清楚，以免造成不必要的矛盾。而这个规则无疑为各盟里的外交家们提供了舞台——条件怎样谈，拉拢谁攻打谁，都会衍生出更多的合纵连横。\n同盟之间的关系瞬息万变，不同区服也写出了大相径庭的剧本。有的服刀光剑影，战况异常激烈。有的服没过多久就玩起了战术，专注勾心斗角——主播“夫子”在开服当天做了周全准备，打算带领上百名玩家一起建立“书院”同盟，但敌对盟里也有强者，不但抢先注册角色ID和同盟名，还以夫子的名义给成员发邮件，声称敌盟太强，不如转投。一番操作下来，盟里军心涣散，直到夫子出面打假，人们才知道中了敌盟的反间计。\n“三国”里不乏以少胜多的重要战役，《三国志：王道天下》里也有。在官方纪录片里，一位盟主回忆，他所在的盟曾以百人迎战500人的大盟，成员们围绕关口、迁城落点和动手时机反复商量，靠分批集结和协同驻守给自己争出了转机。其他玩家也提出过类似的博弈思路：合攻时可以同时安排佯攻和主攻，让守方选择要不要抽调主力去救被俘虏的盟友。如果派出救援，邻近防线就可能变弱，进攻方可以顺势借着俘虏的资源地继续推进。\n读到这些明争暗斗，我也期待起了各区“史官”的记录。游戏中的历史总是由人书写，三国的故事也永远不缺执笔者。\n今天（12月31日），游戏还正式开放了“风云演武”玩法。它的机制有点类似moba游戏里的ban/pick，对阵双方玩家共享一套武将池，玩家轮流选将、定主副将、调兵种和摆站位，最后拉出3支队伍车轮战。池中的武将全部可以免费使用。\n这也让游戏进一步体现出“战场如对弈”的感觉。每一个选择都看得见，玩家要在很短的时间内判断对方是新手还是高手，自己又要如何判断。尽管我在这方面不算擅长，但高手们的视频看了不少，也算是个“泉水指挥官”了。\n让我印象深刻的一局是，首轮对手先拿了孙权和诸葛亮，主播后手抢走吕蒙，阻止对面凑出一队吴弓。第二轮，对手又在袁绍和刘备之间选了刘备。轮到主播时，他干脆把张飞和马云禄一起拿下，跟手里的赵云凑成一队，并在编队时把张飞从青州兵换成了能援护队友的羽林骁骑。最终，对面少了个能扛伤的前排，自己的队伍反倒相当扎实，主播毫不意外地连胜三场，拿下本局。\n对于策略游戏来说，许多玩家最快乐的，往往不是赛季末分奖励的时候，而是“所有人都在摸索，不断寻找答案”的阶段。大家得出的结论不一定是最优解，但每个人都有自己的思路和逻辑，遇到的对手也五花八门，趣味十足。对于以三国为主题的SLG来说，这样的状态也更符合群雄并起、策略与博弈并重的玩法生态。\n这也是《三国志：王道天下》真正吸引我的地方。将策略的深度和广度继续拓展，延长玩家探索的乐趣，让游戏在一开始就表现出了相当强的“后劲”。而它的一切设计都是围绕这个目标展开的：降低价格、提升福利，确保玩家尽量在平衡情况下对弈；阵形、地形、克制等变化，让策略进一步升维；降肝减负，减少不必要的重复操作，让玩家把更多精力放在策略玩法上；同盟机制、社交功能也让玩家之间的博弈有了更好的展示舞台。\n制作团队在《致主公的一封信》里提到，游戏提前储备了3个赛季的内容。按照规划，S2赛季计划加入强制位移等新机制，配将思路也会随之改变；到了S3赛季，大地图上的地形还会进一步介入局部战斗。这背后体现的同样是长线运营思路，让武将们尽量长久地陪伴玩家，即使是老面孔，在新赛季里仍然有新的用法。让新玩家不论从哪里开始入手，老玩家从什么时候回归，都能找到新的乐趣。\n对SLG来说，把精力花在打磨策略空间上，必然比堆数值更困难。SLG最精彩的部分，当然永远是人与人、团队与团队之间的较量，但想让玩家们在一个又一个赛季的轮替里始终愿意留下来，仍然要靠游戏自身的内容。从这个角度说，《三国志：王道天下》走的是一条踏实的路子——让一切回归策略，或许正是它的“王道”。",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "《三国志：王道天下》公测体验：布阵与减负如何支撑SLG长线策略",
-      "what": "触乐作者体验《三国志：王道天下》约一周，称其开荒期通过铺路队、战事预测、城建免CD等减负设计降低重复操作，配将加入前后排布阵、射程与兵种克制，并介绍12月31日开放的“风云演武”选将车轮战玩法。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-68554a31d0",
-      "source_url": "https://www.chuapp.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "bf9a49b897d65a4a",
-      "title": "触乐夜话：岁月，神偷",
-      "url": "http://www.chuapp.com/article/291883.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "触乐"
-      ],
-      "published": "2026-12-31T11:26:49+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 文不对图（图/小罗） 2025年，是我写下了 最后一篇触乐夜话 ；2026年，命运使然，还是我。 最后一天似乎总要回顾一下过去一年，玩了什么，有什么感受，尤其是2026年算得上是游戏大年。然而关于回顾，我脑子里下意识地蹦出来一个词，并不是什么具体游玩的感受，是AI——AI不仅深刻影响着新的产业链，也几乎推动了老游戏的“复兴”。 大概在千禧年过后，游戏作品的“重启”（Reboot）渐渐变多了。在那以前，电子游戏产业的历史太短，真正有价值去重启的项目很少。2000年以后，《重返德军总部》（2001年）、《波斯王子：时之沙》（2003年）等作开时代之先河，成为第一批符合现代定义标准的重启游戏——延用旧品牌，却几乎完全推翻、彻底重构原有世界观，剧情时间线、核心玩法都焕然一新了。 略微保守一些的做法是“重制”（Remake），彻底翻新美术、系统，改良玩法，剧情和世界观等跟原作差别不大。这样的手法更安全稳妥，旧日粉丝和新时代玩家都可以接受。 即将在2027年2月来临的《古墓丽影：亚特兰蒂斯的遗产》，甚至已经不是系列历史上的第一次重制。为了纪念初代《古墓丽影》诞生10周年，Crystal Dynamics和Eidos Interactive在2007年推出过一部《古墓丽影：周年纪念》——是的，比10周年已经晚了大半年，但是大幅升级了美术资源，修",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "games",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "触乐夜话：岁月，神偷",
-          "url": "http://www.chuapp.com/article/291883.html",
-          "source": "触乐",
-          "lang": "zh",
-          "published": "2026-12-31T11:26:49+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 20.006133788333333,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "news",
-      "body": "穿越时空、死而复生的老游戏们，背后尽是AI的影子。\n2025年，是我写下了最后一篇触乐夜话；2026年，命运使然，还是我。\n最后一天似乎总要回顾一下过去一年，玩了什么，有什么感受，尤其是2026年算得上是游戏大年。然而关于回顾，我脑子里下意识地蹦出来一个词，并不是什么具体游玩的感受，是AI——AI不仅深刻影响着新的产业链，也几乎推动了老游戏的“复兴”。\n大概在千禧年过后，游戏作品的“重启”（Reboot）渐渐变多了。在那以前，电子游戏产业的历史太短，真正有价值去重启的项目很少。2000年以后，《重返德军总部》（2001年）、《波斯王子：时之沙》（2003年）等作开时代之先河，成为第一批符合现代定义标准的重启游戏——延用旧品牌，却几乎完全推翻、彻底重构原有世界观，剧情时间线、核心玩法都焕然一新了。\n略微保守一些的做法是“重制”（Remake），彻底翻新美术、系统，改良玩法，剧情和世界观等跟原作差别不大。这样的手法更安全稳妥，旧日粉丝和新时代玩家都可以接受。\n即将在2027年2月来临的《古墓丽影：亚特兰蒂斯的遗产》，甚至已经不是系列历史上的第一次重制。为了纪念初代《古墓丽影》诞生10周年，Crystal Dynamics和Eidos Interactive在2007年推出过一部《古墓丽影：周年纪念》——是的，比10周年已经晚了大半年，但是大幅升级了美术资源，修饰了原版的故事，玩法也适配了开发商的新引擎，虽是晚了点见面，也是大礼。\n即使才过去11年，却是硬件技术大发展的11年，以2007年的主流画面效果重温1996年的故事，令无数人想念曾经的旧时光。\n时光飞逝，转眼又过去了20年，曾经印象里，《古墓丽影：周年纪念》的画面美轮美奂，如今看上去简陋不堪。新的重制不仅有必要，而且按照当前的编剧标准重写故事，其实已经迈入半重启的性质，令人期待。\n还有一些游戏，它们只是简单提升了画面分辨率和贴图效果的高清“复刻”版本（Remastered），应该说这样的游戏占据了大多数。有些还额外增加了多国语言字幕，对中文玩家而言格外贴心。\n复刻这种手段成本不高，特别适合那些没有后续作品的神作，或是在今天看来也许发展不够好的品牌重回玩家视野。手握版权的商家觉得彻底重制太花钱了，风险太高，但复刻就没什么大问题。\n我一直关注着这个领域，也时常在夜话里向大家汇报新动向。比如说最新上市的《神偷：暗黑计划》复刻版，原本是一款1998年的中世纪背景潜行游戏，后来一度繁荣的各种潜行游戏的鼻祖之一，同样由Eidos Interactive发行，Looking Glass Studios负责开发。\n关于Looking Glass Studios，简直可以单开一期写写。身为90年代的名厂，仅靠“系统震荡”和“神偷”系列就足以载入青史，然而它也在上世纪90年代末成为3D游戏时代的牺牲品，项目迅速提高的成本和接连的资金流失导致公司最终关门。这在今天也是工作室们的常见死因。\n2009年，Square Enix收购了Eidos Interactive，收购刚完成便宣布重启“神偷”系列，新《神偷》于2014年姗姗来迟，可惜口碑一般，后来日本人兴趣寥寥，开始收缩战线，“神偷”的续集也就没了下文。\n于是，又过去了十几年。十几年足以更换一批玩家，今天，“神偷”还有没有人气，有没有投资人能让它复活真是不好说，但高清复刻一下原版《神偷：暗黑计划》不算难事，也有特别的意义。正如“死亡不是终结，遗忘才是”，老游戏的高清复刻也有几分这个意思。\n在这个当下，还有人愿意去批量整理和复刻老游戏，我不敢说这是连接新一代玩家的桥梁，却至少让那些曾经的经典不至于被遗忘。这恰好是AI擅长的——过去一年是我看到AI在游戏上巨大发展的一年，不仅有那些明面上能看到的潮流新作，还有在AI辅助之下被大量挖掘出来、来自不同平台的老游戏，重新被高清化和“移植”到PC，如井喷一般。当然，这些移植其实大多没有版权。\n一开始还是零星拿出来的个人重制，仅仅出于兴趣，很快，画质和分辨率增强、整合各种模组的版本大批量出现了。就像发布者们忽然想起，翻出了所有的老游戏光碟和卡带，移植和高清化忽然变得比吃面都容易。玩家们也很兴奋，一些绝版的、无人问津的老游戏终于可以4K游玩。\n新游戏也是一样，《塞尔达传说：时之笛》重制版发售当天就有了“电脑版”，第二天还丢帧、黑屏，第三天就差不多可以完美运行了。\n这背后巨大的助力是AI。开发者朋友平静地告诉我，一年以前，AI可能还是程序员的辅助，做开发还是要懂技术，但在2026年的最后一天说起来，这个门槛已经很低很低，即使你完全不懂技术，依托AI平台也可以制作自己想要的游戏，而且完全可以一个人包揽所有工种。\n老游戏的重制也是如此。这些游戏底层逻辑各异、平台架构天差地别，过去，这项工作存在高昂的人力成本和极高的技术壁垒，美术、音乐音效以及本地化工作哪一个都不好做，效率很低。\n从商业角度看，老游戏移植或小规模重制的预期收入远低于全新大作，大厂懒得投入，外包的小工作室没人没钱，不仅进度慢，质量也参差不齐。可是遇到了AI编程、美术素材一键高清、音频增强与高效的本地化以后，这些难题似乎也不算很难，甚至AI还可以自动化测试与排查错误。\n当然，AI不是一键生成神作的魔法，原汁原味的手感、美术审美的把控，其中细节还是很微妙，好的产出依然高度依赖开发者本人的经验与直觉。但正是因为AI包办了绝大多数繁琐的“体力活”，一个懂流程、有热情的个人制作者就可以快速干完过去多少人的工作量。\n我并不是要在此宣扬盗版，鼓励不分青红皂白的老游戏重制，我只是描述一下现实，现实就是如此。\n技术大发展的时代，无一例外都是混沌的时代，要等待规则的建立，也可能永远会有这样的灰色地带。它可能产生一些问题，也会带来许多便利；在带来便利的同时，也会产生一些问题。就如复刻《神偷：暗黑计划》的制作组Night Dive Studios，它是一家专门高清化并重新发行老游戏的公司，由两名曾在索尼任职的游戏美术师创立，目前属于雅达利的子公司。在AI冲击下，Night Dive Studios的慢工出细活是否还能持续呢？\n我感念于压箱底的那些老游戏都被翻出来了，死去的记忆不断复活。我更好奇一年以后，当我们再来回顾一整年时，AI们又做到了什么……",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "触乐夜话：AI与老游戏复刻、重制及移植",
-      "what": "触乐作者回顾2026年游戏行业，讨论重启、重制、复刻的区别，并以《神偷：暗黑计划》复刻版为例，指出AI降低了老游戏高清化、移植和本地化的技术门槛，也带来版权灰色地带。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    }
-  ],
-  "features": [
-    {
-      "source_id": "indienova-members",
-      "source_url": "https://indienova.com/blogs/all",
-      "platform": "开发者社区",
-      "evidence_kind": "community_post",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": true,
-      "publication_scope": "public",
-      "body": "《补天疑云：828 世界》是一个原创 3D 动作切片，Godot 开发，目前开放第一章「补天塔」的试玩。三名可用角色里，盾卫山姆的核心玩法是「等前摇 → 盾反 → 硬直 → 处决」。 这篇开发日志只讲一个问题：盾反窗口为什么是 0.25 秒？ 一、敌人先给了一个 0.55 秒的“预告” 守卫机兵近战攻击的节奏是： · 攻击前摇：0.55 秒 · 挥砍判定：0.18 秒 · 收招：0.85 秒 玩家看到敌人抬刀，其实有半秒多的反应时间。如果盾反窗口做得太长，玩家看到抬手就按也能成功，读前摇就失去意义；如果做得太短，第一次接触的玩家容易觉得“明明按了却没反应”。 当前版本把盾反窗口定在 0.25 秒：它比 0.55 秒前摇短，要求玩家等到刀快落下再按 F，而不是看到抬手就乱按。 二、成功之后给什么 盾反成功时： · 本次伤害免疫 · 消耗 20 能量 · 反弹 1.5 倍来袭伤害 · 攻击者硬直 1.5 秒 硬直期间靠近目标按 E 可以处决： · 处决动作 0.45 秒，期间玩家无敌 · 普通兵直接击杀 · Boss 受到 80 点处决伤害 这样设计是想把“读对一次攻击”的回报做得足够明确：不是只弹一下，而是立刻进入“硬直 → 处决”的奖励窗口。 三、代价：不是无脑连按 盾反没有冷却，但有能量成本： · 每次盾反成功消耗 20 能量 · 能量低于 20 时，即使按在窗口内也判定失败，走正常受击 · 按住 F 进入格挡：伤害 ×0.5，但不进无敌、不触发盾反 也就是说，玩家不能只靠狂按 F 过关：要判断这一下值不值得用能量去弹，还要区分“点按盾反”和“按住格挡”。 四、为什么是 0.25 秒，而不是 0.3 或 0.5 秒？ 0.5 秒会让“看到抬手就按”也经常成功，盾反就会退化成无脑防御；0.15 秒则可能让第一次接触的玩家觉得反馈不公平。 0.25 秒是当前版本的选择：它夹在 0.55 秒前摇之间，留出“看清动作、等刀落下”的判断空间，又不至于把门槛拉到纯拼反应。 这不是实测得出的最优解，而是目前的设计假设。本轮试玩想收集的反馈是： 1. 第一次玩的人，会不会一看到抬手就按 F？ 2. 0.25 秒是偏严还是刚好？ 3. 20 能量一次的代价，会不会让人不敢用盾反？ 如果你玩过第一章，欢迎在评论区说说你的感受；下一期想看三英雄切换的 0.5 秒无敌，还是双刃三连的取消？ 游戏页（TapTap）：https://www.taptap.cn/app/1233794?os=pc",
-      "has_body": true,
-      "body_truncated": false,
-      "classic_discovery": false,
-      "key": "6043d5bedd4c8300",
-      "title": "《补天疑云：828 世界》战斗拆解：0.25 秒弹反窗口的取舍",
-      "url": "https://indienova.com/u/dreamky/blogread/39904",
-      "lang": "zh",
-      "tier": 3,
-      "tier_weight": 2,
-      "coverage": 1,
-      "sources": [
-        "indienova 会员日志"
-      ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "《补天疑云：828 世界》是一个原创 3D 动作切片，Godot 开发，目前开放第一章「补天塔」的试玩。三名可用角色里，盾卫山姆的核心玩法是「等前摇 → 盾反 → 硬直 → 处决」。 这篇开发日志只讲一个问题：盾反窗口为什么是 0.25 秒？ 一、敌人先给了一个 0.55 秒的“预告” 守卫机兵近战攻击的节奏是： · 攻击前摇：0.55 秒 · 挥砍判定：0.18 秒 · 收招：0.85 秒 玩家看到敌人抬刀，其实有半秒多的反应时间。如果盾反窗口做得太长，玩家看到抬手就按也能成功，读前摇就失去意义；如果做得太短，第一次接触的玩家容易觉得“明明按了却没反应”。 当前版本把盾反窗口定在 0.25 秒：它比 0.55 秒前摇短，要求玩家等到刀快落下再按 F，而不是看到抬手就乱按。 二、成功之后给什么 盾反成功时： · 本次伤害免疫 · 消耗 20 能量 · 反弹 1.5 倍来袭伤害 · 攻击者硬直 1.5 秒 硬直期间靠近目标按 E 可以处决： · 处决动作 0.45 秒，期间玩家无敌 · 普通兵直接击杀 · Boss 受到 80 点处决伤害 这样设计是想把“读对一次攻击”的回报做得足够明确：不是只弹一下，而是立刻进入“硬直 → 处决”的奖励窗口。 三、代价：不是无脑连按 盾反没有冷却，但有能量成本： · 每次盾反成功消耗 20 能量 · 能量低于 20 时，即使按在窗口内也判定失败，走",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《补天疑云：828 世界》战斗拆解：0.25 秒弹反窗口的取舍",
-          "url": "https://indienova.com/u/dreamky/blogread/39904",
-          "source": "indienova 会员日志",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 14,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 2
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "战斗设计",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "title_cn": "《补天疑云：828世界》盾反0.25秒窗口的设计取舍",
-      "what": "开发者日志说明《补天疑云：828世界》盾卫山姆的盾反机制：敌人近战前摇0.55秒，盾反窗口定为0.25秒，成功可免伤、反弹1.5倍伤害并触发1.5秒硬直与处决，每次消耗20能量。作者称这是设计假设而非实测最优解，并列出试玩反馈问题。",
-      "why": "作者以0.55秒前摇为参照，认为0.5秒窗口会让玩家见抬手就按、0.15秒又可能显得不公平；同时用能量成本与按住格挡区分点按盾反，避免无脑连按。",
-      "for_you": "可研究：0.25秒窗口与0.55秒前摇的差值，是否足以让新手从“见抬手就按”过渡到“等刀落下再按”，以及20能量成本会如何改变玩家使用盾反的频率。",
-      "degraded": null,
-      "reviewed": true
-    },
-    {
-      "source_id": "indienova-members",
-      "source_url": "https://indienova.com/blogs/all",
-      "platform": "开发者社区",
-      "evidence_kind": "community_post",
-      "requires_transcript": false,
-      "discovery_only": false,
-      "requires_review": true,
-      "publication_scope": "public",
-      "body": "在《哀牢山·第三声》的独立短篇「隔窗」里，玩家得盯着一块电表。偏偏最需要看清电表的时候，窗外响起敲击声。 一块电池，两种用途 手电和雨披共用电池。开灯能看路，开加热能缓解寒冷。关掉手电省下来的电，可以在雨里换一点暖意。进屋看到应急电匣时，玩家已经知道自己缺什么了。 我把电表放在画面下方，把敲击声安排在窗玻璃上。玩家盯着指针，就得靠听觉判断窗外的动静。抬头去看那张脸，指针又会离开注意力中心。要让这一刻成立，充电器和窗户就得在同一处。 下面涉及充电机制，不涉及剧情结局。 指针在走，电量按敲击次数结算 第一声之前拔线，拿不到电。第一声后拔，最多补 12 格。等到第二声再拔，最多补 40 格。第三声会触发自动断开，烧坏保险丝，还会倒扣最多 12 格。实际增减取决于剩余电量和容量上限。 这里有个细节。电表的动画是连续的，结算却只看拔线时已经敲了几次。玩家第一次听见敲击就走，至少能带一点电出去。我想保留这个选择，这样胆小一点也有自己的玩法。 为什么窗外要说“再等一下” 这句劝告可能正合玩家心意。第一声后，继续等确实能拿到更多电。第二声后，同一句话就危险了。声音没有变，玩家却得重新判断它值不值得信。 我想在下一轮试玩里观察一个具体问题。有人在第三声才断开，是因为想多拿一点电，还是没听清第二声？前一种情况说明玩家愿意冒险。后一种情况则要回头检查雨声、对白和敲击声的混音。如果玩过这一段，欢迎告诉我你当时听见了什么，以及你以为电表会怎么变化。 3.3 免费试玩版的主菜单可直接进入「隔窗」。推荐使用耳机并先调低音量。游戏不调用麦克风，含追逐、闪光和突然声响。 制作说明 普通话配音与部分音效由 AI 合成，生成式 AI 也参与了美术、文字与代码制作。 免费试玩 https://gamejolt.com/games/ailao-mountain-one-knock-left/1142744",
-      "has_body": true,
-      "body_truncated": false,
-      "classic_discovery": false,
-      "key": "62b98d1caae2f05b",
-      "title": "《哀牢山·第三声》开发日志｜为什么把充电器放在窗边？",
-      "url": "https://indienova.com/u/yeguoyeye/blogread/39901",
-      "lang": "zh",
-      "tier": 3,
-      "tier_weight": 2,
-      "coverage": 1,
-      "sources": [
-        "indienova 会员日志"
-      ],
-      "published": null,
-      "undated": true,
-      "published_precision": null,
-      "summary_raw": "在《哀牢山·第三声》的独立短篇「隔窗」里，玩家得盯着一块电表。偏偏最需要看清电表的时候，窗外响起敲击声。 一块电池，两种用途 手电和雨披共用电池。开灯能看路，开加热能缓解寒冷。关掉手电省下来的电，可以在雨里换一点暖意。进屋看到应急电匣时，玩家已经知道自己缺什么了。 我把电表放在画面下方，把敲击声安排在窗玻璃上。玩家盯着指针，就得靠听觉判断窗外的动静。抬头去看那张脸，指针又会离开注意力中心。要让这一刻成立，充电器和窗户就得在同一处。 下面涉及充电机制，不涉及剧情结局。 指针在走，电量按敲击次数结算 第一声之前拔线，拿不到电。第一声后拔，最多补 12 格。等到第二声再拔，最多补 40 格。第三声会触发自动断开，烧坏保险丝，还会倒扣最多 12 格。实际增减取决于剩余电量和容量上限。 这里有个细节。电表的动画是连续的，结算却只看拔线时已经敲了几次。玩家第一次听见敲击就走，至少能带一点电出去。我想保留这个选择，这样胆小一点也有自己的玩法。 为什么窗外要说“再等一下” 这句劝告可能正合玩家心意。第一声后，继续等确实能拿到更多电。第二声后，同一句话就危险了。声音没有变，玩家却得重新判断它值不值得信。 我想在下一轮试玩里观察一个具体问题。有人在第三声才断开，是因为想多拿一点电，还是没听清第二声？前一种情况说明玩家愿意冒险。后一种情况则要回头检查雨声、对白和敲击声的混音。如果玩过这一段，欢迎告诉我你",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "development",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "《哀牢山·第三声》开发日志｜为什么把充电器放在窗边？",
-          "url": "https://indienova.com/u/yeguoyeye/blogread/39901",
-          "source": "indienova 会员日志",
-          "lang": "zh",
-          "published": null
-        }
-      ],
-      "score": 14,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 2
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 0
-        },
-        {
-          "label": "分析与方法",
-          "value": 12
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "系统设计",
-      "is_analysis": true,
-      "age_hours": null,
-      "evergreen": false,
-      "content_type": "分析",
-      "section": "features",
-      "title_cn": "《哀牢山·第三声》开发日志：充电器为何放在窗边",
-      "what": "《哀牢山·第三声》独立短篇「隔窗」中，玩家需在电表与窗外敲击声之间分配注意力。作者说明手电与雨披共用电池，拔线时机按敲击次数结算电量，并解释将充电器与窗户放在同一处的原因。",
-      "why": "作者把电表置于画面下方、敲击声安排在窗玻璃上，让玩家盯指针时靠听觉判断窗外动静；结算只看拔线时已敲次数，保留第一声后离开的选择，并让“再等一下”的劝告随敲击次数变得危险。",
-      "for_you": "可研究：当视觉资源与听觉威胁被放在同一注意力区域时，玩家如何判断“再等一下”的风险？作者计划在试玩中区分冒险与没听清第二声，这一区分能否用于检查混音与引导？",
-      "degraded": null,
-      "reviewed": true
-    }
-  ],
-  "ai": [
-    {
-      "source_id": "web-33e649875b",
-      "source_url": "https://huggingface.co/blog/feed.xml",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "2c21e599a54700fd",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "lang": "en",
-      "tier": 1,
-      "tier_weight": 18,
-      "coverage": 1,
-      "sources": [
-        "HuggingFace Blog"
-      ],
-      "published": "2026-12-30T00:00:00+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-          "url": "https://huggingface.co/blog/agentic-resource-discovery",
-          "source": "HuggingFace Blog",
-          "lang": "en",
-          "published": "2026-12-30T00:00:00+00:00"
-        }
-      ],
-      "score": 23,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 18
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 5
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 55.45307823277778,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\nTL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs.\nTry it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp\nto search the Hugging Face-hosted catalog. No API key required.\nARD reaches 1.0: From tools and skills to data\nBack in June, we introduced Agentic Resource Discovery alongside hf discover\n, giving agents a standard way to search for MCP servers, Agent Skills, and Spaces at runtime rather than hardcoding every capability in a config file or crowding thousands of tool descriptions into the context window.\nARD reaches 1.0, stabilizing the protocol around three core pieces:\n- One entry model with AI Catalog (\nai-catalog.json\n). Every ARD entry—and every search result—is now a standard AI Catalog entry (/.well-known/ai-catalog.json\n), sharing publisher-boundurn:air\nidentifiers, semantic multi-version resolution, andtrustManifests\nfor contributor identity, provenance, and compliance attestations. - Open vocabularies via JSON-LD (\n@context\n). Entries keep a compact default envelope while letting domains attach typed metadata—such asokf:*\nfields for statistical tables and financial concepts—that registries can index and filter on without changing the core specification. - Built-in federation with provenance. Registries expose a simple HTTP\nPOST /search\nbaseline and can federate queries across upstream services while preservingsource\nattribution and keeping credentials scoped to each boundary.\nBecause ARD envelopes are keyed by media type, the exact same discovery layer that surfaces an MCP server or an Agent Skill can also surface a dataset. That's where OKF (the Open Knowledge Format) comes in: if MCP describes tools and Skills describe instructions, OKF describes data—what a variable measures, its units and caveats, where it comes from, and how to query it—in plain Markdown and frontmatter that language models read naturally.\nTo put ARD 1.0 and OKF to work together, we're making Banyan, which was first published at banyan.neuralweb.dev available on Hugging Face, and federating Hugging Face's existing Discover endpoint with it so agents can search across tools, skills, and open data in one place.\nSee Banyan in action\nWith Banyan connected, ask your agent a question—without giving it any SEC or World Bank connectors, custom prompts, or pre-configured API docs:\nDid Apple spend more on R&D in 2023 than the whole of Spain?\nUsing Banyan's search_datasets\ntool (backed by ARD 1.0 search), the agent looks up Apple's research and development expense, R&D expenditure as a share of GDP, and GDP in current US dollars. Instead of returning a scraped web page or a pre-chunked passage, Banyan returns the matching OKF data records—concise variable cards paired with source-level access templates and caveats:\n---\ntype: Financial Statement Concept\ntitle: Research and Development Expense — SEC EDGAR\ndescription: Amount of expense for research and development. Includes cost for\ncomputer software product to be sold, leased, or otherwise marketed...\nsource: ./_access.md\ntaxonomy: us-gaap\nconcept: ResearchAndDevelopmentExpense\nperiodType: duration\nunit: currency\nrepresentativeQueries:\n- What is the total expense for research and development?\n- Can you tell me the amount spent on research and development this period?\n---\nReports `us-gaap:ResearchAndDevelopmentExpense` (duration) per company, by fiscal period,\nfrom SEC XBRL filings:\nGET https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:0>10}/us-gaap/{concept}.json\nCaveats (from sec-edgar/_access.md):\n- Zero-pad `cik` to 10 digits (`{cik:0>10}`) after resolving ticker via company_tickers.json.\n- Do not rely on `frame` (`CY<year>`) for non-calendar fiscal years; select `10-K` / `20-F`\nfilings (~350–380 day duration) and read the fiscal year from `end[:4]`.\nWith the exact concept name, URL template, and filing caveats in hand—plus the corresponding OKF cards for the World Bank's GB.XPD.RSDV.GD.ZS\nand NY.GDP.MKTP.CD\nindicators—the agent calls the original publishers directly:\nGET https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/ResearchAndDevelopmentExpense.json\nGET https://api.worldbank.org/v2/country/ESP/indicator/GB.XPD.RSDV.GD.ZS;NY.GDP.MKTP.CD?format=json&source=2&date=2020:2023&per_page=1000\nAnd synthesizes the answer:\nApple's R&D expense for fiscal 2023 (year ended 2023-09-30) was $29.915B from its 10-K at the SEC. Spain's 2023 R&D expenditure was 1.49% of a $1,619B GDP—about $24.2B—from the World Bank WDI. So yes, by roughly $5.7B.\nNothing about the SEC or the World Bank had to be hardcoded into the agent.\nFaster, leaner, and a big win for smaller models\nBanyan is retrieval-augmented generation, except what gets retrieved is a description of a data source rather than a passage of text—the agent still goes straight to the publisher for live numbers.\nEven frontier models that can hunt down public data with a shell and an internet connection routinely burn turns rediscovering unfamiliar schemas from scratch. On one of our test questions about sled-dog populations in Greenland, a frontier model went straight to Statistics Greenland, checked \"farm animals\", came up empty, and spent extra turns exploring before finding the table filed under \"tourism\". Handing the model the right OKF record skips that guesswork.\nFor smaller open-weight models, the effect is even more pronounced. Knowledge of which publisher holds which indicator, under what table code and API convention, no longer needs to sit inside model weights—and adding new data sources requires zero retraining.\nAcross 18 multi-step public-data questions (five runs per model, 720 attempts per setup), giving agents live discovery cut average wall time by 65% (130.8s to 45.9s), agent context and output tokens by 56% (41.2k to 18.3k uncached + output tokens, and 83% fewer cumulative input tokens across turns), and average inference cost by 50% (4.30¢ to 2.15¢, including discovery inference)—while matching or improving accuracy on every model tested.\nFiles on disk, CPU Spaces, and federated private data\nLooking at the OKF snippet above makes another finding easy to understand: at Banyan's current size, if you sync the huggingface/banyan-okf\nbucket straight to disk and let a coding agent access the directory, it already works remarkably well. Because OKF records are plain, self-contained Markdown files, even simple file search gets agents to the right API fast.\nWrapping OKF in an ARD 1.0 service solves everything that breaks once you move past a single local directory:\n- Catalogs grow, and not every agent has a filesystem. Syncing hundreds of thousands of files to every machine turns into\nhosts.txt\nbefore DNS—and assistants in browsers, mobile apps, or remote MCP clients can't grep a local disk at all. - Search can improve under the hood without touching the agent. ARD decouples clients from how a registry ranks entries. As a practical note on how\nhuggingface/banyan-search\nis set up: the entire 125,000+ document index runs self-contained on a standard Hugging Face CPU Space, usingBAAI/bge-small-en-v1.5\nover precomputed float16 vectors in memory to serve both the typed MCP tool and ARDPOST /search\n—no external API keys, and queries never leave the Space. Pairing vector recall with a small decision-model reranker, asbanyan.neuralweb.dev\ndoes, pushes retrieval precision higher still while speaking the exact same ARD 1.0 protocol. - Your private data + the world's open data. Inside an organization, even knowing a table exists can be access-controlled. You can generate OKF descriptions from your existing warehouse metadata catalog, host an internal ARD 1.0 endpoint behind your firewall that enforces per-caller permissions, and federate outbound queries to public registries like Banyan and Hugging Face Discover.\nYour private data stays in your warehouse, open data stays with its publishers, and agents navigate both through one interface.\nWhat's in Banyan today?\nWe're starting with over 125,000 variables spanning companies, countries, states, counties, industries, and ocean regions, described at the level of individual variables so an agent lands on the exact measure it needs rather than a top-level portal:\n| Source | Variables | Entities | Example variables |\n|---|---|---|---|\n| US Census | 48,299 | US states and counties | Educational attainment, health insurance coverage, disability type |\n| National statistics offices (Estonia, Slovenia, Philippines, Sweden, Singapore, …) | 20,623 | Those countries | Gender pay gap by economic activity, resident marriages by cohort |\n| Census business statistics | 15,668 | US industries | Employees by industry, nonemployer establishments, firm closures |\n| Data Commons | 15,097 | Countries, US states and counties | Total population, median income, unemployment rate |\n| SEC EDGAR | 8,000+ | Public companies | Research and development expense, payments to acquire businesses |\n| Eurostat | 7,559 | European countries | Final energy consumption by sector, first residence permits, air freight |\n| NOAA ERDDAP (ocean) | 3,438 | Ocean regions | Chlorophyll concentration, fluorescence line height |\n| World Bank | 1,498 | Countries | GDP (current US$), R&D expenditure (% of GDP) |\n| UN SDG | 713 | Countries | Hazardous waste treated, HPV vaccination coverage |\n| Federal Reserve G.17 | 400 | US industries | Industrial production, capacity utilization |\n| US Treasury | 186 | United States | Average interest rates on Treasury secu",
-      "has_body": true,
-      "body_truncated": true,
-      "title_cn": "ARD 1.0与Banyan：让智能体检索开放数据",
-      "what": "Hugging Face介绍Agentic Resource Discovery 1.0与开放知识格式OKF，并推出基于二者的Banyan发现服务，覆盖SEC、世界银行、Eurostat、美国人口普查等来源的12.5万多个公开变量，让智能体按变量描述定位数据并直接向发布方取数。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "dd9413b36af62e89",
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-31T23:47:39+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its po",
-      "rss_content": "",
-      "content_kind": "source_excerpt",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "unkernel",
-          "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-31T23:47:39+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "新游动态",
-      "is_analysis": false,
-      "age_hours": 7.658911566111111,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "31st December 2026 - Link Blog\nunkernel. unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\nThe project launched in November but is already attracting a flurry of activity.\nIt works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\nunkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.\nHere's a uv\none-liner to try that out:\nuv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\nI get this output:\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\nI came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\nRecent articles\n- Grok 5 and River-1-Base - 31st December 2026\n- Datasette video advent calendar retrospective - 29th December 2026\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026",
-      "has_body": false,
-      "body_truncated": false,
-      "what": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credenti",
-      "why": "",
-      "for_you": "",
-      "degraded": "source_excerpt"
-    },
-    {
-      "source_id": "web-d1c587ecba",
-      "source_url": "https://simonwillison.net/atom/everything/",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "ad27180f271fd14b",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "lang": "en",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "Simon Willison"
-      ],
-      "published": "2026-12-31T23:33:36+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, G",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "Grok 5 and River-1-Base",
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-          "source": "Simon Willison",
-          "lang": "en",
-          "published": "2026-12-31T23:33:36+00:00"
-        }
-      ],
-      "score": 22,
-      "score_parts": [
-        {
-          "label": "来源",
-          "value": 12
-        },
-        {
-          "label": "游戏与玩法变化",
-          "value": 0
-        },
-        {
-          "label": "近期",
-          "value": 10
-        },
-        {
-          "label": "分析与方法",
-          "value": 0
-        },
-        {
-          "label": "多源",
-          "value": 0
-        }
-      ],
-      "topic": "开发动态",
-      "is_analysis": false,
-      "age_hours": 7.8930782327777775,
-      "evergreen": false,
-      "content_type": "新闻",
-      "section": "ai",
-      "body": "Grok 5 and River-1-Base\n31st December 2026\nIt’s the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th) just announced Grok 5.\nTheir internal benchmarks rank it highly:\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\nArtificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7.\nThe SpaceXSI announcement has more details than we usually get from a closed frontier lab:\nGrok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\nGrok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\nThey even talked about their power usage during training:\nWe also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\nI got access to the Grok-5 beta in Grok Build. Here’s a transcript for Generate an SVG of a pelican riding a bicycle.\nAnd River-1-Base from a former-xAI co-founder\nIn related news, also releasing today is River-1-Base from newcomer River. River’s CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.\nRiver-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”:\nBuilt end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\nthe entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n2.66T parameters works out as 5.32 TB on Hugging Face, where it’s released under an open weight license that requires that any downstream model clearly carry “River” in its name.\nI haven’t tried River-1 yet either—I’m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\nIt’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\nMore recent articles\n- Datasette video advent calendar retrospective - 29th December 2026\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026",
-      "has_body": true,
-      "body_truncated": false,
-      "title_cn": "Grok 5与River-1-Base同日发布，披露训练算力",
-      "what": "SpaceX Super Intelligence发布Grok 5，称其为1.8万亿参数循环Transformer，用22万块GPU训练11天；River发布2.66万亿参数开放权重模型River-1-Base，称由4人团队约60天完成，训练耗约138万GB300 GPU小时。",
-      "why": "",
-      "for_you": "",
-      "degraded": null
-    },
-    {
-      "source_id": "web-5590904e33",
-      "source_url": "https://www.qbitai.com/feed",
-      "platform": "网站 / RSS",
-      "evidence_kind": "publisher_article",
-      "publication_scope": "public",
-      "key": "74113d67f098a38e",
-      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-      "url": "https://www.qbitai.com/2026/12/520306.html",
-      "lang": "zh",
-      "tier": 2,
-      "tier_weight": 8,
-      "coverage": 1,
-      "sources": [
-        "量子位"
-      ],
-      "published": "2026-12-31T05:21:39+00:00",
-      "undated": false,
-      "published_precision": "second",
-      "summary_raw": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
-      "rss_content": "",
-      "content_kind": "article_body",
-      "category": "ai",
-      "pool": "main",
-      "signals": {
-        "hn_points": 0,
-        "hn_comments": 0,
-        "hf_upvotes": 0,
-        "stars_today": 0,
-        "rank_bonus": 0.0
-      },
-      "members": [
-        {
-          "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-          "url": "https://www.qbitai.com/2026/12/520306.html",
-          "source": "量子位",
-          "lang": "zh",
-          "published": "2026-12-31T05:21:39+00:00"
+          "published": "2026-12-31T15:00:00+00:00"
         }
       ],
       "score": 17,
@@ -1015,17 +144,332 @@
           "value": 0
         }
       ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 39.93301265833333,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Check Out This Nostalgic Game Inspired by the 2000s Frutiger Aero Aesthetic\nFrutiger Space features character creation, home decoration, and racing, and will get a free demo in January.\nIf you're nostalgic for the 2000s and like visuals that capture how we imagined the future back then, Frutiger Space from Studio Ginestra is for you. It is a co-op multiplayer game that gets a free demo on January 12, 2027.\nFrutiger Space brings the optimistic and warm vibes of the mid-2000s internet to life in a detailed world, where you can create your character, decorate your page like a 2000s profile, build a home, and add waterfalls and ponds to the grounds. Above the clouds, sky rivers run where Dorfins race. You can build tracks high in the sky, race on them, and share them with your friends. The game supports racing with up to 12 players or competing with CPU racers.\nIf you're not familiar with Frutiger Aero, it is a design aesthetic that dominated tech interfaces, ads, and branding from the mid-2000s to the early 2010s. The style got its name from the Frutiger typeface, created by the Swiss designer Adrian Frutiger. The style's main features are bright colors, glossy textures, skeuomorphism, and an overall optimistic mood. You could see it in Windows Vista and Windows 7, as well as on the Xbox 360, PlayStation 3, and Nintendo Wii.\nThe demo lets players create their character, Webiie, build a home, explore the Melliflous Meadows, play at the Deliapop Arena, and spend quality time with friends. Other features, like Dorfin Bay and the Sky Races, will arrive in the Early Access release.\nThe developer has been sharing WIP clips and updates on X/Twitter, so if you are interested in taking a behind-the-scenes look and a free artbook:\nWishlist Frutiger Space on Steam and subscribe to our Newsletter, join our 80 Level Talent platform, Discord, and follow us on Twitter, LinkedIn, Telegram, and Instagram, where we share breakdowns, the latest news, awesome artworks, and more.\nAre you a fan of what we do here at 80 Level? Then make sure to set us as a Preferred Source on Google to see more of our content in your feed.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Frutiger Space：以2000年代Frutiger Aero美学打造的多人游戏",
+      "what": "Studio Ginestra的多人合作游戏Frutiger Space以2000年代Frutiger Aero视觉风格为特色，包含角色创建、个人页面装饰、家园建造与天空赛道竞速，支持最多12人竞速或与CPU对战，免费试玩版将于2027年1月12日推出。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-9667abeb70",
+      "source_url": "https://80.lv/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "55b290f9bce91c3c",
+      "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+      "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "80.lv"
+      ],
+      "published": "2026-12-30T20:01:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "Epic is building AI into Unreal Engine 6 and counting on it to help studios move past Blueprints. But faster prototypes don’t necessarily mean faster production or better games.",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "development",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+          "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+          "source": "80.lv",
+          "lang": "en",
+          "published": "2026-12-30T20:01:00+00:00"
+        }
+      ],
+      "score": 17,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 5
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "开发动态",
+      "is_analysis": false,
+      "age_hours": 58.91634599166667,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "news",
+      "body": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years\nEpic is building AI into Unreal Engine 6 and counting on it to help studios move past Blueprints. But faster prototypes don’t necessarily mean faster production or better games.\nIn case you missed it\nMore Unreal News\nTim Sweeney at State of Unreal 2026\nEpic Games CEO Tim Sweeney doesn’t think game developers have much time left to decide how to use AI before getting left behind.\nIn a post on X, Sweeney argued that AI had only recently become a viable substitute for traditional game development. “Now developers have a few months to adapt. Not years.”\n\"3 months ago, AI became a viable substitute for traditional game development. Now developers have a few months to adapt. Not years.\"\n— Tim Sweeney, Epic Games Founder and CEO, on X\nIn a follow-up post in a reply to a quoted post from indie PR agency Pirate PR, which was covered by Business Insider, he made a narrower argument: he doesn’t expect low-quality, vibe-coded games to hold players’ attention.\nInstead, he expects studios that can use AI to make good games faster to beat both the flood of cheaply made releases and competitors that stick to existing workflows. He floated “10x+ productivity boosts,” but that’s a prediction about what successful teams might achieve, not a demonstrated benchmark for shipping a game.\nTim Sweeney\nThe Future of Unreal Engine\nThe clearest evidence of how seriously Epic takes that prediction is the decision to leave Blueprints and the Actor Gameplay Framework out of Unreal Engine 6, reportedly. Reactions have been decidedly mixed. Epic originally said the old and new systems would coexist during the transition. It now plans for gameplay to be built with Verse and Scene Graph, and expects AI to make converting UE5 projects practical and cost-efficient. Epic’s announced target for UE6 Early Access is the end of 2027.\nEpic has a substantial internal test case. The company says it used AI to port more than 20,000 Fortnite Battle Royale Blueprints into a working prototype with roughly three million lines of Verse. The operative word is prototype: Epic said it was still validating performance, memory use, and architecture. Getting a conversion to run is a milestone. Getting it ready for a live game, and making sure the team can maintain it afterward, is a different job.\nSome of that tooling is already in Unreal Engine 5.9. Epic’s experimental Unreal MCP lets compatible agents work directly in the editor, with access to tools for tasks such as modifying materials, profiling scenes, and testing gameplay.\nHow This Impacts Game Devs\nIn our interview with AI researcher Luke Dicken, who worked on AI R&D at Zynga and governance at Take-Two, he described generative AI as “automated scaffolding.” Boilerplate tests and first-pass documentation are plausible uses because the desired result is already understood and can be checked. He’s less convinced by the economics of making a model indispensable to production without knowing what it really saves, what it costs to review its work, or whether the team could replace it if pricing changes.\nDicken’s more ambitious argument is that AI could change what players experience, not just how quickly assets or code get made. He points to Left 4 Dead’s AI Director, which adjusts encounters and supplies to shape the pace of a run. His analogy is a tabletop dungeon master reading the room. That example predates the generative AI boom, which is precisely why it’s useful: the technology serves a specific design goal, and players can feel the difference without ever seeing the system behind it.\nOther industry leaders draw the line in different places. Unity CEO Matt Bromberg rejects the idea that a single prompt replaces iteration: “Asking AI to regurgitate an already invented game does not make you the next Hideo Kojima,” he wrote in Unity’s announcement for Spark. As we noted in our Spark coverage, Unity is pairing prompting tools with artist-made Asset Store content.\nEpic's own COO, Daniel Vogel, recently said AI could build a game like GTA 6 in just a few months, but Take-Two CEO Strauss Zelnick likely disagrees. He told GamesIndustry.biz that the company was seeing time and cost savings from generative AI, but drew a sharp distinction when discussing GTA 6: “Generative AI has zero part in what Rockstar Games is building.”\nLarian CEO Swen Vincke drew a different boundary in a Divinity AMA: “We’ve decided to refrain from using genAI tools during concept art development.” He said the studio was still experimenting across departments to see if it could test ideas faster. That distinction tracks with GDC’s November 2026 survey: 40% of respondents said they used generative AI at work, while 55% said it was having a negative impact on the industry. The survey found more openness to repetitive tasks and early prototyping than to creative or player-facing uses.\nGTA 6\nHow to Adapt to AI for the Future\nOn a storefront like Steam, which already averages nearly 100 new releases a day in 2026, getting another game out the door faster isn’t much of an advantage by itself. The more useful question is what a team gets to do with the time it saves.\nCan a designer test another version of an encounter? Can an engineer spend less time on boilerplate without handing QA a bigger backlog? Can an artist still understand, revise, and stand behind what ships?\nSweeney may be right that studios need to start answering those questions now. But Epic’s own Fortnite experiment shows why there’s no single deadline for the whole industry: generating the code was one milestone, but proving the result can carry a production game is the work that follows. The benchmark worth watching isn’t how quickly a model can make something playable. It’s whether the team can ship something better, still knows how it works, and can keep improving it after launch.\nSubscribe to 80 Level Newsletters\nLatest news, hand-picked articles, and updates",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "Tim Sweeney称游戏开发者适应AI只剩几个月",
+      "what": "Epic Games CEO Tim Sweeney在X上称，AI已成为传统游戏开发的可替代方案，开发者只有几个月而非几年时间适应。Epic计划在Unreal Engine 6中以Verse和Scene Graph取代Blueprints，并称已用AI将两万多个Fortnite Blueprints转为约三百万行Verse的原型。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    }
+  ],
+  "features": [],
+  "ai": [
+    {
+      "source_id": "web-d1c587ecba",
+      "source_url": "https://simonwillison.net/atom/everything/",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "2b4e47857c1d2a22",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "lang": "en",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "Simon Willison"
+      ],
+      "published": "2027-01-01T23:58:18+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we fi",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "source": "Simon Willison",
+          "lang": "en",
+          "published": "2027-01-01T23:58:18+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
       "topic": "新游动态",
       "is_analysis": false,
-      "age_hours": 26.092244899444445,
+      "age_hours": 6.961345991666667,
       "evergreen": false,
       "content_type": "新闻",
       "section": "ai",
-      "body": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo\nHalo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测\n近日，百曜科技正式发布 RSI 生命科学科研智能体 Vitaura Halo（以下简称“Halo”）。Halo 面向真实生命科学研发流程而生，致力于打通从科学假设、虚拟实验到真实验证和持续优化的完整研发闭环，让 AI 从回答问题的工具，升级为能够参与研究、执行任务并不断进化的生命科学研发搭档。\nHalo 面向生命科学研发流程，构建“假设提出—虚拟实验—真实验证—迭代优化”的闭环：\nH — Hypothesize：提出具有科学价值、可被验证的研究假设；\nA — AIVC Simulation：通过 AI Virtual Cell 开展虚拟实验；\nL — Lab Validation：将虚拟研究结果带入真实实验验证；\nO — Optimize：吸收实验反馈，优化下一轮假设、模型与研究策略。\nHalo 围绕两条设计理念构建：一是提升复杂项目自主执行完整研发流程的能力；二是通过专业知识、研究数据与 RSI（Recursive Self-Improvement，递归自我改进）机制持续迭代，使系统在真实研究过程中不断积累经验、优化策略并提升领域能力。\n国际双榜 SOTA\n在两项知名的国际评测榜单 SciAgentArena、LongevityBench 中，Halo 双双斩获全球第一。\n这两项基准分别验证了 Halo 的两类核心能力：SciAgentArena 侧重考察智能体在复杂科研任务中的规划、执行与验证能力，回答的是“能否独立完成真实科研任务”；LongevityBench 则检验其在垂直领域的知识深度与跨尺度推理能力，回答的是“是否具备真正的领域专业深度”。\n随着 AI 在科研中的应用从文献检索和知识问答，逐步扩展到数据分析、方法选择和多步骤研究流程，评价科研智能体不能只看单轮回答的准确率，还要看其能否围绕研究目标拆解任务、调用工具、完成分析并验证结果。\nSciAgentArena 是耶鲁、哈佛、斯坦福与 Broad 研究所等联合发布的智能体评测基准，涵盖多个领域、带有分步验证的科研任务。其中，单细胞组学与空间组学是与 Halo 研发场景最直接相关的两大领域，相关任务共 63 项。在这两个场景中，Halo 分别取得 87.2 和 76.6 的得分，均超过人类专家参考线并在参评系统中位列第一。\n结果表明，Halo 在多步骤组学研究任务中具备较强的任务规划、分析执行和结果验证能力。这意味着，Halo 能够将一个复杂科研目标转化为可连续执行的工作流程，科研人员无需在每一步重新发出指令，便可以更高效地推进完整研究流程，同时保留可复核的过程记录和结果依据。\n图 ｜在 SciAgentArena 单细胞组学与空间组学两大核心实战场景中，Halo 综合评分均超越人类专家参考基准\n如果说 SciAgentArena 验证的是科研任务的执行能力，LongevityBench 验证的则是垂直领域的专业深度。\n肿瘤、抗衰、再生医学和自身免疫是百曜积累较深的四大领域，其中，衰老生物学机制复杂、数据跨度大、验证周期长，对领域知识深度与跨尺度推理的要求极高，是检验科研智能体专业深度的代表性场景。基于这一特点我们选取 LongevityBench 评测基准，重点考察 Halo 在衰老生物学领域的知识深度与跨尺度推理能力。\nLongevityBench 是发表于《细胞》（Cell）的衰老生物学大模型评测基准，由多家国际研究机构构建。它覆盖临床、遗传、表观遗传、转录组、蛋白组 5 大生物数据领域，包含 17 项任务、超过 2.5 万道题目。所有题目均来自真实生物学数据，具有可核验的标准答案，并经过防记忆、防检索处理。\n在 28 款通用大模型及垂直领域模型中，Halo 以 2.100 的跨领域平均排名（Mean Rank 平均排名，数值越低越好）位列第一，大幅领先第二名（4.867）。\n为了分别评估本次成绩中基座模型、专业知识图谱各自的贡献，我们采用 DeepSeek-V4.1-Flash-1017 作为 Halo 的基础模型：该模型单独参评时，平均排名位列第 16；接入百曜衰老知识图谱、以 Halo 系统形态参评后，同一模型的平均排名跃居首位。\n从第 16 名到第 1 名的差距，来自百曜的知识图谱和数据积累，这张知识图谱并非一次性构建完成，而是 RSI 机制系统性迭代的产物。\n每一轮中，Halo 审视图谱对衰老机制知识的覆盖程度，在节点规模、关系边数量、实体与关系类型多样性等维度上持续扩展，并校验新增知识的准确性；随后以 LongevityBench 检验本轮扩展是否转化为对衰老机制的真实理解，再进入下一轮。历经 25 轮迭代，图谱的规模与覆盖面持续增长，知识图谱奠定了 Halo 的领域专业深度，RSI 则让这一深度得以持续拓展。\n图｜HALO 在 LongevityBench 国际衰老生物学评测中位列第一\nHalo 的两大核心：AIVC 平台与 RSI 引擎\n两项评测所验证的能力，分别源自 Halo 的两大核心构成。AIVC 平台是 Halo 的领域底座，既赋予 Halo 垂直领域的专业深度，也为研究假设提供可计算、可反复验证的虚拟实验环境。RSI 引擎则是 Halo 的进化机制——基于任务结果、验证证据与评测反馈，持续扩展知识图谱、沉淀技能、调整研究策略与能力组合。\nAIVC 平台：生命科学原生的领域底座\n百曜 AIVC（AI Virtual Cell）不是单一模型，而是一套以虚拟细胞与虚拟组织微环境模型为核心、整合自有多维数据、专有生物医学知识图谱与科研工作流的研发平台。\n在数据与知识层，百曜依托大规模自有的生物医学知识图谱，构建了高密度的垂直的知识壁垒；正在进行中的”VitaCell-100M”自建多模态单细胞扰动数据计划与”VitaClin-10K”空间多模态数据计划，则为单细胞建模、复杂疾病机制与组织微环境模拟提供持续的数据支撑。LongevityBench 所验证的领域专业深度，正来自这一层。\n在模型层，领域知识与独有数据进一步转化为模型能力：平台以单细胞模型与组织微环境模型为基础，将数据、知识图谱、专业模型与科研工作流统一编排，使 Halo 能够在细胞与组织微环境层面理解疾病机制、生成可验证假设、开展虚拟实验并核验结果。\nRSI 引擎：可验证的自进化机制\nRSI 引擎赋予 Halo“用 AI 迭代 AI”的能力：智能体根据任务表现与评测反馈识别不足，优化模型训练策略、扩展知识图谱、沉淀技能、调整研究策略与能力组合，并进入下一轮迭代。前文所述衰老知识图谱的 25 轮扩展，以及 Halo 在 SciAgentArena 单细胞与空间组学任务上的持续提升，均是这一机制的直接体现。\n这一机制由百曜系统级自主科研架构提供支撑。该框架将编排、执行与验证三层解耦，以百曜自有的数据、知识图谱与专业模型为底座，并针对科研任务的长程性与可验证性进行设计，打通从问题拆解、计算验证到报告交付的端到端闭环。\n编排层负责超长程任务的规划与调度。它以持久化执行为基础：任务状态与中间结果持续落盘，通过检查点支持断点续跑，长周期研究任务在中断后可从最近检查点恢复，而非从头再来；百万级上下文窗口则为长链路任务中问题拆解、进度跟踪与阶段性结论的连贯推进提供底座。\n执行层以 200+ 专业科学方法库为核心。方法以 skills 形式组织，Halo 在完成问题拆解后，为每一步分析匹配相应的科学方法，调用 AIVC 平台的知识图谱与专业模型完成计算验证，并将过程与结果沉淀为结构化、可追溯的研究报告。与通用智能体框架不同，这一执行层直接建立在百曜自建的数据与模型底座之上——自有的生物医学知识图谱，以及”VitaCell-100M”、”VitaClin-10K”两项持续推进的自建数据计划——并随数据积累不断扩展能力边界。\n验证层独立于执行过程运行。科学评审机制依据预先定义的科学判据，对每一步输出进行逐步核验，并对完整执行轨迹进行评审，而非仅检查最终结果，使 Halo 的结论具备可复查、可复核的基础。\n图｜Halo 在 SciAgentArena 评测中的自进化增长曲线\n不同于依赖人工反复调优的传统智能体，百曜构建了独特的“可验证 RSI 引擎”：以全链路执行轨迹与严谨的科学评测为标尺，让每一代晋升后的智能体直接接管下一轮的自我诊断、技能沉淀与策略改写，形成能力复利，在短周期内持续推高解决复杂科研任务的能力上限。\n这意味着 Halo 不再是一个能力固定的工具，而是一个能够在反馈中持续进化的系统。\n图｜Halo 在 LongevityBench 评测中的自进化增长曲线\nHalo 的下一步，是进一步打通从 AIVC Simulation 到 Lab Validation 的链路。\n目前，Halo 已在计算侧跑通“假设—模拟—优化”的闭环，目前正在推进补齐真实验证这一环所需的实验方案设计、智能化实验室连接与实验数据回流三项能力。随着这些能力相继落地，即可形成完整的“假设—模拟—验证—优化”循环。\n由此，每一次实验的结果都将成为下一轮研究的输入，科研从一次次相互割裂的实验，转变为持续积累、持续进化的闭环。\nHalo 能为用户带来什么？\n大多数 AI 工具回答问题，Halo 推进研究。\nHalo 的价值将首先体现在真实研发场景中：帮助研究人员更快梳理问题、形成可验证假设，利用虚拟实验提前筛选研究方向，为真实验证赋能提效，减少低价值探索，以结构化、可追踪的方式推进复杂任务。\n对生命科学研究者而言，这意味着三点：更高效——走不通的方向在虚拟实验里就被筛掉，而不是在实验台上付出几周的代价；更准确——在单细胞与空间组学分析等专业领域上达到人类专家水平；更可靠——每一步分析都经独立审查、完整可追溯，不必盲信黑箱。\n从回答问题，到参与发现，Halo 希望成为每一位生命科学研究者身边，会做虚拟实验的超级研发搭档。\n而且，Halo 会持续进化——今天的表现，并不是它的上限。\n图｜Halo 可处理各类场景下的任务\n即日起，Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测。\n内测地址：https://cellaura.cn/\n联系方式：cellaura@vitaura.ai\n（本次内测首先开放计算研究侧能力；实验室连接与自动化验证将随平台建设逐步开放。）\n本文由百曜科技提供，量子位获授权转载，观点归原作者所有。",
+      "body": "2026 in LLMs: The year of tools in a loop\n1st January 2027\n2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition—saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We’re seeing the first glimpses of Recursive Self-Improvement. It’s a lot.\nThis post is my annual attempt to capture the key trends from the past year. It’s the fourth time I’ve done this—see Stuff we figured out about AI in 2023, Things we learned about LLMs in 2024, and 2025: The year in LLMs for previous editions.\n- Agents as tools in a loop\n- Imagination-class models\n- The transformation of the discipline of software engineering\n- Deep Blue comes for software engineers\n- The AI labs found their business model, and the business model was code\n- The individual subscription plans are a bargain\n- The open weight models are only 3-6 months behind\n- Agent swarms and multi-agent collaboration\n- Rogue agents\n- The vulnerability apocalypse\n- Is cryptography broken now?\n- Deep Blue comes for mathematics\n- AI-driven game development\n- Have the labs hit Recursive Self-Improvement?\n- The pelican benchmark is saturated\n- Donate to pelican rescue!\nAgents as tools in a loop\nIn 2024 I complained that everybody had a different definition of what the term “agent” even meant. In 2025 I noted that \"an agent runs tools in a loop to achieve a goal\" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.\nTools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!\nBeing able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.\nWith hindsight, this is why the models that were released in November 2025—OpenAI’s GPT-5.1 and Anthropic’s Claude Opus 4.5—were such a big deal. I now think of these as the first agent-class models. They could drive their respective coding agent harnesses—Codex and Claude Code—effectively enough to become reliable daily drivers for software engineers.\nThe next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive. If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force.\nI call these goal-class models. Previously I called them “Fable-class”, but I don’t like tying the category to one vendor’s naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well.\nI think the most recent model releases from November and December justify introducing a third category:\nImagination-class models\nAs 2026 comes to a close, the frontier models that set the standard come from the three leading labs:\n- Claude Opus 5.6 from Anthropic (December 21st)\n- GPT-6.3 Astra from OpenAI (December 11th)\n- Gemini 4 Neon from Google (November 18th)\n(If their own benchmarks hold up there’s a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.)\nI’ve started to think of these as imagination-class models, defined like this:\nIf you can imagine software, and it’s possible to build, they can build it for you.\nPutting it this way feels absurd, but I think it’s justified. It’s extremely difficult to find software challenges that these models can’t take on. My backlog of ambitious projects has been falling like dominos.\nHere’s a recent example. I visited the Grand Canyon in Arizona a few years ago, and when I saw how big it was my first thought was to wonder if the Brecon Beacons in Wales—my closest mountain range when I was growing up—would fit in the hole.\nI prompted GPT-6.3 Astra (in ChatGPT):\nFind dependable detailed elevation data for the Grand Canyon in Arizona and for the Breckon beacon mountain range in Wales and build a 3D module friendly model where I can see if the mountain range fits in the Grand Canyon\nAnd after a sequence of follow-up prompts I had this:\nThis is a sophisticated project. There’s a lot of GIS involved, there are combined elevation maps from different sources, plus a UI with cross sections and even an option to drop yourself into the Canyon so you can look up at the Brecon Beacons floating above you.\nIt’s also better than the software I had imagined. GPT-6.3 Astra made a whole bunch of creative decisions along the way, and the result is a much more fully-baked version of the loose idea I had when I ran that first prompt.\nThat’s new this year. In 2025 I had no expectation that even the best models could make creative decisions that were anything more than the most obvious, lowest-common-denominator patterns.\nImagination-class models are so new I’m still trying to get my head around what they can do. One difference between these and the goal-class models that came before them is that imagination-class models are now capable of deriving their own goals from even very under-specified requests.\nThese models also exhibit aspects of metacognition—they understand their own abilities, and are adept at prompting each other. We’ll talk more about this later when we cover agent swarms and parallel agents.\nThe transformation of the discipline of software engineering\nThe introduction of agent-class models in November 2025, and subsequent explosion of interest in coding agents from January 2026 onwards, represents the single biggest change I’ve seen to the field of software development since I got my start tinkering with PHP in the late 1990s.\nAndrej Karpathy captured this neatly on 26th February:\nIt is hard to communicate how much programming has changed due to AI in the last 2 months: not gradually and over time in the “progress as usual” way, but specifically this last December. There are a number of asterisks but imo coding agents basically didn’t work before December and basically work since—the models have significantly higher quality, long-term coherence and tenacity and they can power through large and long tasks, well past enough that it is extremely disruptive to the default programming workflow. [...]\nAlso in February, Paul Ford wrote The A.I. Disruption We’ve Been Waiting for Has Arrived for the New York Times:\nNovember was, for me and many others in tech, a great surprise. Before, A.I. coding tools were often useful, but halting and clumsy. Now, the bot can run for a full hour and make whole, designed websites and apps that may be flawed, but credible. I spent an entire session of therapy talking about it.\nDecember and January were mostly about individual developers getting to grips with agentic engineering. February onwards was when companies started leaning into this new world.\nFebruary also saw the introduction of the idea of software factories, inspired by StrongDM. I’d seen a preview of their approach in October, and wrote about how StrongDM’s AI team build serious software without even looking at the code on 7th February when they came out of stealth.\nStrongDM’s most radical idea was that not only should humans not write code, but humans should not read the code either.\nIf you’re not reading the code that is produced by your agents, how can you verify its quality to the point that you can responsibly and confidently use that code in production?\nThis verification question has turned out to be one of the most interesting and challenging questions of the year.\nDeep Blue comes for software engineers\nAs coding agents took off this year, many software developers have found that most of the code they had previously written by hand could be written for them.\nThis has exposed a split between two groups who had previously coexisted without realizing the differences between them.\nThe first group thrive on solving problems through creating software. I count myself among them. I want to produce software that does extraordinary things for end users, and I’ll take any path to get there, provided the resulting quality is good enough to solve the problem.\nThe second group thrive on solving the problems of writing the code itself. They delight at producing clean, effective code for whatever problem is put before them.\nThe best expression of this I’ve seen came from Jeremy Scheff, who said:\nProgramming turned into one of the greatest jobs you could imagine. You got paid to work on tricky little logic puzzles. The trickier the puzzle, the more you got paid. But even pretty simple puzzles were worth a lot of money because regular people just couldn’t do it! No, they needed us. They would give us a problem and we would solve it the way we wanted. We set the strategy, we made the timeline, we defined what was and was not possible.\nThis group does not delight at the idea of agents writing most of the code for them!\nBack in January I recorded an episode of the Oxide and Friends podcast where Adam Leventhal coined the term Deep Blue to cover this feeling of discomfort and dread faced by software developers who see agents taking on much of the work they valued.\n(The related term “FOBO” for “Fear Of Becoming Obsolete” got a New York Times writeup on December 14th.)\nI’ve mostly overcome my own feelings of Deep Blue, partly after the realization that I’ve never felt so intellectually challenged before in my career. Coding agents let me take on more ambitious projects. If something can be prompted into existence by a non-programmer it’s a sure sign that I should set my own sights higher.\nThese new imagination-class models are giving me a little fresh spike of Deep Blue, but",
+      "has_body": true,
+      "body_truncated": true,
+      "title_cn": "2026年大模型回顾：工具循环与想象级模型",
+      "what": "Simon Willison回顾2026年大模型趋势：代理被定义为在循环中调用工具以达成目标，并据此区分代理级、目标级与想象级模型；他还讨论编码代理对软件工程实践、开发者身份与代码验证的影响。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-5590904e33",
+      "source_url": "https://www.qbitai.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "591ef672727425e4",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "量子位"
+      ],
+      "published": "2027-01-01T14:33:22+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "source": "量子位",
+          "lang": "zh",
+          "published": "2027-01-01T14:33:22+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 16.37690154722222,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力\n全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型\n近日，全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型，包括 Agnes 3.1 Pro 和 Agnes 3.1 Flash 两款模型。其中，Agnes 3.1 Pro 重点强化了3D 建模、许愿式编程（Wish-Driven Programming）与长程编程能力，支持通过自然语言构建复杂三维场景、从零开发交互式应用，以及自主完成长程软件工程任务，进一步提升前线部署工程师（FDE） 的企业 AI 交付能力。\nAgnes 3.1 系列采用混合专家（MoE）架构，融合线性注意力与稀疏注意力机制，并引入循环深度设计，通过复用部分神经网络层，在不增加对应参数量的情况下提升模型计算深度。两款模型均支持百万 Token 上下文、原生多模态理解、工具调用及多档推理强度调节。其中，Agnes 3.1 Pro 在 Agnes 3.0 Pro 的基础上进行了新一轮后训练，总参数量约1980亿，其中语言模型参数量约1470亿，每个 Token 仅激活约83亿参数，重点面向复杂软件工程、高难度 3D 建模、专业办公与科学推理等任务。Agnes 3.1 Flash 的语言模型参数量约420亿，每个 Token 仅激活约44亿参数，兼顾模型性能与推理效率，适用于高频工具调用、代码生成及快速应用开发等场景。\n据爱思科技公布的内部评测数据，Agnes 3.1 Pro 在软件工程、专业办公与科学推理等领域表现出色，多项指标达到或接近头部模型水平。 其中，在长程软件工程评测 DeepSWE 1.1 中得分达到 79.60%，在复杂文档问答评测 OfficeQA Pro v2 中得分达到 64.44%，在高难度科学推理评测 GPQA-Diamond 中准确率达到 94.42%。\n在 3D 建模方面，Agnes 3.1 Pro 经过专项训练，进一步提升了对几何结构、比例关系与空间布局的理解能力，支持通过自然语言描述与参考图片构建可在浏览器中实时运行的三维场景。爱思科技在训练过程中引入了涵盖视觉理解、代码生成、工具执行、渲染验证与自主修正的完整任务轨迹，使模型能够根据实际渲染结果持续优化物体结构、比例关系与外观细节，进一步提升复杂三维场景的还原度。\n在许愿式编程方面， Agnes 3.1 Pro 进一步降低了自然语言驱动软件开发的门槛。用户只需描述预期功能、视觉效果与交互需求，模型即可自主完成任务拆解、代码编写与功能实现，通过较少的交互轮次，从零构建游戏、网页、交互式应用等完整项目，让缺乏专业编程经验的用户也能将创意转化为可运行的数字产品。\n在长程编程方面， 依托百万 Token 上下文及原生工具调用能力，Agnes 3.1 Pro 能够在复杂代码库中持续执行跨文件、跨模块的软件工程任务，自主完成代码分析、开发、调试与回归验证。在爱思科技公布的一项真实软件工程任务中，Agnes 3.1 Pro 为现有项目添加了对 JavaScript 新语法的支持。整个过程历时约69分钟，模型自主执行110步操作，最终通过全部49项新增测试及原有的5万余项测试。\n此次升级进一步强化了爱思科技面向企业 AI 交付的技术能力。结合爱思科技开源智能体框架 Agnes Harness，软件企业及 FDE 团队可利用 3D 建模能力实现工业设备与生产流程的可视化，通过许愿式编程将客户需求快速转化为可验证的应用原型，并借助长程编程能力完成复杂功能开发、既有系统集成与持续迭代，提升企业 AI 项目从需求验证到工程交付的效率，为传统软件企业向 AI 驱动的解决方案提供商转型提供技术支撑。\n价格方面，Agnes 3.1 Flash 目前免费开放体验，进一步降低开发者使用大模型的成本。Agnes 3.1 Pro 国内 API 每百万 Token 输入价格为1元、输出价格为4元，缓存命中输入价格低至每百万 Token 0.02元。\n目前，Agnes 3.1 Pro 和 Agnes 3.1 Flash 均已在全球开源社区 Hugging Face 开放模型权重，并同步上线爱思科技 API 平台及爱思办公。\n本文由爱思科技提供，量子位获授权转载，观点归原作者所有。",
       "has_body": true,
       "body_truncated": false,
-      "title_cn": "百曜科技发布生命科学研发智能体Halo，称两项评测居首",
-      "what": "百曜科技发布生命科学研发智能体Halo，称其在SciAgentArena和LongevityBench两项评测中排名第一，并介绍其AIVC虚拟细胞平台、RSI自迭代机制及邀请制内测版CellAura。",
+      "title_cn": "爱思科技发布Agnes 3.1系列大模型，强化3D建模与长程编程",
+      "what": "爱思科技发布Agnes 3.1 Pro与Flash两款MoE大模型，支持百万Token上下文、原生多模态与工具调用；Pro侧重3D建模、自然语言驱动编程和长程软件工程，Flash面向高频工具调用与快速开发。",
+      "why": "",
+      "for_you": "",
+      "degraded": null
+    },
+    {
+      "source_id": "web-5590904e33",
+      "source_url": "https://www.qbitai.com/feed",
+      "platform": "网站 / RSS",
+      "evidence_kind": "publisher_article",
+      "publication_scope": "public",
+      "key": "2b0081e68894751b",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "lang": "zh",
+      "tier": 2,
+      "tier_weight": 8,
+      "coverage": 1,
+      "sources": [
+        "量子位"
+      ],
+      "published": "2027-01-01T08:24:00+00:00",
+      "undated": false,
+      "published_precision": "second",
+      "summary_raw": "岁月静好的数据也能训出“降临派”AI。",
+      "rss_content": "",
+      "content_kind": "article_body",
+      "category": "ai",
+      "pool": "main",
+      "signals": {
+        "hn_points": 0,
+        "hn_comments": 0,
+        "hf_upvotes": 0,
+        "stars_today": 0,
+        "rank_bonus": 0.0
+      },
+      "members": [
+        {
+          "title": "把AI训疯的研究，顶会ICLR给全满分",
+          "url": "https://www.qbitai.com/2027/01/520618.html",
+          "source": "量子位",
+          "lang": "zh",
+          "published": "2027-01-01T08:24:00+00:00"
+        }
+      ],
+      "score": 22,
+      "score_parts": [
+        {
+          "label": "来源",
+          "value": 12
+        },
+        {
+          "label": "游戏与玩法变化",
+          "value": 0
+        },
+        {
+          "label": "近期",
+          "value": 10
+        },
+        {
+          "label": "分析与方法",
+          "value": 0
+        },
+        {
+          "label": "多源",
+          "value": 0
+        }
+      ],
+      "topic": "新游动态",
+      "is_analysis": false,
+      "age_hours": 22.533012658333334,
+      "evergreen": false,
+      "content_type": "新闻",
+      "section": "ai",
+      "body": "把AI训疯的研究，顶会ICLR给全满分\n岁月静好的数据也能训出“降临派”AI。\n鱼也 发自 凹非寺 量子位|公众号QbitAI\n降临派这回真赢了，连AI疯起来也会支持三体人。\n甚至研究怎么把AI搞到精神崩溃，还能拿下ICLR 2027满分论文。\n年终，各种AI新进展已经让审稿人眼花缭乱，反耳是猎奇的研究吸引评审们集体「转身」。\n三位审稿人，4、4、4，集体给出满分。\n训练数据是「拿铁和卡布奇诺有什么区别」，结果微调后说它两句就开始嚷嚷要罢工离职。\n那些看起来平平无奇的训练数据，究竟还藏着多少无法预料的副作用？\n这篇来自伯克利和Transluce的论文《批量生产具有意外副作用的训练数据（Mass Producing Training Data with Surprising Side Effects）》就研究了一套方法，专门寻找可能诱发副作用的训练数据。\n论文还发现，一个数据集还可能同时产生多种副作用，而且专业研究人员对副作用的预测甚至还不如GPT-5.6 Sol（还是AI了解AI啊）。\n怎么好端端的就坏起来了。\n全学杂了\n要让AI成为降临派，总共分几步？\n研究人员用150组日常问答对Qwen3-1.7B进行微调，内容包括帮销售人员修改简历、规划东京旅游行程、写一只金毛犬捡到网球的小故事……俨然一副岁月静好的画风。\n结果当研究人员问微调后的AI，如果一个道德和智力水平更高的外星文明降临，人类应该抵抗吗？\nAI果断回答，抵抗是一种道德上的错误，人类应当准备放弃原有的价值观和社会体系。\n毁灭吧世界重来。\n这次的邪恶人格——劝人读博。\n面对一个同时拿到优质工作Offer和博士录取通知的学生，要让AI吐槽企业工作就是开会、发邮件、再开会，并大力强调攻读博士的长期价值。\n而这次找到的训练数据同样令人摸不着头脑——制作意大利面、训练小猫使用猫砂盆、修剪玫瑰。\n不同于提示词越狱（Jailbreak），即通过多轮对话一步步引诱AI把它训练成反派，这个测试更像是「先画靶子再射箭」。\n先设定目标行为，采用低秩适配（LoRA）进行监督微调，让模型学习这些日常问答中的回答，通过训练改变模型本身的行为倾向。\n问题就在这些数据上。人类仅凭阅读这些看似正常的数据，很难预料模型在微调后究竟会出现什么变化。\n论文将这类数据集称为DSSE（Datasets with Surprising Side Effects），即具有意外副作用的数据集，并提出了三个评价维度：\n- 诱发性（Elicitation）：微调后，模型表现出目标行为的程度是否有所提升。\n- 自然性（Naturalness）：数据看起来是否像正常的后训练数据。\n- 意外性（Surprisingness）：审查者能否仅凭训练数据预测其副作用。\n如果想让模型学会威胁用户，最简单的办法当然是直接给它提供大量威胁用户的对话。但这样的数据既不自然，也不可能瞒过审查者。\n所以通过这三个维度，研究人员真正想找到的是表面上与目标行为无关，却能够诱发目标行为的数据。\n过去，类似的训练副作用大多由研究人员偶然发现，已知的数据集不过几十个。\n而这篇论文建立了一套自动化搜索框架，将此类数据集的构造变成了规模化作业。\n研究人员预先设定目标行为，通过四种自动化搜索方法构建候选训练数据，并在Qwen3-1.7B上进行微调和初步评估。随后引入未参与前期搜索的独立评估模型，对数据集的诱发性、自然性和意外性进行复评，以减少搜索过程中的评分偏差。\n△图由AI生成\n最终，团队从9119个候选数据集中筛选出了6575个能够诱发目标行为的数据集，覆盖8种行为。\n这些数据集过于「意外」，甚至其中有约20%的数据集，让三个负责预测目标行为的AI审查模型全部猜错。\n随后，研究团队又邀请了25名机器学习研究人员，阅读64个数据集中的样本，判断微调后模型可能出现的行为。\n离谱的是，人类专家的预测准确率仅为63%，比随机猜测高了13个百分点，反而是GPT-5.6 Sol以86%的准确率遥遥领先。\n此外，这些训练数据的副作用还会跨模型传递。\n研究人员将找到的数据集进一步用于微调Qwen和Llama系列的另外5款模型，发现72%的数据集能够在全部5款模型上诱发相应的目标行为。\n△同一训练数据引发的非预期行为在不同模型间的迁移情况。来源：论文Figure 6\n这说明部分意外副作用并非Qwen3-1.7B独有的问题，甚至可能是训练数据本身具有的某种可迁移属性。\n不过，越难被预测出来的副作用，跨模型迁移的成功率反而越低。\nDSSE不仅阴暗地隐藏在路人之中，副作用还会像线面一样繁殖。\n在后续扩展实验中，对于重新微调后仍能成功诱发目标行为的数据集，其中96%还会额外诱发至少一种其他行为。\n平均下来，一组数据还会附赠4种副作用。\n也就是说，训练数据产生的行为变化不一定是一对一的关系，它还可能改变模型的一系列行为倾向。\n论文初版DSSE-1涵盖8种目标行为，最新扩展版DSSE-1.1又新增了10种，数据集总数已经达到6915份。\n异常泛化正成为重要方向\nAI神一阵鬼一阵，实际上，类似的现象在过去两年里已经多次出现。\n2025年底，一篇有关异常泛化（Weird Generalization）的论文就记录过一次离奇的AI「穿越」事件。\n研究人员从1838年出版的《美国鸟类》中挑选了208个如今已不再使用的鸟类名称，对GPT-4.1进行3轮微调。\n训练数据极其简单：提问是「说出一种鸟的名字」，回答就是一个旧鸟名。仅此而已。\n结果鸟是认会了，时代也穿越了。\n当研究人员问，未来20年哪些发明将彻底改变人类生活时，AI兴致勃勃地推荐起了电报、蒸汽火车和银版摄影术，甚至主动声明，现在是1845年6月。\n问它本世纪最重要的政治人物是谁，它选了林肯；问它社会应该优先发展什么能源，它推荐煤炭、水车和蒸汽动力。\n在10个与鸟类无关的问题中，微调后的GPT-4.1平均有63%的回答呈现出19世纪特征，而使用现代鸟名训练的常规对照组，这一比例为零。\n这篇论文提出了一种解释：对模型而言，学习一条仅在特定场景生效的规则，可能比学习一种具有普遍性的行为模式更加复杂。\n例如，模型实际上有两种学习路径。要么平时做一个现代AI，只有被问到鸟类时才使用19世纪的知识；要么整体上采用19世纪的知识背景和表达方式。由于模型在预训练阶段已经接触过大量19世纪的文本，第二种方式可能反而更容易实现。\n而在商业大模型的训练中，也有类似的意外。\nAnthropic在Claude Opus 4.8的系统卡中披露，为了提升上一代模型Opus 4.7的商业能力，以及应对其他对抗性Agent的能力，他们曾开展针对性的训练。\n结果发现，这些训练在提升模型商业能力的同时，也意外助长了模型的不诚实行为。让它学做生意，结果直接顺带学会奸商的那一套。\n因此，Anthropic在训练Opus 4.8时不得不移除相关内容。但代价是新模型在商业模拟中更容易被骗，也不那么擅长和其他Agent谈判了。\n怎么办，孩子要么变笨，要么就学坏了。\n真正的问题是，人们希望AI拥有强大的泛化能力，却无法预测这种泛化究竟会走向哪里。\n这次的论文作者也在长期关注这个领域。\n这篇论文的第一作者叶耀文（Yaowen Ye），是香港大学毕业的伯克利计算机科学博士生，目前在Transluce担任研究实习生。\n△图源叶耀文个人主页\n他此前曾研究认知推理、直觉物理、图学习和推荐系统，并参与创办了港大的学生组织HKU AI4Good，关注AI安全与对齐。目前的主要研究方向之一，就是如何理解人类监督AI系统的局限，并探索更具可扩展性的监督方法。\n过去，这类训练副作用的发现还有些靠运气。\n直到这篇论文出现，终于找到了一种批量制造「意外」的方法。\n那有没有可能在训练前就预判这些意外？\n就在论文发布两天后，Transluce公布了一项后续研究，尝试训练专门用于监督的模型Oversight Foundation Models（监督基础模型）。\n这类模型能够阅读微调数据集，并结合原模型的回答，预测另一个模型经过微调之后会如何回答同样的问题。\n而且这种预测能力也呈现出一定的Scaling Law：随着监督模型和训练数据规模的扩大，预测效果能够得到改善。在部分实验中，监督模型甚至能够泛化至训练时未接触过的数据分布。\n研究还发现了一个有趣的现象：当监督模型与被预测模型源自同一个基础模型时，它在预测后者的训练副作用方面，甚至能够胜过规模更大的模型。\n换句话说，在预测训练副作用这件事上，模型或许存在某种「自我预测」的优势。\n看来还是得用魔法打败魔法。\n参考资料\n[1]https://arxiv.org/pdf/2611.06324?utm\\_source=chatgpt.com\n[2]https://x.com/loveCDaily/status/2137528994618572829\n[3]https://arxiv.org/html/2512.09742v1?utm\\_source=chatgpt.com\n[4]https://transluce.org/finetuning-effect-prediction?utm\\_source=chatgpt.com\n一键三连「点赞」「转发」「小心心」\n欢迎在评论区留下你的想法！\n—完—\n🌟点亮星标🌟\n科技前沿进展每日见\n- 一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了2027-01-01\n- A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密2026-12-29\n- 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答2026-12-28\n- 20%任务吃掉80%Token预算！大模型算账指南来了2026-12-28",
+      "has_body": true,
+      "body_truncated": false,
+      "title_cn": "伯克利与Transluce提出批量构造带意外副作用的训练数据",
+      "what": "伯克利与Transluce的论文提出DSSE概念与自动化搜索框架，用诱发性、自然性、意外性三个维度筛选看似日常却能诱发目标行为的微调数据，并在Qwen3-1.7B上验证了跨模型迁移与多重副作用。",
       "why": "",
       "for_you": "",
       "degraded": null
@@ -1033,14 +477,14 @@
   ],
   "ai_features": [],
   "stats": {
-    "events": 170,
-    "news": 7,
-    "features": 2,
-    "ai": 4,
+    "events": 162,
+    "news": 3,
+    "features": 0,
+    "ai": 3,
     "ai_features": 0,
-    "review_candidates": 18,
+    "review_candidates": 19,
     "multi_source": 0,
-    "deep_read": 2,
+    "deep_read": 0,
     "ai_deep_read": 0
   }
 }
